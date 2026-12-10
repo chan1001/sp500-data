@@ -1,0 +1,27 @@
+name: PQM DuckDB research acceptance
+on:
+  pull_request:
+    branches: [main]
+    paths: ['tools/pqm_duckdb_audit.py','.github/workflows/pqm-duckdb-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m pip install duckdb==1.4.3
+      - run: python tools/pqm_duckdb_audit.py --selftest
+      - run: |
+          if [ -f data/prices.parquet ] && [ -f data/universe/membership_intervals.parquet ]; then
+            python tools/pqm_duckdb_audit.py
+          else
+            echo "::notice::Full parquet inputs absent; synthetic acceptance only."
+          fi

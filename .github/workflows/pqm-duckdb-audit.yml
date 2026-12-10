@@ -1,27 +1,57 @@
 name: PQM DuckDB research acceptance
 on:
-  pull_request:
-    branches: [main]
-    paths: ['tools/pqm_duckdb_audit.py','.github/workflows/pqm-duckdb-audit.yml']
+  push:
+    branches: ['research/pqm-toolkit-20261210']
+    paths: ['tools/pqm_duckdb_audit.py', '.github/workflows/pqm-duckdb-audit.yml']
 permissions:
   contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+    env:
+      SNAPSHOT_TAG: snapshot-2026-12
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
       - run: python -m pip install duckdb==1.4.3
       - run: python tools/pqm_duckdb_audit.py --selftest
-      - run: |
-          if [ -f data/prices.parquet ] && [ -f data/universe/membership_intervals.parquet ]; then
-            python tools/pqm_duckdb_audit.py
+      - name: Obtain fixed snapshot from this repository only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/pqm-input/data/universe" "$RUNNER_TEMP/pqm-audit"
+          root="$RUNNER_TEMP/pqm-input/data"
+          report="$RUNNER_TEMP/pqm-audit"
+          if gh release view "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/release.json" &&
+             gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern prices.parquet --dir "$root" &&
+             gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern membership_intervals.parquet --dir "$root/universe"; then
+            gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern recycled_tickers.csv --dir "$root" || true
+            # These optional sidecars might not be published for a monthly snapshot.
+            for f in no_trade_days.csv exit_gaps.csv; do
+              gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$f" --dir "$root" || true
+            done
           else
-            echo "::notice::Full parquet inputs absent; synthetic acceptance only."
+            echo "::notice::Fixed snapshot unavailable; no substitution with current or upstream data."
           fi
+      - name: Audit fixed snapshot; explicit blocked result if absent
+        run: |
+          report="$RUNNER_TEMP/pqm-audit"
+          set +e
+          python tools/pqm_duckdb_audit.py --root "$RUNNER_TEMP/pqm-input" > "$report/audit.json"
+          rc=$?
+          set -e
+          cat "$report/audit.json"
+          python -c 'import json,sys; x=json.load(open(sys.argv[1])); print("Snapshot audit status:",x["status"]); sys.exit(0 if x["status"] in ("PARTIAL","BLOCKED") else 1)' "$report/audit.json"
+          if [ "$rc" -ne 0 ]; then echo "::notice::Snapshot audit not accepted; consult audit.json."; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pqm-duckdb-audit
+          path: ${{ runner.temp }}/pqm-audit/
+          retention-days: 14

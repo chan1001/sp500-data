@@ -1,0 +1,80 @@
+"""Read-only DuckDB integrity audit. Does not rebuild market.duckdb or alter raw inputs."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+def digest(p):
+    h=hashlib.sha256()
+    with p.open("rb") as f:
+        for block in iter(lambda:f.read(1024*1024),b""):
+            h.update(block)
+    return h.hexdigest()
+
+def checks(con):
+    queries={
+      "duplicate_price_keys":"""SELECT count(*) FROM (SELECT ticker,date FROM prices GROUP BY 1,2 HAVING count(*)>1)""",
+      "invalid_price_keys":"""SELECT count(*) FROM prices WHERE ticker IS NULL OR trim(ticker)='' OR date IS NULL""",
+      "invalid_membership_intervals":"""SELECT count(*) FROM membership WHERE ticker IS NULL OR trim(ticker)='' OR start IS NULL OR ("end" IS NOT NULL AND "end"<=start)""",
+      "overlapping_membership_intervals":"""SELECT count(*) FROM (SELECT *, max(coalesce("end",DATE '9999-12-31')) OVER (PARTITION BY ticker ORDER BY start,coalesce("end",DATE '9999-12-31') ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING) prior_end FROM membership) WHERE start<prior_end""",
+      "invalid_adjusted_member_prices":"""SELECT count(*) FROM prices p WHERE EXISTS (SELECT 1 FROM membership m WHERE p.ticker=m.ticker AND p.date>=m.start AND (m."end" IS NULL OR p.date<m."end")) AND (adj_close IS NULL OR NOT isfinite(adj_close) OR adj_close<=0)""",
+      "members_without_any_price_in_interval":"""SELECT count(*) FROM membership m WHERE NOT EXISTS (SELECT 1 FROM prices p WHERE p.ticker=m.ticker AND p.date>=m.start AND (m."end" IS NULL OR p.date<m."end"))""",
+    }
+    return {k:int(con.execute(sql).fetchone()[0]) for k,sql in queries.items()}
+
+def audit(root):
+    import duckdb
+    root=Path(root)
+    paths={"prices":root/"data/prices.parquet","membership":root/"data/universe/membership_intervals.parquet"}
+    missing=[str(p) for p in paths.values() if not p.is_file()]
+    if missing:
+        return {"status":"BLOCKED","missing":missing}
+    before={k:digest(p) for k,p in paths.items()}
+    with duckdb.connect(":memory:") as con:
+        for name,path in paths.items():
+            con.read_parquet(str(path)).create_view(name)
+        result=checks(con)
+        coverage=con.execute("SELECT count(*),count(DISTINCT ticker),min(date),max(date) FROM prices").fetchone()
+    after={k:digest(p) for k,p in paths.items()}
+    if before!=after:
+        return {"status":"BLOCKED","reason":"inputs changed during audit"}
+    sidecars={}
+    for name in ("no_trade_days.csv","exit_gaps.csv","recycled_tickers.csv"):
+        candidates=[root/"data"/name,root/name]
+        found=[p for p in candidates if p.is_file()]
+        sidecars[name]={"status":"PRESENT_NOT_SEMANTICALLY_VERIFIED" if len(found)==1 else "MISSING_OR_AMBIGUOUS",
+                        "files":[{"path":str(p),"sha256":digest(p)} for p in found]}
+    return {"status":"FAIL" if any(result.values()) else "PARTIAL",
+            "input_sha256":before,"checks":result,
+            "coverage":{"rows":coverage[0],"tickers":coverage[1],"first":str(coverage[2]),"last":str(coverage[3])},
+            "sidecars":sidecars,
+            "limitations":["No independent exchange-session calendar or PIT availability audit yet.",
+                           "Sidecar presence is not proof that halts, recycled identifiers or exit gaps are handled by the strategy.",
+                           "No economic return certification. No inputs modified."]}
+
+def selftest():
+    import duckdb
+    with duckdb.connect(":memory:") as c:
+        c.execute("CREATE TABLE prices(ticker VARCHAR,date DATE,adj_close DOUBLE)")
+        c.execute("CREATE TABLE membership(ticker VARCHAR,start DATE,\"end\" DATE)")
+        c.execute("INSERT INTO prices VALUES ('A','2020-01-02',100),('A','2020-01-03',101)")
+        c.execute("INSERT INTO membership VALUES ('A','2020-01-01','2020-02-01')")
+        assert not any(checks(c).values())
+        c.execute("INSERT INTO prices VALUES ('A','2020-01-02',100),('A','2020-01-04',NULL)")
+        c.execute("INSERT INTO membership VALUES ('A','2020-01-15','2020-03-01'),('B','2020-01-01','2020-02-01')")
+        r=checks(c)
+        assert r["duplicate_price_keys"]==1 and r["invalid_adjusted_member_prices"]==1
+        assert r["overlapping_membership_intervals"]==1 and r["members_without_any_price_in_interval"]==2
+    return {"status":"PASS","scope":"synthetic checks only"}
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--root",default=".")
+    p.add_argument("--selftest",action="store_true")
+    a=p.parse_args()
+    result=selftest() if a.selftest else audit(a.root)
+    print(json.dumps(result,indent=2,allow_nan=False))
+    return int(result["status"] not in ("PASS","PARTIAL"))
+
+if __name__=="__main__":
+    raise SystemExit(main())

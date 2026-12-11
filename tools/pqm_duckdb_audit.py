@@ -57,8 +57,26 @@ def audit(root):
                 SELECT m.ticker,s.date FROM membership m JOIN proxy_sessions s
                 ON s.date>=m.start AND (m."end" IS NULL OR s.date<m."end")
                 ANTI JOIN prices p ON p.ticker=m.ticker AND p.date=s.date""")
+            # Classify using observed preceding/following bars within membership, not guessed recovery prices.
+            con.execute("""CREATE TEMP VIEW missing_gap_details AS
+                SELECT g.ticker,g.date,m.start,m."end",
+                    (SELECT max(p.date) FROM prices p WHERE p.ticker=g.ticker AND p.date<g.date AND p.date>=m.start) AS prior_bar,
+                    (SELECT min(p.date) FROM prices p WHERE p.ticker=g.ticker AND p.date>g.date AND (m."end" IS NULL OR p.date<m."end")) AS next_bar
+                FROM missing_proxy_days g JOIN membership m ON g.ticker=m.ticker AND g.date>=m.start AND (m."end" IS NULL OR g.date<m."end")""")
+            rows=con.execute("""SELECT ticker,date,start,"end",prior_bar,next_bar,
+                CASE WHEN prior_bar IS NULL AND next_bar IS NULL THEN 'NO_IN_INTERVAL_BAR'
+                     WHEN prior_bar IS NULL THEN 'LEADING_GAP'
+                     WHEN next_bar IS NULL AND "end" IS NOT NULL THEN 'TRAILING_GAP_CLOSED_INTERVAL'
+                     WHEN next_bar IS NULL THEN 'TRAILING_GAP_OPEN_INTERVAL'
+                     ELSE 'INTERNAL_GAP' END AS gap_type
+                FROM missing_gap_details ORDER BY date,ticker""").fetchall()
+            keys=("ticker","date","start","end","prior_bar","next_bar","type")
+            details=[dict(zip(keys,[str(v) if v is not None else None for v in row])) for row in rows]
+            classes={}
+            for item in details: classes[item["type"]]=classes.get(item["type"],0)+1
             proxy_missing={"count":int(con.execute("SELECT count(*) FROM missing_proxy_days").fetchone()[0]),
-                           "sample":[{"ticker":t,"date":str(d)} for t,d in con.execute("SELECT ticker,date FROM missing_proxy_days ORDER BY date,ticker LIMIT 50").fetchall()]}
+                           "classes":classes,"details":details,
+                           "note":"Closed-interval tail gaps may reflect mergers or membership effective-date differences, not proven until independently reconciled."}
         proxy_check={"sessions":int(proxy[0]),"start":str(proxy[1]),"end":str(proxy[2]),"missing":proxy_missing,
                      "scope":"SPY observed date proxy, excludes dates before SPY and may miss exchange sessions absent from SPY itself"}
         if proxy_missing is not None: result["missing_member_days_spy_proxy"]=proxy_missing["count"]
@@ -71,13 +89,22 @@ def audit(root):
         found=[p for p in candidates if p.is_file()]
         sidecars[name]={"status":"PRESENT_NOT_SEMANTICALLY_VERIFIED" if len(found)==1 else "MISSING_OR_AMBIGUOUS",
                         "files":[{"path":str(p),"sha256":digest(p)} for p in found]}
+    no_trade_keys=set(); exit_tickers=set()
     for name,sidecar in sidecars.items():
         if len(sidecar["files"])==1:
             p=Path(sidecar["files"][0]["path"])
             with p.open(newline="",encoding="utf-8-sig") as handle:
                 reader=csv.DictReader(handle)
                 sidecar["columns"]=reader.fieldnames
-                sidecar["row_count"]=sum(1 for _ in reader)
+                rows=list(reader); sidecar["row_count"]=len(rows)
+                if name=="no_trade_days.csv": no_trade_keys={(r["ticker"],r["date"][:10]) for r in rows}
+                if name=="exit_gaps.csv": exit_tickers={r["ticker"] for r in rows}
+    if proxy_missing is not None:
+        for row in proxy_missing["details"]:
+            row["no_trade_sidecar_exact_match"]=(row["ticker"],row["date"][:10]) in no_trade_keys
+            row["exit_sidecar_ticker_match_only"]=row["ticker"] in exit_tickers
+        proxy_missing["exact_no_trade_matches"]=sum(r["no_trade_sidecar_exact_match"] for r in proxy_missing["details"])
+        proxy_missing["exit_ticker_matches_only"]=sum(r["exit_sidecar_ticker_match_only"] for r in proxy_missing["details"])
     hard={k:v for k,v in result.items() if k not in ("members_without_any_price_in_interval","intervals_outside_price_coverage")}
     # Out-of-coverage intervals must be reported, but are not defects in an in-range price join.
     # Never report PASS: the snapshot end and calendar proxy limit the scope.

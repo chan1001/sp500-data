@@ -143,20 +143,24 @@ def run(root,out):
                 con.execute(f"CREATE TEMP TABLE {k}(ticker VARCHAR{extra})")
         df=features(con)
     if hashes!={k:digest(p) for k,p in paths.items() if p.is_file()}: raise ValueError("inputs changed")
-    # 6540 expected sessions per original frozen research; observed proxy not proof.
-    # Require complete date coverage and plausible membership size on every session.
-    if len(df)!=6540 or df.members.isna().any() or not df.members.between(490,510).all():
+    # Independent XNYS calendar generated with exchange_calendars 4.13.1:
+    # SHA256 of newline-separated YYYY-MM-DD dates, no terminal newline.
+    # Original R35 fixture has 6540 rows; inception date convention not yet reconciled.
+    dates_hash=hashlib.sha256("\n".join(df.index.strftime("%Y-%m-%d")).encode()).hexdigest()
+    expected_hash="ae3fb07a65a36e29a107ea14cc8a223a0d307dbfd930675b09904d2467612442"
+    if len(df)!=6539 or dates_hash!=expected_hash or df.members.isna().any() or not df.members.between(490,510).all():
         raise ValueError(f"unexpected proxy calendar or universe: {len(df)}, members={df.members.min()}..{df.members.max()}")
     df.to_csv(out/"breadth_daily.csv")
     summary={"status":"EXPLORATORY_SEEN_SAMPLE" if len(hashes)==4 else "DIAGNOSTIC_MISSING_SIDECAR",
        "scope":"Different research mirror, not frozen raw panel; adjusted total-return price breadth; no strategy backtest",
        "input_sha256":hashes,"hard_checks":checks,"sessions":len(df),
        "first":str(df.index.min()),"last":str(df.index.max()),
+       "calendar":{"source":"exchange_calendars 4.13.1 XNYS reference date list","sha256":dates_hash,"expected_sha256":expected_hash,"original_fixture_rows":6540},
        "member_min":int(df.members.min()),"member_max":int(df.members.max()),
        "coverage":{c:{"min":float(df[c].min()),"mean":float(df[c].mean()),"below95":int((df[c]<COVERAGE).sum())}
                    for c in ("coverage50","coverage150","coverage200","coverage_ad")},
        "evaluation":evaluate(df),
-       "limitations":["SPY observed calendar proxy; no independent exchange or membership knowledge-date certification",
+       "limitations":["SPY date list matches independent XNYS software calendar for analysis interval; pre-2000 warmup and membership knowledge-date not independently certified",
           "Mirror is not the original frozen research panel; no LOCK regime join or stock orders yet",
           "Fixed-grid means descriptive; no multiple-testing or independent OOS claim",
           "Divergence uses valid-member estimate; not yet robust to missing bounds",

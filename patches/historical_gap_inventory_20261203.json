@@ -496,7 +496,20 @@
         "2018-01-02"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2017-12-29",
+        "acquirer": "Becton Dickinson",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/9892/000119312517383532/d489045d8k.htm",
+          "https://www.sec.gov/Archives/edgar/data/9892/000119312517383532/d489045dex991.htm"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2017-12-29",
+        "2018-01-02"
+      ],
+      "notes": "Issuer confirms trading cessation and NYSE delisting upon acquisition. Original R35 2017 year-end panel still shows member but price absent; hypothetical last-price momentum rank 66 vs sixth-place 89.05% threshold, not actual eligible selection. No fabricated quote."
     },
     {
       "ticker": "AET-201811",
@@ -1009,6 +1022,6 @@
     }
   ],
   "policy": "No prices invented; no-trade evidence does not certify merger proceeds. Record effective date, consideration, security identity and source before resolving. Snapshot cutoff RKT separately handled.",
-  "event_verified_securities": 6,
-  "event_verified_member_days": 24
+  "event_verified_securities": 7,
+  "event_verified_member_days": 26
 }

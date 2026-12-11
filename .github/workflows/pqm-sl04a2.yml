@@ -1,0 +1,35 @@
+name: SL04A2 calendar anchor and rank-stratified falsification (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-sl04-20261211']
+    paths: ['tools/pqm_signal_lab_sl04a2.py', '.github/workflows/pqm-sl04a2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+      - name: Use verified prior SL04A panel from explicit run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sl04a2-input" "$RUNNER_TEMP/sl04a2-out"
+          gh run download 48886505407 --repo "$GITHUB_REPOSITORY" --name sl04a-research --dir "$RUNNER_TEMP/sl04a2-input"
+          python tools/pqm_signal_lab_sl04a2.py --panel "$RUNNER_TEMP/sl04a2-input/sl04a_panel.csv.gz" --out "$RUNNER_TEMP/sl04a2-out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sl04a2-research
+          path: ${{ runner.temp }}/sl04a2-out/
+          retention-days: 30

@@ -41,7 +41,7 @@ def scores(p,market,prior=None,prior_market=None):
 
 def selftest():
     rng=np.random.default_rng(4)
-    a=np.exp(np.arange(253)*.001)
+    a=np.exp(np.arange(253)*.001+np.sin(np.arange(253)*np.pi/2)*.0001)
     b=np.ones(253);b[126:]=a[-1]
     c=np.exp(np.cumsum(np.r_[0,rng.normal(0,.01,252)]))
     z=scores(np.column_stack([a,b]),c)
@@ -52,7 +52,8 @@ def selftest():
     q=scores(np.column_stack([c**2, c**2*np.exp(np.arange(253)*.0003)]),c,np.column_stack([pm**2,pm**2]),pm)
     # Perfect market clone has effectively zero residual volatility; real data
     # degenerate residuals separately excluded by finite/vol guards below.
-    assert np.allclose(np.diff(np.log((pm**2))),2*np.diff(np.log(pm)),atol=1e-12)
+    assert np.isnan(q["resid"]).all()
+    np.testing.assert_allclose(np.diff(np.log(pm**2)),2*np.diff(np.log(pm)),atol=1e-12)
     print("PASS synthetic equal-return path quality")
 
 def load(root):

@@ -107,7 +107,11 @@ def evaluate(a,bridge):
     z["distance_band"]=pd.cut(z.distance,[0,.05,.15,np.inf],include_lowest=False,labels=False)
     z["rs20"]=(z.px/z.p20-1)-z.spy20
     z["rs60"]=(z.px/z.p60-1)-z.spy60
+    # DuckDB nullable integer ranks must become float NaN before NumPy comparisons.
+    for k in ("rn","ranked","members"):
+        z[k]=z[k].astype("float64")
     z["rank_lost"]=np.where(z.rn.notna()&(z.ranked/z.members>=.95),np.where(z.rn>np.floor(z.ranked/5),1.,0.),np.nan)
+    assert z.loc[z.rn.isna(),"rank_lost"].isna().all()
     for n in (20,60):
         z[f"rs{n}_lost"]=np.where(z[f"rs{n}"].notna(),np.where(z[f"rs{n}"]<0,1.,0.),np.nan)
     z["both_lost"]=np.where(z.rs20.notna()&z.rs60.notna(),((z.rs20<0)&(z.rs60<0)).astype(float),np.nan)

@@ -1,0 +1,562 @@
+{
+  "run_id": 48840758760,
+  "job_id": 150179755357,
+  "executed_commit": "ea85e798d9ad956a7e6ebc0ee722e7ef24e1504c",
+  "result": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "coverage": [
+      {
+        "variant": "score0",
+        "regime": "weak",
+        "days": 653,
+        "winner_endpoint_missing": 0.003744510362893916,
+        "winner_entry_missing": 0.00013868556899609974,
+        "winner_observed_mean": 0.02649081044013208,
+        "loser_endpoint_missing": 0.0006317898143154421,
+        "loser_entry_missing": 0.00004622852299873692,
+        "loser_observed_mean": 0.016853416624053624
+      },
+      {
+        "variant": "score0",
+        "regime": "strong",
+        "days": 2651,
+        "winner_endpoint_missing": 0.003554763079024248,
+        "winner_entry_missing": 0.0001555445957737156,
+        "winner_observed_mean": 0.008188409574456136,
+        "loser_endpoint_missing": 0.001035699381615407,
+        "loser_entry_missing": 0.00005311278880082426,
+        "loser_observed_mean": 0.007962144488729762
+      },
+      {
+        "variant": "score1",
+        "regime": "weak",
+        "days": 653,
+        "winner_endpoint_missing": 0.003436320209569299,
+        "winner_entry_missing": 0.0001232760613298911,
+        "winner_observed_mean": 0.026376791315312148,
+        "loser_endpoint_missing": 0.0007396563679790136,
+        "loser_entry_missing": 0.00004622852299873692,
+        "loser_observed_mean": 0.01677082089040454
+      },
+      {
+        "variant": "score1",
+        "regime": "strong",
+        "days": 2651,
+        "winner_endpoint_missing": 0.003953108995030208,
+        "winner_entry_missing": 0.0001479570545165343,
+        "winner_observed_mean": 0.008255474657873694,
+        "loser_endpoint_missing": 0.0011039872529307049,
+        "loser_entry_missing": 0.00004552524754353193,
+        "loser_observed_mean": 0.007822769859365206
+      }
+    ],
+    "phase_summary": [
+      {
+        "variant": "score0",
+        "outcome": "spread_observed_mean",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 2,
+        "median": 0.00824702089829609,
+        "min": -0.002774437524086134,
+        "max": 0.025475285414608514,
+        "median_weight": 32
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_observed_mean",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 8,
+        "median": 0.0018073393980860893,
+        "min": -0.017072241151843193,
+        "max": 0.0255470422719646,
+        "median_weight": 10
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_zero_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 2,
+        "median": 0.00823858156126464,
+        "min": -0.0027981523374197986,
+        "max": 0.025508430511033225,
+        "median_weight": 32
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_zero_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 8,
+        "median": 0.0018611735125794902,
+        "min": -0.016976860225537193,
+        "max": 0.025573946515773716,
+        "median_weight": 10
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_stress_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 2,
+        "median": 0.008028415641479053,
+        "min": -0.003165397974328409,
+        "max": 0.024934504017618576,
+        "median_weight": 32
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_stress_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 5,
+        "median": 0.004858283402495881,
+        "min": -0.015027365276042245,
+        "max": 0.029833483580591305,
+        "median_weight": 10
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_observed_mean",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 7,
+        "median": 0.0027802004492575106,
+        "min": -0.004564259612268924,
+        "max": 0.010408123023442106,
+        "median_weight": 32
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_observed_mean",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 11,
+        "median": -0.0012181757482425705,
+        "min": -0.016067069186725853,
+        "max": 0.009396953353030988,
+        "median_weight": 10
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_stress_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 7,
+        "median": 0.0021598522674883894,
+        "min": -0.004203736046113031,
+        "max": 0.010194959538827347,
+        "median_weight": 32
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_stress_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 8,
+        "median": 0.0015439298433518153,
+        "min": -0.00958229124178282,
+        "max": 0.012080794703787678,
+        "median_weight": 10
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_observed_mean",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 2,
+        "median": 0.007879008082290102,
+        "min": -0.001884781938815746,
+        "max": 0.02625207490630852,
+        "median_weight": 32
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_observed_mean",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 10,
+        "median": -0.00002276886918346703,
+        "min": -0.0163311073741432,
+        "max": 0.029346121616049794,
+        "median_weight": 10
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_zero_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 2,
+        "median": 0.007829327588556418,
+        "min": -0.0018917507042505674,
+        "max": 0.026092697353025367,
+        "median_weight": 32
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_zero_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 10,
+        "median": 0.000006783331553402618,
+        "min": -0.016240412319177933,
+        "max": 0.029373968649267963,
+        "median_weight": 10
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_stress_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 1,
+        "median": 0.008251392601419022,
+        "min": -0.0010217301007544822,
+        "max": 0.026753970529194433,
+        "median_weight": 32
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_stress_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 6,
+        "median": 0.004160232245982547,
+        "min": -0.013990131735564015,
+        "max": 0.034309573320846234,
+        "median_weight": 10
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_observed_mean",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 6,
+        "median": 0.002664129238791303,
+        "min": -0.00480752564135269,
+        "max": 0.009822007717508033,
+        "median_weight": 32
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_observed_mean",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 13,
+        "median": -0.0008015366139573006,
+        "min": -0.013918828455675228,
+        "max": 0.008163853677263126,
+        "median_weight": 10
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_stress_missing",
+        "method": "raw",
+        "valid_phases": 20,
+        "negative": 3,
+        "median": 0.0021097595091253752,
+        "min": -0.00349963717349532,
+        "max": 0.01035877447346533,
+        "median_weight": 32
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_stress_missing",
+        "method": "matched",
+        "valid_phases": 20,
+        "negative": 8,
+        "median": 0.003017813204930282,
+        "min": -0.009338197884513394,
+        "max": 0.01169755375356737,
+        "median_weight": 10
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "variant": "score0",
+        "outcome": "spread_observed_mean",
+        "period": "2000-2009",
+        "diff": 0.009054324171972392,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_observed_mean",
+        "period": "2010-2019",
+        "diff": 0.0006638822057595608,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_observed_mean",
+        "period": "2020-2025",
+        "diff": -0.01305762450740191,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_zero_missing",
+        "period": "2000-2009",
+        "diff": 0.009183586433633218,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_zero_missing",
+        "period": "2010-2019",
+        "diff": 0.0006955056074928992,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_zero_missing",
+        "period": "2020-2025",
+        "diff": -0.013041701543968857,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_stress_missing",
+        "period": "2000-2009",
+        "diff": 0.01176849890849962,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_stress_missing",
+        "period": "2010-2019",
+        "diff": 0.0002005456772197128,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score0",
+        "outcome": "spread_stress_missing",
+        "period": "2020-2025",
+        "diff": -0.013824724387591475,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2000-2009",
+        "diff": -0.008906493496785066,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2010-2019",
+        "diff": -0.0005483856470000172,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2020-2025",
+        "diff": -0.0007305101606848025,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2000-2009",
+        "diff": -0.005444797750244258,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2010-2019",
+        "diff": -0.0008640586516399385,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score0",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2020-2025",
+        "diff": -0.0006932994482634236,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_observed_mean",
+        "period": "2000-2009",
+        "diff": 0.011749347649623975,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_observed_mean",
+        "period": "2010-2019",
+        "diff": -0.0022024216015023284,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_observed_mean",
+        "period": "2020-2025",
+        "diff": -0.01128874777683415,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_zero_missing",
+        "period": "2000-2009",
+        "diff": 0.01186909698950187,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_zero_missing",
+        "period": "2010-2019",
+        "diff": -0.0021567539825217783,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_zero_missing",
+        "period": "2020-2025",
+        "diff": -0.011276546265478304,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_stress_missing",
+        "period": "2000-2009",
+        "diff": 0.01594250294290507,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_stress_missing",
+        "period": "2010-2019",
+        "diff": -0.0019389746413459624,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score1",
+        "outcome": "spread_stress_missing",
+        "period": "2020-2025",
+        "diff": -0.011767993067507032,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2000-2009",
+        "diff": -0.006826214757659913,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2010-2019",
+        "diff": -0.0012408338578780375,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_observed_mean",
+        "period": "2020-2025",
+        "diff": -0.00009852393159928482,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2000-2009",
+        "diff": -0.0019441972881588923,
+        "weight": 86,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2010-2019",
+        "diff": -0.000955300195851908,
+        "weight": 73,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "variant": "score1",
+        "outcome": "winner_excess_stress_missing",
+        "period": "2020-2025",
+        "diff": 0.0002330168048805814,
+        "weight": 65,
+        "weak_n": 161,
+        "strong_n": 562
+      }
+    ],
+    "limits": [
+      "252-session rank is daily proxy, not frozen annual selection",
+      "Missing outcome stresses are scenario assumptions; unbounded upside and legal merger proceeds unknown",
+      "No trades, no shorting, no costs, no investable return claim; winner-minus-loser is descriptive",
+      "All history seen; phase grids correlated; matching coarse",
+      "Daily equal-weight constituent outcomes do not represent actual LOCK holdings; no PIT sector controls"
+    ],
+    "input_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "breadth_sha256": "136561aef9548a6d22de0790f1777b89126f2f8d0382ac6041cf3c38206e2eab"
+  }
+}

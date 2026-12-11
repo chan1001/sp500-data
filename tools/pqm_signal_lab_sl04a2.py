@@ -87,11 +87,18 @@ def run(panel):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--panel",required=True);p.add_argument("--out",required=True);a=p.parse_args()
-    panel=pd.read_csv(a.panel,parse_dates=["date"])
+    panel=pd.read_csv(a.panel,parse_dates=["date"],float_precision="round_trip")
     assert len(panel)==156157 and panel.date.nunique()==313
     assert not panel.duplicated(["date","ticker"]).any()
     assert panel.valid12.dtype==bool
     d,r=run(panel)
+    original=json.loads(Path("evidence/sl04a_momentum_quality_20261211.json").read_text())["result"]
+    for a1 in original["matched"]:
+        if a1["h"]!=12 or a1["controls"]!="raw_vol":continue
+        a2=next(v for v in r["summary"] if v["factor"]==a1["factor"] and v["mode"]==a1["mode"] and v["key"]=="matched")
+        assert a1["n"]==a2["december"]["n"]
+        np.testing.assert_allclose(a1["mean"],a2["december"]["mean"],atol=1e-12,rtol=0,err_msg=str(a1))
+    r["december_parity"]="PASS all 15 matched comparisons"
     r["source_panel_sha256"]=hashlib.file_digest(open(a.panel,"rb"),"sha256").hexdigest()
     out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
     d.to_csv(out/"sl04a2_daily.csv",index=False)

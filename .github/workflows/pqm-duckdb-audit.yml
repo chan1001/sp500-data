@@ -109,7 +109,6 @@ jobs:
             exit 0
           fi
           python tools/pqm_apply_close_patch.py --root "$work" --out "$work/pqm-research-close.duckdb" | tee "$report/rkt-patch-result.json"
-          python -c 'import duckdb,sys; c=duckdb.connect(sys.argv[1],read_only=True); print(c.execute("SELECT ticker,date,close,adj_close,provenance FROM v_research_sp500_close WHERE ticker=\x27RKT\x27 AND date>=DATE \x272026-12-04\x27 ORDER BY date").fetchall())' "$work/pqm-research-close.duckdb"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

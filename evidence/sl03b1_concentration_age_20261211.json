@@ -1,0 +1,1185 @@
+{
+  "run_id": 48841274138,
+  "job_id": 150181604004,
+  "executed_commit": "deb9341891b0c79f6b46d1ab9ef096a699949126",
+  "summary": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "matched_phase_summary": [
+      {
+        "group": "top6",
+        "kind": "current",
+        "mode": "observed_mean",
+        "median": 0.0017781839751564621,
+        "positive": 10,
+        "n": 20,
+        "min": -0.061563057171270995,
+        "max": 0.03522469665196058,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "mode": "observed_mean",
+        "median": 0.007949180878892211,
+        "positive": 13,
+        "n": 20,
+        "min": -0.06511755264627554,
+        "max": 0.04686307348098073,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "mode": "observed_mean",
+        "median": 0.00795209892044046,
+        "positive": 11,
+        "n": 20,
+        "min": -0.027264340448963705,
+        "max": 0.0544633904465976,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "current",
+        "mode": "zero_missing",
+        "median": 0.0018842528735973506,
+        "positive": 10,
+        "n": 20,
+        "min": -0.06156283976765623,
+        "max": 0.03562458313683883,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "mode": "zero_missing",
+        "median": 0.00773799816498493,
+        "positive": 13,
+        "n": 20,
+        "min": -0.05985222019497505,
+        "max": 0.044626615117706284,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "mode": "zero_missing",
+        "median": 0.008332536438331779,
+        "positive": 12,
+        "n": 20,
+        "min": -0.026404254458690598,
+        "max": 0.05247241511486589,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "current",
+        "mode": "stress_missing",
+        "median": 0.0016742466602090538,
+        "positive": 10,
+        "n": 20,
+        "min": -0.0594795064343229,
+        "max": 0.043760677811395046,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "mode": "stress_missing",
+        "median": 0.012043120437970725,
+        "positive": 13,
+        "n": 20,
+        "min": -0.055685553528308375,
+        "max": 0.046848837339928506,
+        "median_weight": 10
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "mode": "stress_missing",
+        "median": 0.00711638702627069,
+        "positive": 12,
+        "n": 20,
+        "min": -0.028898585524450238,
+        "max": 0.050250192892643666,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "mode": "observed_mean",
+        "median": 0.009164873756947151,
+        "positive": 15,
+        "n": 20,
+        "min": -0.0404452184182971,
+        "max": 0.0353267984407654,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "mode": "observed_mean",
+        "median": 0.009256939625635962,
+        "positive": 13,
+        "n": 20,
+        "min": -0.05917799347907244,
+        "max": 0.0362922241555936,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "mode": "observed_mean",
+        "median": -0.0027282622352422787,
+        "positive": 9,
+        "n": 20,
+        "min": -0.025747119842976406,
+        "max": 0.03416485235477779,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "mode": "zero_missing",
+        "median": 0.009187971523266447,
+        "positive": 15,
+        "n": 20,
+        "min": -0.040476229488428064,
+        "max": 0.03556303773518261,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "mode": "zero_missing",
+        "median": 0.007772278613254218,
+        "positive": 13,
+        "n": 20,
+        "min": -0.055545659005521025,
+        "max": 0.0352457984716337,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "mode": "zero_missing",
+        "median": -0.0025690419287693693,
+        "positive": 10,
+        "n": 20,
+        "min": -0.023225602507831063,
+        "max": 0.03317615577203416,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "mode": "stress_missing",
+        "median": 0.00915230437295822,
+        "positive": 12,
+        "n": 20,
+        "min": -0.037261943774142346,
+        "max": 0.042071913474827576,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "mode": "stress_missing",
+        "median": 0.009704004651253123,
+        "positive": 13,
+        "n": 20,
+        "min": -0.05304565900552102,
+        "max": 0.03657913180496703,
+        "median_weight": 10
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "mode": "stress_missing",
+        "median": -0.0023486296916160098,
+        "positive": 9,
+        "n": 20,
+        "min": -0.026218799786742627,
+        "max": 0.030509489105367486,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "mode": "observed_mean",
+        "median": 0.007076358966025485,
+        "positive": 14,
+        "n": 20,
+        "min": -0.05196283874156653,
+        "max": 0.03578939239271555,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "mode": "observed_mean",
+        "median": 0.009203290256239522,
+        "positive": 15,
+        "n": 20,
+        "min": -0.05074062134107759,
+        "max": 0.0346772492935814,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "mode": "observed_mean",
+        "median": -0.0065681835880610755,
+        "positive": 8,
+        "n": 20,
+        "min": -0.019177277512914842,
+        "max": 0.028572217002461223,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "mode": "zero_missing",
+        "median": 0.007193664317401369,
+        "positive": 14,
+        "n": 20,
+        "min": -0.05155413492682844,
+        "max": 0.035956793386432005,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "mode": "zero_missing",
+        "median": 0.009324859038437005,
+        "positive": 15,
+        "n": 20,
+        "min": -0.04882511692585579,
+        "max": 0.03388000050827545,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "mode": "zero_missing",
+        "median": -0.007333020216940074,
+        "positive": 8,
+        "n": 20,
+        "min": -0.020039900191598528,
+        "max": 0.02847328127353486,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "mode": "stress_missing",
+        "median": 0.010913060518862028,
+        "positive": 16,
+        "n": 20,
+        "min": -0.04066127778397131,
+        "max": 0.04246566912607697,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "mode": "stress_missing",
+        "median": 0.011603375658765978,
+        "positive": 14,
+        "n": 20,
+        "min": -0.04757511692585579,
+        "max": 0.03520575808403303,
+        "median_weight": 10
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "mode": "stress_missing",
+        "median": -0.008005434389462083,
+        "positive": 5,
+        "n": 20,
+        "min": -0.023294338061421012,
+        "max": 0.017926219639516707,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "mode": "observed_mean",
+        "median": -0.00020614062935647116,
+        "positive": 9,
+        "n": 20,
+        "min": -0.03974558673246325,
+        "max": 0.015896022950789016,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "mode": "observed_mean",
+        "median": 0.005217554613515873,
+        "positive": 15,
+        "n": 20,
+        "min": -0.027222852452839463,
+        "max": 0.024015407301254923,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "mode": "observed_mean",
+        "median": 0.006905017477103428,
+        "positive": 16,
+        "n": 20,
+        "min": -0.005444942578999457,
+        "max": 0.023954891800719896,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "mode": "zero_missing",
+        "median": -0.00020040626684989974,
+        "positive": 9,
+        "n": 20,
+        "min": -0.03867564755092139,
+        "max": 0.01599768032430712,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "mode": "zero_missing",
+        "median": 0.004975560304334327,
+        "positive": 16,
+        "n": 20,
+        "min": -0.025268970358007393,
+        "max": 0.023580687043782588,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "mode": "zero_missing",
+        "median": 0.006160514972360389,
+        "positive": 16,
+        "n": 20,
+        "min": -0.005759763580181555,
+        "max": 0.023842002691358246,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "mode": "stress_missing",
+        "median": 0.0034419684434674963,
+        "positive": 14,
+        "n": 20,
+        "min": -0.03410421897949282,
+        "max": 0.01913377499886333,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "mode": "stress_missing",
+        "median": 0.0072810410337808065,
+        "positive": 15,
+        "n": 20,
+        "min": -0.021185637024674058,
+        "max": 0.026181697144792685,
+        "median_weight": 10
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "mode": "stress_missing",
+        "median": 0.0043033571360176735,
+        "positive": 14,
+        "n": 20,
+        "min": -0.008235871215576542,
+        "max": 0.02012771697707253,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "mode": "observed_mean",
+        "median": -0.001218175748242567,
+        "positive": 9,
+        "n": 20,
+        "min": -0.016067069186725874,
+        "max": 0.009396953353030988,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "mode": "observed_mean",
+        "median": 0.004135253106004188,
+        "positive": 15,
+        "n": 20,
+        "min": -0.01608983961761618,
+        "max": 0.012201762730959359,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "mode": "observed_mean",
+        "median": 0.006142578229490372,
+        "positive": 14,
+        "n": 20,
+        "min": -0.006431482565175329,
+        "max": 0.012617674422095475,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "mode": "zero_missing",
+        "median": -0.0010783514729994668,
+        "positive": 9,
+        "n": 20,
+        "min": -0.015109288722706,
+        "max": 0.009475792706989356,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "mode": "zero_missing",
+        "median": 0.0037756892259929236,
+        "positive": 14,
+        "n": 20,
+        "min": -0.014686280157420968,
+        "max": 0.011937170420580316,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "mode": "zero_missing",
+        "median": 0.005108078235157609,
+        "positive": 13,
+        "n": 20,
+        "min": -0.006207162723867239,
+        "max": 0.012555851197988419,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "mode": "stress_missing",
+        "median": 0.001543929843351815,
+        "positive": 12,
+        "n": 20,
+        "min": -0.009582291241782824,
+        "max": 0.01208079470378768,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "mode": "stress_missing",
+        "median": 0.004280287087064612,
+        "positive": 15,
+        "n": 20,
+        "min": -0.01209622832965881,
+        "max": 0.013140236434252394,
+        "median_weight": 10
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "mode": "stress_missing",
+        "median": 0.0026803746621201652,
+        "positive": 12,
+        "n": 20,
+        "min": -0.007929883846554221,
+        "max": 0.010848574402463665,
+        "median_weight": 10
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "group": "top6",
+        "kind": "current",
+        "period": "2000-2009",
+        "diff": -0.026234879038662774,
+        "weight": 86
+      },
+      {
+        "group": "top6",
+        "kind": "current",
+        "period": "2010-2019",
+        "diff": 0.011452255651208476,
+        "weight": 73
+      },
+      {
+        "group": "top6",
+        "kind": "current",
+        "period": "2020-2025",
+        "diff": -0.010793778965100096,
+        "weight": 65
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "period": "2000-2009",
+        "diff": 0.016372922135580215,
+        "weight": 86
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "period": "2010-2019",
+        "diff": 0.0019255398696023502,
+        "weight": 73
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "period": "2020-2025",
+        "diff": -0.017737972270105085,
+        "weight": 65
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "period": "2000-2009",
+        "diff": 0.04260780117424297,
+        "weight": 86
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "period": "2010-2019",
+        "diff": -0.009526715781606125,
+        "weight": 73
+      },
+      {
+        "group": "top6",
+        "kind": "age",
+        "period": "2020-2025",
+        "diff": -0.0069441933050049965,
+        "weight": 65
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "period": "2000-2009",
+        "diff": -0.010209337751490752,
+        "weight": 86
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "period": "2010-2019",
+        "diff": 0.005463781989864101,
+        "weight": 73
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "period": "2020-2025",
+        "diff": 0.006943166593070891,
+        "weight": 65
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "period": "2000-2009",
+        "diff": 0.005743374641544766,
+        "weight": 86
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "period": "2010-2019",
+        "diff": 0.004364193424370227,
+        "weight": 73
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "period": "2020-2025",
+        "diff": -0.016518882320834805,
+        "weight": 65
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "period": "2000-2009",
+        "diff": 0.015952712393035525,
+        "weight": 86
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "period": "2010-2019",
+        "diff": -0.0010995885654938723,
+        "weight": 73
+      },
+      {
+        "group": "top10",
+        "kind": "age",
+        "period": "2020-2025",
+        "diff": -0.023462048913905697,
+        "weight": 65
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "period": "2000-2009",
+        "diff": -0.0012526445376762735,
+        "weight": 86
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "period": "2010-2019",
+        "diff": 0.0066568111552856935,
+        "weight": 73
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "period": "2020-2025",
+        "diff": -0.00493209127421172,
+        "weight": 65
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "period": "2000-2009",
+        "diff": -0.006900728685994524,
+        "weight": 86
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "period": "2010-2019",
+        "diff": 0.008389907409335576,
+        "weight": 73
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "period": "2020-2025",
+        "diff": -0.005010587541750432,
+        "weight": 65
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "period": "2000-2009",
+        "diff": -0.005648084148318248,
+        "weight": 86
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "period": "2010-2019",
+        "diff": 0.0017330962540498844,
+        "weight": 73
+      },
+      {
+        "group": "top20",
+        "kind": "age",
+        "period": "2020-2025",
+        "diff": -0.00007849626753871694,
+        "weight": 65
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "period": "2000-2009",
+        "diff": -0.00830712274806811,
+        "weight": 86
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "period": "2010-2019",
+        "diff": -0.0008153993271526593,
+        "weight": 73
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "period": "2020-2025",
+        "diff": -0.005306387344185758,
+        "weight": 65
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "period": "2000-2009",
+        "diff": 0.002582574314101664,
+        "weight": 86
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "period": "2010-2019",
+        "diff": 0.004516368135435107,
+        "weight": 73
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "period": "2020-2025",
+        "diff": -0.0003467672880673946,
+        "weight": 65
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "period": "2000-2009",
+        "diff": 0.010889697062169782,
+        "weight": 86
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "period": "2010-2019",
+        "diff": 0.005331767462587767,
+        "weight": 73
+      },
+      {
+        "group": "top50",
+        "kind": "age",
+        "period": "2020-2025",
+        "diff": 0.004959620056118361,
+        "weight": 65
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "period": "2000-2009",
+        "diff": -0.008740748762936247,
+        "weight": 86
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "period": "2010-2019",
+        "diff": -0.0005235370684265927,
+        "weight": 73
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "period": "2020-2025",
+        "diff": -0.0007544844480699215,
+        "weight": 65
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "period": "2000-2009",
+        "diff": -0.005149500284214094,
+        "weight": 86
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "period": "2010-2019",
+        "diff": 0.004409528295099879,
+        "weight": 73
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "period": "2020-2025",
+        "diff": 0.0034711070075525204,
+        "weight": 65
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "period": "2000-2009",
+        "diff": 0.0035912484787221535,
+        "weight": 86
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "period": "2010-2019",
+        "diff": 0.004933065363526473,
+        "weight": 73
+      },
+      {
+        "group": "quintile",
+        "kind": "age",
+        "period": "2020-2025",
+        "diff": 0.004225591455622441,
+        "weight": 65
+      }
+    ],
+    "quarters_overlapping": [
+      {
+        "group": "top6",
+        "quarter": 1,
+        "n": 1088,
+        "leadership": 0.9468443627450979,
+        "still_member": 0.9859068627450979,
+        "annual_minus_current_zero": 0.008522531504252116,
+        "annual_minus_current_stress": 0.0011695903277815283
+      },
+      {
+        "group": "top6",
+        "quarter": 2,
+        "n": 1127,
+        "leadership": 0.7497781721384206,
+        "still_member": 0.9466134279798878,
+        "annual_minus_current_zero": 0.006092787255313629,
+        "annual_minus_current_stress": 0.008902606835319547
+      },
+      {
+        "group": "top6",
+        "quarter": 3,
+        "n": 1269,
+        "leadership": 0.5907538744418177,
+        "still_member": 0.9256632519043866,
+        "annual_minus_current_zero": -0.0006253394537704661,
+        "annual_minus_current_stress": 0.0027894228262400414
+      },
+      {
+        "group": "top6",
+        "quarter": 4,
+        "n": 1133,
+        "leadership": 0.41203295086790237,
+        "still_member": 0.9226243012650779,
+        "annual_minus_current_zero": -0.012423158383408635,
+        "annual_minus_current_stress": -0.012276056294558973
+      },
+      {
+        "group": "top10",
+        "quarter": 1,
+        "n": 1088,
+        "leadership": 0.9260110294117647,
+        "still_member": 0.990716911764706,
+        "annual_minus_current_zero": -0.0007111048035276333,
+        "annual_minus_current_stress": -0.004663310685880575
+      },
+      {
+        "group": "top10",
+        "quarter": 2,
+        "n": 1127,
+        "leadership": 0.7013309671694765,
+        "still_member": 0.9623779946761313,
+        "annual_minus_current_zero": 0.0066492725721875885,
+        "annual_minus_current_stress": 0.01144075438230294
+      },
+      {
+        "group": "top10",
+        "quarter": 3,
+        "n": 1269,
+        "leadership": 0.5470449172576832,
+        "still_member": 0.9433412135539796,
+        "annual_minus_current_zero": -0.00008318871460654725,
+        "annual_minus_current_stress": 0.0008624377629348234
+      },
+      {
+        "group": "top10",
+        "quarter": 4,
+        "n": 1133,
+        "leadership": 0.37819947043248014,
+        "still_member": 0.9368049426301854,
+        "annual_minus_current_zero": -0.010554872339371203,
+        "annual_minus_current_stress": -0.00852486351324587
+      },
+      {
+        "group": "top20",
+        "quarter": 1,
+        "n": 1088,
+        "leadership": 0.9189797794117647,
+        "still_member": 0.9914522058823527,
+        "annual_minus_current_zero": -0.0006592152460403203,
+        "annual_minus_current_stress": -0.002681274069569732
+      },
+      {
+        "group": "top20",
+        "quarter": 2,
+        "n": 1127,
+        "leadership": 0.679192546583851,
+        "still_member": 0.9718722271517304,
+        "annual_minus_current_zero": 0.003790353280965656,
+        "annual_minus_current_stress": 0.011598694008561042
+      },
+      {
+        "group": "top20",
+        "quarter": 3,
+        "n": 1269,
+        "leadership": 0.49278959810874706,
+        "still_member": 0.9623325453112688,
+        "annual_minus_current_zero": -0.001505915014150672,
+        "annual_minus_current_stress": 0.00030653573447028985
+      },
+      {
+        "group": "top20",
+        "quarter": 4,
+        "n": 1133,
+        "leadership": 0.3294351279788173,
+        "still_member": 0.956531332744925,
+        "annual_minus_current_zero": -0.0024961491043752945,
+        "annual_minus_current_stress": 0.002181697321043946
+      },
+      {
+        "group": "top50",
+        "quarter": 1,
+        "n": 1088,
+        "leadership": 0.8533823529411765,
+        "still_member": 0.9928308823529413,
+        "annual_minus_current_zero": -0.000059663770391995715,
+        "annual_minus_current_stress": -0.00037216377039199554
+      },
+      {
+        "group": "top50",
+        "quarter": 2,
+        "n": 1127,
+        "leadership": 0.58472049689441,
+        "still_member": 0.9757231588287488,
+        "annual_minus_current_zero": -0.003144964423526371,
+        "annual_minus_current_stress": 0.00024456530140708026
+      },
+      {
+        "group": "top50",
+        "quarter": 3,
+        "n": 1269,
+        "leadership": 0.4115996847911741,
+        "still_member": 0.9650591016548462,
+        "annual_minus_current_zero": -0.002114407647448354,
+        "annual_minus_current_stress": -0.0005698844007974481
+      },
+      {
+        "group": "top50",
+        "quarter": 4,
+        "n": 1133,
+        "leadership": 0.26834951456310674,
+        "still_member": 0.9584819064430715,
+        "annual_minus_current_zero": -0.0017488212413853915,
+        "annual_minus_current_stress": 0.0019404991469641234
+      },
+      {
+        "group": "quintile",
+        "quarter": 1,
+        "n": 1088,
+        "leadership": 0.7030064991793298,
+        "still_member": 0.9938891508636156,
+        "annual_minus_current_zero": -0.001359733010223095,
+        "annual_minus_current_stress": -0.001029494854354687
+      },
+      {
+        "group": "quintile",
+        "quarter": 2,
+        "n": 1127,
+        "leadership": 0.4775413060383235,
+        "still_member": 0.9801136928244731,
+        "annual_minus_current_zero": -0.002085193839867729,
+        "annual_minus_current_stress": -0.0006696092413702142
+      },
+      {
+        "group": "quintile",
+        "quarter": 3,
+        "n": 1269,
+        "leadership": 0.3433611761491358,
+        "still_member": 0.9713831296447217,
+        "annual_minus_current_zero": -0.0015061139592577495,
+        "annual_minus_current_stress": -0.000012804515095468779
+      },
+      {
+        "group": "quintile",
+        "quarter": 4,
+        "n": 1133,
+        "leadership": 0.22896420003871523,
+        "still_member": 0.9673363417542108,
+        "annual_minus_current_zero": -0.00017174950061509878,
+        "annual_minus_current_stress": 0.002207198753199421
+      }
+    ],
+    "coverage": [
+      {
+        "group": "top6",
+        "kind": "current",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.008167432363450744,
+        "entry_missing": 0.0002552322613578184
+      },
+      {
+        "group": "top6",
+        "kind": "current",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.003520684018609277,
+        "entry_missing": 0.00018860807242548905
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.06176620724859627,
+        "entry_missing": 0.05793772332822866
+      },
+      {
+        "group": "top6",
+        "kind": "annual",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.05438199421601908,
+        "entry_missing": 0.05004400855023261
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.006738131699846828,
+        "entry_missing": 0.00015313935681471325
+      },
+      {
+        "group": "top10",
+        "kind": "current",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.003960769520935492,
+        "entry_missing": 0.00015088645794036903
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.0506891271056662,
+        "entry_missing": 0.04624808575803985
+      },
+      {
+        "group": "top10",
+        "kind": "annual",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.042814032440588456,
+        "entry_missing": 0.03983402489626553
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.005513016845329233,
+        "entry_missing": 0.00015313935681471325
+      },
+      {
+        "group": "top20",
+        "kind": "current",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.004828366654092808,
+        "entry_missing": 0.00015088645794036903
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.03506891271056667,
+        "entry_missing": 0.03269525267993878
+      },
+      {
+        "group": "top20",
+        "kind": "annual",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.02874387023764613,
+        "entry_missing": 0.026876650320633688
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.00462480857580394,
+        "entry_missing": 0.00015313935681471325
+      },
+      {
+        "group": "top50",
+        "kind": "current",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.004073934364390741,
+        "entry_missing": 0.00016597510373439484
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.027473200612557425,
+        "entry_missing": 0.02569678407350684
+      },
+      {
+        "group": "top50",
+        "kind": "annual",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.023523198792908318,
+        "entry_missing": 0.02125235760090527
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.003744510362893916,
+        "entry_missing": 0.00013868556899609974
+      },
+      {
+        "group": "quintile",
+        "kind": "current",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.003554763079024248,
+        "entry_missing": 0.0001555445957737156
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "regime": "weak",
+        "days": 653,
+        "missing": 0.024944149141052252,
+        "entry_missing": 0.02272552191664745
+      },
+      {
+        "group": "quintile",
+        "kind": "annual",
+        "regime": "strong",
+        "days": 2651,
+        "missing": 0.0196677277021311,
+        "entry_missing": 0.017508982126800743
+      }
+    ],
+    "limits": [
+      "Annual ranks are mirror 252-session proxy at previous year-end, not exact frozen PQM annual rank or R3a A3+B3",
+      "Equal-weight reset at every observation; no drift, orders, or costs; not an investable backtest",
+      "Rank coverage gate based on selection date; missing post-selection prices retained in denominator; stress scenario not settlement",
+      "Matched weak vs strong contrast is not causal and phases share observations; quarterly observations overlap",
+      "No sector decomposition or actual holdings attribution"
+    ],
+    "input_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "breadth_sha256": "136561aef9548a6d22de0790f1777b89126f2f8d0382ac6041cf3c38206e2eab"
+  },
+  "full_result_meta": {
+    "raw_sha256": "ccf3fbf065f84ea3420b8e483ec3b35f5454ff7976dcc04d14a5c833387f51d7",
+    "chars": 9368
+  },
+  "full_result_gzip_base64": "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wcQcvgHGlQKvE+bsXp0Bq2YxDuQNDvwLrPAv/jQ+h3KwcicDVfXXMMVPPU6f+5/f7m53x8Pn1udXP/bvt9qv7349rNb7bnW72+/v9/zcrw/d4bC7v1u929///eNqfcRfug+7+/eHFSV93d1df7e6uz+uur+vt8fVzf7+H93d6s//+YfV+subrvBeP6f16sf07/+RHj7qq5/+ih+/Pl0Fsdp3h+7Id+8+dPuPq/vNodt/WB/x4B/w7qvr/e7m+B3ehnPW+Odqe384Hn7on7y+W+3uPnSH43rztltt1ttfj/jHp8f8zOd/mmi2+mV95EsO3fUKn+nQve22fMjqGt//YfXQRL56hzd//eWH7/a7bXeAjMf17g6/ucPru7t7qH99vN//sDrNVlsdtt3der+774XCxzm+7W6/zB549Yf1cfsGv82u/dWHw+rUAA/R7o779eG42h36X9yu3x+gtvXd9erdGwiKF77hkpypBJ/7YS7d20eqOqwebs349Mg/3kOOLWSEvNv729Pl7PhA+AYWi6vz5v7tNT4xVv143O827/njV5/tZHf37v3xClK86WgtJ/N9dVIHrde6Gw5679pNdx2qXHNi7s3NpqabjjdWd2kTt10G5dzkjv9tt5vNurD1aU0m+MnqX50m4j0M0Hu12d5oFAubreTtZh03fP+crMOb3kRePYBgu7neWNt28PIbTmW8toRv8Ahivf70rnf3V9Ds6Vr7zrZd627WXbducZO61PHS37Wt00bC5kbtWmLpqkDwtK2QO6Wb9UYKcu11Jzfx03vuu+3H7duun22gdXuTdLPVvNVtuW5pq93aOAqrGb7N5qrtTb25vtlAAd11dxM2db3eJsjNSbhKPfeB4dVm362vj2+usNKixvcGc1CLa+hXM8S8FojBuRM3LA3fcHCP3chNvUbIk/XWANwhyxb/CNZJt968+rd//T+4TAhv260AAA=="
+}

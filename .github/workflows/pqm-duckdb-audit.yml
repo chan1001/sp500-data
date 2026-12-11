@@ -2,7 +2,7 @@ name: PQM DuckDB research acceptance
 on:
   push:
     branches: ['research/pqm-toolkit-20261210']
-    paths: ['tools/pqm_duckdb_audit.py', 'tools/pqm_mirror_unpack.py', '.github/workflows/pqm-duckdb-audit.yml']
+    paths: ['tools/pqm_duckdb_audit.py', 'tools/pqm_mirror_unpack.py', 'tools/pqm_apply_close_patch.py', 'patches/**', '.github/workflows/pqm-duckdb-audit.yml']
 permissions:
   contents: read
 jobs:
@@ -99,6 +99,17 @@ jobs:
           cat "$report/mirror-audit.json"
           if [ "$rc" -ne 0 ]; then echo "::notice::Mirror diagnostic not accepted; see mirror-audit.json"; fi
           echo "::notice::Current mirror audit is NOT certification of the original frozen PQM database."
+      - name: Build separate verified RKT close database
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/pqm-mirror"
+          report="$RUNNER_TEMP/pqm-audit"
+          if [ ! -f "$work/data/prices.parquet" ]; then
+            echo '{"status":"BLOCKED","reason":"mirror unavailable"}' | tee "$report/rkt-patch-result.json"
+            exit 0
+          fi
+          python tools/pqm_apply_close_patch.py --root "$work" --out "$work/pqm-research-close.duckdb" | tee "$report/rkt-patch-result.json"
+          python -c 'import duckdb,sys; c=duckdb.connect(sys.argv[1],read_only=True); print(c.execute("SELECT ticker,date,close,adj_close,provenance FROM v_research_sp500_close WHERE ticker=\x27RKT\x27 AND date>=DATE \x272026-12-04\x27 ORDER BY date").fetchall())' "$work/pqm-research-close.duckdb"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

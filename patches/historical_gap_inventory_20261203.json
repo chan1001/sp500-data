@@ -1,0 +1,922 @@
+{
+  "status": "OPEN_RECONCILIATION",
+  "source_run": 48706095566,
+  "input_sha256": {
+    "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+    "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa"
+  },
+  "scope": "SPY observed date proxy, excludes dates before SPY and may miss exchange sessions absent from SPY itself",
+  "missing_member_days": 148,
+  "distinct_securities": 81,
+  "exact_no_trade_matches": 17,
+  "groups": [
+    {
+      "ticker": "NBL",
+      "member_end": "2020-10-12 00:00:00",
+      "prior_bar": "2020-10-02 00:00:00",
+      "missing_dates": [
+        "2020-10-05",
+        "2020-10-06",
+        "2020-10-07",
+        "2020-10-08",
+        "2020-10-09"
+      ],
+      "no_trade_exact_matches": [
+        "2020-10-05"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "AGN-201503",
+      "member_end": "2015-03-23 00:00:00",
+      "prior_bar": "2015-03-16 00:00:00",
+      "missing_dates": [
+        "2015-03-17",
+        "2015-03-18",
+        "2015-03-19",
+        "2015-03-20"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "COL-201811",
+      "member_end": "2018-12-03 00:00:00",
+      "prior_bar": "2018-11-26 00:00:00",
+      "missing_dates": [
+        "2018-11-27",
+        "2018-11-28",
+        "2018-11-29",
+        "2018-11-30"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RHT",
+      "member_end": "2019-07-15 00:00:00",
+      "prior_bar": "2019-07-08 00:00:00",
+      "missing_dates": [
+        "2019-07-09",
+        "2019-07-10",
+        "2019-07-11",
+        "2019-07-12"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "JNPR",
+      "member_end": "2025-07-09 00:00:00",
+      "prior_bar": "2025-07-01 00:00:00",
+      "missing_dates": [
+        "2025-07-02",
+        "2025-07-03",
+        "2025-07-07",
+        "2025-07-08"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MMI-201205",
+      "member_end": "2012-05-25 00:00:00",
+      "prior_bar": "2012-05-21 00:00:00",
+      "missing_dates": [
+        "2012-05-22",
+        "2012-05-23",
+        "2012-05-24"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "POM-201603",
+      "member_end": "2016-03-30 00:00:00",
+      "prior_bar": "2016-03-23 00:00:00",
+      "missing_dates": [
+        "2016-03-24",
+        "2016-03-28",
+        "2016-03-29"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CVC-201606",
+      "member_end": "2016-06-24 00:00:00",
+      "prior_bar": "2016-06-20 00:00:00",
+      "missing_dates": [
+        "2016-06-21",
+        "2016-06-22",
+        "2016-06-23"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "HAR-201703",
+      "member_end": "2017-03-16 00:00:00",
+      "prior_bar": "2017-03-10 00:00:00",
+      "missing_dates": [
+        "2017-03-13",
+        "2017-03-14",
+        "2017-03-15"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "SPLS-201709",
+      "member_end": "2017-09-18 00:00:00",
+      "prior_bar": "2017-09-12 00:00:00",
+      "missing_dates": [
+        "2017-09-13",
+        "2017-09-14",
+        "2017-09-15"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TWX-201806",
+      "member_end": "2018-06-20 00:00:00",
+      "prior_bar": "2018-06-14 00:00:00",
+      "missing_dates": [
+        "2018-06-15",
+        "2018-06-18",
+        "2018-06-19"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "XL-201809",
+      "member_end": "2018-09-17 00:00:00",
+      "prior_bar": "2018-09-11 00:00:00",
+      "missing_dates": [
+        "2018-09-12",
+        "2018-09-13",
+        "2018-09-14"
+      ],
+      "no_trade_exact_matches": [
+        "2018-09-12"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TSS",
+      "member_end": "2019-09-23 00:00:00",
+      "prior_bar": "2019-09-17 00:00:00",
+      "missing_dates": [
+        "2019-09-18",
+        "2019-09-19",
+        "2019-09-20"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ETFC",
+      "member_end": "2020-10-07 00:00:00",
+      "prior_bar": "2020-10-01 00:00:00",
+      "missing_dates": [
+        "2020-10-02",
+        "2020-10-05",
+        "2020-10-06"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "VAR",
+      "member_end": "2021-04-20 00:00:00",
+      "prior_bar": "2021-04-14 00:00:00",
+      "missing_dates": [
+        "2021-04-15",
+        "2021-04-16",
+        "2021-04-19"
+      ],
+      "no_trade_exact_matches": [
+        "2021-04-15"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ATVI",
+      "member_end": "2023-10-18 00:00:00",
+      "prior_bar": "2023-10-12 00:00:00",
+      "missing_dates": [
+        "2023-10-13",
+        "2023-10-16",
+        "2023-10-17"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "PXD",
+      "member_end": "2024-05-08 00:00:00",
+      "prior_bar": "2024-05-02 00:00:00",
+      "missing_dates": [
+        "2024-05-03",
+        "2024-05-06",
+        "2024-05-07"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CTLT",
+      "member_end": "2024-12-23 00:00:00",
+      "prior_bar": "2024-12-17 00:00:00",
+      "missing_dates": [
+        "2024-12-18",
+        "2024-12-19",
+        "2024-12-20"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "HES",
+      "member_end": "2025-07-23 00:00:00",
+      "prior_bar": "2025-07-17 00:00:00",
+      "missing_dates": [
+        "2025-07-18",
+        "2025-07-21",
+        "2025-07-22"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "DAY",
+      "member_end": "2026-02-09 00:00:00",
+      "prior_bar": "2026-02-03 00:00:00",
+      "missing_dates": [
+        "2026-02-04",
+        "2026-02-05",
+        "2026-02-06"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MIR-201012",
+      "member_end": "2003-07-17 00:00:00",
+      "prior_bar": "2003-07-14 00:00:00",
+      "missing_dates": [
+        "2003-07-15",
+        "2003-07-16"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "SGP-200911",
+      "member_end": "2009-11-06 00:00:00",
+      "prior_bar": "2009-11-03 00:00:00",
+      "missing_dates": [
+        "2009-11-04",
+        "2009-11-05"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "JAVA-201001",
+      "member_end": "2010-01-29 00:00:00",
+      "prior_bar": "2010-01-26 00:00:00",
+      "missing_dates": [
+        "2010-01-27",
+        "2010-01-28"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MHS-201203",
+      "member_end": "2012-04-04 00:00:00",
+      "prior_bar": "2012-03-30 00:00:00",
+      "missing_dates": [
+        "2012-04-02",
+        "2012-04-03"
+      ],
+      "no_trade_exact_matches": [
+        "2012-04-02",
+        "2012-04-03"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "GR-201207",
+      "member_end": "2012-07-31 00:00:00",
+      "prior_bar": "2012-07-26 00:00:00",
+      "missing_dates": [
+        "2012-07-27",
+        "2012-07-30"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CVH-201305",
+      "member_end": "2013-05-09 00:00:00",
+      "prior_bar": "2013-05-06 00:00:00",
+      "missing_dates": [
+        "2013-05-07",
+        "2013-05-08"
+      ],
+      "no_trade_exact_matches": [
+        "2013-05-07",
+        "2013-05-08"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "FDO-201507",
+      "member_end": "2015-07-09 00:00:00",
+      "prior_bar": "2015-07-06 00:00:00",
+      "missing_dates": [
+        "2015-07-07",
+        "2015-07-08"
+      ],
+      "no_trade_exact_matches": [
+        "2015-07-07",
+        "2015-07-08"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "DTV-201507",
+      "member_end": "2015-07-29 00:00:00",
+      "prior_bar": "2015-07-24 00:00:00",
+      "missing_dates": [
+        "2015-07-27",
+        "2015-07-28"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "GMCR-201603",
+      "member_end": "2016-03-07 00:00:00",
+      "prior_bar": "2016-03-02 00:00:00",
+      "missing_dates": [
+        "2016-03-03",
+        "2016-03-04"
+      ],
+      "no_trade_exact_matches": [
+        "2016-03-03"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CPGX-201606",
+      "member_end": "2016-07-06 00:00:00",
+      "prior_bar": "2016-06-30 00:00:00",
+      "missing_dates": [
+        "2016-07-01",
+        "2016-07-05"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MJN-201706",
+      "member_end": "2017-06-19 00:00:00",
+      "prior_bar": "2017-06-14 00:00:00",
+      "missing_dates": [
+        "2017-06-15",
+        "2017-06-16"
+      ],
+      "no_trade_exact_matches": [
+        "2017-06-15",
+        "2017-06-16"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "BCR-201712",
+      "member_end": "2018-01-03 00:00:00",
+      "prior_bar": "2017-12-28 00:00:00",
+      "missing_dates": [
+        "2017-12-29",
+        "2018-01-02"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "AET-201811",
+      "member_end": "2018-12-03 00:00:00",
+      "prior_bar": "2018-11-28 00:00:00",
+      "missing_dates": [
+        "2018-11-29",
+        "2018-11-30"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "WCG",
+      "member_end": "2020-01-28 00:00:00",
+      "prior_bar": "2020-01-23 00:00:00",
+      "missing_dates": [
+        "2020-01-24",
+        "2020-01-27"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CXO",
+      "member_end": "2021-01-21 00:00:00",
+      "prior_bar": "2021-01-15 00:00:00",
+      "missing_dates": [
+        "2021-01-19",
+        "2021-01-20"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MXIM",
+      "member_end": "2021-08-30 00:00:00",
+      "prior_bar": "2021-08-25 00:00:00",
+      "missing_dates": [
+        "2021-08-26",
+        "2021-08-27"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "INFO-202203",
+      "member_end": "2022-03-02 00:00:00",
+      "prior_bar": "2022-02-25 00:00:00",
+      "missing_dates": [
+        "2022-02-28",
+        "2022-03-01"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TWTR",
+      "member_end": "2022-11-01 00:00:00",
+      "prior_bar": "2022-10-27 00:00:00",
+      "missing_dates": [
+        "2022-10-28",
+        "2022-10-31"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MRO",
+      "member_end": "2024-11-26 00:00:00",
+      "prior_bar": "2024-11-21 00:00:00",
+      "missing_dates": [
+        "2024-11-22",
+        "2024-11-25"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "HOLX",
+      "member_end": "2026-04-09 00:00:00",
+      "prior_bar": "2026-04-06 00:00:00",
+      "missing_dates": [
+        "2026-04-07",
+        "2026-04-08"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "KVUE",
+      "member_end": "2026-11-04 00:00:00",
+      "prior_bar": "2026-10-30 00:00:00",
+      "missing_dates": [
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TWX-200101",
+      "member_end": "2001-01-16 00:00:00",
+      "prior_bar": "2001-01-11 00:00:00",
+      "missing_dates": [
+        "2001-01-12"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "AGC-200108",
+      "member_end": "2001-08-30 00:00:00",
+      "prior_bar": "2001-08-28 00:00:00",
+      "missing_dates": [
+        "2001-08-29"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RAL-200112",
+      "member_end": "2001-12-14 00:00:00",
+      "prior_bar": "2001-12-12 00:00:00",
+      "missing_dates": [
+        "2001-12-13"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "IMNX-200207",
+      "member_end": "2002-07-17 00:00:00",
+      "prior_bar": "2002-07-15 00:00:00",
+      "missing_dates": [
+        "2002-07-16"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "COC-B-200208",
+      "member_end": "2002-09-04 00:00:00",
+      "prior_bar": "2002-08-30 00:00:00",
+      "missing_dates": [
+        "2002-09-03"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RATL-200302",
+      "member_end": "2003-02-24 00:00:00",
+      "prior_bar": "2003-02-20 00:00:00",
+      "missing_dates": [
+        "2003-02-21"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CMX-200703",
+      "member_end": "2007-03-23 00:00:00",
+      "prior_bar": "2007-03-21 00:00:00",
+      "missing_dates": [
+        "2007-03-22"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "HET-200801",
+      "member_end": "2008-01-29 00:00:00",
+      "prior_bar": "2008-01-25 00:00:00",
+      "missing_dates": [
+        "2008-01-28"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "WAMUQ-201203",
+      "member_end": "2008-09-30 00:00:00",
+      "prior_bar": "2008-09-26 00:00:00",
+      "missing_dates": [
+        "2008-09-29"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MTLQQ-201103",
+      "member_end": "2009-06-03 00:00:00",
+      "prior_bar": "2009-06-01 00:00:00",
+      "missing_dates": [
+        "2009-06-02"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RX-201002",
+      "member_end": "2010-03-01 00:00:00",
+      "prior_bar": "2010-02-25 00:00:00",
+      "missing_dates": [
+        "2010-02-26"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "BJS-201004",
+      "member_end": "2010-04-30 00:00:00",
+      "prior_bar": "2010-04-28 00:00:00",
+      "missing_dates": [
+        "2010-04-29"
+      ],
+      "no_trade_exact_matches": [
+        "2010-04-29"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CEPH-201110",
+      "member_end": "2011-10-17 00:00:00",
+      "prior_bar": "2011-10-13 00:00:00",
+      "missing_dates": [
+        "2011-10-14"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "GAS-201112",
+      "member_end": "2011-12-13 00:00:00",
+      "prior_bar": "2011-12-09 00:00:00",
+      "missing_dates": [
+        "2011-12-12"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CEG-201203",
+      "member_end": "2012-03-14 00:00:00",
+      "prior_bar": "2012-03-12 00:00:00",
+      "missing_dates": [
+        "2012-03-13"
+      ],
+      "no_trade_exact_matches": [
+        "2012-03-13"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CBE-201211",
+      "member_end": "2012-12-03 00:00:00",
+      "prior_bar": "2012-11-29 00:00:00",
+      "missing_dates": [
+        "2012-11-30"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "MOLX-201312",
+      "member_end": "2013-12-10 00:00:00",
+      "prior_bar": "2013-12-06 00:00:00",
+      "missing_dates": [
+        "2013-12-09"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "LSI-201405",
+      "member_end": "2014-05-08 00:00:00",
+      "prior_bar": "2014-05-06 00:00:00",
+      "missing_dates": [
+        "2014-05-07"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CFN-201503",
+      "member_end": "2015-03-18 00:00:00",
+      "prior_bar": "2015-03-16 00:00:00",
+      "missing_dates": [
+        "2015-03-17"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TEG-201506",
+      "member_end": "2015-07-01 00:00:00",
+      "prior_bar": "2015-06-29 00:00:00",
+      "missing_dates": [
+        "2015-06-30"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "HCBK-201510",
+      "member_end": "2015-11-03 00:00:00",
+      "prior_bar": "2015-10-30 00:00:00",
+      "missing_dates": [
+        "2015-11-02"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "SIAL-201511",
+      "member_end": "2015-11-19 00:00:00",
+      "prior_bar": "2015-11-17 00:00:00",
+      "missing_dates": [
+        "2015-11-18"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ALTR-201512",
+      "member_end": "2015-12-29 00:00:00",
+      "prior_bar": "2015-12-24 00:00:00",
+      "missing_dates": [
+        "2015-12-28"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CB-201601",
+      "member_end": "2016-01-19 00:00:00",
+      "prior_bar": "2016-01-14 00:00:00",
+      "missing_dates": [
+        "2016-01-15"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ADT-201604",
+      "member_end": "2016-05-03 00:00:00",
+      "prior_bar": "2016-04-29 00:00:00",
+      "missing_dates": [
+        "2016-05-02"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "SNDK-201605",
+      "member_end": "2016-05-13 00:00:00",
+      "prior_bar": "2016-05-11 00:00:00",
+      "missing_dates": [
+        "2016-05-12"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "EMC-201609",
+      "member_end": "2016-09-08 00:00:00",
+      "prior_bar": "2016-09-06 00:00:00",
+      "missing_dates": [
+        "2016-09-07"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "SE-201702",
+      "member_end": "2017-02-28 00:00:00",
+      "prior_bar": "2017-02-24 00:00:00",
+      "missing_dates": [
+        "2017-02-27"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RAI-201707",
+      "member_end": "2017-07-26 00:00:00",
+      "prior_bar": "2017-07-24 00:00:00",
+      "missing_dates": [
+        "2017-07-25"
+      ],
+      "no_trade_exact_matches": [
+        "2017-07-25"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "WFM-201708",
+      "member_end": "2017-08-29 00:00:00",
+      "prior_bar": "2017-08-25 00:00:00",
+      "missing_dates": [
+        "2017-08-28"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CA-201811",
+      "member_end": "2018-11-06 00:00:00",
+      "prior_bar": "2018-11-02 00:00:00",
+      "missing_dates": [
+        "2018-11-05"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ESRX-201812",
+      "member_end": "2018-12-24 00:00:00",
+      "prior_bar": "2018-12-20 00:00:00",
+      "missing_dates": [
+        "2018-12-21"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "NFX-201902",
+      "member_end": "2019-02-15 00:00:00",
+      "prior_bar": "2019-02-13 00:00:00",
+      "missing_dates": [
+        "2019-02-14"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "RTN",
+      "member_end": "2020-04-06 00:00:00",
+      "prior_bar": "2020-04-02 00:00:00",
+      "missing_dates": [
+        "2020-04-03"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "AGN",
+      "member_end": "2020-05-12 00:00:00",
+      "prior_bar": "2020-05-08 00:00:00",
+      "missing_dates": [
+        "2020-05-11"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "XLNX",
+      "member_end": "2022-02-15 00:00:00",
+      "prior_bar": "2022-02-11 00:00:00",
+      "missing_dates": [
+        "2022-02-14"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "CTXS",
+      "member_end": "2022-10-03 00:00:00",
+      "prior_bar": "2022-09-29 00:00:00",
+      "missing_dates": [
+        "2022-09-30"
+      ],
+      "no_trade_exact_matches": [
+        "2022-09-30"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "ANSS",
+      "member_end": "2025-07-18 00:00:00",
+      "prior_bar": "2025-07-16 00:00:00",
+      "missing_dates": [
+        "2025-07-17"
+      ],
+      "no_trade_exact_matches": [
+        "2025-07-17"
+      ],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "AVB",
+      "member_end": "2026-08-18 00:00:00",
+      "prior_bar": "2026-08-14 00:00:00",
+      "missing_dates": [
+        "2026-08-17"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    },
+    {
+      "ticker": "TECH",
+      "member_end": "2026-12-04 00:00:00",
+      "prior_bar": "2026-12-02 00:00:00",
+      "missing_dates": [
+        "2026-12-03"
+      ],
+      "no_trade_exact_matches": [],
+      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+    }
+  ],
+  "policy": "No prices invented; no-trade evidence does not certify merger proceeds. Record effective date, consideration, security identity and source before resolving. Snapshot cutoff RKT separately handled."
+}

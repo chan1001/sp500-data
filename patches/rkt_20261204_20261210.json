@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "ticker": "RKT",
+  "exchange": "NYSE",
+  "currency": "USD",
+  "as_of": "2026-12-10",
+  "scope": "RKT only; not full-market coverage",
+  "base_prices_sha256": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+  "base_membership_sha256": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+  "membership": {
+    "start": "2026-12-04",
+    "sector": "Financials",
+    "source": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500"
+  },
+  "sources": {
+    "primary": "https://stockanalysis.com/stocks/rkt/history/",
+    "secondary": "https://quantellect.ai/us/stocks/nyse/rkt/price-history/2026-12",
+    "issuer": "https://ir.rocketcompanies.com/stock-info/default.aspx"
+  },
+  "source_limits": "OHLC agrees at displayed cents; volumes differ. Adj close equals close in primary published rows. No independent raw corporate-action certification. Use only close series in isolated research overlay; volume is not inserted.",
+  "anchor": {
+    "date": "2026-12-03",
+    "close": 14.9,
+    "adj_close": 14.9
+  },
+  "bars": [
+    {
+      "date": "2026-12-04",
+      "open": 15.13,
+      "high": 15.33,
+      "low": 14.93,
+      "close": 15.22,
+      "adj_close_source": 15.22,
+      "close_secondary": 15.22
+    },
+    {
+      "date": "2026-12-07",
+      "open": 15.12,
+      "high": 15.46,
+      "low": 15.01,
+      "close": 15.13,
+      "adj_close_source": 15.13,
+      "close_secondary": 15.13
+    },
+    {
+      "date": "2026-12-08",
+      "open": 15.5,
+      "high": 15.51,
+      "low": 14.74,
+      "close": 15.26,
+      "adj_close_source": 15.26,
+      "close_secondary": 15.26
+    },
+    {
+      "date": "2026-12-09",
+      "open": 15.44,
+      "high": 15.62,
+      "low": 14.8,
+      "close": 15.43,
+      "adj_close_source": 15.43,
+      "close_secondary": 15.43
+    },
+    {
+      "date": "2026-12-10",
+      "open": 15.29,
+      "high": 15.6,
+      "low": 14.78,
+      "close": 14.87,
+      "adj_close_source": 14.87,
+      "close_secondary": 14.87
+    }
+  ]
+}

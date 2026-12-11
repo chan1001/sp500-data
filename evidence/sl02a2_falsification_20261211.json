@@ -1,0 +1,477 @@
+{
+  "id": "SL-02A2",
+  "run_id": 48727470014,
+  "job_id": 149788402084,
+  "executed_commit": "207207efaddc8111a8ea2f1361db17cd3a1bf82f",
+  "archive_sha256": "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a",
+  "result": {
+    "status": "POST_A_EXPLORATORY_FALSIFICATION",
+    "phases": [
+      {
+        "phase": 0,
+        "spy_on": true,
+        "weak_n": 26,
+        "strong_n": 146,
+        "raw_diff": 0.022423734865961848,
+        "matched_diff": 0.02116435651571141
+      },
+      {
+        "phase": 0,
+        "spy_on": false,
+        "weak_n": 41,
+        "strong_n": 23,
+        "raw_diff": 0.03163741159444667,
+        "matched_diff": 0.04313971275770584
+      },
+      {
+        "phase": 1,
+        "spy_on": true,
+        "weak_n": 30,
+        "strong_n": 147,
+        "raw_diff": 0.016282983474691832,
+        "matched_diff": 0.020042227842583447
+      },
+      {
+        "phase": 1,
+        "spy_on": false,
+        "weak_n": 43,
+        "strong_n": 18,
+        "raw_diff": 0.02560045956042476,
+        "matched_diff": 0.04441729470832217
+      },
+      {
+        "phase": 2,
+        "spy_on": true,
+        "weak_n": 29,
+        "strong_n": 151,
+        "raw_diff": 0.01729080961850009,
+        "matched_diff": 0.015109742913110147
+      },
+      {
+        "phase": 2,
+        "spy_on": false,
+        "weak_n": 41,
+        "strong_n": 19,
+        "raw_diff": 0.04441585602535104,
+        "matched_diff": 0.04810819197756398
+      },
+      {
+        "phase": 3,
+        "spy_on": true,
+        "weak_n": 20,
+        "strong_n": 153,
+        "raw_diff": 0.01627874857034921,
+        "matched_diff": 0.01729972750423816
+      },
+      {
+        "phase": 3,
+        "spy_on": false,
+        "weak_n": 40,
+        "strong_n": 21,
+        "raw_diff": 0.039354555886469016,
+        "matched_diff": 0.013101653375388583
+      },
+      {
+        "phase": 4,
+        "spy_on": true,
+        "weak_n": 24,
+        "strong_n": 154,
+        "raw_diff": 0.018486335616526586,
+        "matched_diff": 0.013598435330777665
+      },
+      {
+        "phase": 4,
+        "spy_on": false,
+        "weak_n": 37,
+        "strong_n": 19,
+        "raw_diff": 0.02949692355707105,
+        "matched_diff": 0.002218180157542094
+      },
+      {
+        "phase": 5,
+        "spy_on": true,
+        "weak_n": 27,
+        "strong_n": 150,
+        "raw_diff": 0.012431422696571198,
+        "matched_diff": 0.005367942399938895
+      },
+      {
+        "phase": 5,
+        "spy_on": false,
+        "weak_n": 39,
+        "strong_n": 19,
+        "raw_diff": 0.011873633402716764,
+        "matched_diff": -0.04337175415740702
+      },
+      {
+        "phase": 6,
+        "spy_on": true,
+        "weak_n": 24,
+        "strong_n": 148,
+        "raw_diff": 0.0011243672482441711,
+        "matched_diff": -0.0011872737359772349
+      },
+      {
+        "phase": 6,
+        "spy_on": false,
+        "weak_n": 38,
+        "strong_n": 21,
+        "raw_diff": 0.02817038308032577,
+        "matched_diff": 0.02837914142530337
+      },
+      {
+        "phase": 7,
+        "spy_on": true,
+        "weak_n": 28,
+        "strong_n": 146,
+        "raw_diff": 0.0005426448793130687,
+        "matched_diff": 0.005841291229091151
+      },
+      {
+        "phase": 7,
+        "spy_on": false,
+        "weak_n": 36,
+        "strong_n": 22,
+        "raw_diff": 0.01785630465441568,
+        "matched_diff": 0.031241269619843966
+      },
+      {
+        "phase": 8,
+        "spy_on": true,
+        "weak_n": 29,
+        "strong_n": 146,
+        "raw_diff": 0.010344324878557147,
+        "matched_diff": 0.01731396199306897
+      },
+      {
+        "phase": 8,
+        "spy_on": false,
+        "weak_n": 35,
+        "strong_n": 23,
+        "raw_diff": 0.032855523908940976,
+        "matched_diff": 0.06533274458832503
+      },
+      {
+        "phase": 9,
+        "spy_on": true,
+        "weak_n": 33,
+        "strong_n": 139,
+        "raw_diff": 0.012884370782212516,
+        "matched_diff": 0.012180192070202893
+      },
+      {
+        "phase": 9,
+        "spy_on": false,
+        "weak_n": 36,
+        "strong_n": 22,
+        "raw_diff": 0.015878967546441698,
+        "matched_diff": 0.025639108806956974
+      },
+      {
+        "phase": 10,
+        "spy_on": true,
+        "weak_n": 31,
+        "strong_n": 148,
+        "raw_diff": 0.01029497727072488,
+        "matched_diff": 0.011010430070117903
+      },
+      {
+        "phase": 10,
+        "spy_on": false,
+        "weak_n": 41,
+        "strong_n": 19,
+        "raw_diff": 0.018100065389890875,
+        "matched_diff": 0.03870572453806206
+      },
+      {
+        "phase": 11,
+        "spy_on": true,
+        "weak_n": 24,
+        "strong_n": 146,
+        "raw_diff": 0.012951856246632944,
+        "matched_diff": 0.010293104787219667
+      },
+      {
+        "phase": 11,
+        "spy_on": false,
+        "weak_n": 39,
+        "strong_n": 22,
+        "raw_diff": 0.020429459353504976,
+        "matched_diff": 0.001802680948653955
+      },
+      {
+        "phase": 12,
+        "spy_on": true,
+        "weak_n": 28,
+        "strong_n": 146,
+        "raw_diff": 0.02969645120618681,
+        "matched_diff": 0.021252506291429905
+      },
+      {
+        "phase": 12,
+        "spy_on": false,
+        "weak_n": 44,
+        "strong_n": 25,
+        "raw_diff": 0.023893974786057228,
+        "matched_diff": 0.029303621630862243
+      },
+      {
+        "phase": 13,
+        "spy_on": true,
+        "weak_n": 24,
+        "strong_n": 152,
+        "raw_diff": 0.02105740619002925,
+        "matched_diff": 0.039603304209433296
+      },
+      {
+        "phase": 13,
+        "spy_on": false,
+        "weak_n": 46,
+        "strong_n": 23,
+        "raw_diff": 0.03548255465555903,
+        "matched_diff": 0.04560793634831009
+      },
+      {
+        "phase": 14,
+        "spy_on": true,
+        "weak_n": 26,
+        "strong_n": 156,
+        "raw_diff": 0.018376255709072677,
+        "matched_diff": 0.011168478998602217
+      },
+      {
+        "phase": 14,
+        "spy_on": false,
+        "weak_n": 49,
+        "strong_n": 21,
+        "raw_diff": 0.024386010494478732,
+        "matched_diff": 0.0692661940390485
+      },
+      {
+        "phase": 15,
+        "spy_on": true,
+        "weak_n": 22,
+        "strong_n": 150,
+        "raw_diff": 0.025983197630622124,
+        "matched_diff": 0.001592968974325662
+      },
+      {
+        "phase": 15,
+        "spy_on": false,
+        "weak_n": 43,
+        "strong_n": 23,
+        "raw_diff": 0.011389884518804662,
+        "matched_diff": 0.017025682727461165
+      },
+      {
+        "phase": 16,
+        "spy_on": true,
+        "weak_n": 21,
+        "strong_n": 146,
+        "raw_diff": 0.01676815567927199,
+        "matched_diff": 0.006210028504131761
+      },
+      {
+        "phase": 16,
+        "spy_on": false,
+        "weak_n": 46,
+        "strong_n": 20,
+        "raw_diff": 0.02467391836904599,
+        "matched_diff": 0.07261849964652708
+      },
+      {
+        "phase": 17,
+        "spy_on": true,
+        "weak_n": 20,
+        "strong_n": 145,
+        "raw_diff": 0.016754121762841728,
+        "matched_diff": 0.005303394132849049
+      },
+      {
+        "phase": 17,
+        "spy_on": false,
+        "weak_n": 46,
+        "strong_n": 24,
+        "raw_diff": 0.03352572510315163,
+        "matched_diff": 0.08454056869766746
+      },
+      {
+        "phase": 18,
+        "spy_on": true,
+        "weak_n": 24,
+        "strong_n": 150,
+        "raw_diff": 0.01155323016996249,
+        "matched_diff": 0.014221959418388918
+      },
+      {
+        "phase": 18,
+        "spy_on": false,
+        "weak_n": 44,
+        "strong_n": 21,
+        "raw_diff": 0.03672848135677621,
+        "matched_diff": 0.0342197854807804
+      },
+      {
+        "phase": 19,
+        "spy_on": true,
+        "weak_n": 30,
+        "strong_n": 151,
+        "raw_diff": 0.018900006901381376,
+        "matched_diff": 0.018159301447015996
+      },
+      {
+        "phase": 19,
+        "spy_on": false,
+        "weak_n": 42,
+        "strong_n": 22,
+        "raw_diff": 0.03339789166728413,
+        "matched_diff": 0.04805307303718612
+      }
+    ],
+    "phase_summary": [
+      {
+        "spy_on": true,
+        "method": "raw_diff",
+        "valid_phases": 20,
+        "positive_phases": 20,
+        "median": 0.01651855261876678,
+        "min": 0.0005426448793130687,
+        "max": 0.02969645120618681
+      },
+      {
+        "spy_on": true,
+        "method": "matched_diff",
+        "valid_phases": 20,
+        "positive_phases": 19,
+        "median": 0.01288931370049028,
+        "min": -0.0011872737359772349,
+        "max": 0.039603304209433296
+      },
+      {
+        "spy_on": false,
+        "method": "raw_diff",
+        "valid_phases": 20,
+        "positive_phases": 20,
+        "median": 0.026885421320375268,
+        "min": 0.011389884518804662,
+        "max": 0.04441585602535104
+      },
+      {
+        "spy_on": false,
+        "method": "matched_diff",
+        "valid_phases": 20,
+        "positive_phases": 19,
+        "median": 0.03646275500942123,
+        "min": -0.04337175415740702,
+        "max": 0.08454056869766746
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "period": "2000-2009",
+        "spy_on": true,
+        "weak_n": 164,
+        "strong_n": 902,
+        "raw_diff": 0.02187616836342107,
+        "matched_diff": 0.019874870740182297
+      },
+      {
+        "period": "2000-2009",
+        "spy_on": false,
+        "weak_n": 441,
+        "strong_n": 287,
+        "raw_diff": 0.022921765705373534,
+        "matched_diff": 0.03729560588333732
+      },
+      {
+        "period": "2010-2019",
+        "spy_on": true,
+        "weak_n": 219,
+        "strong_n": 1410,
+        "raw_diff": 0.015115014150556032,
+        "matched_diff": 0.008750760010919106
+      },
+      {
+        "period": "2010-2019",
+        "spy_on": false,
+        "weak_n": 209,
+        "strong_n": 69,
+        "raw_diff": 0.007229500447455541,
+        "matched_diff": -0.004511358905630503
+      },
+      {
+        "period": "2020-2025",
+        "spy_on": true,
+        "weak_n": 137,
+        "strong_n": 658,
+        "raw_diff": 0.007570783884748668,
+        "matched_diff": 0.01269585081217251
+      },
+      {
+        "period": "2020-2025",
+        "spy_on": false,
+        "weak_n": 176,
+        "strong_n": 71,
+        "raw_diff": 0.04562541806123366,
+        "matched_diff": 0.04375749390606915
+      }
+    ],
+    "ad_fixed_grid": [
+      {
+        "spy_on": true,
+        "group": "broad_selling",
+        "n": 45,
+        "mean": 0.007849392074017723
+      },
+      {
+        "spy_on": true,
+        "group": "broad_buying",
+        "n": 68,
+        "mean": 0.016386032427470727
+      },
+      {
+        "spy_on": true,
+        "group": "middle",
+        "n": 127,
+        "mean": 0.003006374495734713
+      },
+      {
+        "spy_on": false,
+        "group": "broad_selling",
+        "n": 30,
+        "mean": 0.006686662207917641
+      },
+      {
+        "spy_on": false,
+        "group": "broad_buying",
+        "n": 25,
+        "mean": 0.014538358531032034
+      },
+      {
+        "spy_on": false,
+        "group": "middle",
+        "n": 31,
+        "mean": 0.0008446309468820015
+      }
+    ],
+    "high_robust_declustered": [
+      {
+        "group": "divergence",
+        "n": 40,
+        "mean": 0.00470555010606945,
+        "median": 0.014182048373925005
+      },
+      {
+        "group": "no_divergence",
+        "n": 78,
+        "mean": 0.006699453655878078,
+        "median": 0.011826398505751068
+      }
+    ],
+    "limits": [
+      "Phases share returns; not independent evidence or p-values",
+      "Matching is coarse; no causal or strategy alpha claim",
+      "Post-A hypotheses; all historical observations already seen"
+    ]
+  }
+}

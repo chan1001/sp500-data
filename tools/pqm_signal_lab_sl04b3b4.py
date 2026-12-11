@@ -76,7 +76,8 @@ def main():
     assert len(panel)==156157 and panel.date.nunique()==313 and not panel.duplicated(["date","ticker"]).any()
     dates,names,px,spy,_,hashes=load(a.root);panel,err=augment(panel,dates,names,px,spy)
     f,meta=load_bridge(a.bridge);start=dates.get_loc(pd.Timestamp("1999-12-31"));ds=dates[start:]
-    assert ds.equals(f.index) and len(ds)==6540
+    print('DATE_ALIGN',len(ds),len(f),str(ds.dtype),str(f.index.dtype),list(ds.difference(f.index)),list(f.index.difference(ds)),flush=True)
+    assert len(ds)==len(f)==6540 and np.array_equal(ds.to_numpy(dtype='datetime64[ns]'),f.index.to_numpy(dtype='datetime64[ns]'))
     gate=f.execution.to_numpy()>0
     assert np.array_equal(gate[1:],f.signal.to_numpy()[:-1]>0)
     # Entire calendar 2000-25; no forward outcome field enters selection.

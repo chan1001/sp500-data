@@ -24,7 +24,23 @@
       "no_trade_exact_matches": [
         "2020-10-05"
       ],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2020-10-05",
+        "acquirer": "Chevron",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/72207/000119312520263378/d939455d8k.htm",
+          "https://chevroncorp.gcs-web.com/news-releases/news-release-details/chevron-completes-acquisition-noble-energy"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2020-10-05",
+        "2020-10-06",
+        "2020-10-07",
+        "2020-10-08",
+        "2020-10-09"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "AGN-201503",
@@ -37,7 +53,22 @@
         "2015-03-20"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2015-03-17",
+        "acquirer": "Actavis",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/850693/000119312515096184/d894643d8k.htm",
+          "https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2015-03-17",
+        "2015-03-18",
+        "2015-03-19",
+        "2015-03-20"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "COL-201811",
@@ -50,7 +81,22 @@
         "2018-11-30"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2018-11-26",
+        "acquirer": "United Technologies",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1137411/000119312518334170/d598640d8k.htm",
+          "https://www.sec.gov/Archives/edgar/data/101829/000119312518334171/d659415d8k.htm"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2018-11-27",
+        "2018-11-28",
+        "2018-11-29",
+        "2018-11-30"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "RHT",
@@ -63,7 +109,22 @@
         "2019-07-12"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2019-07-09",
+        "acquirer": "IBM",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm",
+          "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2019-07-09",
+        "2019-07-10",
+        "2019-07-11",
+        "2019-07-12"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "JNPR",
@@ -76,7 +137,22 @@
         "2025-07-08"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2025-07-02",
+        "acquirer": "Hewlett Packard Enterprise",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+          "https://investors.juniper.net/investor-relations/press-releases/press-release-details/2025/Hewlett-Packard-Enterprise-closes-acquisition-of-Juniper-Networks-to-offer-industry-leading-comprehensive-cloud-native-AI-driven-portfolio-2025-vPYowoksZ-/default.aspx"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2025-07-02",
+        "2025-07-03",
+        "2025-07-07",
+        "2025-07-08"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "MMI-201205",
@@ -88,7 +164,21 @@
         "2012-05-24"
       ],
       "no_trade_exact_matches": [],
-      "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
+      "state": "MERGER_COMPLETION_VERIFIED_SETTLEMENT_UNVERIFIED",
+      "event": {
+        "effective_date": "2012-05-22",
+        "acquirer": "Google",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1495569/000090342312000298/motorola-8k.htm",
+          "https://www.sec.gov/Archives/edgar/data/1288776/000090342312000297/google-8k.htm"
+        ]
+      },
+      "gap_dates_on_or_after_merger": [
+        "2012-05-22",
+        "2012-05-23",
+        "2012-05-24"
+      ],
+      "notes": "Completion date corroborated; gap dates on/after completion not assumed tradable. Exact exchange removal/settlement and membership history remain to be independently reconciled."
     },
     {
       "ticker": "POM-201603",
@@ -918,5 +1008,7 @@
       "state": "NEEDS_CORPORATE_ACTION_OR_MEMBERSHIP_EVIDENCE"
     }
   ],
-  "policy": "No prices invented; no-trade evidence does not certify merger proceeds. Record effective date, consideration, security identity and source before resolving. Snapshot cutoff RKT separately handled."
+  "policy": "No prices invented; no-trade evidence does not certify merger proceeds. Record effective date, consideration, security identity and source before resolving. Snapshot cutoff RKT separately handled.",
+  "event_verified_securities": 6,
+  "event_verified_member_days": 24
 }

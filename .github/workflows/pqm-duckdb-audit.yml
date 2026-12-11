@@ -2,7 +2,7 @@ name: PQM DuckDB research acceptance
 on:
   push:
     branches: ['research/pqm-toolkit-20261210']
-    paths: ['tools/pqm_duckdb_audit.py', '.github/workflows/pqm-duckdb-audit.yml']
+    paths: ['tools/pqm_duckdb_audit.py', 'tools/pqm_mirror_unpack.py', '.github/workflows/pqm-duckdb-audit.yml']
 permissions:
   contents: read
 jobs:
@@ -73,6 +73,32 @@ jobs:
           fi
           cat "$report/current-audit.json"
           echo "::notice::Current-release diagnostics are separate; never a replacement for the fixed December snapshot or original PQM research input."
+      - name: Audit PQM research mirror with manifest verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          report="$RUNNER_TEMP/pqm-audit"
+          work="$RUNNER_TEMP/pqm-mirror"
+          mkdir -p "$work"
+          if ! gh release view pqm-research-current --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/mirror-release-before.json" ||
+             ! gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$work"; then
+            echo '{"status":"BLOCKED","reason":"PQM mirror unavailable"}' | tee "$report/mirror-audit.json"
+            exit 0
+          fi
+          gh release view pqm-research-current --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/mirror-release-after.json"
+          if ! cmp -s "$report/mirror-release-before.json" "$report/mirror-release-after.json"; then
+            echo '{"status":"BLOCKED","reason":"mirror release metadata changed during download"}' | tee "$report/mirror-audit.json"
+            exit 0
+          fi
+          python tools/pqm_mirror_unpack.py "$work/sp500-pqm-research.zip" "$work" "$report"
+          set +e
+          python tools/pqm_duckdb_audit.py --root "$work" > "$report/mirror-audit.json"
+          rc=$?
+          set -e
+          cat "$report/mirror-audit.json"
+          if [ "$rc" -ne 0 ]; then echo "::notice::Mirror diagnostic not accepted; see mirror-audit.json"; fi
+          echo "::notice::Current mirror audit is NOT certification of the original frozen PQM database."
       - uses: actions/upload-artifact@v4
         if: always()
         with:

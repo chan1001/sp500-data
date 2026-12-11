@@ -1,0 +1,809 @@
+{
+  "run_id": 48833564653,
+  "job_id": 150154143240,
+  "executed_commit": "a3a0e49e9742a4f3036a8f9a652891203335b006",
+  "summary": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "phase_summary": [
+      {
+        "outcome": "spy_fwd20",
+        "method": "raw",
+        "valid_phases": 20,
+        "positive": 20,
+        "median": 0.016102238402623363,
+        "min": 0.0004794839388189767,
+        "max": 0.029039195511413526,
+        "median_weight": 32,
+        "weak_n_range": [
+          28,
+          38
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "spy_fwd20",
+        "method": "coarse",
+        "valid_phases": 20,
+        "positive": 18,
+        "median": 0.013514849697268872,
+        "min": -0.0010865931397054463,
+        "max": 0.03978720470889736,
+        "median_weight": 18,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "spy_fwd20",
+        "method": "stronger",
+        "valid_phases": 20,
+        "positive": 14,
+        "median": 0.008936138167290143,
+        "min": -0.012408397160228428,
+        "max": 0.03563162784785972,
+        "median_weight": 10,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_nav_fwd20",
+        "method": "raw",
+        "valid_phases": 20,
+        "positive": 15,
+        "median": 0.01505946827925722,
+        "min": -0.004233249278058609,
+        "max": 0.03495825849692043,
+        "median_weight": 32,
+        "weak_n_range": [
+          28,
+          38
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_nav_fwd20",
+        "method": "coarse",
+        "valid_phases": 20,
+        "positive": 11,
+        "median": 0.0031676996781726894,
+        "min": -0.026012436620281475,
+        "max": 0.02877526448260413,
+        "median_weight": 18,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_nav_fwd20",
+        "method": "stronger",
+        "valid_phases": 20,
+        "positive": 7,
+        "median": -0.008032438680752124,
+        "min": -0.036533955559984045,
+        "max": 0.05293383660641334,
+        "median_weight": 10,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_excess20",
+        "method": "raw",
+        "valid_phases": 20,
+        "positive": 8,
+        "median": -0.005720642107376208,
+        "min": -0.014568891676369293,
+        "max": 0.016500147845816812,
+        "median_weight": 32,
+        "weak_n_range": [
+          28,
+          38
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_excess20",
+        "method": "coarse",
+        "valid_phases": 20,
+        "positive": 4,
+        "median": -0.01101817216201053,
+        "min": -0.04559246662490268,
+        "max": 0.014726419514755743,
+        "median_weight": 18,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "lock_excess20",
+        "method": "stronger",
+        "valid_phases": 20,
+        "positive": 5,
+        "median": -0.01352886838233496,
+        "min": -0.0512416016149892,
+        "max": 0.043133143093240074,
+        "median_weight": 10,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "worst20",
+        "method": "raw",
+        "valid_phases": 20,
+        "positive": 19,
+        "median": 0.0059233256052478485,
+        "min": -0.0021314725192966497,
+        "max": 0.018445809658463416,
+        "median_weight": 32,
+        "weak_n_range": [
+          28,
+          38
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "worst20",
+        "method": "coarse",
+        "valid_phases": 20,
+        "positive": 11,
+        "median": 0.0009751064698709806,
+        "min": -0.027583689861972745,
+        "max": 0.016419164294973056,
+        "median_weight": 18,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      },
+      {
+        "outcome": "worst20",
+        "method": "stronger",
+        "valid_phases": 20,
+        "positive": 2,
+        "median": -0.010617615925208173,
+        "min": -0.03400982490622629,
+        "max": 0.003667397409227119,
+        "median_weight": 10,
+        "weak_n_range": [
+          28,
+          37
+        ],
+        "strong_n_range": [
+          127,
+          138
+        ]
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "period": "2000-2009",
+        "outcome": "spy_fwd20",
+        "method": "raw",
+        "diff": 0.01985691417982675,
+        "weight": 243,
+        "cells": 1,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "spy_fwd20",
+        "method": "coarse",
+        "diff": 0.014983471832826228,
+        "weight": 128,
+        "cells": 3,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "spy_fwd20",
+        "method": "stronger",
+        "diff": 0.005342834227953744,
+        "weight": 75,
+        "cells": 7,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_nav_fwd20",
+        "method": "raw",
+        "diff": 0.027350610642886165,
+        "weight": 243,
+        "cells": 1,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_nav_fwd20",
+        "method": "coarse",
+        "diff": 0.02502648079860484,
+        "weight": 128,
+        "cells": 3,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_nav_fwd20",
+        "method": "stronger",
+        "diff": 0.01581737179657274,
+        "weight": 75,
+        "cells": 7,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_excess20",
+        "method": "raw",
+        "diff": 0.007493696463059413,
+        "weight": 243,
+        "cells": 1,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_excess20",
+        "method": "coarse",
+        "diff": 0.010043008965778614,
+        "weight": 128,
+        "cells": 3,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "lock_excess20",
+        "method": "stronger",
+        "diff": 0.010474537568618996,
+        "weight": 75,
+        "cells": 7,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "worst20",
+        "method": "raw",
+        "diff": 0.011578242124287154,
+        "weight": 243,
+        "cells": 1,
+        "weak_n": 243,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "worst20",
+        "method": "coarse",
+        "diff": 0.014003884214818373,
+        "weight": 128,
+        "cells": 3,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2000-2009",
+        "outcome": "worst20",
+        "method": "stronger",
+        "diff": -0.002165710407724337,
+        "weight": 75,
+        "cells": 7,
+        "weak_n": 236,
+        "strong_n": 839
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "spy_fwd20",
+        "method": "raw",
+        "diff": 0.015960420976268163,
+        "weight": 249,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "spy_fwd20",
+        "method": "coarse",
+        "diff": 0.007457932905252634,
+        "weight": 101,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "spy_fwd20",
+        "method": "stronger",
+        "diff": 0.008519778801299413,
+        "weight": 73,
+        "cells": 2,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_nav_fwd20",
+        "method": "raw",
+        "diff": 0.004965095154450604,
+        "weight": 249,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_nav_fwd20",
+        "method": "coarse",
+        "diff": -0.01016201009868891,
+        "weight": 101,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_nav_fwd20",
+        "method": "stronger",
+        "diff": -0.013127017064893493,
+        "weight": 73,
+        "cells": 2,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_excess20",
+        "method": "raw",
+        "diff": -0.010995325821817559,
+        "weight": 249,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_excess20",
+        "method": "coarse",
+        "diff": -0.017619943003941544,
+        "weight": 101,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "lock_excess20",
+        "method": "stronger",
+        "diff": -0.021646795866192912,
+        "weight": 73,
+        "cells": 2,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "worst20",
+        "method": "raw",
+        "diff": 0.0009525922407975367,
+        "weight": 249,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "worst20",
+        "method": "coarse",
+        "diff": -0.008435105359696882,
+        "weight": 101,
+        "cells": 1,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2010-2019",
+        "outcome": "worst20",
+        "method": "stronger",
+        "diff": -0.015422492029013147,
+        "weight": 73,
+        "cells": 2,
+        "weak_n": 249,
+        "strong_n": 1250
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "spy_fwd20",
+        "method": "raw",
+        "diff": 0.008326317089024555,
+        "weight": 161,
+        "cells": 1,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "spy_fwd20",
+        "method": "coarse",
+        "diff": 0.017925841056336888,
+        "weight": 94,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "spy_fwd20",
+        "method": "stronger",
+        "diff": 0.0012613623920698196,
+        "weight": 65,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_nav_fwd20",
+        "method": "raw",
+        "diff": 0.0016210577635318577,
+        "weight": 161,
+        "cells": 1,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_nav_fwd20",
+        "method": "coarse",
+        "diff": -0.015385956448537534,
+        "weight": 94,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_nav_fwd20",
+        "method": "stronger",
+        "diff": -0.043041117322793906,
+        "weight": 65,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_excess20",
+        "method": "raw",
+        "diff": -0.006705259325492697,
+        "weight": 161,
+        "cells": 1,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_excess20",
+        "method": "coarse",
+        "diff": -0.03331179750487443,
+        "weight": 94,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "lock_excess20",
+        "method": "stronger",
+        "diff": -0.04430247971486374,
+        "weight": 65,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "worst20",
+        "method": "raw",
+        "diff": 0.0139088071321758,
+        "weight": 161,
+        "cells": 1,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "worst20",
+        "method": "coarse",
+        "diff": 0.008283620382202305,
+        "weight": 94,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      },
+      {
+        "period": "2020-2025",
+        "outcome": "worst20",
+        "method": "stronger",
+        "diff": -0.011242521850986975,
+        "weight": 65,
+        "cells": 2,
+        "weak_n": 161,
+        "strong_n": 562
+      }
+    ],
+    "loo_excess_stronger": [
+      {
+        "excluded_year": 2000,
+        "valid_phases": 20,
+        "median": -0.009999429443387536
+      },
+      {
+        "excluded_year": 2001,
+        "valid_phases": 20,
+        "median": -0.01352886838233496
+      },
+      {
+        "excluded_year": 2002,
+        "valid_phases": 20,
+        "median": -0.01352886838233496
+      },
+      {
+        "excluded_year": 2003,
+        "valid_phases": 20,
+        "median": -0.01352886838233496
+      },
+      {
+        "excluded_year": 2004,
+        "valid_phases": 20,
+        "median": -0.008986243763872057
+      },
+      {
+        "excluded_year": 2005,
+        "valid_phases": 20,
+        "median": -0.008434768138870726
+      },
+      {
+        "excluded_year": 2006,
+        "valid_phases": 20,
+        "median": -0.022233363740545575
+      },
+      {
+        "excluded_year": 2007,
+        "valid_phases": 20,
+        "median": -0.014044825793025115
+      },
+      {
+        "excluded_year": 2008,
+        "valid_phases": 20,
+        "median": -0.01352886838233496
+      },
+      {
+        "excluded_year": 2009,
+        "valid_phases": 20,
+        "median": -0.01352886838233496
+      },
+      {
+        "excluded_year": 2010,
+        "valid_phases": 20,
+        "median": -0.012916034295976236
+      },
+      {
+        "excluded_year": 2011,
+        "valid_phases": 20,
+        "median": -0.01516765374660232
+      },
+      {
+        "excluded_year": 2012,
+        "valid_phases": 20,
+        "median": -0.015873678894610322
+      },
+      {
+        "excluded_year": 2013,
+        "valid_phases": 20,
+        "median": -0.013638985878225731
+      },
+      {
+        "excluded_year": 2014,
+        "valid_phases": 20,
+        "median": -0.01474370078624947
+      },
+      {
+        "excluded_year": 2015,
+        "valid_phases": 20,
+        "median": -0.012225190848234594
+      },
+      {
+        "excluded_year": 2016,
+        "valid_phases": 20,
+        "median": -0.0037832685186024962
+      },
+      {
+        "excluded_year": 2017,
+        "valid_phases": 20,
+        "median": -0.01536149998967853
+      },
+      {
+        "excluded_year": 2018,
+        "valid_phases": 20,
+        "median": -0.015393811185392143
+      },
+      {
+        "excluded_year": 2019,
+        "valid_phases": 20,
+        "median": -0.014393993378853682
+      },
+      {
+        "excluded_year": 2020,
+        "valid_phases": 20,
+        "median": -0.01734014372493957
+      },
+      {
+        "excluded_year": 2021,
+        "valid_phases": 20,
+        "median": -0.014723058578033875
+      },
+      {
+        "excluded_year": 2022,
+        "valid_phases": 20,
+        "median": -0.013509313984006332
+      },
+      {
+        "excluded_year": 2023,
+        "valid_phases": 20,
+        "median": -0.00692890884644286
+      },
+      {
+        "excluded_year": 2024,
+        "valid_phases": 20,
+        "median": -0.014195379238638797
+      },
+      {
+        "excluded_year": 2025,
+        "valid_phases": 20,
+        "median": -0.02085805551667759
+      }
+    ],
+    "declustered_weak": {
+      "n": 80,
+      "spy": {
+        "n": 80,
+        "mean": 0.015997919178944338,
+        "median": 0.02314610116045257,
+        "loss": 0.3
+      },
+      "lock": {
+        "n": 80,
+        "mean": 0.03271983289097515,
+        "median": 0.03471389771819666,
+        "loss": 0.275
+      },
+      "excess": {
+        "n": 80,
+        "mean": 0.01672191371203082,
+        "median": 0.019257738370308752,
+        "loss": 0.3625
+      },
+      "worst": {
+        "n": 80,
+        "mean": -0.030471567786663524,
+        "median": -0.01979527149996818,
+        "loss": 0.775
+      },
+      "target_exposure": {
+        "n": 80,
+        "mean": 0.8578125,
+        "median": 0.8333333333333333,
+        "loss": 0
+      },
+      "year_count": 22,
+      "extreme_years": [
+        {
+          "year": 2023,
+          "n": 6,
+          "mean_excess": -0.034334812703827745,
+          "sum_excess": -0.20600887622296649
+        },
+        {
+          "year": 2013,
+          "n": 3,
+          "mean_excess": -0.025271692421848124,
+          "sum_excess": -0.07581507726554437
+        },
+        {
+          "year": 2009,
+          "n": 2,
+          "mean_excess": -0.032475986037766136,
+          "sum_excess": -0.06495197207553227
+        },
+        {
+          "year": 2015,
+          "n": 6,
+          "mean_excess": 0.03222542180130868,
+          "sum_excess": 0.19335253080785209
+        },
+        {
+          "year": 2005,
+          "n": 6,
+          "mean_excess": 0.0335823578647503,
+          "sum_excess": 0.20149414718850178
+        },
+        {
+          "year": 2020,
+          "n": 3,
+          "mean_excess": 0.10947941533919832,
+          "sum_excess": 0.32843824601759497
+        }
+      ]
+    },
+    "limits": [
+      "Post B1 hypothesis, all history seen",
+      "No independent phase inference",
+      "Matching coarse, especially sparse tails",
+      "Target exposure not actual holdings; no causal return or new strategy performance claim",
+      "Worst20 is lowest cumulative return vs T+1 close, not peak-to-trough MDD"
+    ],
+    "provenance": {
+      "b1_run": 48833195000,
+      "breadth_sha256": "136561aef9548a6d22de0790f1777b89126f2f8d0382ac6041cf3c38206e2eab",
+      "bridge_sha256": "4827aa3bc321ce45b01a9199ff2c879529c356c2de9c81ab9d14698d2a1bfdb0"
+    }
+  },
+  "full_result_meta": {
+    "raw_sha256": "406a2e4c217a8b397d313800f7c18573d1283f6dd523b04d71150d20e06638f4",
+    "chars": 10172
+  },
+  "full_result_gzip_base64": "H4sIAAAAAAACA9VdXU9cSZJ971+BeF3TyojMyMzYfZrV9Nt8aWak3dVqhcpQttFgQBR2T2vU/33PyeKjCmfCveVqjJmB7qaKuveejIw48Zn/+uHg4HB1s7j5tDr894PDn/77L3/4819/9/c///V/jv/2009/Ov7b7/74lz/8dPiGb7v6sFgtj1efPn5cXP+Cd/8vfnlw8K/2Ey9ffro5ufy45Mesrn45fvfzqYb2h+3Vj8ubD5enfPF68fPDrz8vzs9Oj9sn8wY03L9ydbk6uzn7vNz+7cfl6dniAr8LPwbJElRjTUGzxpjjw7vObt8SQiqeavRYq1QvuTy8Z/HP9XvUQ3RxM5Ek0TQ/utjxz8uz9x9u8OaoPz7cyc/LxT+OL46vFxfvl/dg8Evrm/t/j/X2X//v/u9WN9eXF++7fylaHv5UHv62/fPXN7vBfXK5uF4tZyIutY94NEk1efaiudaijxA/IuQSajaPEr0ES2lzWe4gx0v4Y6xNqFiUOEZc6mzEyzdHfH295fVczFMX81A9Ztya5AJJlRQ7mIumACEvkrEhatLagdxylKylplLNN1fuMeThdUJ+fnmCW1l83qdiEeuLuQXzlKsWVyvalfIEjaPJAWiwmoN3EE9uVa1tF8h6/O7UyvOI76ZbpC/nEM+S3XOpQu3iqQO7Zsp6zFmDVknFOuq8lgIlnlLFm6HQvzvd8jzsOyqY8iXuTZRrgCTHmmsAcIC3g3vMFiNMpJk77G3q4G7qMVYsTchAPabvU8Es/3myXK32pV/qAHEoFaCkEkosEOXaU+nJYGGdeyJCf3jHiko2WFvo82SwDlX0+9QwT0G+k4JJfdRFglC1wAqCo1jPjibIt6YM9ZIcuqZjRgE3dAvYIpWPlfSdqpenMN9Ru9gAdTDqCt0SKwwmTGEHdYPOAXMBnU9eXb8EPYFMRjCf4FBUIZTvT7f8fHm9utkba/G+AYXsgpNYhiqmUqjW4y0qkTJsAp2Sc/KOQyQ1QaMEz+AuOWJpvju98gTce6UswYsJNHn2WoLX0JNuLQarWL1mAe0uPdMp1Cj4oY71iMG+P3/oCcB3VCc6UCchS8kCUTfYTSk9LR6hI7xShWfVrB1qDj6TC/ylFFy1yBcb6rUolB9uP+Xwanl9dnm6Or78vLw+X1xdnV28/zIAs34TMVeI5hF++APoO0VnTs/evbsVUa+WXZIUIJs3ePc9UrphC0+W5+dcWnkE3aO33eFCphS9K2N7eabHe37jsWBxYipSo+KxdMNxfpCAjV/ePVfsPNdGFOOlnuvLrfXwZCA4SfFskG+3WFL68sk2VvHuwcqLPdhMd/7hwbREgxIgfwavAAd+baI4323eeDgD7UxwxGAuQqrptYnjLr7pxm4zauwCHZKNpvA1iuRkB3Bjq5Xk8NFAAyLjRhJfpUTOcbM2liyAfTMGiRUr2G6vUyLnuTObT5dAyGKBq52l+oZ38jokcqrbsPFEYgXUh2EcrUUsvTZZnEHNN800KFuteKxUYatLfG1SOIv/3j7XrTuGjQUxDKUA8Fi+gQAKn0v2SBXNYbsUvlHWXCV31aFPE0HvPZTASv52TzWWQuh5Kx7V4WCb5tjThUFe7YM9yRarwTsttQZR75uw8qXW0Jd7sp3pYkgwXcENqjCBN4b06qRxZ7649ofX4Uw4vC1c/OpE8isY4zp8CA85SAHdrx6Tv07BnEsa1yvncMzUqjIqbeavUzB3oI3t6UoWKBJQxwh1Yim9TsHciTi2qJ6A7sOzrjkzkir62uRyPnWEDoFdc1WQES8Wc3l1EjmfPK4TnCkaMz4gJg4tqa9OFnelj9hYyiIE1jC1uP63kELlg6ntjT+GGkGuoPKrB01mnQCP5EnLtfm2jaeyrL/dQz3hxLCapCYIYo4RYtiJNW7UPDyxWN/isZ4kj6JZYtYIQcxepedGZ/uGT7Y7eQS5wnqVkqNFqfiX1yaLX0ceLVZzY60MgyA9h+abSuRXckewjyQiJTIGHj28SrHchTqGXOiCwhU1KP/sr1Mqd2SOMUasGQhISLWkFF+jTO5MG/E8sGl4Okk1x14E/JtK5A7xRuyrWkORqHBi6msTxJ2ijaFqhTkLsSo+OAZ7ZSK4M1tkUNjgbhqjBd5L4u5H+u7T1ueXl7d75fj+zr5IW+MN559Ol6fHvywX160eIIQJtQLbFXWOL9ZPpBgrfZcuwJ0rydwrPa5nmnohfakLxZe6UJq9SCyC0RTBplj9b2XqlWz+lVJMJVeJtZZQdPIz5blXUgVokao8GHyVYlOvVGYvUwqsaWYEGopBZPKV6ksJhL/QhWS2ehB1ySFCQRizEpPVg8xXD8aKXRZc5AzboVMvNF89WC0xl1o9ZQmguFOvtIN+wH71iuvBHlqJMvVKab6IF2gH7A2qCU9T9YPYfHlQVkBCTUDyknmaeqXZ+iHEwnBGNamQB8j45HWaryBg9iTBDlb2UFiceqG6w4U8VnhWuIirpMlXmq8gEq7kHgEirpXrVPB0voYoMfFyBWsUfbJpUtlBxkkpq5UaGleZeqVdCERobXg1wbDFybpIZ2uIkF0r/YCUU9I6VbvqDgpCWMzmGis5hE9eptkaQgMUXjCDOs+lmD8itqdLXGJ1s7zGVUiL8Vfryx+2rPvthzKkdv/Ko9faBR8aztyLi0upawrbLTfWKNT1AlOW4P4/KIjzy9WqvWVrJzZXddLloxZxlkB6K2juN8WxTBJ2oBRhhC/nL6+u28J8uGb+0wDIRfH4sQjcrlC135bHbrwSK0wE3lNMOwBk3b6H5is9fwst8BDwhJZZ5pQzmMmojQQrZQCMmhYMs355E+URDjeL6/fLGzhCV5erT9fLKYBQPYh2F6LG7a8vr78Vsj/kJjg+ufx00fI3er82N9fLj8u2RVYbFcn/ui9GPuwohNs7zhv/zVs+vl/pdfk1yFxl2ha8rmwUvHNDfPq49WYNGQS1gpPpuh3h9q2/vnnifuTx/cQn70e5WtBQCZ4v7ys9cT+hWBVjMU42w04sU+7ngfje3o8+jY8mKBTQgVhKZuD8qfsBJKzMUNyYMY45CR+bvF7tdsCFiA1wDTXX0d2EHwWGGHoH7wJDMw2TFivMu5loYGQQ/gyMQhzfC+mlJ2HpdjVY7zrlXh6U/bOCg6cNztkBwsbHph3HNwPNmSDrKeNGjD0cdzfzw0YfwOHy8/LiZrDXThc3y/sqsyBHIR2+6YG5+QBvLayvDg8XSFRsILbdby1gsz/NTS3khNBaip9xcwvcWgk8MJWw5WTQoY6tstGYcLi5Ro0fgZClGkOWrc34paYLP/qjr4233ynno3UPTMZSOhkLPbX8xIJuo6X4/wy0Uv4CoDW1gH8NlyAGp19QpAdRYIcyiTyL6qtmH0BUVUJrHoc5d5H8DETpEURpgBHjW6UEAOUFUlamYxRnYaTbOvJOiDK3JtOXpP1F+wiBbEZQtNJ6DizLACG4rwEQYffiIznBYz9SpKk67g2eKlyumiRORigfxTBDimCz8IycGQJhCKkrUsraJWjvDGPC8qXcBQwrCh7h7H5MyTfS3Y8QKwEmLDGGKxRW25NMYQWgRd0gVIalK5MBK0dR5gAGqcB6ZFzokW65ly9jfV4F4YZvmUroKKm1hU5kqkChcom7cOF90CLw5IqE4rgjs/3IF1wCyD5DSeCJwW0aWth99ShYH63YQyvn7gbMEUIFqVIXmuGuPEU8ePQSBQ9OY5QGAAX2imJV8EhgMPhnehIi+TEMMAmipM4Ox0Rae3SdhkqiWpKBDKWuDHVNG6l6TAYOgLvoY8Ju7gieYJmaXUdbjOlUNy4xx3s8s8XGgIAbScNC6XsnmQxHOlKfAYd3tbTgASED8GSSqHcNPeuGGGHDZqwxj9DArUPQUg0O3VOe20D50VcHmzvPZAoU5UjjDChSH4rmIAVrLZ4Q9r4CzmychgeeIshM2RKyTTjYNA2Nk+irwwx73nW7pJJCpgNLkus20YgbaaEMMLHubkkgK5RluJKWY3fv4EYyRQVa0nMpXWmBO9TGf4CWGcMufXygbwU3IrymVc/z9G0d2XMYdCjxDGsbyXB1Mlh6pDoDLB+wwpxBT+AeBQZJwLi6EgT77rRv+Bdww62P2pKgyPa+UBTEMW5MMdgdosk7yqhrZwGStQsItEIWoysVQeHiQN1WZxwrg9PQVxjtKCvJArz+CJ/DkuxJZCitRSsUPgQmWZ0MELRvmA7QwM+qWhrNyVK480qfw6iAP7C0nS4UM1IjG528JRZhxaGHa037gQjXpsXnODCDgkiTIfIjlRkylGpXhmIr64RDCiqbcgq5DxJsMXN12FAODVaHGAlnJkBBWYGWo37eD0iPLz8VJAlH4jNAUkDg6hzKJt63Y22wR4KSxoNCD2/Z4oddB9cZHyFwOEB30sg1TdBpZOGM+BSx+IJKKB8RntLHJnexGSghWF9luyY0UKlbkrG5yaBcWiAvs7G/lDgUIGxFTgujpSQBfG6XjSKwjwTINDKGBTe34uNrmQxSPhKbDtK96Kx90oEdA8n3xHSxZRj6rXt+kCCBUufcqZRCaaXKI54cqtIbjZoTU8Lp67nheiPnCs2IFVM6WtMBK0eS5gAWDB4m9nbbel1ixCEsBlfAOZWO9QldvIwJIggWGGQsRXUU62BKtqoWhgpqjeUFqXR5KvZTuko7sG4GpgHekG2Fth/QcbyhgJZhg1ZxGTgZkUM1JLM7PtgInKxYdrqgiYMPtuJFO+69OdjkI80zsPF+oAdMCJsBdiJWVh4N4jxqbKdgzggcIYyiq1BpEZrIk8BCb8wXm+FlzAEAfpbNAADSS3votTi4w0jXYOULTIwkBvd0wIHESsSOaNjBUS0j7YydGDjVCoLEsHOS3fwuYZcCQ+XCJB8o7GSI6pA4l652eYCHsaLe/uHkv8h2VLiCNeS+OYc+wUse2kCvobjEprQTNaYVbKK6H9ulIFKxghxS+8U6NdAFRSyQqRkCZalQ1qkVsb59J9VI5KFGtHC8ZB7EBTlvmMUHsN/4kjgUKOxiy4wiQiXXUPdju3DvnJCETzVQkzxZukSHIbD+BuxrIGOjvTPsnSFVNmDUMEQQKeEwJ2HFxijyAwUkzDLAEoAQbCPewyhOFCp8HjZfG77V0gTTQPKmpgeRD5/ozDOeReFhqFLxUGaDYDw0ksB5ZHHO9oNvyxBeg/UPYCtMheUXtFpOD2OUq+jC0U/m0MjQW2JFReqbrMhUV4Z95hRvwJJHcKz9WFjyqGwjetYFe4SHDENlzvIlGMwMYY15WjZHWgZVaxch6SYn2jg4eFiZI2xz17NvucGYIp4RLnk/g4o9A1XGsXTgl9E8psEGwxaVBNxZw+lmvmukuXnPykALFAAM3GR84Mvn6fho349vNY2sklBWzaQ0cuM5vcVZ4wQ5cx9iopwIzzgQKBAbZcp+TBmun7GoVuEo0pZMw0hacmKAkfQwKl1TD5EpykWCWIAxy4AaQsiLc4R7ZIPyECI3PksyW4/r2FVssF6k5NDC0ThcdTIk8LXidEhiHLCfwDozDmEEd6l9RQxLam00cqWiklFIlcc+0OQxt1Oho3RPrnttY6EqmEdhfilPRggWvc5AqJEesDtW9w92GXxHMMoMugLtY9oPdrByFVa9tild2GND8pMSC+1UGWqC8257YT+gHpnsM/MTQaqmoaUMuUrfkG0t5D1aMggHOTYDA1uOTQ6S3w9uqGfOWK1gAJkHVIxECj4OexIq4xCwaXFPpoycKxs8v8y6GS+TMYKqrjMw4okEZoXZR62DWhfWXaTYCKuAWgfra+5I5eUgADDvdESGHhrsD1NDrAlpFW37gQw2JZKeWE74VLPJiOWhceshth1/7eeYo3ACNUx1YlNqLf1oEEgETD4JAOxi9nGWmUPyg4LUxKJ1XxJGB5fX50EKRYKmqXhxMEWaI2GMS8Bhh9NWtmj0ZoCWkUhGPSFmPLykTy/ptmIvFig2TdvCuhWyVmX9nUBYAZzXr8drKtmW2HyPgY7qV2702baBoPH/mguPYumHXzlqgEhE9pQVH2442EZpx2A4v0vZU+2UNGUAGgImL1OJUqtt0TIDoTuaje1t23V2DxSB4RHPyjwZ2G0/+spKGLxqHMJjxd3G8X3YVn4cmHZ9VAA8wejZMNEobK1wNndi2afCRfpdZ8BVuySKZYglOLv/1bfr9TZJlHkbxGSpTbEYKvBEty1S3QqLEurXAzR5h6XmrA30T78KSEtmZIqhY0191s2J6yAj4DiBwaV+vqwyY89hu+CP25GzrQA1DyaAn5N5ThgV+8tlzKTVBA3iQ31wXNiHD44Bmd/2KzfBgZYx57FE1i8Q0pqFVXqwT3i7jGL366oqcGUwiuLPku+SJukhFpTBcvB4JbBiY7XbZLSGRYl9tGCdGKsGGnGQCGJWwhkJBRusjxDdKHpl0RW0FtNirFcZUUtOpIfsso6X1XL7qniwwhmiZMAJtnZi8JFw+Sj6P9h5mf45+xmhwYe52QRfN7Q8dWhN0YMyzsAMgLCUGaJow9AStDYdZ3BxhqH3k9sXuHZtLHoWOucT/d9WgTVilv0aGth71kJBjlnR3i1RY0YFPplTzRQ4eP3KfB5khf9BCcGBiCOi5KyqzjyODB5+dd0xPCCtAj6w44uuxMSiK+Jj8/Ch+WTrvPGSXUXOGT4sJWKfEJRSGQhTcBhgttc68zs5jakAa4PoCDrAznFP4QJ1oXu5zpSQFEwGLA+5QF+gAvPNXFrOkamDRoZA5w+GD7iZDwKVHBjKakZ2OeaRfsdmbyUBxrYflT2l+RmEA8OFtxQC8/Bik+Eqs+BSni0JD4Q5VQtdosn0VsFjwstMUER5kLrF66whlcJqjkEcvHUftKoq1uFYSFlfLitAcOrQURkU+PFxmATzWEbVfhxmkLBTArQOlE/qMykIHEwbZyxgPbWKDUO8eM3Y9yYF/t6e6mx03a/k7EpKPJZxKmLj3NtAnLK26JGwDF/6u48pZo7mgsRknukziKyA4jDiB/IZPNUy2oBshwP5yBzWw4Hue0IMl89UlUYCFCY2yUirTBox9W75FgiDbHx3k3Ksva6wb2x3rf1SklCUBIs5muBPKndmLROrrhrD8nl89KuYeiaZCj4DHBj9za++9VNG4FpjXGWOdxBGodULZPwh16EfA8Et7CAPLHYr/lyhDWR3ihMs7K5lVxLnhguAnwoXyyRljizlvPndVeZN/1ohFMKTffpwMf/NBg12vQYZtj8IyVtmTxRYSs257gewwIk8HOWTyaLZ8zUNsdoaHQdsvXbVlbC36+5b+w0Stq6/YvUao2t974a5ucjDQZk/lzhylBmMYdsLiAeLbfbj3MA3JwNhkXhgYj5PhmtY8N6Hi/3eG9/9ZB4VZ0xs/+A40EE3gCqNKjtEmT3PY30VSkx8MNiuwNO19qPdOdyGlb2umYfsTM2a10bf43TEYPLZK3v3LX3EIg8SrNbiedZvMKGPR+3PAi0dJ2ZgBRjIcxp79fT123Gycq9NW4UZwpS2palfYgo2X5WnPJEpxD5TYMKc9ZiRYwmiDbsd2eLI1BfnkavuSVlhL+O1NhcEjqBPFiQmYcoMtIrwrJq779h3awoPUnQ6DTJqbGNzDbszNUSP7FAZ2kKWNsFAlOitS+UFiYK3IvjBNvN+RmEz6FL6PX9Q4Wz2Spw5lm1UIkePkFMKyMeKlaFmIomNoOrWSib3laHS1ojLGQUmPPPVJiM27J7tIqYZLrg8/OwWFdJXYVo9pXa4UD9nTDrPGckMUfDE1KEmt8hTr7lbA+1t3FeGgavJPgfHnfjUlF6rEBvUfPdFLG3rq24gFL/XAhrESsxRQTxbGpmNh/Xj0T8jpsAkKfSZElVN8bntZ3Wa3csMOLYKBOzRODHFrm2CxMCt0X4rOzznh++u58wgvPC4Kq4a9OdAuniYcWmN6uzZGcClGp1sFs4tDF+s83hVGZeOGRkdSyGxWnUyWMMesD5YE0QrgoAG1n2BRlS1Pm2vHJnmzrrkbBpHIXbQakbDSyvf9BL3A5YmKbGW1rErU4ckaGip9TodLFg4EEvgsP7ZU1wSeLCWsAUq0m/u7kPOusxaOFXTlE2Qw14D1rhUniLBmRL7AivSC8gcwcqDjad5hNqqywa1U9qtnVK2Wzhkof3sEnbsvQgJL0xSsZtn0MbDGtcAT8/Y6yujzjllHxAWBv5So77569NdU1mDrivLfAY691LUfvYJKEc4psh4nHKY6CBSrJwAUIMxX2LDqUA8iIrV5YyMseP85WKfBMdHsc+B6JAn3n/3S354MnRg6ZPwcPpByyVwUygF5rqgdIY9PeRwkCwOoIAm0T31xoPDtycRd6Zp8lS0REb14wNRYlPDw3e3HCGAu+NewJfY7jWKe3LsQWTNCiyjb3/UljejsbRjKWCaoL3KftqeOZoXRrREmj26B9Pw0lagMMBLd/GL1330xgnzEAv6djkNWuhY/MIxDth58FUGkxeEBSiMOVDj5BBfzjMmODpq6e2Dk2Xrq6u1oWY047mri3bbw1tkgfX4mcHH7CB9w5pptmcWyhOIAUtEbT9VCq3LWtlvw2UsU6Uptn7MAWD9grLCMydpnHI/7MnnSqSIHN/X7UxYU5jITENh5o3sYdjawmlAcKJrMU5wkLinXg4YTR7sARtalcZ4Mlxp1KLZhwt6g7IDgcBOly5gMPWcpAptBl+4+qj6tdVci4IUaA4y9JXhxBR6Ruwqfj6GNyGUsB77CLkSen7CyUbT0bKhK9NFi2niSI0ID9f6sQV2YvAUDNh2zcU0DVPwDqw41UbZ+zIULyYbC3PPPMtXnk0qTwQMhpqTLHhoGLZK8enbsQ71V796ERu/MoeAHdfnVVy2yFm+zpapnAe99hwrwemnIBDs6ujaQvkx1Yz9wh48h45Jy6Owp/0Y21QCyDZljfPpJgPmo/EEA8Cic4C8FPgt251hm8E9TnNje0ObuRxH4Svwh6gsc+YiDDVYaMUKnM/HvHR8vs5qImScV8I9bjyyWWzypmTwOE5HjOaPVFo4FjeVroyxE6iQHBSOlu/VV9+qplTYYMu2B09P1ROzyk3xfPn5jthH/CENEzduFdyRPrvjFibCtS55HAhY6ns6mtshCOwO79NT5kLoDwPRwPms/eBxyazLZ/c952KNx4XwgGvWO1b2lOVdx+ZlzjiE28UuB6jMOhkeG02J68NDle3NqFcextpX8YUxdXZY+qPO6c1yWR5zEuHEZGqO/ISvAxKaOWmWB/buOiUt4pbxMS2XLz5xGAjgkTEf7dc0soK+chYTNlM/ihD5t9UgOxzrqv3xOxKZ62uTF9njPIhPMU/DKj2aSE4r1N9wvIPaEwMWtVsTBFLtuRX1cnzqoL7MIg9jsBbnFSkjPiCgTZyACjtnaeDrtXI1vi2w3YHD1p5zXtJ2MFiHs2Swy+GtQj3CgcDa+FTIxpm+PmQwMzFaawSA19JlUEpLFDhIStv5MP1gMLdo4vCwSvkoQ2VNN09MsSXaMvm+0uwW2WVDg6E6sSSPcMlwu/XhchpRNgxyc9fBAEuWLkI5xkqXxQbtfPSJE4/RY5FiHaX6BE+T1bFMHPJoEveDF7sQcHNrr4v9adsjv3+4he7w/Ozj2cbQ78O/XK5uDv5TDj78cnV582G5Olu9OVicnx98OFvdXF7/crBaLi9u4Tz80+XB2cXp8mqJHxc3B+3MCvzm3fJ6eXFyd3Ld4R8XNycfzi7eH6wPtHtzsFxdLU/O8KH4tCv+6uBmcXa+unv/39tDH9w99MHF5c3B4uTm0wI3cXl+ik9a/Qd+eXCy+LTC766XN5+uLw4urw8ulj8frG6usfrvfzm4Wl6/u7z+uMCNHJycL84+3n38f60Ppzs4Wx2cX/68xNOefPr46Xxxc/Z5efdhn1cHf/83wd9d8n55A1fLxT+Obi6Pbq4vP73/cPDH3//+8P6sjavry8/LC17p4ZSNt3J8/YkT3FujgNC+3Z258fZ6uTi9+XC8+rBQyxRUTh3Osli+ww6ti3yqerrkWOB3Aql4yyBDfqfv6ikXdXHCjpGTd/EE/xHyUpeLt4f3n3x2+n658cFgVWWxiG9PQEpPlsneBlkwGvfunZ7Qx1U/gQ46weX8pMrirZ/C7fR6qgt5++70beAz/vrDr/8P5ijqUoSfAAA="
+}

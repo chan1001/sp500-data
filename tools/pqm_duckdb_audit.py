@@ -46,6 +46,22 @@ def audit(root):
             WHERE NOT EXISTS (SELECT 1 FROM prices p WHERE p.ticker=m.ticker AND p.date>=m.start AND (m."end" IS NULL OR p.date<m."end"))
             ORDER BY m.start,m.ticker""").fetchall()
         gap_details=[dict(zip(("ticker","start","end","scope","ticker_first_price","ticker_last_price"),r)) for r in gaps]
+        result["intervals_without_price_within_coverage"]=sum(g["scope"]=="WITHIN_OR_OVERLAPPING_PRICE_COVERAGE" for g in gap_details)
+        result["intervals_outside_price_coverage"]=sum(g["scope"]!="WITHIN_OR_OVERLAPPING_PRICE_COVERAGE" for g in gap_details)
+        # SPY dates are an observed session proxy, not an independently certified exchange calendar.
+        con.execute("CREATE TEMP VIEW proxy_sessions AS SELECT DISTINCT date FROM prices WHERE ticker='SPY'")
+        proxy=con.execute("SELECT count(*),min(date),max(date) FROM proxy_sessions").fetchone()
+        proxy_missing=None
+        if proxy[0]:
+            con.execute("""CREATE TEMP VIEW missing_proxy_days AS
+                SELECT m.ticker,s.date FROM membership m JOIN proxy_sessions s
+                ON s.date>=m.start AND (m."end" IS NULL OR s.date<m."end")
+                ANTI JOIN prices p ON p.ticker=m.ticker AND p.date=s.date""")
+            proxy_missing={"count":int(con.execute("SELECT count(*) FROM missing_proxy_days").fetchone()[0]),
+                           "sample":[{"ticker":t,"date":str(d)} for t,d in con.execute("SELECT ticker,date FROM missing_proxy_days ORDER BY date,ticker LIMIT 50").fetchall()]}
+        proxy_check={"sessions":int(proxy[0]),"start":str(proxy[1]),"end":str(proxy[2]),"missing":proxy_missing,
+                     "scope":"SPY observed date proxy, excludes dates before SPY and may miss exchange sessions absent from SPY itself"}
+        if proxy_missing is not None: result["missing_member_days_spy_proxy"]=proxy_missing["count"]
     after={k:digest(p) for k,p in paths.items()}
     if before!=after:
         return {"status":"BLOCKED","reason":"inputs changed during audit"}
@@ -62,7 +78,13 @@ def audit(root):
                 reader=csv.DictReader(handle)
                 sidecar["columns"]=reader.fieldnames
                 sidecar["row_count"]=sum(1 for _ in reader)
-    return {"status":"FAIL" if any(result.values()) else "PARTIAL",
+    hard={k:v for k,v in result.items() if k not in ("members_without_any_price_in_interval","intervals_outside_price_coverage")}
+    # Out-of-coverage intervals must be reported, but are not defects in an in-range price join.
+    # Never report PASS: the snapshot end and calendar proxy limit the scope.
+    status="BLOCKED" if not coverage[0] else "FAIL" if any(hard.values()) else "PARTIAL"
+    return {"status":status,
+            "hard_checks":hard,
+            "observed_session_proxy":proxy_check,
             "interval_gap_details":gap_details,
             "input_sha256":before,"checks":result,
             "coverage":{"rows":coverage[0],"tickers":coverage[1],"first":str(coverage[2]),"last":str(coverage[3])},

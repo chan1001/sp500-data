@@ -106,6 +106,86 @@ def evaluate(df):
                            median=float(v.median()) if len(v) else None))
     return {"nonoverlap_fixed_grid":result,"high_events_overlapping_descriptive_only":ev}
 
+def followup(df):
+    """SL-02A2: post-A exploratory falsification, fixed before A2 execution.
+    Use all 20 grid phases separately (NOT independent replicates). Match weak
+    vs strong B50 inside same SPY regime and fixed trailing 20d return bands.
+    Weight cells by min group count, require >=3 in each. No threshold search.
+    AD-net is separately tested at +/-0.4, and high events de-cluster by 20d.
+    """
+    x=df.copy()
+    x["weak"]=x.b50.notna()&(x.upper50<.4)
+    x["strong"]=x.b50.notna()&(x.lower50>.6)
+    x["past_band"]=pd.cut(x.spy_ret20,[-np.inf,-.03,.03,np.inf],labels=["down","flat","up"])
+    def contrast(v,matched):
+        if matched:
+            pieces=[]
+            for _,g in v.groupby("past_band",observed=True):
+                a=g.loc[g.weak,"fwd20"].dropna();b=g.loc[g.strong,"fwd20"].dropna()
+                if min(len(a),len(b))>=3:
+                    pieces.append((float(a.mean()-b.mean()),min(len(a),len(b))))
+            return sum(d*n for d,n in pieces)/sum(n for d,n in pieces) if pieces else None
+        a=v.loc[v.weak,"fwd20"].dropna();b=v.loc[v.strong,"fwd20"].dropna()
+        return float(a.mean()-b.mean()) if min(len(a),len(b))>=3 else None
+    phases=[]
+    for phase in range(20):
+        sub=x.iloc[phase::20]
+        for on in (True,False):
+            v=sub.loc[sub.spy_on==on]
+            phases.append({"phase":phase,"spy_on":on,
+                "weak_n":int(v.loc[v.weak,"fwd20"].count()),
+                "strong_n":int(v.loc[v.strong,"fwd20"].count()),
+                "raw_diff":contrast(v,False),"matched_diff":contrast(v,True)})
+    phase_summary=[]
+    for on in (True,False):
+        for k in ("raw_diff","matched_diff"):
+            a=[p[k] for p in phases if p["spy_on"]==on and p[k] is not None]
+            phase_summary.append({"spy_on":on,"method":k,"valid_phases":len(a),
+                "positive_phases":sum(z>0 for z in a),
+                "median":float(np.median(a)) if a else None,
+                "min":float(min(a)) if a else None,"max":float(max(a)) if a else None})
+    # Event attribution, overlapping daily observations; NOT inferential sample sizes.
+    periods=[]
+    for start,end in (("2000","2009"),("2010","2019"),("2020","2025")):
+        for on in (True,False):
+            v=x.loc[start:end];v=v.loc[v.spy_on==on]
+            periods.append({"period":start+"-"+end,"spy_on":on,
+                "weak_n":int(v.loc[v.weak,"fwd20"].count()),
+                "strong_n":int(v.loc[v.strong,"fwd20"].count()),
+                "raw_diff":contrast(v,False),"matched_diff":contrast(v,True)})
+    # Same fixed 20-session grid as SL-02A, robust bounds for AD classification.
+    ad=[]
+    for on in (True,False):
+        v=x.iloc[::20];v=v.loc[v.spy_on==on]
+        for label,mask in (("broad_selling",v.ad_upper<-.4),("broad_buying",v.ad_lower>.4),
+                           ("middle",(v.ad_lower>=-.4)&(v.ad_upper<=.4))):
+            a=v.loc[mask&v.ad_net.notna(),"fwd20"].dropna()
+            ad.append({"spy_on":on,"group":label,"n":len(a),
+                "mean":float(a.mean()) if len(a) else None})
+    # Keep only robust divergence classification and at most one event per 20 sessions
+    # across both groups. The event calendar is fixed without looking at future returns.
+    prev=-20; events=[]
+    prevlow=x.lower50.shift(20);prevhigh=x.upper50.shift(20)
+    for i in range(len(x)):
+        if i-prev<20 or x.spy_high252.iloc[i]!=True or pd.isna(x.b50.iloc[i]) or pd.isna(x.b50.shift(20).iloc[i]):
+            continue
+        if x.upper50.iloc[i]<prevlow.iloc[i]: label="divergence"
+        elif x.lower50.iloc[i]>=prevhigh.iloc[i]: label="no_divergence"
+        else: continue
+        prev=i
+        if pd.notna(x.fwd20.iloc[i]): events.append((label,float(x.fwd20.iloc[i])))
+    high=[]
+    for label in ("divergence","no_divergence"):
+        a=[v for l,v in events if l==label]
+        high.append({"group":label,"n":len(a),"mean":float(np.mean(a)) if a else None,
+                     "median":float(np.median(a)) if a else None})
+    return {"status":"POST_A_EXPLORATORY_FALSIFICATION",
+        "phases":phases,"phase_summary":phase_summary,"periods_overlapping":periods,
+        "ad_fixed_grid":ad,"high_robust_declustered":high,
+        "limits":["Phases share returns; not independent evidence or p-values",
+                  "Matching is coarse; no causal or strategy alpha claim",
+                  "Post-A hypotheses; all historical observations already seen"]}
+
 def digest(p):
     with open(p,"rb") as f:
         return hashlib.file_digest(f,"sha256").hexdigest()
@@ -168,6 +248,9 @@ def run(root,out):
           "No sector/market cap history verified; no current-sector backfill"]}
     (out/"summary.json").write_text(json.dumps(summary,indent=2,allow_nan=False))
     print(json.dumps(summary,indent=2,allow_nan=False))
+    a2=followup(df)
+    (out/"followup.json").write_text(json.dumps(a2,indent=2,allow_nan=False))
+    print(json.dumps(a2,indent=2,allow_nan=False))
 
 def selftest():
     # A leaves before Jan 5, B joins then. B has pre-membership history.

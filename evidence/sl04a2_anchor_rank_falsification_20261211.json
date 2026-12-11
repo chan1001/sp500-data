@@ -1,7 +1,8 @@
 {
-  "run_id": 48886888731,
-  "job_id": 150342942810,
-  "executed_commit": "a39b163f4758edc001ad79073eeb04b8a7461007",
+  "run_id": 48887066767,
+  "job_id": 150343568655,
+  "executed_commit": "c9e5f986db51224ab64f5fa54b32590cffe4dd25",
+  "supersedes_run": 48886888731,
   "result": {
     "status": "EXPLORATORY_SEEN_SAMPLE",
     "summary": [
@@ -9,16 +10,16 @@
         "factor": "id",
         "mode": "observed",
         "key": "matched",
-        "positive_month_cohorts": 10,
-        "cohort_median": 0.012703477403844188,
-        "cohort_min": -0.0024344775521940205,
-        "cohort_max": 0.02370669303861557,
+        "positive_month_cohorts": 9,
+        "cohort_median": 0.012023729492788734,
+        "cohort_min": -0.0022340616446636,
+        "cohort_max": 0.02177181589980366,
         "recent_positive_cohorts": 6,
-        "recent_cohort_median": -0.0002039892722261627,
+        "recent_cohort_median": -0.0002039892722261745,
         "december": {
           "n": 25,
-          "mean": 0.02370669303861557,
-          "median": 0.029455016128510793,
+          "mean": 0.02177181589980366,
+          "median": 0.029455016128510807,
           "positive": 15
         }
       },
@@ -27,15 +28,15 @@
         "mode": "observed",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 5,
-        "cohort_median": -0.009523276497071863,
+        "cohort_median": -0.009523276497071869,
         "cohort_min": -0.03656260405618479,
-        "cohort_max": 0.02313172980063224,
+        "cohort_max": 0.02313172980063225,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.03751390223981507,
+        "recent_cohort_median": -0.03751390223981509,
         "december": {
           "n": 25,
-          "mean": 0.00464748062085503,
-          "median": -0.0021687677102853603,
+          "mean": 0.004647480620855035,
+          "median": -0.002168767710285374,
           "positive": 12
         }
       },
@@ -44,15 +45,15 @@
         "mode": "observed",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 0,
-        "cohort_median": -0.03790470655268596,
+        "cohort_median": -0.037904706552685935,
         "cohort_min": -0.11604596633973141,
-        "cohort_max": -0.0013382642745567953,
+        "cohort_max": -0.001338264274556794,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.10288745352841577,
+        "recent_cohort_median": -0.10288745352841576,
         "december": {
           "n": 25,
-          "mean": -0.03026596292950103,
-          "median": -0.03544479642922489,
+          "mean": -0.03026596292950104,
+          "median": -0.03544479642922488,
           "positive": 11
         }
       },
@@ -61,14 +62,14 @@
         "mode": "observed",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 3,
-        "cohort_median": -0.03818338702379395,
-        "cohort_min": -0.1200652719710108,
-        "cohort_max": 0.012047416450667304,
+        "cohort_median": -0.03750433385805346,
+        "cohort_min": -0.1176441443846577,
+        "cohort_max": 0.011746081299509898,
         "recent_positive_cohorts": 4,
         "recent_cohort_median": -0.09088361817904497,
         "december": {
           "n": 25,
-          "mean": -0.046474345312542784,
+          "mean": -0.046474345312542804,
           "median": -0.004843728947869219,
           "positive": 12
         }
@@ -78,15 +79,15 @@
         "mode": "stress",
         "key": "matched",
         "positive_month_cohorts": 12,
-        "cohort_median": 0.021176088469151942,
-        "cohort_min": 0.0031598903857723393,
-        "cohort_max": 0.04178010199802995,
+        "cohort_median": 0.021604996895397334,
+        "cohort_min": 0.0017904448063780936,
+        "cohort_max": 0.04613633195210501,
         "recent_positive_cohorts": 7,
-        "recent_cohort_median": 0.017558405850854976,
+        "recent_cohort_median": 0.017558405850854962,
         "december": {
           "n": 25,
-          "mean": 0.036587985606537914,
-          "median": 0.05512161785206391,
+          "mean": 0.03473420081253698,
+          "median": 0.055121617852063924,
           "positive": 18
         }
       },
@@ -95,14 +96,14 @@
         "mode": "stress",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.00017879779146514198,
-        "cohort_min": -0.055877144085015866,
-        "cohort_max": 0.03530286520190316,
+        "cohort_median": -0.00017879779146514826,
+        "cohort_min": -0.05083483462915188,
+        "cohort_max": 0.035302865201903136,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.02759994641843417,
+        "recent_cohort_median": -0.02759994641843419,
         "december": {
           "n": 25,
-          "mean": 0.010187681728033708,
+          "mean": 0.010187681728033707,
           "median": 0.012270702702933178,
           "positive": 14
         }
@@ -112,15 +113,15 @@
         "mode": "stress",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 1,
-        "cohort_median": -0.04032023720529106,
+        "cohort_median": -0.04032023720529104,
         "cohort_min": -0.08146138984077077,
-        "cohort_max": 0.01462343923462808,
+        "cohort_max": 0.014623439234628081,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.10288745352841577,
+        "recent_cohort_median": -0.10288745352841576,
         "december": {
           "n": 25,
-          "mean": -0.005554873186288636,
-          "median": -0.03544479642922489,
+          "mean": -0.005554873186288627,
+          "median": -0.03544479642922488,
           "positive": 11
         }
       },
@@ -129,15 +130,15 @@
         "mode": "stress",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 3,
-        "cohort_median": -0.022800557089591895,
-        "cohort_min": -0.08287637364233394,
-        "cohort_max": 0.013099794363207016,
+        "cohort_median": -0.022043770493822164,
+        "cohort_min": -0.08045524605598083,
+        "cohort_max": 0.018983345814453146,
         "recent_positive_cohorts": 4,
         "recent_cohort_median": -0.09088361817904497,
         "december": {
           "n": 25,
           "mean": -0.014591154583277892,
-          "median": 0.011524594618759654,
+          "median": 0.011524594618759681,
           "positive": 14
         }
       },
@@ -146,14 +147,14 @@
         "mode": "zero",
         "key": "matched",
         "positive_month_cohorts": 10,
-        "cohort_median": 0.01135941469756157,
-        "cohort_min": -0.0007513910530890699,
-        "cohort_max": 0.025337985606537914,
+        "cohort_median": 0.011098419878723148,
+        "cohort_min": -0.0007095551936219074,
+        "cohort_max": 0.026136331952104998,
         "recent_positive_cohorts": 7,
-        "recent_cohort_median": 0.004277155850854978,
+        "recent_cohort_median": 0.004277155850854961,
         "december": {
           "n": 25,
-          "mean": 0.025337985606537914,
+          "mean": 0.02348420081253699,
           "median": 0.03459803121564584,
           "positive": 16
         }
@@ -163,14 +164,14 @@
         "mode": "zero",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.0067093101774687545,
+        "cohort_median": -0.00670931017746876,
         "cohort_min": -0.03523127768445249,
-        "cohort_max": 0.019302865201903146,
+        "cohort_max": 0.019302865201903142,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.03377398344335761,
+        "recent_cohort_median": -0.033773983443357615,
         "december": {
           "n": 25,
-          "mean": 0.00752101506136704,
+          "mean": 0.0075210150613670415,
           "median": 0.0014237343743263575,
           "positive": 13
         }
@@ -180,15 +181,15 @@
         "mode": "zero",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 1,
-        "cohort_median": -0.0322508114024506,
-        "cohort_min": -0.10812805650743741,
-        "cohort_max": 0.001290105901294748,
+        "cohort_median": -0.032250811402450584,
+        "cohort_min": -0.10812805650743744,
+        "cohort_max": 0.001290105901294749,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.10288745352841577,
+        "recent_cohort_median": -0.10288745352841576,
         "december": {
           "n": 25,
-          "mean": -0.025554873186288626,
-          "median": -0.03544479642922489,
+          "mean": -0.025554873186288633,
+          "median": -0.03544479642922488,
           "positive": 11
         }
       },
@@ -197,15 +198,15 @@
         "mode": "zero",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 3,
-        "cohort_median": -0.0386493533019346,
-        "cohort_min": -0.11620970697566724,
-        "cohort_max": 0.015300674601230236,
+        "cohort_median": -0.03808347566381752,
+        "cohort_min": -0.11378857938931414,
+        "cohort_max": 0.015468422914259953,
         "recent_positive_cohorts": 4,
         "recent_cohort_median": -0.09088361817904497,
         "december": {
           "n": 25,
           "mean": -0.041257821249944565,
-          "median": 0.011524594618759654,
+          "median": 0.011524594618759681,
           "positive": 14
         }
       },
@@ -214,15 +215,15 @@
         "mode": "observed",
         "key": "matched",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.002817531500281422,
+        "cohort_median": -0.002817531500281421,
         "cohort_min": -0.01055101011285863,
         "cohort_max": 0.01493615470044833,
         "recent_positive_cohorts": 9,
-        "recent_cohort_median": 0.01481939235717717,
+        "recent_cohort_median": 0.01481939235717716,
         "december": {
           "n": 25,
-          "mean": -0.009074818337391136,
-          "median": -0.013007621229355478,
+          "mean": -0.009074818337391133,
+          "median": -0.01300762122935546,
           "positive": 10
         }
       },
@@ -231,15 +232,15 @@
         "mode": "observed",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.006519585465447496,
-        "cohort_min": -0.035274087293148286,
+        "cohort_median": -0.006519585465447498,
+        "cohort_min": -0.03527408729314829,
         "cohort_max": 0.018810371731608766,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.029016480912555716,
+        "recent_cohort_median": -0.029016480912555733,
         "december": {
           "n": 25,
-          "mean": -0.027997225519983654,
-          "median": -0.028899605555372816,
+          "mean": -0.027997225519983647,
+          "median": -0.028899605555372784,
           "positive": 10
         }
       },
@@ -248,9 +249,9 @@
         "mode": "observed",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 1,
-        "cohort_median": -0.034267591893268015,
-        "cohort_min": -0.12753212613691925,
-        "cohort_max": 0.028949580069970213,
+        "cohort_median": -0.03426759189326802,
+        "cohort_min": -0.12753212613691928,
+        "cohort_max": 0.02894958006997022,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09487701699585954,
         "december": {
@@ -265,14 +266,14 @@
         "mode": "observed",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 1,
-        "cohort_median": -0.04914186783980355,
+        "cohort_median": -0.04914186783980354,
         "cohort_min": -0.1358478664836917,
         "cohort_max": 0.010534587878802602,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09903654713089308,
         "december": {
           "n": 25,
-          "mean": -0.05489201436286589,
+          "mean": -0.054892014362865914,
           "median": -0.05416038287642455,
           "positive": 9
         }
@@ -282,15 +283,15 @@
         "mode": "stress",
         "key": "matched",
         "positive_month_cohorts": 12,
-        "cohort_median": 0.0650495607159696,
+        "cohort_median": 0.06504956071596958,
         "cohort_min": 0.04183452038385218,
         "cohort_max": 0.07616823316241014,
         "recent_positive_cohorts": 12,
-        "recent_cohort_median": 0.030728837893454253,
+        "recent_cohort_median": 0.03072883789345425,
         "december": {
           "n": 25,
           "mean": 0.04183452038385218,
-          "median": 0.04597134842517721,
+          "median": 0.04597134842517725,
           "positive": 15
         }
       },
@@ -299,14 +300,14 @@
         "mode": "stress",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 11,
-        "cohort_median": 0.014007471274877859,
-        "cohort_min": -0.0017579198479375736,
-        "cohort_max": 0.05183529381111018,
+        "cohort_median": 0.014007471274877848,
+        "cohort_min": -0.0017579198479375712,
+        "cohort_max": 0.05183529381111016,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.02102984962424429,
+        "recent_cohort_median": -0.021029849624244305,
         "december": {
           "n": 25,
-          "mean": 0.006903391813780497,
+          "mean": 0.006903391813780501,
           "median": 0.027578871897139326,
           "positive": 14
         }
@@ -316,9 +317,9 @@
         "mode": "stress",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 5,
-        "cohort_median": -0.010759417291830792,
+        "cohort_median": -0.010759417291830784,
         "cohort_min": -0.08273241417422832,
-        "cohort_max": 0.057385225981147266,
+        "cohort_max": 0.05738522598114727,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09487701699585954,
         "december": {
@@ -333,14 +334,14 @@
         "mode": "stress",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.02139560431263206,
-        "cohort_min": -0.09641636248682937,
+        "cohort_median": -0.02139560431263204,
+        "cohort_min": -0.09641636248682939,
         "cohort_max": 0.04693450395584034,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09903654713089308,
         "december": {
           "n": 25,
-          "mean": -0.00018084373919227348,
+          "mean": -0.00018084373919228014,
           "median": -0.031063906548619652,
           "positive": 10
         }
@@ -350,15 +351,15 @@
         "mode": "zero",
         "key": "matched",
         "positive_month_cohorts": 6,
-        "cohort_median": 0.00008414101879862805,
-        "cohort_min": -0.004415479616147827,
-        "cohort_max": 0.017828628569257866,
+        "cohort_median": 0.00008414101879862924,
+        "cohort_min": -0.004415479616147823,
+        "cohort_max": 0.017828628569257873,
         "recent_positive_cohorts": 9,
         "recent_cohort_median": 0.01497458392604316,
         "december": {
           "n": 25,
-          "mean": -0.004415479616147827,
-          "median": 0.0018576983746664277,
+          "mean": -0.004415479616147823,
+          "median": 0.001857698374666407,
           "positive": 13
         }
       },
@@ -368,14 +369,14 @@
         "key": "stratified_vs_random",
         "positive_month_cohorts": 5,
         "cohort_median": -0.008271374488362893,
-        "cohort_min": -0.031091253181270907,
-        "cohort_max": 0.02059746525453165,
+        "cohort_min": -0.031091253181270897,
+        "cohort_max": 0.020597465254531645,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.025276562116098248,
+        "recent_cohort_median": -0.025276562116098265,
         "december": {
           "n": 25,
-          "mean": -0.022429941519552826,
-          "median": -0.02694508292902722,
+          "mean": -0.02242994151955283,
+          "median": -0.026945082929027187,
           "positive": 11
         }
       },
@@ -384,14 +385,14 @@
         "mode": "zero",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 1,
-        "cohort_median": -0.0329660621540389,
+        "cohort_median": -0.03296606215403889,
         "cohort_min": -0.12273241417422831,
-        "cohort_max": 0.03071855931448059,
+        "cohort_max": 0.030718559314480608,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09487701699585954,
         "december": {
           "n": 25,
-          "mean": -0.0555058297672085,
+          "mean": -0.055505829767208505,
           "median": -0.02213915428608801,
           "positive": 11
         }
@@ -402,13 +403,13 @@
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 1,
         "cohort_median": -0.04563927252742375,
-        "cohort_min": -0.1297496958201627,
-        "cohort_max": 0.013601170622507017,
+        "cohort_min": -0.12974969582016274,
+        "cohort_max": 0.013601170622507012,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.09903654713089308,
         "december": {
           "n": 25,
-          "mean": -0.04684751040585893,
+          "mean": -0.04684751040585894,
           "median": -0.05416038287642455,
           "positive": 10
         }
@@ -419,14 +420,14 @@
         "key": "matched",
         "positive_month_cohorts": 12,
         "cohort_median": 0.035176600281448575,
-        "cohort_min": 0.018823914078004912,
-        "cohort_max": 0.05247630347092004,
+        "cohort_min": 0.01882391407800491,
+        "cohort_max": 0.05247630347092005,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.009602724392626988,
+        "recent_cohort_median": -0.009602724392626997,
         "december": {
           "n": 25,
           "mean": 0.03811558930770405,
-          "median": 0.05389782647342735,
+          "median": 0.05389782647342734,
           "positive": 18
         }
       },
@@ -435,15 +436,15 @@
         "mode": "observed",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 8,
-        "cohort_median": 0.016059921364384097,
-        "cohort_min": -0.007778269111051414,
-        "cohort_max": 0.04343771645503759,
+        "cohort_median": 0.0160599213643841,
+        "cohort_min": -0.0077782691110514215,
+        "cohort_max": 0.043437716455037585,
         "recent_positive_cohorts": 4,
-        "recent_cohort_median": -0.02431237403833242,
+        "recent_cohort_median": -0.02431237403833241,
         "december": {
           "n": 25,
-          "mean": 0.021659534544286724,
-          "median": 0.02947661067731791,
+          "mean": 0.02165953454428672,
+          "median": 0.029476610677317938,
           "positive": 15
         }
       },
@@ -452,15 +453,15 @@
         "mode": "observed",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 5,
-        "cohort_median": -0.010095892733063268,
+        "cohort_median": -0.010095892733063279,
         "cohort_min": -0.1302012380501276,
-        "cohort_max": 0.02813059112590996,
+        "cohort_max": 0.028130591125909977,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.06678804959713835,
+        "recent_cohort_median": -0.06678804959713833,
         "december": {
           "n": 25,
-          "mean": -0.019900113508504992,
-          "median": -0.016079429074135856,
+          "mean": -0.019900113508504985,
+          "median": -0.016079429074135863,
           "positive": 11
         }
       },
@@ -469,11 +470,11 @@
         "mode": "observed",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 8,
-        "cohort_median": 0.008985649145343048,
-        "cohort_min": -0.0784014330925034,
+        "cohort_median": 0.008985649145343066,
+        "cohort_min": -0.07840143309250339,
         "cohort_max": 0.040150184030903126,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.01273873155384822,
+        "recent_cohort_median": -0.0127387315538482,
         "december": {
           "n": 25,
           "mean": 0.0005654500957626451,
@@ -486,11 +487,11 @@
         "mode": "stress",
         "key": "matched",
         "positive_month_cohorts": 12,
-        "cohort_median": 0.048769366287697374,
+        "cohort_median": 0.04876936628769738,
         "cohort_min": 0.03179754453297376,
         "cohort_max": 0.0673076698861259,
         "recent_positive_cohorts": 6,
-        "recent_cohort_median": 0.0015303062526980443,
+        "recent_cohort_median": 0.001530306252698053,
         "december": {
           "n": 25,
           "mean": 0.05761080125598367,
@@ -503,15 +504,15 @@
         "mode": "stress",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 11,
-        "cohort_median": 0.03053990571339921,
-        "cohort_min": -0.00659665235924896,
+        "cohort_median": 0.030539905713399224,
+        "cohort_min": -0.0065966523592489446,
         "cohort_max": 0.0859290100378563,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.020678599641609126,
+        "recent_cohort_median": -0.02067859964160912,
         "december": {
           "n": 25,
-          "mean": 0.03590740726796229,
-          "median": 0.02947661067731791,
+          "mean": 0.03590740726796228,
+          "median": 0.029476610677317938,
           "positive": 15
         }
       },
@@ -520,15 +521,15 @@
         "mode": "stress",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 7,
-        "cohort_median": 0.01798496624447869,
-        "cohort_min": -0.10081342613333273,
-        "cohort_max": 0.08072790345933477,
+        "cohort_median": 0.01798496624447871,
+        "cohort_min": -0.10081342613333272,
+        "cohort_max": 0.08072790345933481,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.06678804959713835,
+        "recent_cohort_median": -0.06678804959713833,
         "december": {
           "n": 25,
           "mean": 0.013717349815852821,
-          "median": -0.0037994180416216217,
+          "median": -0.003799418041621566,
           "positive": 12
         }
       },
@@ -537,15 +538,15 @@
         "mode": "stress",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 8,
-        "cohort_median": 0.008531559291969136,
-        "cohort_min": -0.06267851101004762,
-        "cohort_max": 0.07173479019733237,
+        "cohort_median": 0.008531559291969148,
+        "cohort_min": -0.06267851101004761,
+        "cohort_max": 0.07173479019733238,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.01273873155384822,
+        "recent_cohort_median": -0.0127387315538482,
         "december": {
           "n": 25,
-          "mean": 0.0074513495444316095,
-          "median": 0.07185250823971255,
+          "mean": 0.007451349544431614,
+          "median": 0.07185250823971258,
           "positive": 14
         }
       },
@@ -555,14 +556,14 @@
         "key": "matched",
         "positive_month_cohorts": 12,
         "cohort_median": 0.0342102682201785,
-        "cohort_min": 0.020032227128094313,
-        "cohort_max": 0.053389025721044855,
+        "cohort_min": 0.020032227128094302,
+        "cohort_max": 0.05338902572104486,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.00631404647143753,
+        "recent_cohort_median": -0.006314046471437531,
         "december": {
           "n": 25,
-          "mean": 0.041159188352757864,
-          "median": 0.054167096312194164,
+          "mean": 0.04115918835275787,
+          "median": 0.05416709631219415,
           "positive": 18
         }
       },
@@ -571,15 +572,15 @@
         "mode": "zero",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 9,
-        "cohort_median": 0.014805750303873684,
-        "cohort_min": -0.006768866691298254,
-        "cohort_max": 0.04726234337118964,
+        "cohort_median": 0.014805750303873683,
+        "cohort_min": -0.006768866691298242,
+        "cohort_max": 0.04726234337118965,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.02401193297494246,
+        "recent_cohort_median": -0.024011932974942453,
         "december": {
           "n": 25,
           "mean": 0.026574073934628944,
-          "median": 0.02947661067731791,
+          "median": 0.029476610677317938,
           "positive": 15
         }
       },
@@ -588,15 +589,15 @@
         "mode": "zero",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 5,
-        "cohort_median": -0.006485957495987002,
-        "cohort_min": -0.12081342613333275,
-        "cohort_max": 0.027858627919144903,
+        "cohort_median": -0.006485957495987013,
+        "cohort_min": -0.12081342613333272,
+        "cohort_max": 0.027858627919144924,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.06678804959713835,
+        "recent_cohort_median": -0.06678804959713833,
         "december": {
           "n": 25,
-          "mean": -0.012949316850813838,
-          "median": -0.0037994180416216217,
+          "mean": -0.01294931685081383,
+          "median": -0.003799418041621566,
           "positive": 11
         }
       },
@@ -609,7 +610,7 @@
         "cohort_min": -0.06934517767671428,
         "cohort_max": 0.0450681235306657,
         "recent_positive_cohorts": 5,
-        "recent_cohort_median": -0.01273873155384822,
+        "recent_cohort_median": -0.0127387315538482,
         "december": {
           "n": 25,
           "mean": 0.0007846828777649462,
@@ -623,10 +624,10 @@
         "key": "matched",
         "positive_month_cohorts": 9,
         "cohort_median": 0.011099314263934922,
-        "cohort_min": -0.012903906998699177,
+        "cohort_min": -0.01290390699869917,
         "cohort_max": 0.03384981189309701,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.03368965891108688,
+        "recent_cohort_median": -0.033689658911086884,
         "december": {
           "n": 25,
           "mean": 0.03384981189309701,
@@ -639,11 +640,11 @@
         "mode": "observed",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 7,
-        "cohort_median": 0.007853114824206921,
-        "cohort_min": -0.026928350826709194,
+        "cohort_median": 0.00785311482420693,
+        "cohort_min": -0.0269283508267092,
         "cohort_max": 0.04862361964817243,
         "recent_positive_cohorts": 0,
-        "recent_cohort_median": -0.06691582263306003,
+        "recent_cohort_median": -0.06691582263306005,
         "december": {
           "n": 25,
           "mean": 0.014439504634051496,
@@ -658,12 +659,12 @@
         "positive_month_cohorts": 3,
         "cohort_median": -0.02561638976650421,
         "cohort_min": -0.09044276549435493,
-        "cohort_max": 0.034056059394505046,
+        "cohort_max": 0.03405605939450507,
         "recent_positive_cohorts": 0,
         "recent_cohort_median": -0.13012498081609203,
         "december": {
           "n": 25,
-          "mean": -0.020473938916304554,
+          "mean": -0.02047393891630457,
           "median": -0.08410077717672938,
           "positive": 10
         }
@@ -673,15 +674,15 @@
         "mode": "observed",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.004269071633585959,
-        "cohort_min": -0.07802323624938183,
-        "cohort_max": 0.025612379012438867,
+        "cohort_median": -0.004269071633585946,
+        "cohort_min": -0.07802323624938184,
+        "cohort_max": 0.025612379012438888,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.04724505538701029,
+        "recent_cohort_median": -0.04724505538701028,
         "december": {
           "n": 25,
-          "mean": -0.011781238615288023,
-          "median": 0.01477953839805679,
+          "mean": -0.01178123861528802,
+          "median": 0.014779538398056777,
           "positive": 13
         }
       },
@@ -690,15 +691,15 @@
         "mode": "stress",
         "key": "matched",
         "positive_month_cohorts": 10,
-        "cohort_median": 0.009666447217077366,
+        "cohort_median": 0.009666447217077365,
         "cohort_min": -0.007544348111666682,
         "cohort_max": 0.036084744852713874,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.03856929750233163,
+        "recent_cohort_median": -0.03856929750233162,
         "december": {
           "n": 25,
-          "mean": 0.02992335656526993,
-          "median": 0.025331447050902373,
+          "mean": 0.029923356565269933,
+          "median": 0.02533144705090239,
           "positive": 15
         }
       },
@@ -707,15 +708,15 @@
         "mode": "stress",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 11,
-        "cohort_median": 0.012651419653202602,
-        "cohort_min": -0.021672974018156727,
-        "cohort_max": 0.0469732650250415,
+        "cohort_median": 0.0126514196532026,
+        "cohort_min": -0.021672974018156724,
+        "cohort_max": 0.04697326502504149,
         "recent_positive_cohorts": 0,
-        "recent_cohort_median": -0.06133496881641899,
+        "recent_cohort_median": -0.061334968816419005,
         "december": {
           "n": 25,
           "mean": 0.022873700368155853,
-          "median": -0.013476135869921094,
+          "median": -0.013476135869921115,
           "positive": 12
         }
       },
@@ -724,15 +725,15 @@
         "mode": "stress",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.0060862375690370575,
-        "cohort_min": -0.08321248962321962,
-        "cohort_max": 0.048054539529138275,
+        "cohort_median": -0.006086237569037034,
+        "cohort_min": -0.0832124896232196,
+        "cohort_max": 0.048054539529138296,
         "recent_positive_cohorts": 0,
         "recent_cohort_median": -0.13012498081609203,
         "december": {
           "n": 25,
-          "mean": 0.007131145453833516,
-          "median": -0.07441497350603843,
+          "mean": 0.0071311454538335204,
+          "median": -0.07441497350603846,
           "positive": 12
         }
       },
@@ -741,14 +742,14 @@
         "mode": "stress",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.004581703648990758,
-        "cohort_min": -0.08970126514113491,
-        "cohort_max": 0.056515045736461794,
+        "cohort_median": -0.004581703648990743,
+        "cohort_min": -0.0897012651411349,
+        "cohort_max": 0.05651504573646182,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.04724505538701029,
+        "recent_cohort_median": -0.04724505538701028,
         "december": {
           "n": 25,
-          "mean": -0.016372461408897466,
+          "mean": -0.016372461408897455,
           "median": -0.04647956173335274,
           "positive": 12
         }
@@ -758,15 +759,15 @@
         "mode": "zero",
         "key": "matched",
         "positive_month_cohorts": 9,
-        "cohort_median": 0.010224316233214611,
+        "cohort_median": 0.010224316233214608,
         "cohort_min": -0.011294348111666684,
         "cohort_max": 0.029923356565269933,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.032839003951509176,
+        "recent_cohort_median": -0.03283900395150918,
         "december": {
           "n": 25,
           "mean": 0.029923356565269933,
-          "median": 0.02533144705090237,
+          "median": 0.025331447050902383,
           "positive": 13
         }
       },
@@ -775,14 +776,14 @@
         "mode": "zero",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 7,
-        "cohort_median": 0.007815947309107067,
+        "cohort_median": 0.007815947309107077,
         "cohort_min": -0.021192110155126665,
-        "cohort_max": 0.04623118941685668,
+        "cohort_max": 0.046231189416856694,
         "recent_positive_cohorts": 0,
-        "recent_cohort_median": -0.06691582263306003,
+        "recent_cohort_median": -0.06691582263306005,
         "december": {
           "n": 25,
-          "mean": 0.020207033701489192,
+          "mean": 0.020207033701489196,
           "median": -0.03459277946507938,
           "positive": 11
         }
@@ -792,14 +793,14 @@
         "mode": "zero",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.017353751425870752,
+        "cohort_median": -0.01735375142587075,
         "cohort_min": -0.08560519215287282,
-        "cohort_max": 0.03472120619580495,
+        "cohort_max": 0.03472120619580496,
         "recent_positive_cohorts": 0,
         "recent_cohort_median": -0.13012498081609203,
         "december": {
           "n": 25,
-          "mean": -0.012868854546166476,
+          "mean": -0.012868854546166484,
           "median": -0.05669842894326037,
           "positive": 10
         }
@@ -809,15 +810,15 @@
         "mode": "zero",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.0012483703156574238,
-        "cohort_min": -0.0697012651411349,
-        "cohort_max": 0.027701747195182824,
+        "cohort_median": -0.0012483703156574103,
+        "cohort_min": -0.06970126514113491,
+        "cohort_max": 0.027701747195182813,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.04724505538701029,
+        "recent_cohort_median": -0.04724505538701028,
         "december": {
           "n": 25,
-          "mean": -0.009705794742230796,
-          "median": 0.020701418682682188,
+          "mean": -0.00970579474223079,
+          "median": 0.020701418682682195,
           "positive": 13
         }
       },
@@ -826,15 +827,15 @@
         "mode": "observed",
         "key": "matched",
         "positive_month_cohorts": 7,
-        "cohort_median": 0.002155235772132346,
-        "cohort_min": -0.024955756709700853,
-        "cohort_max": 0.010083289132121743,
+        "cohort_median": 0.002155235772132347,
+        "cohort_min": -0.02495575670970085,
+        "cohort_max": 0.010083289132121736,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.03549080265816053,
+        "recent_cohort_median": -0.035490802658160514,
         "december": {
           "n": 25,
-          "mean": 0.00290525391025189,
-          "median": 0.00812462012225976,
+          "mean": 0.002905253910251896,
+          "median": 0.008124620122259743,
           "positive": 13
         }
       },
@@ -843,15 +844,15 @@
         "mode": "observed",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 6,
-        "cohort_median": 0.0017446402359120236,
-        "cohort_min": -0.028584641655398767,
+        "cohort_median": 0.0017446402359120126,
+        "cohort_min": -0.028584641655398774,
         "cohort_max": 0.03961089258200302,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.03151491200076929,
+        "recent_cohort_median": -0.031514912000769287,
         "december": {
           "n": 25,
-          "mean": -0.007758001379248991,
-          "median": -0.020136208241646303,
+          "mean": -0.0077580013792490025,
+          "median": -0.02013620824164633,
           "positive": 9
         }
       },
@@ -860,15 +861,15 @@
         "mode": "observed",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 3,
-        "cohort_median": -0.03166519839241593,
-        "cohort_min": -0.11264994953312371,
-        "cohort_max": 0.028340257133745328,
+        "cohort_median": -0.03166519839241592,
+        "cohort_min": -0.11264994953312372,
+        "cohort_max": 0.028340257133745356,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.10909904882967296,
+        "recent_cohort_median": -0.10909904882967293,
         "december": {
           "n": 25,
-          "mean": -0.042671444929605035,
-          "median": -0.05880875250522066,
+          "mean": -0.042671444929605055,
+          "median": -0.058808752505220774,
           "positive": 10
         }
       },
@@ -877,15 +878,15 @@
         "mode": "observed",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 5,
-        "cohort_median": -0.028518066822030633,
-        "cohort_min": -0.10249338656409551,
-        "cohort_max": 0.05031352013807977,
+        "cohort_median": -0.028518066822030626,
+        "cohort_min": -0.10249338656409553,
+        "cohort_max": 0.05031352013807978,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.09313556025766653,
+        "recent_cohort_median": -0.09313556025766656,
         "december": {
           "n": 25,
-          "mean": -0.022031648228564852,
-          "median": 0.011519224218485002,
+          "mean": -0.022031648228564845,
+          "median": 0.011519224218484891,
           "positive": 14
         }
       },
@@ -894,15 +895,15 @@
         "mode": "stress",
         "key": "matched",
         "positive_month_cohorts": 8,
-        "cohort_median": 0.017735408865851846,
+        "cohort_median": 0.01773540886585185,
         "cohort_min": -0.023685619870934174,
-        "cohort_max": 0.03494497104475819,
+        "cohort_max": 0.0349449710447582,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.03959642563023788,
         "december": {
           "n": 25,
           "mean": 0.009141743457812107,
-          "median": 0.024867572936320664,
+          "median": 0.024867572936320668,
           "positive": 16
         }
       },
@@ -911,14 +912,14 @@
         "mode": "stress",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 8,
-        "cohort_median": 0.00965819213306139,
-        "cohort_min": -0.018413153553987146,
+        "cohort_median": 0.009658192133061384,
+        "cohort_min": -0.018413153553987153,
         "cohort_max": 0.05056724211125257,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.04019591910921147,
+        "recent_cohort_median": -0.040195919109211456,
         "december": {
           "n": 25,
-          "mean": 0.0006445497751551632,
+          "mean": 0.000644549775155161,
           "median": 0.019650997152498934,
           "positive": 13
         }
@@ -928,14 +929,14 @@
         "mode": "stress",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.029641739685043484,
+        "cohort_median": -0.02964173968504347,
         "cohort_min": -0.09642733124948083,
-        "cohort_max": 0.04990710333463163,
+        "cohort_max": 0.04990710333463161,
         "recent_positive_cohorts": 1,
-        "recent_cohort_median": -0.11417110196415507,
+        "recent_cohort_median": -0.11417110196415506,
         "december": {
           "n": 25,
-          "mean": -0.015098005139167177,
+          "mean": -0.01509800513916718,
           "median": 0.0005496570945705825,
           "positive": 13
         }
@@ -945,15 +946,15 @@
         "mode": "stress",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.014354804990794352,
+        "cohort_median": -0.014354804990794317,
         "cohort_min": -0.09904695316689378,
-        "cohort_max": 0.09473492065909234,
+        "cohort_max": 0.09473492065909238,
         "recent_positive_cohorts": 2,
         "recent_cohort_median": -0.1346141639041622,
         "december": {
           "n": 25,
-          "mean": -0.014161582530726859,
-          "median": 0.0031646127618626396,
+          "mean": -0.014161582530726842,
+          "median": 0.003164612761862695,
           "positive": 13
         }
       },
@@ -962,15 +963,15 @@
         "mode": "zero",
         "key": "matched",
         "positive_month_cohorts": 6,
-        "cohort_median": 0.00006956572936314513,
+        "cohort_median": 0.00006956572936314903,
         "cohort_min": -0.024935619870934175,
-        "cohort_max": 0.009242800997943945,
+        "cohort_max": 0.009242800997943938,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.03524678812391022,
+        "recent_cohort_median": -0.03524678812391021,
         "december": {
           "n": 25,
-          "mean": 0.00539174345781211,
-          "median": -0.011043371328627233,
+          "mean": 0.005391743457812107,
+          "median": -0.011043371328627247,
           "positive": 12
         }
       },
@@ -979,15 +980,15 @@
         "mode": "zero",
         "key": "stratified_vs_random",
         "positive_month_cohorts": 6,
-        "cohort_median": -0.000341807866938612,
-        "cohort_min": -0.026413153553987146,
+        "cohort_median": -0.00034180786693862155,
+        "cohort_min": -0.02641315355398715,
         "cohort_max": 0.034127091299078656,
         "recent_positive_cohorts": 3,
-        "recent_cohort_median": -0.031234005130135745,
+        "recent_cohort_median": -0.03123400513013575,
         "december": {
           "n": 25,
-          "mean": -0.002022116891511494,
-          "median": -0.009180284897462865,
+          "mean": -0.0020221168915115053,
+          "median": -0.009180284897462893,
           "positive": 11
         }
       },
@@ -996,15 +997,15 @@
         "mode": "zero",
         "key": "stratified_vs_raw6",
         "positive_month_cohorts": 3,
-        "cohort_median": -0.03297507301837681,
+        "cohort_median": -0.032975073018376794,
         "cohort_min": -0.10976066458281418,
-        "cohort_max": 0.025892286516455764,
+        "cohort_max": 0.025892286516455792,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.10909904882967296,
+        "recent_cohort_median": -0.10909904882967293,
         "december": {
           "n": 25,
-          "mean": -0.03509800513916716,
-          "median": -0.04900729375435059,
+          "mean": -0.035098005139167165,
+          "median": -0.049007293754350645,
           "positive": 10
         }
       },
@@ -1013,15 +1014,15 @@
         "mode": "zero",
         "key": "direct_vs_raw6",
         "positive_month_cohorts": 4,
-        "cohort_median": -0.027905414667959788,
+        "cohort_median": -0.02790541466795977,
         "cohort_min": -0.10225600087972085,
         "cohort_max": 0.054734920659092356,
         "recent_positive_cohorts": 2,
-        "recent_cohort_median": -0.1040662856937495,
+        "recent_cohort_median": -0.10406628569374951,
         "december": {
           "n": 25,
-          "mean": -0.020828249197393536,
-          "median": 0.003164612761862702,
+          "mean": -0.02082824919739352,
+          "median": 0.003164612761862714,
           "positive": 13
         }
       }
@@ -1031,63 +1032,63 @@
         "factor": "id",
         "mode": "zero",
         "n": 25,
-        "observed": 0.00752101506136704,
-        "null_p05": -0.03710448826179841,
-        "null_p95": 0.04054922537382872,
+        "observed": 0.0075210150613670415,
+        "null_p05": -0.0371044882617984,
+        "null_p95": 0.040549225373828726,
         "upper_tail_fraction": 0.3843078460769615
       },
       {
         "factor": "id",
         "mode": "stress",
         "n": 25,
-        "observed": 0.010187681728033708,
-        "null_p05": -0.04725706960682493,
-        "null_p95": 0.04473345671204421,
+        "observed": 0.010187681728033707,
+        "null_p05": -0.047257069606824936,
+        "null_p95": 0.044733456712044234,
         "upper_tail_fraction": 0.3403298350824588
       },
       {
         "factor": "jump",
         "mode": "zero",
         "n": 25,
-        "observed": -0.022429941519552826,
+        "observed": -0.02242994151955283,
         "null_p05": -0.038647759435933564,
-        "null_p95": 0.03918551257744797,
+        "null_p95": 0.039185512577447984,
         "upper_tail_fraction": 0.8280859570214892
       },
       {
         "factor": "jump",
         "mode": "stress",
         "n": 25,
-        "observed": 0.006903391813780497,
-        "null_p05": -0.04722872543797694,
-        "null_p95": 0.046310079946193926,
+        "observed": 0.006903391813780501,
+        "null_p05": -0.047228725437976946,
+        "null_p95": 0.04631007994619395,
         "upper_tail_fraction": 0.3778110944527736
       },
       {
         "factor": "trend",
         "mode": "zero",
         "n": 25,
-        "observed": -0.002022116891511494,
+        "observed": -0.0020221168915115053,
         "null_p05": -0.040357799459534854,
-        "null_p95": 0.040236393991444866,
+        "null_p95": 0.04023639399144485,
         "upper_tail_fraction": 0.5297351324337831
       },
       {
         "factor": "trend",
         "mode": "stress",
         "n": 25,
-        "observed": 0.0006445497751551632,
-        "null_p05": -0.04598773136535701,
-        "null_p95": 0.04494575003150067,
+        "observed": 0.000644549775155161,
+        "null_p05": -0.045987731365357006,
+        "null_p95": 0.044945750031500684,
         "upper_tail_fraction": 0.4852573713143428
       },
       {
         "factor": "risk_adj",
         "mode": "zero",
         "n": 25,
-        "observed": 0.020207033701489192,
-        "null_p05": -0.03640548220045174,
-        "null_p95": 0.04049798387002468,
+        "observed": 0.020207033701489196,
+        "null_p05": -0.036405482200451755,
+        "null_p95": 0.040497983870024686,
         "upper_tail_fraction": 0.19940029985007496
       },
       {
@@ -1095,8 +1096,8 @@
         "mode": "stress",
         "n": 25,
         "observed": 0.022873700368155853,
-        "null_p05": -0.04699434618175899,
-        "null_p95": 0.04701619685544951,
+        "null_p05": -0.046994346181758975,
+        "null_p95": 0.047016196855449506,
         "upper_tail_fraction": 0.21539230384807595
       },
       {
@@ -1104,16 +1105,16 @@
         "mode": "zero",
         "n": 25,
         "observed": 0.026574073934628944,
-        "null_p05": -0.038119838060575985,
-        "null_p95": 0.040164004576079,
+        "null_p05": -0.03811983806057598,
+        "null_p95": 0.040164004576078986,
         "upper_tail_fraction": 0.13093453273363317
       },
       {
         "factor": "resid",
         "mode": "stress",
         "n": 25,
-        "observed": 0.03590740726796229,
-        "null_p05": -0.04452416162098935,
+        "observed": 0.03590740726796228,
+        "null_p05": -0.044524161620989336,
         "null_p95": 0.046359936969766063,
         "upper_tail_fraction": 0.10494752623688156
       }
@@ -1125,6 +1126,7 @@
       "selection within strata tests factor relative to matched random expectation; raw6 comparison changes ranking exposure",
       "observed-only outcome sensitivity susceptible to missing endpoint selection bias"
     ],
+    "december_parity": "PASS all 15 matched comparisons",
     "source_panel_sha256": "2a44ee2d731271905bdcec46bbcf3e301c1074a278354c51fe47f30cea73abbb"
   }
 }

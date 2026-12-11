@@ -1,0 +1,1515 @@
+{
+  "run_id": 48893253819,
+  "job_id": 150365053465,
+  "executed_commit": "7476164cb810a709dc12347f1e61e9cddb362517",
+  "result": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "input_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "panel_sha": "2a44ee2d731271905bdcec46bbcf3e301c1074a278354c51fe47f30cea73abbb",
+    "residual_recompute_error": 8.659739592076221e-15,
+    "selection": [
+      {
+        "mode": "stress",
+        "model": "low_beta",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": 0.023598092577737678,
+              "median": 0.05536040221609628,
+              "positive": 14
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": 0.018402914191379835,
+              "median": 0.05536040221609628,
+              "positive": 15
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.10582024565148242,
+              "median": 0.15125442496315986,
+              "positive": 15
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.029624776348535917,
+              "median": -0.02064285557745501,
+              "positive": 8
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.03361552538450548,
+              "median": 0.008519765030722451,
+              "positive": 9
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.17436412743922464,
+              "median": 0.17360928429364592,
+              "positive": 13
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.16045689838815552,
+              "median": 0.12494635422814833,
+              "positive": 6
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.1521646159579421,
+              "median": 0.06690037721665411,
+              "positive": 6
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.07043545037414041,
+              "median": -0.11351540745589213,
+              "positive": 2
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.14912200306564294,
+              "median": -0.09111496193783811,
+              "positive": 1
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.15810118839657447,
+              "median": -0.07609764671640222,
+              "positive": 2
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.17143341952818866,
+              "median": 0.1895277997255038,
+              "positive": 7
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": 0.009285636114905446,
+              "median": 0.05536040221609628,
+              "positive": 10
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": 0.007051430636450767,
+              "median": 0.05536040221609628,
+              "positive": 10
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.1468848884796084,
+              "median": 0.16558806485406147,
+              "positive": 11
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.054012062561256194,
+              "median": 0.044507156651386125,
+              "positive": 4
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.042524816745604085,
+              "median": 0.04997143108806001,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.01855787964171468,
+              "median": -0.007624882540711461,
+              "positive": 4
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 0.9595007093207607,
+        "down_capture": 0.5024387499034942,
+        "cagr": 0.07582667839080082,
+        "ma150_cagr": 0.07247064455783758,
+        "ma150_half": 8,
+        "beta": 0.6720922246060386
+      },
+      {
+        "mode": "stress",
+        "model": "raw6",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.08222215307374477,
+              "median": 0.03746801004669387,
+              "positive": 14
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.20398890378776058,
+              "median": 0.21517417365343952,
+              "positive": 13
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.2308923487622959,
+              "median": -0.23846176168404046,
+              "positive": 1
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.32055542259383163,
+              "median": 0.38827653375435256,
+              "positive": 7
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.13759925236470297,
+              "median": 0.03746801004669387,
+              "positive": 10
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 8,
+              "mean": -0.0354541829195415,
+              "median": -0.06599374988844592,
+              "positive": 4
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 1.1225215917542577,
+        "down_capture": 1.6470294781702859,
+        "cagr": 0.019096660797106146,
+        "ma150_cagr": 0.023990108967362866,
+        "ma150_half": 10,
+        "beta": 1.2758036805737658
+      },
+      {
+        "mode": "stress",
+        "model": "resid_global",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": -0.012147388336345464,
+              "median": 0.017629727321444133,
+              "positive": 13
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": -0.015687035756048986,
+              "median": -0.019488710408008647,
+              "positive": 12
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.07007476473739929,
+              "median": 0.08341269197867052,
+              "positive": 16
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.05903264034388145,
+              "median": -0.09333356239838536,
+              "positive": 7
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.059619862885401984,
+              "median": -0.09333356239838536,
+              "positive": 7
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.14495626344387913,
+              "median": 0.14441321308807187,
+              "positive": 14
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.10841468825446134,
+              "median": 0.11287750156711013,
+              "positive": 6
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.09728309114800159,
+              "median": 0.11287750156711013,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.12247766050783457,
+              "median": -0.19681509845777775,
+              "positive": 2
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.09541429096610496,
+              "median": -0.08565578170363503,
+              "positive": 3
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.09673554168452617,
+              "median": -0.08108643370034993,
+              "positive": 3
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.22514113162772664,
+              "median": 0.16753035313532058,
+              "positive": 7
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": -0.025901683998435503,
+              "median": -0.028627406414578838,
+              "positive": 8
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": -0.026533243217679848,
+              "median": -0.019488710408008647,
+              "positive": 8
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.11169756836626747,
+              "median": 0.14373063575723086,
+              "positive": 12
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.017080489945595873,
+              "median": 0.02373301901619232,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.007361155099916607,
+              "median": -0.005479850712719052,
+              "positive": 4
+            },
+            "model_return": {
+              "n": 8,
+              "mean": -0.018373692973945623,
+              "median": -0.0033271761794378962,
+              "positive": 4
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 0.7976734643619168,
+        "down_capture": 0.873672593981933,
+        "cagr": 0.043650846919953024,
+        "ma150_cagr": 0.0419835684244001,
+        "ma150_half": 3,
+        "beta": 0.8933414341655694
+      },
+      {
+        "mode": "stress",
+        "model": "resid_top30",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": 0.007451349544431614,
+              "median": 0.07185250823971258,
+              "positive": 14
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": 0.003789413506171935,
+              "median": 0.07147274579338406,
+              "positive": 13
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.08967350261817636,
+              "median": 0.10968808850046652,
+              "positive": 15
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.028760433846584093,
+              "median": 0.025983012913642974,
+              "positive": 9
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.029517501691654853,
+              "median": 0.030362479693763808,
+              "positive": 9
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.17522846994117647,
+              "median": 0.1758950655482822,
+              "positive": 14
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.10056736397847199,
+              "median": 0.11287750156711013,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.08943576687201223,
+              "median": 0.11287750156711013,
+              "positive": 4
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.13032498478382396,
+              "median": -0.19681509845777775,
+              "positive": 1
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.09123056385772488,
+              "median": -0.08128531970255892,
+              "positive": 3
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.09293396650913409,
+              "median": -0.07671597169927383,
+              "positive": 3
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.22932485873610672,
+              "median": 0.1758950655482822,
+              "positive": 7
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": 0.0013376025130008868,
+              "median": 0.07591398070872335,
+              "positive": 9
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": 0.000706043293756538,
+              "median": 0.07591398070872335,
+              "positive": 9
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.13893685487770388,
+              "median": 0.17033826932309018,
+              "positive": 11
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.020443061986221884,
+              "median": 0.05084440947532654,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.010341575207554628,
+              "median": 0.02163153974641517,
+              "positive": 4
+            },
+            "model_return": {
+              "n": 8,
+              "mean": -0.015011120933319608,
+              "median": -0.0022413344493780653,
+              "positive": 4
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 0.9642570617649177,
+        "down_capture": 0.9296500851227152,
+        "cagr": 0.05697176827600736,
+        "ma150_cagr": 0.05490909964619051,
+        "ma150_half": 3,
+        "beta": 0.9365438093446252
+      },
+      {
+        "mode": "zero",
+        "model": "low_beta",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": -0.003068574088928988,
+              "median": 0.012091195577718539,
+              "positive": 13
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": -0.004930419141953506,
+              "median": 0.025036287351675526,
+              "positive": 14
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.13248691231814907,
+              "median": 0.15125442496315986,
+              "positive": 16
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.05740255412631369,
+              "median": -0.030607398591132547,
+              "positive": 8
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.05676367353265363,
+              "median": -0.006595780339585237,
+              "positive": 9
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.21140116447626167,
+              "median": 0.17360928429364592,
+              "positive": 14
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.1366473745786317,
+              "median": 0.12494635422814833,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.12835509214841825,
+              "median": 0.06690037721665411,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.07043545037414041,
+              "median": -0.11351540745589213,
+              "positive": 2
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.19078866973230962,
+              "median": -0.1425902961730509,
+              "positive": 1
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.18935118839657447,
+              "median": -0.14259029617305097,
+              "positive": 2
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.192266752861522,
+              "median": 0.1895277997255038,
+              "positive": 8
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": -0.020126128590976903,
+              "median": 0.012091195577718539,
+              "positive": 9
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": -0.022360334069431588,
+              "median": 0.012091195577718539,
+              "positive": 9
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.16649273161686332,
+              "median": 0.16558806485406147,
+              "positive": 11
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.033178729227922865,
+              "median": 0.017204839035564773,
+              "positive": 4
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.03210815007893742,
+              "median": 0.030381513763668856,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.060224546308381345,
+              "median": 0.07570845079262187,
+              "positive": 5
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 1.1633101959972154,
+        "down_capture": 0.5024387499034942,
+        "cagr": 0.10740923146631798,
+        "ma150_cagr": 0.10426556523149677,
+        "ma150_half": 8,
+        "beta": 0.6720922246060386
+      },
+      {
+        "mode": "zero",
+        "model": "raw6",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.1355554864070781,
+              "median": 0.13916322938544132,
+              "positive": 16
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.2688037186025754,
+              "median": 0.30665082512749076,
+              "positive": 15
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.2070828249527721,
+              "median": -0.23846176168404046,
+              "positive": 1
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.3830554225938316,
+              "median": 0.3965795208905927,
+              "positive": 8
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.18661886020784024,
+              "median": 0.1484864315584993,
+              "positive": 11
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0,
+              "median": 0,
+              "positive": 0
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.027045817080458487,
+              "median": 0.058503611757057095,
+              "positive": 5
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 1.4791881934380535,
+        "down_capture": 1.4771884774368451,
+        "cagr": 0.0785910162671164,
+        "ma150_cagr": 0.07875557088402818,
+        "ma150_half": 10,
+        "beta": 1.2758036805737658
+      },
+      {
+        "mode": "zero",
+        "model": "resid_global",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": -0.018814055003012125,
+              "median": -0.0006527418703984045,
+              "positive": 12
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": -0.019020369089382327,
+              "median": 0.014700218656969855,
+              "positive": 13
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.11674143140406595,
+              "median": 0.10968808850046652,
+              "positive": 19
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.0682918996031407,
+              "median": -0.06067920182919112,
+              "positive": 7
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.06424949251503162,
+              "median": -0.010070726139203554,
+              "positive": 8
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.20051181899943468,
+              "median": 0.17314662813439408,
+              "positive": 17
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.10841468825446135,
+              "median": 0.11287750156711013,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.09728309114800159,
+              "median": 0.11287750156711013,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.09866813669831077,
+              "median": -0.041958784306433294,
+              "positive": 2
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.09541429096610496,
+              "median": -0.06334431290566846,
+              "positive": 3
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.08631887501785952,
+              "median": -0.002394245875519424,
+              "positive": 4
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.28764113162772664,
+              "median": 0.26790384555962793,
+              "positive": 8
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": -0.035705605567062954,
+              "median": -0.028627406414578838,
+              "positive": 7
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": -0.03633716478630731,
+              "median": -0.019488710408008703,
+              "positive": 7
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.15091325464077726,
+              "median": 0.14373063575723086,
+              "positive": 14
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.017080489945595884,
+              "median": 0.058392427107472535,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.01777782176658327,
+              "median": 0.04172887618483211,
+              "positive": 6
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.04412630702605438,
+              "median": 0.06126074338072046,
+              "positive": 5
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 1.103387694376599,
+        "down_capture": 0.7038315932484922,
+        "cagr": 0.09420391805213679,
+        "ma150_cagr": 0.09245587878430861,
+        "ma150_half": 3,
+        "beta": 0.8933414341655694
+      },
+      {
+        "mode": "zero",
+        "model": "resid_top30",
+        "regimes": {
+          "all": {
+            "delta": {
+              "n": 25,
+              "mean": 0.0007846828777649462,
+              "median": -0.0006527418703984045,
+              "positive": 12
+            },
+            "ma150_delta": {
+              "n": 25,
+              "mean": 0.0004560801728385977,
+              "median": -0.0006527418703984045,
+              "positive": 12
+            },
+            "model_return": {
+              "n": 25,
+              "mean": 0.13634016928484305,
+              "median": 0.14373063575723086,
+              "positive": 17
+            },
+            "market": {
+              "n": 25,
+              "mean": 0.09158874669121002,
+              "median": 0.14307902067613254,
+              "positive": 18
+            }
+          },
+          "market_up": {
+            "delta": {
+              "n": 18,
+              "mean": -0.03801969310584335,
+              "median": -0.01026961214141249,
+              "positive": 8
+            },
+            "ma150_delta": {
+              "n": 18,
+              "mean": -0.03414713132128448,
+              "median": -0.005700264138127423,
+              "positive": 8
+            },
+            "model_return": {
+              "n": 18,
+              "mean": 0.23078402549673202,
+              "median": 0.22079697092299222,
+              "positive": 16
+            },
+            "market": {
+              "n": 18,
+              "mean": 0.18172381296378468,
+              "median": 0.16388999511712488,
+              "positive": 18
+            }
+          },
+          "market_down": {
+            "delta": {
+              "n": 7,
+              "mean": 0.10056736397847198,
+              "median": 0.11287750156711013,
+              "positive": 4
+            },
+            "ma150_delta": {
+              "n": 7,
+              "mean": 0.0894357668720122,
+              "median": 0.11287750156711013,
+              "positive": 4
+            },
+            "model_return": {
+              "n": 7,
+              "mean": -0.10651546097430012,
+              "median": -0.044419357981540085,
+              "positive": 1
+            },
+            "market": {
+              "n": 7,
+              "mean": -0.14018713800969626,
+              "median": -0.10487987126162013,
+              "positive": 0
+            }
+          },
+          "market_strong_up": {
+            "delta": {
+              "n": 8,
+              "mean": -0.09123056385772488,
+              "median": -0.06277385115361704,
+              "positive": 3
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": -0.08251729984246742,
+              "median": -0.01125724416994682,
+              "positive": 3
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.29182485873610675,
+              "median": 0.2589143370305869,
+              "positive": 8
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.26644630610195263,
+              "median": 0.2564662173980251,
+              "positive": 8
+            }
+          },
+          "pre_above_ma200": {
+            "delta": {
+              "n": 17,
+              "mean": -0.008466319055626555,
+              "median": -0.0039061152618733858,
+              "positive": 7
+            },
+            "ma150_delta": {
+              "n": 17,
+              "mean": -0.009097878274870908,
+              "median": -0.0039061152618733858,
+              "positive": 7
+            },
+            "model_return": {
+              "n": 17,
+              "mean": 0.1781525411522137,
+              "median": 0.17033826932309018,
+              "positive": 12
+            },
+            "market": {
+              "n": 17,
+              "mean": 0.10042890093300327,
+              "median": 0.13643973885360916,
+              "positive": 13
+            }
+          },
+          "pre_below_ma200": {
+            "delta": {
+              "n": 8,
+              "mean": 0.020443061986221894,
+              "median": 0.08550381756660676,
+              "positive": 5
+            },
+            "ma150_delta": {
+              "n": 8,
+              "mean": 0.020758241874221296,
+              "median": 0.06884026664396634,
+              "positive": 5
+            },
+            "model_return": {
+              "n": 8,
+              "mean": 0.04748887906668039,
+              "median": 0.06126074338072046,
+              "positive": 5
+            },
+            "market": {
+              "n": 8,
+              "mean": 0.0728034189273993,
+              "median": 0.19290624680745172,
+              "positive": 5
+            }
+          }
+        },
+        "up_capture": 1.2699712917795998,
+        "down_capture": 0.7598090843892741,
+        "cagr": 0.10946472278443498,
+        "ma150_cagr": 0.10755304958042222,
+        "ma150_half": 3,
+        "beta": 0.9365438093446252
+      }
+    ],
+    "finer_match": [
+      {
+        "mode": "stress",
+        "spread": {
+          "n": 25,
+          "mean": 0.04418211414982763,
+          "median": 0.038691517183358816,
+          "positive": 17
+        },
+        "beta_gap": {
+          "n": 25,
+          "mean": -0.09370024302465801,
+          "median": -0.08887500773844666,
+          "positive": 5
+        },
+        "vol_gap": {
+          "n": 25,
+          "mean": -0.00440868972634385,
+          "median": -0.0034836326884638926,
+          "positive": 0
+        }
+      },
+      {
+        "mode": "zero",
+        "spread": {
+          "n": 25,
+          "mean": 0.024182114149827624,
+          "median": 0.0200330847859969,
+          "positive": 14
+        },
+        "beta_gap": {
+          "n": 25,
+          "mean": -0.09370024302465801,
+          "median": -0.08887500773844666,
+          "positive": 5
+        },
+        "vol_gap": {
+          "n": 25,
+          "mean": -0.00440868972634385,
+          "median": -0.0034836326884638926,
+          "positive": 0
+        }
+      }
+    ],
+    "daily_attribution": [
+      {
+        "model": "low_beta",
+        "risk_on": false,
+        "annual_mean_daily": {
+          "n": 15,
+          "mean": 0.00002969700684964156,
+          "median": -0.00009576159947931351,
+          "positive": 7
+        },
+        "stock_days": 9710,
+        "coverage": 0.9796206618240516
+      },
+      {
+        "model": "low_beta",
+        "risk_on": true,
+        "annual_mean_daily": {
+          "n": 23,
+          "mean": 0.0007531578264609078,
+          "median": 0.0007220567710478357,
+          "positive": 19
+        },
+        "stock_days": 27104,
+        "coverage": 0.974193084609302
+      },
+      {
+        "model": "raw6",
+        "risk_on": false,
+        "annual_mean_daily": {
+          "n": 15,
+          "mean": 0.00004984705319452461,
+          "median": 0.00002737423933212106,
+          "positive": 9
+        },
+        "stock_days": 9622,
+        "coverage": 0.9707425343018563
+      },
+      {
+        "model": "raw6",
+        "risk_on": true,
+        "annual_mean_daily": {
+          "n": 23,
+          "mean": 0.0008813653301487025,
+          "median": 0.0011137405187149553,
+          "positive": 17
+        },
+        "stock_days": 26333,
+        "coverage": 0.946481201926533
+      },
+      {
+        "model": "resid_global",
+        "risk_on": false,
+        "annual_mean_daily": {
+          "n": 15,
+          "mean": 0.00025966870666975663,
+          "median": 0.00034834804915353195,
+          "positive": 10
+        },
+        "stock_days": 9541,
+        "coverage": 0.9625706214689266
+      },
+      {
+        "model": "resid_global",
+        "risk_on": true,
+        "annual_mean_daily": {
+          "n": 23,
+          "mean": 0.0005188086959396378,
+          "median": 0.0004441951432422379,
+          "positive": 18
+        },
+        "stock_days": 26556,
+        "coverage": 0.9544964416648696
+      },
+      {
+        "model": "resid_top30",
+        "risk_on": false,
+        "annual_mean_daily": {
+          "n": 15,
+          "mean": 0.000343056652558411,
+          "median": 0.00034834804915353195,
+          "positive": 9
+        },
+        "stock_days": 9541,
+        "coverage": 0.9625706214689266
+      },
+      {
+        "model": "resid_top30",
+        "risk_on": true,
+        "annual_mean_daily": {
+          "n": 23,
+          "mean": 0.00063637198457764,
+          "median": 0.0007959217189597171,
+          "positive": 19
+        },
+        "stock_days": 26491,
+        "coverage": 0.9521601610236503
+      }
+    ],
+    "limitations": [
+      "Forward up/down labels are descriptive, never trading inputs; annual capture ratios use arithmetic annual returns.",
+      "Finer matching reduces cell sizes and is not exact beta neutrality.",
+      "MA150 entry weight fixed for full year, cash zero; not monthly MA150 trading rule.",
+      "Daily attribution uses observed stock-day returns, excludes missing intervals, not portfolio NAV. Market gate approximate R3a market layer only, no LOCK, RSI, industry or vol overlay."
+    ]
+  },
+  "review_notes": [
+    "Script header B mentions regression; actual diagnostic uses finer beta bins and reports residual gaps, no regression was run.",
+    "Daily attribution is separately available-case observed stock-day mean, not matched daily portfolio NAV or realized risk-off profit.",
+    "SL04B1 reported fee-stressed CAGR at 10 bps per side; SL04B2 CAGR is before fees."
+  ]
+}

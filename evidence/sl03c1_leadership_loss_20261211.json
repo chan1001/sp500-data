@@ -1,0 +1,1290 @@
+{
+  "run_id": 48842784867,
+  "job_id": 150186967221,
+  "executed_commit": "869bc2286cd47dc7a1413f05d3471c3f3402b362",
+  "result": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "coverage": [
+      {
+        "signal": "rank_lost",
+        "eligible_rows": 12785,
+        "weak_rows": 1984,
+        "weak_missing": 0,
+        "strong_missing": 0.0019442644199611147
+      },
+      {
+        "signal": "rs20_lost",
+        "eligible_rows": 12781,
+        "weak_rows": 4558,
+        "weak_missing": 0.0013163668275559457,
+        "strong_missing": 0.0018241517694272164
+      },
+      {
+        "signal": "rs60_lost",
+        "eligible_rows": 12621,
+        "weak_rows": 3089,
+        "weak_missing": 0,
+        "strong_missing": 0.0022031053294167017
+      },
+      {
+        "signal": "both_lost",
+        "eligible_rows": 12621,
+        "weak_rows": 1759,
+        "weak_missing": 0,
+        "strong_missing": 0.0019333456085435462
+      }
+    ],
+    "phase_summary": [
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": false,
+        "days": 1080,
+        "valid_phases": 20,
+        "negative": 0,
+        "median": 0.018876565283518346,
+        "min": 0.004673498893619668,
+        "max": 0.032835233202181666,
+        "median_phase_n": 53.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": true,
+        "days": 529,
+        "valid_phases": 20,
+        "negative": 1,
+        "median": 0.013909129883124378,
+        "min": -0.018369261761201152,
+        "max": 0.04277693107669977,
+        "median_phase_n": 27
+      },
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": false,
+        "days": 1080,
+        "valid_phases": 20,
+        "negative": 0,
+        "median": 0.018876565283518346,
+        "min": 0.004673498893619668,
+        "max": 0.032835233202181666,
+        "median_phase_n": 53.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": true,
+        "days": 529,
+        "valid_phases": 20,
+        "negative": 1,
+        "median": 0.013909129883124378,
+        "min": -0.018369261761201152,
+        "max": 0.04277693107669977,
+        "median_phase_n": 27
+      },
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": false,
+        "days": 1080,
+        "valid_phases": 20,
+        "negative": 0,
+        "median": 0.018876565283518346,
+        "min": 0.004673498893619668,
+        "max": 0.032835233202181666,
+        "median_phase_n": 53.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": true,
+        "days": 529,
+        "valid_phases": 20,
+        "negative": 1,
+        "median": 0.013909129883124378,
+        "min": -0.018369261761201152,
+        "max": 0.04277693107669977,
+        "median_phase_n": 27
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": false,
+        "days": 1055,
+        "valid_phases": 60,
+        "negative": 7,
+        "median": 0.0515970349719167,
+        "min": -0.027843829189844998,
+        "max": 0.11527740905179494,
+        "median_phase_n": 17.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": true,
+        "days": 511,
+        "valid_phases": 58,
+        "negative": 16,
+        "median": 0.026189162722675498,
+        "min": -0.11875596057946065,
+        "max": 0.21246227999494613,
+        "median_phase_n": 9
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": false,
+        "days": 1055,
+        "valid_phases": 60,
+        "negative": 7,
+        "median": 0.0515970349719167,
+        "min": -0.027843829189844998,
+        "max": 0.11527740905179494,
+        "median_phase_n": 17.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": true,
+        "days": 511,
+        "valid_phases": 58,
+        "negative": 16,
+        "median": 0.026189162722675498,
+        "min": -0.11875596057946065,
+        "max": 0.21246227999494613,
+        "median_phase_n": 9
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": false,
+        "days": 1055,
+        "valid_phases": 60,
+        "negative": 7,
+        "median": 0.0515970349719167,
+        "min": -0.027843829189844998,
+        "max": 0.11527740905179494,
+        "median_phase_n": 17.5
+      },
+      {
+        "signal": "rank_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": true,
+        "days": 511,
+        "valid_phases": 58,
+        "negative": 16,
+        "median": 0.026189162722675498,
+        "min": -0.11875596057946065,
+        "max": 0.21246227999494613,
+        "median_phase_n": 9
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": false,
+        "days": 2434,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.002136697440267256,
+        "min": -0.014954619976404964,
+        "max": 0.033586770072155915,
+        "median_phase_n": 121.5
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": true,
+        "days": 1368,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0029178765566000146,
+        "min": -0.02821833458628052,
+        "max": 0.03990852953508744,
+        "median_phase_n": 68
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": false,
+        "days": 2444,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0020991393005135956,
+        "min": -0.015164332766325067,
+        "max": 0.03374219692337152,
+        "median_phase_n": 122
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": true,
+        "days": 1377,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0029178765566000146,
+        "min": -0.02821833458628052,
+        "max": 0.039844438503512575,
+        "median_phase_n": 68.5
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": false,
+        "days": 2444,
+        "valid_phases": 20,
+        "negative": 10,
+        "median": 0.0002146773868824412,
+        "min": -0.021375758576638558,
+        "max": 0.03784055757910922,
+        "median_phase_n": 122
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": true,
+        "days": 1377,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0029178765566000146,
+        "min": -0.035326483804576224,
+        "max": 0.05499595365502773,
+        "median_phase_n": 68.5
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": false,
+        "days": 2394,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.0009955843576749711,
+        "min": -0.06317928663551238,
+        "max": 0.0633997594151463,
+        "median_phase_n": 40
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": true,
+        "days": 1341,
+        "valid_phases": 60,
+        "negative": 30,
+        "median": 0.0005067875858202997,
+        "min": -0.10584378904736792,
+        "max": 0.07251950426102573,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": false,
+        "days": 2408,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.0009955843576749711,
+        "min": -0.06309917627542845,
+        "max": 0.06610475217652784,
+        "median_phase_n": 40
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": true,
+        "days": 1353,
+        "valid_phases": 60,
+        "negative": 30,
+        "median": 0.0005604860486906741,
+        "min": -0.10584378904736792,
+        "max": 0.06873208678300456,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": false,
+        "days": 2408,
+        "valid_phases": 60,
+        "negative": 32,
+        "median": -0.0027953016764951377,
+        "min": -0.07500393818019034,
+        "max": 0.07961826569004135,
+        "median_phase_n": 40
+      },
+      {
+        "signal": "rs20_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": true,
+        "days": 1353,
+        "valid_phases": 60,
+        "negative": 26,
+        "median": 0.009793061590103996,
+        "min": -0.10584378904736792,
+        "max": 0.11418663223755003,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": false,
+        "days": 2057,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0032238373084866067,
+        "min": -0.016607780145434792,
+        "max": 0.017044332554327458,
+        "median_phase_n": 102
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": true,
+        "days": 695,
+        "valid_phases": 20,
+        "negative": 11,
+        "median": -0.0017071764738610005,
+        "min": -0.03447349507182402,
+        "max": 0.029186827293378067,
+        "median_phase_n": 34.5
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": false,
+        "days": 2057,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0032238373084866067,
+        "min": -0.016607780145434792,
+        "max": 0.017044332554327458,
+        "median_phase_n": 102
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": true,
+        "days": 695,
+        "valid_phases": 20,
+        "negative": 11,
+        "median": -0.0017071764738610005,
+        "min": -0.03447349507182402,
+        "max": 0.029186827293378067,
+        "median_phase_n": 34.5
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": false,
+        "days": 2057,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0032238373084866067,
+        "min": -0.016607780145434792,
+        "max": 0.017044332554327458,
+        "median_phase_n": 102
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": true,
+        "days": 695,
+        "valid_phases": 20,
+        "negative": 11,
+        "median": -0.0017071764738610005,
+        "min": -0.03447349507182402,
+        "max": 0.029186827293378067,
+        "median_phase_n": 34.5
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": false,
+        "days": 2024,
+        "valid_phases": 60,
+        "negative": 17,
+        "median": 0.019013727607185577,
+        "min": -0.06146033793641873,
+        "max": 0.10167418471747605,
+        "median_phase_n": 33.5
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": true,
+        "days": 669,
+        "valid_phases": 60,
+        "negative": 26,
+        "median": 0.011594015720558867,
+        "min": -0.13487882977639432,
+        "max": 0.17164765009597194,
+        "median_phase_n": 11.5
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": false,
+        "days": 2028,
+        "valid_phases": 60,
+        "negative": 17,
+        "median": 0.01886937735516273,
+        "min": -0.06146033793641873,
+        "max": 0.10180593231473202,
+        "median_phase_n": 34
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": true,
+        "days": 673,
+        "valid_phases": 60,
+        "negative": 26,
+        "median": 0.010822513403636307,
+        "min": -0.13487882977639432,
+        "max": 0.17164765009597194,
+        "median_phase_n": 12
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": false,
+        "days": 2028,
+        "valid_phases": 60,
+        "negative": 19,
+        "median": 0.016152762033595204,
+        "min": -0.06146033793641873,
+        "max": 0.11496382705157415,
+        "median_phase_n": 34
+      },
+      {
+        "signal": "rs60_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": true,
+        "days": 673,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.006074915618286782,
+        "min": -0.13487882977639432,
+        "max": 0.17164765009597194,
+        "median_phase_n": 12
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": false,
+        "days": 1337,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0021517288349392817,
+        "min": -0.024529484578636504,
+        "max": 0.028234768242534975,
+        "median_phase_n": 66.5
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "observed",
+        "matched": true,
+        "days": 457,
+        "valid_phases": 20,
+        "negative": 10,
+        "median": -0.000899252231349811,
+        "min": -0.06009747619501649,
+        "max": 0.04320273736625842,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": false,
+        "days": 1337,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0021517288349392817,
+        "min": -0.024529484578636504,
+        "max": 0.028234768242534975,
+        "median_phase_n": 66.5
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "zero",
+        "matched": true,
+        "days": 457,
+        "valid_phases": 20,
+        "negative": 10,
+        "median": -0.000899252231349811,
+        "min": -0.06009747619501649,
+        "max": 0.04320273736625842,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": false,
+        "days": 1337,
+        "valid_phases": 20,
+        "negative": 9,
+        "median": 0.0021517288349392817,
+        "min": -0.024529484578636504,
+        "max": 0.028234768242534975,
+        "median_phase_n": 66.5
+      },
+      {
+        "signal": "both_lost",
+        "h": 20,
+        "mode": "stress",
+        "matched": true,
+        "days": 457,
+        "valid_phases": 20,
+        "negative": 10,
+        "median": -0.000899252231349811,
+        "min": -0.06009747619501649,
+        "max": 0.04320273736625842,
+        "median_phase_n": 23
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": false,
+        "days": 1308,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.004527599454970335,
+        "min": -0.11644963541108731,
+        "max": 0.09346297336482053,
+        "median_phase_n": 22
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "observed",
+        "matched": true,
+        "days": 441,
+        "valid_phases": 53,
+        "negative": 36,
+        "median": -0.025571759068645637,
+        "min": -0.3216583825892447,
+        "max": 0.14195269544952907,
+        "median_phase_n": 8
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": false,
+        "days": 1308,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.004527599454970335,
+        "min": -0.11644963541108731,
+        "max": 0.09346297336482053,
+        "median_phase_n": 22
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "zero",
+        "matched": true,
+        "days": 441,
+        "valid_phases": 53,
+        "negative": 36,
+        "median": -0.025571759068645637,
+        "min": -0.3216583825892447,
+        "max": 0.14195269544952907,
+        "median_phase_n": 8
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": false,
+        "days": 1308,
+        "valid_phases": 60,
+        "negative": 29,
+        "median": 0.004527599454970335,
+        "min": -0.11644963541108731,
+        "max": 0.09346297336482053,
+        "median_phase_n": 22
+      },
+      {
+        "signal": "both_lost",
+        "h": 60,
+        "mode": "stress",
+        "matched": true,
+        "days": 441,
+        "valid_phases": 53,
+        "negative": 36,
+        "median": -0.025571759068645637,
+        "min": -0.3216583825892447,
+        "max": 0.14195269544952907,
+        "median_phase_n": 8
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "signal": "rank_lost",
+        "period": "2000-2009",
+        "days": 131,
+        "mean": -0.010729956106965874
+      },
+      {
+        "signal": "rank_lost",
+        "period": "2010-2019",
+        "days": 224,
+        "mean": 0.008313787073715825
+      },
+      {
+        "signal": "rank_lost",
+        "period": "2020-2025",
+        "days": 174,
+        "mean": 0.040367639312422314
+      },
+      {
+        "signal": "rs20_lost",
+        "period": "2000-2009",
+        "days": 382,
+        "mean": -0.02112101003209425
+      },
+      {
+        "signal": "rs20_lost",
+        "period": "2010-2019",
+        "days": 551,
+        "mean": 0.005807080447357412
+      },
+      {
+        "signal": "rs20_lost",
+        "period": "2020-2025",
+        "days": 444,
+        "mean": 0.017487121999002878
+      },
+      {
+        "signal": "rs60_lost",
+        "period": "2000-2009",
+        "days": 190,
+        "mean": -0.02586967838918911
+      },
+      {
+        "signal": "rs60_lost",
+        "period": "2010-2019",
+        "days": 261,
+        "mean": 0.0015412658006727482
+      },
+      {
+        "signal": "rs60_lost",
+        "period": "2020-2025",
+        "days": 244,
+        "mean": 0.016724211733384283
+      },
+      {
+        "signal": "both_lost",
+        "period": "2000-2009",
+        "days": 144,
+        "mean": -0.023564723248897045
+      },
+      {
+        "signal": "both_lost",
+        "period": "2010-2019",
+        "days": 160,
+        "mean": 0.004231026116240209
+      },
+      {
+        "signal": "both_lost",
+        "period": "2020-2025",
+        "days": 153,
+        "mean": -0.011708228651702481
+      }
+    ],
+    "leave_one_year": [
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2000,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2001,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2002,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2003,
+        "median": 0.011630696998698047
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2004,
+        "median": 0.015742263689058233
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2005,
+        "median": 0.015579634472399247
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2006,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2007,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2008,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2009,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2010,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2011,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2012,
+        "median": 0.010313454582038036
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2013,
+        "median": 0.01602545917940784
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2014,
+        "median": 0.011296135323448055
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2015,
+        "median": 0.015994821483352177
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2016,
+        "median": 0.009488376452031815
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2017,
+        "median": 0.015024118735332617
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2018,
+        "median": 0.017955024763249738
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2019,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2020,
+        "median": 0.007556089984578112
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2021,
+        "median": 0.010737481716046753
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2022,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2023,
+        "median": 0.01260052567265926
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2024,
+        "median": 0.013909129883124378
+      },
+      {
+        "signal": "rank_lost",
+        "excluded_year": 2025,
+        "median": 0.010172100861185529
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2000,
+        "median": 0.005242015648314133
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2001,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2002,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2003,
+        "median": 0.0010366434089806877
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2004,
+        "median": 0.0033278706211666807
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2005,
+        "median": 0.0041015960367966255
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2006,
+        "median": 0.002476777242693887
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2007,
+        "median": 0.00235471610856272
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2008,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2009,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2010,
+        "median": 0.0020683966002383826
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2011,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2012,
+        "median": 0.0028405595115755856
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2013,
+        "median": 0.000355586091875263
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2014,
+        "median": 0.0024028794578584535
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2015,
+        "median": 0.00007808479264757309
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2016,
+        "median": 0.0011688584706480633
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2017,
+        "median": 0.0038397725149267965
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2018,
+        "median": 0.003524571745050418
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2019,
+        "median": 0.00253312473020513
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2020,
+        "median": 0.0005975844964966326
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2021,
+        "median": 0.004241305578719418
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2022,
+        "median": 0.0029178765566000146
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2023,
+        "median": 0.0005699557328159631
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2024,
+        "median": 0.0030153179667794247
+      },
+      {
+        "signal": "rs20_lost",
+        "excluded_year": 2025,
+        "median": -0.006144614852788105
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2000,
+        "median": -0.0008963911329132241
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2001,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2002,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2003,
+        "median": 0.0009134234209401693
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2004,
+        "median": -0.0019408464819563947
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2005,
+        "median": -0.0032125067451219784
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2006,
+        "median": 0.0016661115089236277
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2007,
+        "median": 0.0006744266675677252
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2008,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2009,
+        "median": -0.0028634596774386152
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2010,
+        "median": -0.002737238645231849
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2011,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2012,
+        "median": -0.0013419025979906434
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2013,
+        "median": -0.0042729049880868945
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2014,
+        "median": 0.00542293766226439
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2015,
+        "median": -0.0007218832890579418
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2016,
+        "median": -0.001133928221043979
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2017,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2018,
+        "median": -0.0035197745962896715
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2019,
+        "median": -0.0006595897157272525
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2020,
+        "median": -0.0024143868378262486
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2021,
+        "median": 0.0011474098164810248
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2022,
+        "median": -0.0017071764738610005
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2023,
+        "median": -0.004028838717798298
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2024,
+        "median": -0.007949787041420613
+      },
+      {
+        "signal": "rs60_lost",
+        "excluded_year": 2025,
+        "median": 0.0037048811552066368
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2000,
+        "median": -0.004639200431640594
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2001,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2002,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2003,
+        "median": -0.0006137131751278818
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2004,
+        "median": 0.0004214505548768679
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2005,
+        "median": -0.006090922501724858
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2006,
+        "median": 0.00012572901719166084
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2007,
+        "median": -0.00047406477625230105
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2008,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2009,
+        "median": 0.0025632092901271943
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2010,
+        "median": -0.0042103735322298105
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2011,
+        "median": -0.007677922232433263
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2012,
+        "median": -0.004138901392667153
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2013,
+        "median": -0.002846390745877141
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2014,
+        "median": -0.003519702753245247
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2015,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2016,
+        "median": 0.0010797102188670727
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2017,
+        "median": -0.004639200431640594
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2018,
+        "median": -0.0013344016949531344
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2019,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2020,
+        "median": -0.006303926696990359
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2021,
+        "median": -0.002107537478311085
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2022,
+        "median": -0.000899252231349811
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2023,
+        "median": -0.0064598095264383594
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2024,
+        "median": -0.002674824145125384
+      },
+      {
+        "signal": "both_lost",
+        "excluded_year": 2025,
+        "median": 0.002793083538774464
+      }
+    ],
+    "normal_target_rows": 17018,
+    "above_ma150_rows": 12916,
+    "limits": [
+      "Signals tested after SL03B; historical seen sample; phases share history",
+      "Same-date and MA150 matching; no independent sector or volatility controls",
+      "MA150 month-end proxy from later price mirror, not original frozen stock factor; exact overlay identity not certified",
+      "Only positive requested names, not actual holdings; no order simulation, costs or cash accounting",
+      "Missing price sensitivities not legal settlement; complete observed mode may be selection-biased",
+      "Rank unavailable is unknown, never classified as lost; forward endpoints only used for outcomes"
+    ],
+    "input_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "target_meta": {
+      "status": "PASS_LIMITED",
+      "fixture_sha256": "6972c4e32cc0e7fb7af42d5f2649b4872d02edc74783169de11e62e81567a406",
+      "rows": 6539,
+      "first": "1999-12-31",
+      "last": "2025-12-30",
+      "nonzero_days": 4845,
+      "max_names": 6,
+      "active_columns": 138,
+      "top6_identity_days_checked": 4845,
+      "raw_sha256": "df60602f6e7272cd8c41f91447da24b84f4224ff87be8571bdd340d5d6465a92",
+      "gzip_sha256": "5618f4b5dcdf829a61af493967d8064b1f1a5733660fa8a9ee8683d048ceb656",
+      "chars": 52212
+    }
+  }
+}

@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import csv
 from pathlib import Path
 
 def digest(p):
@@ -35,6 +36,16 @@ def audit(root):
             con.read_parquet(str(path)).create_view(name)
         result=checks(con)
         coverage=con.execute("SELECT count(*),count(DISTINCT ticker),min(date),max(date) FROM prices").fetchone()
+        gaps=con.execute("""SELECT m.ticker,cast(m.start AS VARCHAR),cast(m."end" AS VARCHAR),
+            CASE WHEN m.start>bounds.last_date THEN 'AFTER_PRICE_CUTOFF'
+                 WHEN m."end"<=bounds.first_date THEN 'BEFORE_PRICE_COVERAGE'
+                 ELSE 'WITHIN_OR_OVERLAPPING_PRICE_COVERAGE' END AS scope,
+            (SELECT cast(min(p.date) AS VARCHAR) FROM prices p WHERE p.ticker=m.ticker),
+            (SELECT cast(max(p.date) AS VARCHAR) FROM prices p WHERE p.ticker=m.ticker)
+            FROM membership m CROSS JOIN (SELECT min(date) first_date,max(date) last_date FROM prices) bounds
+            WHERE NOT EXISTS (SELECT 1 FROM prices p WHERE p.ticker=m.ticker AND p.date>=m.start AND (m."end" IS NULL OR p.date<m."end"))
+            ORDER BY m.start,m.ticker""").fetchall()
+        gap_details=[dict(zip(("ticker","start","end","scope","ticker_first_price","ticker_last_price"),r)) for r in gaps]
     after={k:digest(p) for k,p in paths.items()}
     if before!=after:
         return {"status":"BLOCKED","reason":"inputs changed during audit"}
@@ -44,7 +55,15 @@ def audit(root):
         found=[p for p in candidates if p.is_file()]
         sidecars[name]={"status":"PRESENT_NOT_SEMANTICALLY_VERIFIED" if len(found)==1 else "MISSING_OR_AMBIGUOUS",
                         "files":[{"path":str(p),"sha256":digest(p)} for p in found]}
+    for name,sidecar in sidecars.items():
+        if len(sidecar["files"])==1:
+            p=Path(sidecar["files"][0]["path"])
+            with p.open(newline="",encoding="utf-8-sig") as handle:
+                reader=csv.DictReader(handle)
+                sidecar["columns"]=reader.fieldnames
+                sidecar["row_count"]=sum(1 for _ in reader)
     return {"status":"FAIL" if any(result.values()) else "PARTIAL",
+            "interval_gap_details":gap_details,
             "input_sha256":before,"checks":result,
             "coverage":{"rows":coverage[0],"tickers":coverage[1],"first":str(coverage[2]),"last":str(coverage[3])},
             "sidecars":sidecars,

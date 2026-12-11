@@ -1,0 +1,586 @@
+{
+  "run_id": 48841967220,
+  "job_id": 150184091395,
+  "executed_commit": "447535cae057d259261910f4b3e02222aa4e8605",
+  "result": {
+    "status": "EXPLORATORY_SEEN_SAMPLE",
+    "phase_summary": [
+      {
+        "key": "fresh_excess_observed",
+        "sample": "all",
+        "median": -0.000039415450263790514,
+        "positive": 10,
+        "n": 20,
+        "min": -0.07494331888738548,
+        "max": 0.030223735435625374,
+        "median_weight": 10
+      },
+      {
+        "key": "frozen_excess_observed",
+        "sample": "all",
+        "median": -0.0002819822146120322,
+        "positive": 10,
+        "n": 20,
+        "min": -0.050770717991593606,
+        "max": 0.04942911836350693,
+        "median_weight": 10
+      },
+      {
+        "key": "weighted_excess_observed",
+        "sample": "all",
+        "median": -0.0011823923523750588,
+        "positive": 9,
+        "n": 20,
+        "min": -0.044200574653481005,
+        "max": 0.056415090504186347,
+        "median_weight": 10
+      },
+      {
+        "key": "age_observed",
+        "sample": "all",
+        "median": 0.0043427074488599955,
+        "positive": 11,
+        "n": 20,
+        "min": -0.03992099628027127,
+        "max": 0.05348999420427768,
+        "median_weight": 10
+      },
+      {
+        "key": "weights_observed",
+        "sample": "all",
+        "median": -0.00018227926534417115,
+        "positive": 9,
+        "n": 20,
+        "min": -0.010193779369075246,
+        "max": 0.01733832172812862,
+        "median_weight": 10
+      },
+      {
+        "key": "fresh_excess_zero",
+        "sample": "all",
+        "median": 0.00003460582202299478,
+        "positive": 10,
+        "n": 20,
+        "min": -0.07494331888738548,
+        "max": 0.030638578895020252,
+        "median_weight": 10
+      },
+      {
+        "key": "fresh_excess_zero",
+        "sample": "complete",
+        "median": -0.0021668536550479628,
+        "positive": 9,
+        "n": 20,
+        "min": -0.07576588937495622,
+        "max": 0.03519844317052355,
+        "median_weight": 9.5
+      },
+      {
+        "key": "frozen_excess_zero",
+        "sample": "all",
+        "median": -0.0012111028832416599,
+        "positive": 10,
+        "n": 20,
+        "min": -0.050662234133353606,
+        "max": 0.049410211207382454,
+        "median_weight": 10
+      },
+      {
+        "key": "frozen_excess_zero",
+        "sample": "complete",
+        "median": -0.0025120401118463222,
+        "positive": 9,
+        "n": 20,
+        "min": -0.05217796660777319,
+        "max": 0.04990364816873549,
+        "median_weight": 9.5
+      },
+      {
+        "key": "weighted_excess_zero",
+        "sample": "all",
+        "median": -0.00036594509832183104,
+        "positive": 9,
+        "n": 20,
+        "min": -0.0440989781863469,
+        "max": 0.05638364462556342,
+        "median_weight": 10
+      },
+      {
+        "key": "weighted_excess_zero",
+        "sample": "complete",
+        "median": -0.0007977005788730087,
+        "positive": 9,
+        "n": 20,
+        "min": -0.045520864102115505,
+        "max": 0.056878252493161904,
+        "median_weight": 9.5
+      },
+      {
+        "key": "age_zero",
+        "sample": "all",
+        "median": 0.004264457568603938,
+        "positive": 11,
+        "n": 20,
+        "min": -0.03992429055186059,
+        "max": 0.05379022115098591,
+        "median_weight": 10
+      },
+      {
+        "key": "age_zero",
+        "sample": "complete",
+        "median": 0.008116399119838871,
+        "positive": 11,
+        "n": 20,
+        "min": -0.04069688666496206,
+        "max": 0.06470184428674207,
+        "median_weight": 9.5
+      },
+      {
+        "key": "weights_zero",
+        "sample": "all",
+        "median": -0.0001852223480567428,
+        "positive": 9,
+        "n": 20,
+        "min": -0.010489069389262393,
+        "max": 0.017912611933981033,
+        "median_weight": 10
+      },
+      {
+        "key": "weights_zero",
+        "sample": "complete",
+        "median": 0.0002985588195692654,
+        "positive": 11,
+        "n": 20,
+        "min": -0.01221725209526218,
+        "max": 0.024721276469228465,
+        "median_weight": 9.5
+      },
+      {
+        "key": "fresh_excess_stress",
+        "sample": "all",
+        "median": 0.0021930942957288707,
+        "positive": 13,
+        "n": 20,
+        "min": -0.07494331888738548,
+        "max": 0.034706626232298365,
+        "median_weight": 10
+      },
+      {
+        "key": "frozen_excess_stress",
+        "sample": "all",
+        "median": -0.011550818686853318,
+        "positive": 9,
+        "n": 20,
+        "min": -0.051194249647431425,
+        "max": 0.049410211207382454,
+        "median_weight": 10
+      },
+      {
+        "key": "weighted_excess_stress",
+        "sample": "all",
+        "median": -0.0032478159113974244,
+        "positive": 8,
+        "n": 20,
+        "min": -0.05175598280613138,
+        "max": 0.05638364462556342,
+        "median_weight": 10
+      },
+      {
+        "key": "age_stress",
+        "sample": "all",
+        "median": -0.004284949228980296,
+        "positive": 10,
+        "n": 20,
+        "min": -0.06244839026425098,
+        "max": 0.050378775871922944,
+        "median_weight": 10
+      },
+      {
+        "key": "weights_stress",
+        "sample": "all",
+        "median": 0.003258479161927787,
+        "positive": 11,
+        "n": 20,
+        "min": -0.010489069389262393,
+        "max": 0.017912611933981033,
+        "median_weight": 10
+      },
+      {
+        "key": "lock_excess",
+        "sample": "all",
+        "median": -0.00551894337122393,
+        "positive": 6,
+        "n": 20,
+        "min": -0.0512416016149892,
+        "max": 0.04177471543006642,
+        "median_weight": 10
+      }
+    ],
+    "periods_overlapping": [
+      {
+        "key": "fresh_excess_zero",
+        "period": "2000-2009",
+        "diff": -0.04538149636303733,
+        "weight": 86
+      },
+      {
+        "key": "fresh_excess_zero",
+        "period": "2010-2019",
+        "diff": 0.019961505274911348,
+        "weight": 73
+      },
+      {
+        "key": "fresh_excess_zero",
+        "period": "2020-2025",
+        "diff": -0.04093738749342847,
+        "weight": 65
+      },
+      {
+        "key": "frozen_excess_zero",
+        "period": "2000-2009",
+        "diff": 0.02920574271778226,
+        "weight": 86
+      },
+      {
+        "key": "frozen_excess_zero",
+        "period": "2010-2019",
+        "diff": -0.013861869566087546,
+        "weight": 73
+      },
+      {
+        "key": "frozen_excess_zero",
+        "period": "2020-2025",
+        "diff": -0.03226059318804367,
+        "weight": 65
+      },
+      {
+        "key": "weighted_excess_zero",
+        "period": "2000-2009",
+        "diff": 0.032982059155200534,
+        "weight": 86
+      },
+      {
+        "key": "weighted_excess_zero",
+        "period": "2010-2019",
+        "diff": -0.02075543866367665,
+        "weight": 73
+      },
+      {
+        "key": "weighted_excess_zero",
+        "period": "2020-2025",
+        "diff": -0.03721870322473898,
+        "weight": 65
+      },
+      {
+        "key": "age_zero",
+        "period": "2000-2009",
+        "diff": 0.07458723908081959,
+        "weight": 86
+      },
+      {
+        "key": "age_zero",
+        "period": "2010-2019",
+        "diff": -0.03382337484099889,
+        "weight": 73
+      },
+      {
+        "key": "age_zero",
+        "period": "2020-2025",
+        "diff": 0.008676794305384771,
+        "weight": 65
+      },
+      {
+        "key": "weights_zero",
+        "period": "2000-2009",
+        "diff": 0.0037763164374182636,
+        "weight": 86
+      },
+      {
+        "key": "weights_zero",
+        "period": "2010-2019",
+        "diff": -0.006893569097589098,
+        "weight": 73
+      },
+      {
+        "key": "weights_zero",
+        "period": "2020-2025",
+        "diff": -0.004958110036695334,
+        "weight": 65
+      }
+    ],
+    "quarters_overlapping": [
+      {
+        "q": 1,
+        "n": 1088,
+        "leadership": 0.9649969362745097,
+        "rank_available": 1,
+        "still_member": 1,
+        "age_zero": 0.0079968351768538,
+        "age_stress": 0.011673305765089093,
+        "age_complete": 0.00821757082215988,
+        "complete_days": 1076,
+        "weights_zero": 0.0010466000262345867,
+        "mean_n": 3.6222426470588234
+      },
+      {
+        "q": 2,
+        "n": 1127,
+        "leadership": 0.8269003253475303,
+        "rank_available": 0.9926796805678794,
+        "still_member": 0.9926796805678794,
+        "age_zero": 0.010762828445474977,
+        "age_stress": 0.014977557815483851,
+        "age_complete": 0.012431940134881499,
+        "complete_days": 1037,
+        "weights_zero": -0.00032281157956308226,
+        "mean_n": 3.5989352262644188
+      },
+      {
+        "q": 3,
+        "n": 1269,
+        "leadership": 0.6813107433674809,
+        "rank_available": 0.9633569739952719,
+        "still_member": 0.9633569739952719,
+        "age_zero": 0.003342414770433452,
+        "age_stress": 0.004393110856590531,
+        "age_complete": 0.0044436398770372745,
+        "complete_days": 1139,
+        "weights_zero": 0.0004520123320147048,
+        "mean_n": 3.748620961386919
+      },
+      {
+        "q": 4,
+        "n": 1133,
+        "leadership": 0.4854368932038835,
+        "rank_available": 0.9587378640776699,
+        "still_member": 0.9587378640776699,
+        "age_zero": -0.00684185178438287,
+        "age_stress": -0.00684185178438287,
+        "age_complete": -0.006667401280080284,
+        "complete_days": 1009,
+        "weights_zero": -0.0014216128853454103,
+        "mean_n": 3.6928508384819065
+      }
+    ],
+    "coverage": [
+      {
+        "regime": "weak",
+        "days": 653,
+        "complete_days": 594,
+        "frozen_endpoint_missing": 0.02073170731707319,
+        "frozen_entry_missing": 0.01585365853658538,
+        "fresh_endpoint_missing": 0.005691056910569148,
+        "mean_exposure": 0.8456482899438488
+      },
+      {
+        "regime": "strong",
+        "days": 2651,
+        "complete_days": 2428,
+        "frozen_endpoint_missing": 0.01961796592669074,
+        "frozen_entry_missing": 0.01941146102219926,
+        "fresh_endpoint_missing": 0.0034073309241094973,
+        "mean_exposure": 0.8923990946812522
+      },
+      {
+        "regime": "other",
+        "days": 1313,
+        "complete_days": 1239,
+        "frozen_endpoint_missing": 0.013352806175672804,
+        "frozen_entry_missing": 0.012100980596703503,
+        "fresh_endpoint_missing": 0.0020863759649488722,
+        "mean_exposure": 0.8729055597867479
+      }
+    ],
+    "q4_by_year": [
+      {
+        "year": 2003,
+        "days": 64,
+        "age_zero": -0.03144539513539349,
+        "age_stress": -0.03144539513539349,
+        "complete_days": 64,
+        "age_complete": -0.03144539513539349
+      },
+      {
+        "year": 2004,
+        "days": 64,
+        "age_zero": -0.04561654690443273,
+        "age_stress": -0.04561654690443273,
+        "complete_days": 64,
+        "age_complete": -0.04561654690443273
+      },
+      {
+        "year": 2005,
+        "days": 63,
+        "age_zero": -0.022398566321381853,
+        "age_stress": -0.022398566321381853,
+        "complete_days": 63,
+        "age_complete": -0.022398566321381853
+      },
+      {
+        "year": 2006,
+        "days": 63,
+        "age_zero": -0.014682032804147259,
+        "age_stress": -0.014682032804147259,
+        "complete_days": 63,
+        "age_complete": -0.014682032804147259
+      },
+      {
+        "year": 2007,
+        "days": 63,
+        "age_zero": -0.06385432406763723,
+        "age_stress": -0.06385432406763723,
+        "complete_days": 63,
+        "age_complete": -0.06385432406763723
+      },
+      {
+        "year": 2009,
+        "days": 64,
+        "age_zero": -0.010776838936975239,
+        "age_stress": -0.010776838936975239,
+        "complete_days": 1,
+        "age_complete": 0
+      },
+      {
+        "year": 2010,
+        "days": 55,
+        "age_zero": 0.07014593243272699,
+        "age_stress": 0.07014593243272699,
+        "complete_days": 55,
+        "age_complete": 0.07014593243272699
+      },
+      {
+        "year": 2012,
+        "days": 62,
+        "age_zero": -0.005398265937715634,
+        "age_stress": -0.005398265937715634,
+        "complete_days": 1,
+        "age_complete": 0
+      },
+      {
+        "year": 2013,
+        "days": 64,
+        "age_zero": 0.03619753872467543,
+        "age_stress": 0.03619753872467543,
+        "complete_days": 64,
+        "age_complete": 0.03619753872467543
+      },
+      {
+        "year": 2014,
+        "days": 64,
+        "age_zero": -0.010211510323773543,
+        "age_stress": -0.010211510323773543,
+        "complete_days": 64,
+        "age_complete": -0.010211510323773543
+      },
+      {
+        "year": 2015,
+        "days": 14,
+        "age_zero": 0.06189874969373188,
+        "age_stress": 0.06189874969373188,
+        "complete_days": 14,
+        "age_complete": 0.06189874969373188
+      },
+      {
+        "year": 2016,
+        "days": 63,
+        "age_zero": -0.04692915233259549,
+        "age_stress": -0.04692915233259549,
+        "complete_days": 63,
+        "age_complete": -0.04692915233259549
+      },
+      {
+        "year": 2017,
+        "days": 63,
+        "age_zero": 0.028850567497323117,
+        "age_stress": 0.028850567497323117,
+        "complete_days": 63,
+        "age_complete": 0.028850567497323117
+      },
+      {
+        "year": 2018,
+        "days": 27,
+        "age_zero": 0.05121359329843576,
+        "age_stress": 0.05121359329843576,
+        "complete_days": 27,
+        "age_complete": 0.05121359329843576
+      },
+      {
+        "year": 2019,
+        "days": 64,
+        "age_zero": 0.048203260912061216,
+        "age_stress": 0.048203260912061216,
+        "complete_days": 64,
+        "age_complete": 0.048203260912061216
+      },
+      {
+        "year": 2020,
+        "days": 64,
+        "age_zero": 0.02134660558616886,
+        "age_stress": 0.02134660558616886,
+        "complete_days": 64,
+        "age_complete": 0.02134660558616886
+      },
+      {
+        "year": 2021,
+        "days": 64,
+        "age_zero": 0.016364016699317155,
+        "age_stress": 0.016364016699317155,
+        "complete_days": 64,
+        "age_complete": 0.016364016699317155
+      },
+      {
+        "year": 2023,
+        "days": 41,
+        "age_zero": -0.09064050444823772,
+        "age_stress": -0.09064050444823772,
+        "complete_days": 41,
+        "age_complete": -0.09064050444823772
+      },
+      {
+        "year": 2024,
+        "days": 64,
+        "age_zero": -0.05072926632587497,
+        "age_stress": -0.05072926632587497,
+        "complete_days": 64,
+        "age_complete": -0.05072926632587497
+      },
+      {
+        "year": 2025,
+        "days": 43,
+        "age_zero": -0.014037883927848426,
+        "age_stress": -0.014037883927848426,
+        "complete_days": 43,
+        "age_complete": -0.014037883927848426
+      }
+    ],
+    "limits": [
+      "Frozen requested stock targets, normalized to 100% for cross-section comparison; not actual holdings or exposure",
+      "Current same-N top rank differs in industry constraint as well as age; cannot uniquely attribute age vs diversification",
+      "Forward security outcomes from later verified mirror; stock-level equality to original panel not certified",
+      "Matched phases correlated; no causal or independent OOS inference; missing-price scenarios not legal settlement",
+      "20-session equal-weight/target-weight snapshot returns not tradeable NAV; no transaction costs or drift"
+    ],
+    "input_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "target_meta": {
+      "status": "PASS_LIMITED",
+      "fixture_sha256": "6972c4e32cc0e7fb7af42d5f2649b4872d02edc74783169de11e62e81567a406",
+      "rows": 6539,
+      "first": "1999-12-31",
+      "last": "2025-12-30",
+      "nonzero_days": 4845,
+      "max_names": 6,
+      "active_columns": 138,
+      "top6_identity_days_checked": 4845,
+      "raw_sha256": "df60602f6e7272cd8c41f91447da24b84f4224ff87be8571bdd340d5d6465a92",
+      "gzip_sha256": "5618f4b5dcdf829a61af493967d8064b1f1a5733660fa8a9ee8683d048ceb656",
+      "chars": 52212
+    },
+    "breadth_sha256": "136561aef9548a6d22de0790f1777b89126f2f8d0382ac6041cf3c38206e2eab",
+    "unknown_mirror_symbols": []
+  }
+}

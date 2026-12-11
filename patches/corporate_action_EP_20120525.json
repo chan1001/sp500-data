@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "security_key": "EP-201205",
+  "issuer": "El Paso Corporation",
+  "effective_date": "2012-05-25",
+  "type": "MERGER_DELISTING",
+  "last_trading_date": "2012-05-24",
+  "successor": "KMI",
+  "status": "ISSUER_EVENT_VERIFIED_ACCOUNT_SETTLEMENT_UNVERIFIED",
+  "default_no_election": {
+    "cash_usd_per_ep_share": 14.65,
+    "kmi_shares_per_ep_share": 0.4187,
+    "kmi_warrants_per_ep_share": 0.64
+  },
+  "stock_election_final_rounded": {
+    "cash_usd_per_ep_share": 14.53,
+    "kmi_shares_per_ep_share": 0.4231,
+    "kmi_warrants_per_ep_share": 0.64
+  },
+  "cash_election": {
+    "cash_usd_per_ep_share": 25.91,
+    "kmi_shares_per_ep_share": 0,
+    "kmi_warrants_per_ep_share": 0.64
+  },
+  "warrant": {
+    "strike_usd": 40,
+    "expiry": "2017-05-25"
+  },
+  "evidence": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1506307/000119312512253766/d361051d8k.htm",
+      "document": "KMI Form 8-K, May 30 2012, item 2.01",
+      "supports": "effective date, consideration, no-election and final proration"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm",
+      "document": "EP Form 8-K",
+      "supports": "delisting/removal May 25, final proration"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630712000096/kmi-2012630x10q.htm",
+      "document": "KMI 2012 Q2 10-Q",
+      "supports": "warrant terms and accounting"
+    }
+  ],
+  "research_archive_sha256": "fa40cc61b85b7439b4f9cfb7cdf53a126453e424cd222f99a12b8d6f42adb33b",
+  "research_limitation": "Adjusted-price proxy holdings lack legal shares; no broker election/settlement timing or warrant daily series. Do not insert EP price after delisting or claim immediate 100% cash. Keep original frozen research separate.",
+  "reference_valuation": {
+    "date": "2012-05-24",
+    "kmi_share_usd": 32.11,
+    "kmi_warrant_fair_value_usd": 1.71,
+    "default_mixed_implied_value_per_ep_share": 29.188857,
+    "source": "https://www.sec.gov/Archives/edgar/data/1506307/000150630712000096/kmi-2012630x10q.htm",
+    "scope": "issuer acquisition accounting valuation, not actual broker proceeds or tradable warrant quote"
+  },
+  "panel_last_adjusted_proxy": {
+    "date": "2012-05-24",
+    "value": 28.75,
+    "source_panel_sha256": "bd76cbc5e4ba5ffc734d2d28fe58d64a00c46a8fd53f3c5e86439d8cf1a4c60d",
+    "scope": "research proxy, not independently verified unadjusted close"
+  }
+}

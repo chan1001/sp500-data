@@ -1,0 +1,117 @@
+name: PQM DuckDB research acceptance
+on:
+  push:
+    branches: ['research/pqm-toolkit-20261210']
+    paths: ['tools/pqm_duckdb_audit.py', 'tools/pqm_mirror_unpack.py', 'tools/pqm_apply_close_patch.py', 'patches/**', '.github/workflows/pqm-duckdb-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SNAPSHOT_TAG: snapshot-2026-12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m pip install duckdb==1.4.3
+      - run: python tools/pqm_duckdb_audit.py --selftest
+      - name: Obtain fixed snapshot from this repository only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/pqm-input/data/universe" "$RUNNER_TEMP/pqm-audit"
+          root="$RUNNER_TEMP/pqm-input/data"
+          report="$RUNNER_TEMP/pqm-audit"
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 30 --json tagName,publishedAt,isDraft,isPrerelease > "$report/release-inventory.json" || echo "::notice::Release inventory unavailable."
+          if gh release view "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/release.json" &&
+             gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern prices.parquet --dir "$root" &&
+             gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern membership_intervals.parquet --dir "$root/universe"; then
+            gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern recycled_tickers.csv --dir "$root" || true
+            # These optional sidecars might not be published for a monthly snapshot.
+            for f in no_trade_days.csv exit_gaps.csv; do
+              gh release download "$SNAPSHOT_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$f" --dir "$root" || true
+            done
+          else
+            echo "::notice::Fixed snapshot unavailable; no substitution with current or upstream data."
+          fi
+      - name: Audit fixed snapshot; explicit blocked result if absent
+        run: |
+          report="$RUNNER_TEMP/pqm-audit"
+          set +e
+          python tools/pqm_duckdb_audit.py --root "$RUNNER_TEMP/pqm-input" > "$report/audit.json"
+          rc=$?
+          set -e
+          cat "$report/audit.json"
+          python -c 'import json,sys; x=json.load(open(sys.argv[1])); print("Snapshot audit status:",x["status"]); sys.exit(0 if x["status"] in ("PARTIAL","BLOCKED") else 1)' "$report/audit.json"
+          if [ "$rc" -ne 0 ]; then echo "::notice::Snapshot audit not accepted; consult audit.json."; fi
+      - name: Separately audit current release if fixed snapshot unavailable
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          report="$RUNNER_TEMP/pqm-audit"
+          root="$RUNNER_TEMP/pqm-current/data"
+          if [ -f "$RUNNER_TEMP/pqm-input/data/prices.parquet" ] && [ -f "$RUNNER_TEMP/pqm-input/data/universe/membership_intervals.parquet" ]; then exit 0; fi
+          mkdir -p "$root/universe"
+          if gh release view data --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/current-release-before.json" &&
+             gh release download data --repo "$GITHUB_REPOSITORY" --pattern prices.parquet --dir "$root" &&
+             gh release download data --repo "$GITHUB_REPOSITORY" --pattern membership_intervals.parquet --dir "$root/universe"; then
+            for f in recycled_tickers.csv no_trade_days.csv exit_gaps.csv; do gh release download data --repo "$GITHUB_REPOSITORY" --pattern "$f" --dir "$root" || true; done
+            gh release view data --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/current-release-after.json"
+            if ! cmp -s "$report/current-release-before.json" "$report/current-release-after.json"; then
+              echo '{"status":"BLOCKED","reason":"mutable release metadata changed during download"}' > "$report/current-audit.json"
+            else
+              python tools/pqm_duckdb_audit.py --root "$RUNNER_TEMP/pqm-current" > "$report/current-audit.json" || echo "::notice::Current release audit not accepted."
+            fi
+          else
+            echo '{"status":"BLOCKED","reason":"own current release unavailable"}' > "$report/current-audit.json"
+          fi
+          cat "$report/current-audit.json"
+          echo "::notice::Current-release diagnostics are separate; never a replacement for the fixed December snapshot or original PQM research input."
+      - name: Audit PQM research mirror with manifest verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          report="$RUNNER_TEMP/pqm-audit"
+          work="$RUNNER_TEMP/pqm-mirror"
+          mkdir -p "$work"
+          if ! gh release view pqm-research-current --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/mirror-release-before.json" ||
+             ! gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$work"; then
+            echo '{"status":"BLOCKED","reason":"PQM mirror unavailable"}' | tee "$report/mirror-audit.json"
+            exit 0
+          fi
+          gh release view pqm-research-current --repo "$GITHUB_REPOSITORY" --json tagName,createdAt,publishedAt,assets,url > "$report/mirror-release-after.json"
+          if ! cmp -s "$report/mirror-release-before.json" "$report/mirror-release-after.json"; then
+            echo '{"status":"BLOCKED","reason":"mirror release metadata changed during download"}' | tee "$report/mirror-audit.json"
+            exit 0
+          fi
+          python tools/pqm_mirror_unpack.py "$work/sp500-pqm-research.zip" "$work" "$report"
+          set +e
+          python tools/pqm_duckdb_audit.py --root "$work" > "$report/mirror-audit.json"
+          rc=$?
+          set -e
+          cat "$report/mirror-audit.json"
+          if [ "$rc" -ne 0 ]; then echo "::notice::Mirror diagnostic not accepted; see mirror-audit.json"; fi
+          echo "::notice::Current mirror audit is NOT certification of the original frozen PQM database."
+      - name: Build separate verified RKT close database
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/pqm-mirror"
+          report="$RUNNER_TEMP/pqm-audit"
+          if [ ! -f "$work/data/prices.parquet" ]; then
+            echo '{"status":"BLOCKED","reason":"mirror unavailable"}' | tee "$report/rkt-patch-result.json"
+            exit 0
+          fi
+          python tools/pqm_apply_close_patch.py --root "$work" --out "$work/pqm-research-close.duckdb" | tee "$report/rkt-patch-result.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pqm-duckdb-audit
+          path: ${{ runner.temp }}/pqm-audit/
+          retention-days: 14

@@ -1,0 +1,201 @@
+{
+  "source": "https://github.com/datasets/gold-prices/blob/main/data/monthly.csv",
+  "source_blob_sha": "8e2c0f03545071e87b9e368ea4a70cd35919aa66",
+  "upstream": "World Bank Pink Sheet monthly average USD/troy oz, secondary mirror",
+  "rows": 652,
+  "from": {
+    "d": "1971-09",
+    "p": 42
+  },
+  "to": {
+    "d": "2025-12",
+    "p": 4309
+  },
+  "windows": {
+    "1": {
+      "n": 640,
+      "negative": 251,
+      "median": 0.05161290322580636,
+      "worst": {
+        "start": "1980-07",
+        "end": "1981-07",
+        "cagr": -0.3639191290824261
+      },
+      "best": {
+        "start": "1979-01",
+        "end": "1980-01",
+        "cagr": 1.9735682819383258
+      }
+    },
+    "3": {
+      "n": 616,
+      "negative": 214,
+      "median": 0.03982904989259706,
+      "worst": {
+        "start": "1980-10",
+        "end": "1983-10",
+        "cagr": -0.15841448088199728
+      },
+      "best": {
+        "start": "1977-01",
+        "end": "1980-01",
+        "cagr": 0.7228333914567238
+      }
+    },
+    "5": {
+      "n": 592,
+      "negative": 184,
+      "median": 0.05875474261805946,
+      "worst": {
+        "start": "1980-01",
+        "end": "1985-01",
+        "cagr": -0.1480231953159321
+      },
+      "best": {
+        "start": "1975-09",
+        "end": "1980-09",
+        "cagr": 0.3616311584351857
+      }
+    },
+    "10": {
+      "n": 532,
+      "negative": 132,
+      "median": 0.0424540731949028,
+      "worst": {
+        "start": "1980-07",
+        "end": "1990-07",
+        "cagr": -0.05557045419773998
+      },
+      "best": {
+        "start": "1971-09",
+        "end": "1981-09",
+        "cagr": 0.26594071548535014
+      }
+    },
+    "15": {
+      "n": 472,
+      "negative": 107,
+      "median": 0.06080404189733546,
+      "worst": {
+        "start": "1980-01",
+        "end": "1995-01",
+        "cagr": -0.03774754199440433
+      },
+      "best": {
+        "start": "1971-09",
+        "end": "1986-09",
+        "cagr": 0.1655434445763666
+      }
+    },
+    "20": {
+      "n": 412,
+      "negative": 52,
+      "median": 0.05844409091827707,
+      "worst": {
+        "start": "1980-09",
+        "end": "2000-09",
+        "cagr": -0.04400739395788156
+      },
+      "best": {
+        "start": "2005-10",
+        "end": "2025-10",
+        "cagr": 0.1138089651355243
+      }
+    }
+  },
+  "mdd": {
+    "peak": "1980-01",
+    "trough": "1999-07",
+    "dd": -0.6207407407407408
+  },
+  "episodes": [
+    {
+      "peak": "1980-01",
+      "peak_price": 675,
+      "trough": "1999-07",
+      "trough_price": 256,
+      "dd": -0.6207407407407408,
+      "recovery": "2006-05",
+      "months": 316
+    },
+    {
+      "peak": "2011-09",
+      "peak_price": 1772,
+      "trough": "2015-12",
+      "trough_price": 1076,
+      "dd": -0.39277652370203164,
+      "recovery": "2020-07",
+      "months": 106
+    },
+    {
+      "peak": "1974-12",
+      "peak_price": 184,
+      "trough": "1976-08",
+      "trough_price": 110,
+      "dd": -0.40217391304347827,
+      "recovery": "1978-03",
+      "months": 39
+    },
+    {
+      "peak": "2020-08",
+      "peak_price": 1969,
+      "trough": "2022-10",
+      "trough_price": 1664,
+      "dd": -0.15490096495683092,
+      "recovery": "2023-04",
+      "months": 32
+    },
+    {
+      "peak": "2008-03",
+      "peak_price": 968,
+      "trough": "2008-11",
+      "trough_price": 761,
+      "dd": -0.21384297520661155,
+      "recovery": "2009-09",
+      "months": 18
+    }
+  ],
+  "segments": [
+    {
+      "start": "1980-01",
+      "end": "2000-12",
+      "prices": [
+        675,
+        271
+      ],
+      "cagr": -0.042691890473025795,
+      "total": -0.5985185185185184
+    },
+    {
+      "start": "1980-01",
+      "end": "2005-12",
+      "prices": [
+        675,
+        510
+      ],
+      "cagr": -0.010757232571118935,
+      "total": -0.24444444444444446
+    },
+    {
+      "start": "2006-01",
+      "end": "2025-12",
+      "prices": [
+        550,
+        4309
+      ],
+      "cagr": 0.10888809878840222,
+      "total": 6.834545454545455
+    },
+    {
+      "start": "2011-09",
+      "end": "2015-12",
+      "prices": [
+        1772,
+        1076
+      ],
+      "cagr": -0.11075140204078959,
+      "total": -0.39277652370203164
+    }
+  ],
+  "limitations": "Monthly averages, not executable closes, no cash benchmark, no expenses, no R35 pre-2006 simulation; overlapping windows descriptive."
+}

@@ -1,4 +1,4 @@
-name: SLX20 multi-alpha gold architecture (research only)
+name: SLX20 multi-alpha gold architecture date-aligned (research only)
 on:
   push:
     branches: ['research/pqm-signal-lab-slx20-20261212']

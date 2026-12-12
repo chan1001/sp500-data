@@ -1,0 +1,23 @@
+{
+  "run_id": 49003553726,
+  "job_id": 150725708028,
+  "result": {
+    "shard": 4,
+    "n": 1250,
+    "access": 106,
+    "ok": 106,
+    "stopped": false,
+    "not_attempted": 0,
+    "errors": [],
+    "feature_errors": 0,
+    "coverage": {
+      "profit_ttm_change": 935,
+      "cash_ttm_change": 811,
+      "cash_ttm_margin_change": 615,
+      "accrual_ttm_change": 807,
+      "profit_q_accel": 795,
+      "revenue_ttm_growth": 719,
+      "annual_roa_change": 901
+    }
+  }
+}

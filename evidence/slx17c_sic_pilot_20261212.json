@@ -1,0 +1,211 @@
+{
+  "run_id": 49003841651,
+  "job_id": 150726624841,
+  "result": {
+    "rows": [
+      {
+        "period": "2009q4",
+        "url": "https://huggingface.co/datasets/syncster-data/economic-data/resolve/main/sec/financial_statements/sub/2009q4.parquet",
+        "sha256": "db5011814cded296c49169b0b5848a41d3fdfecbad71fad19df44f185d356d55",
+        "status": "OK",
+        "n": 484,
+        "valid_sic_form_rows": 474,
+        "samples": [
+          {
+            "cik": "789019",
+            "sic": "7372",
+            "filed": "20091023",
+            "form": "10-Q",
+            "adsh": "0001193125-09-212454",
+            "name": "MICROSOFT CORP"
+          },
+          {
+            "cik": "320193",
+            "sic": "3571",
+            "filed": "20091027",
+            "form": "10-K",
+            "adsh": "0001193125-09-214859",
+            "name": "APPLE INC"
+          },
+          {
+            "cik": "34088",
+            "sic": "2911",
+            "filed": "20091105",
+            "form": "10-Q",
+            "adsh": "0001193125-09-225285",
+            "name": "EXXON MOBIL CORP"
+          },
+          {
+            "cik": "19617",
+            "sic": "6021",
+            "filed": "20091109",
+            "form": "10-Q",
+            "adsh": "0000950123-09-060099",
+            "name": "J P MORGAN CHASE & CO"
+          },
+          {
+            "cik": "104169",
+            "sic": "5331",
+            "filed": "20091208",
+            "form": "10-Q",
+            "adsh": "0001193125-09-248603",
+            "name": "WAL MART STORES INC"
+          }
+        ]
+      },
+      {
+        "period": "2014q4",
+        "url": "https://huggingface.co/datasets/syncster-data/economic-data/resolve/main/sec/financial_statements/sub/2014q4.parquet",
+        "sha256": "02a6178b70f9f29af9e70accdabf3a10b6801f26e95994c47c789262acde53ed",
+        "status": "OK",
+        "n": 7713,
+        "valid_sic_form_rows": 7430,
+        "samples": [
+          {
+            "cik": "789019",
+            "sic": "7372",
+            "filed": "20141023",
+            "form": "10-Q",
+            "adsh": "0001193125-14-380252",
+            "name": "MICROSOFT CORP"
+          },
+          {
+            "cik": "320193",
+            "sic": "3571",
+            "filed": "20141027",
+            "form": "10-K",
+            "adsh": "0001193125-14-383437",
+            "name": "APPLE INC"
+          },
+          {
+            "cik": "19617",
+            "sic": "6021",
+            "filed": "20141103",
+            "form": "10-Q",
+            "adsh": "0000019617-14-000451",
+            "name": "JPMORGAN CHASE & CO"
+          },
+          {
+            "cik": "34088",
+            "sic": "2911",
+            "filed": "20141105",
+            "form": "10-Q",
+            "adsh": "0000034088-14-000044",
+            "name": "EXXON MOBIL CORP"
+          },
+          {
+            "cik": "104169",
+            "sic": "5331",
+            "filed": "20141201",
+            "form": "10-Q",
+            "adsh": "0000104169-14-000080",
+            "name": "WAL MART STORES INC"
+          }
+        ]
+      },
+      {
+        "period": "2019q4",
+        "url": "https://huggingface.co/datasets/syncster-data/economic-data/resolve/main/sec/financial_statements/sub/2019q4.parquet",
+        "sha256": "10894f7b28aa668ac1e8938d17c5bdf94007a418b1a7eb65cd0d7bda4c464cd3",
+        "status": "OK",
+        "n": 6211,
+        "valid_sic_form_rows": 5951,
+        "samples": [
+          {
+            "cik": "789019",
+            "sic": "7372",
+            "filed": "20191023",
+            "form": "10-Q",
+            "adsh": "0001564590-19-037549",
+            "name": "MICROSOFT CORP"
+          },
+          {
+            "cik": "320193",
+            "sic": "3571",
+            "filed": "20191031",
+            "form": "10-K",
+            "adsh": "0000320193-19-000119",
+            "name": "APPLE INC"
+          },
+          {
+            "cik": "19617",
+            "sic": "6021",
+            "filed": "20191104",
+            "form": "10-Q",
+            "adsh": "0000019617-19-000232",
+            "name": "JPMORGAN CHASE & CO"
+          },
+          {
+            "cik": "34088",
+            "sic": "2911",
+            "filed": "20191106",
+            "form": "10-Q",
+            "adsh": "0000034088-19-000062",
+            "name": "EXXON MOBIL CORP"
+          },
+          {
+            "cik": "104169",
+            "sic": "5331",
+            "filed": "20191204",
+            "form": "10-Q",
+            "adsh": "0000104169-19-000088",
+            "name": "WALMART INC."
+          }
+        ]
+      },
+      {
+        "period": "2024q4",
+        "url": "https://huggingface.co/datasets/syncster-data/economic-data/resolve/main/sec/financial_statements/sub/2024q4.parquet",
+        "sha256": "d78a12eedf58d1dcfbd8f3b0a31b24d84a711843bd84cd24ca8c2fbc6aa7447a",
+        "status": "OK",
+        "n": 6491,
+        "valid_sic_form_rows": 5741,
+        "samples": [
+          {
+            "cik": "19617",
+            "sic": "6021",
+            "filed": "20241030",
+            "form": "10-Q",
+            "adsh": "0000019617-24-000611",
+            "name": "JPMORGAN CHASE & CO"
+          },
+          {
+            "cik": "789019",
+            "sic": "7372",
+            "filed": "20241030",
+            "form": "10-Q",
+            "adsh": "0000950170-24-118967",
+            "name": "MICROSOFT CORP"
+          },
+          {
+            "cik": "320193",
+            "sic": "3571",
+            "filed": "20241101",
+            "form": "10-K",
+            "adsh": "0000320193-24-000123",
+            "name": "APPLE INC"
+          },
+          {
+            "cik": "34088",
+            "sic": "2911",
+            "filed": "20241104",
+            "form": "10-Q",
+            "adsh": "0000034088-24-000068",
+            "name": "EXXON MOBIL CORP"
+          },
+          {
+            "cik": "104169",
+            "sic": "5331",
+            "filed": "20241206",
+            "form": "10-Q",
+            "adsh": "0000104169-24-000178",
+            "name": "WALMART INC."
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "Third-party rehost; metadata field and access pilot only. Need accession-level comparison against official filings before using. Not actual PIT sector coverage or sector-neutral backtest."
+    ]
+  }
+}

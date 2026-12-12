@@ -1,0 +1,322 @@
+{
+  "counts": {
+    "sic": 7981,
+    "cash_ttm_margin_change": 4368,
+    "profit_ttm_change": 6300,
+    "reject_cash_ttm_margin_change": 36,
+    "reject_profit_ttm_change": 37,
+    "blocked_sample": [
+      "ABT",
+      "AMD",
+      "AAL",
+      "ADP",
+      "HRB",
+      "CL",
+      "DAL",
+      "FLS",
+      "RVTY",
+      "HUM",
+      "IPG",
+      "LEG"
+    ]
+  },
+  "rows": [
+    {
+      "year": 2009,
+      "n": 0,
+      "before_group_min": 14
+    },
+    {
+      "year": 2010,
+      "n": 132,
+      "before_group_min": 207,
+      "cash_ttm_margin_change_global_last_mark": 0.09955492478594123,
+      "cash_ttm_margin_change_relative_last_mark": 0.08887939962113633,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.08211726677552703,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.07749869750150286,
+      "profit_ttm_change_global_last_mark": -0.08902026057510186,
+      "profit_ttm_change_relative_last_mark": -0.008514062692101684,
+      "profit_ttm_change_global_unresolved_zero": -0.1141074156254925,
+      "profit_ttm_change_relative_unresolved_zero": -0.04998134675133983
+    },
+    {
+      "year": 2011,
+      "n": 176,
+      "before_group_min": 245,
+      "cash_ttm_margin_change_global_last_mark": -0.05816640986132512,
+      "cash_ttm_margin_change_relative_last_mark": -0.04895247093969323,
+      "cash_ttm_margin_change_global_unresolved_zero": -0.05620408111605579,
+      "cash_ttm_margin_change_relative_unresolved_zero": -0.05246405368648833,
+      "profit_ttm_change_global_last_mark": 0.011598062953995158,
+      "profit_ttm_change_relative_last_mark": 0.02533980455352241,
+      "profit_ttm_change_global_unresolved_zero": -0.018321603742906,
+      "profit_ttm_change_relative_unresolved_zero": 0.0058368049650367754
+    },
+    {
+      "year": 2012,
+      "n": 169,
+      "before_group_min": 236,
+      "cash_ttm_margin_change_global_last_mark": 0.025157873800407737,
+      "cash_ttm_margin_change_relative_last_mark": 0.08162599644297709,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.03468770006344702,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.07736274833842621,
+      "profit_ttm_change_global_last_mark": -0.11504897817115013,
+      "profit_ttm_change_relative_last_mark": -0.11476055061727855,
+      "profit_ttm_change_global_unresolved_zero": -0.08489436685539437,
+      "profit_ttm_change_relative_unresolved_zero": -0.09944470985532863
+    },
+    {
+      "year": 2013,
+      "n": 156,
+      "before_group_min": 224,
+      "cash_ttm_margin_change_global_last_mark": -0.14775173460195032,
+      "cash_ttm_margin_change_relative_last_mark": -0.11744975914676174,
+      "cash_ttm_margin_change_global_unresolved_zero": -0.12110383196338352,
+      "cash_ttm_margin_change_relative_unresolved_zero": -0.09492770706671631,
+      "profit_ttm_change_global_last_mark": -0.09026884354601634,
+      "profit_ttm_change_relative_last_mark": -0.13137576411965746,
+      "profit_ttm_change_global_unresolved_zero": -0.041068112312707114,
+      "profit_ttm_change_relative_unresolved_zero": -0.0883647980042726
+    },
+    {
+      "year": 2014,
+      "n": 153,
+      "before_group_min": 216,
+      "cash_ttm_margin_change_global_last_mark": 0.06836945304437564,
+      "cash_ttm_margin_change_relative_last_mark": 0.07277324339359495,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.04918796302881303,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.04525662417095757,
+      "profit_ttm_change_global_last_mark": 0.01072199214614075,
+      "profit_ttm_change_relative_last_mark": 0.03147621771352191,
+      "profit_ttm_change_global_unresolved_zero": -0.019876225932351426,
+      "profit_ttm_change_relative_unresolved_zero": -0.01832398625195348
+    },
+    {
+      "year": 2015,
+      "n": 149,
+      "before_group_min": 214,
+      "cash_ttm_margin_change_global_last_mark": 0.04702702702702703,
+      "cash_ttm_margin_change_relative_last_mark": 0.08800728736690672,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.03083313682961137,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.06663340458422752,
+      "profit_ttm_change_global_last_mark": -0.17000906947215674,
+      "profit_ttm_change_relative_last_mark": -0.09304654459614153,
+      "profit_ttm_change_global_unresolved_zero": -0.1525150102737807,
+      "profit_ttm_change_relative_unresolved_zero": -0.06875007623859491
+    },
+    {
+      "year": 2016,
+      "n": 147,
+      "before_group_min": 215,
+      "cash_ttm_margin_change_global_last_mark": 0.06238052422005455,
+      "cash_ttm_margin_change_relative_last_mark": 0.026219790551645597,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.08699890062868484,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.05889403977570524,
+      "profit_ttm_change_global_last_mark": 0.1306356678176639,
+      "profit_ttm_change_relative_last_mark": 0.0911067309500551,
+      "profit_ttm_change_global_unresolved_zero": 0.13275379404166046,
+      "profit_ttm_change_relative_unresolved_zero": 0.09320289912636162
+    },
+    {
+      "year": 2017,
+      "n": 144,
+      "before_group_min": 219,
+      "cash_ttm_margin_change_global_last_mark": 0.11462101117273532,
+      "cash_ttm_margin_change_relative_last_mark": 0.09501922754410416,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.09743687643041085,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.09110616713128324,
+      "profit_ttm_change_global_last_mark": -0.03230045816252713,
+      "profit_ttm_change_relative_last_mark": -0.03173406939162104,
+      "profit_ttm_change_global_unresolved_zero": -0.038317240549725164,
+      "profit_ttm_change_relative_unresolved_zero": -0.021654266061264204
+    },
+    {
+      "year": 2018,
+      "n": 59,
+      "before_group_min": 98,
+      "cash_ttm_margin_change_global_last_mark": 0.1287551139684395,
+      "cash_ttm_margin_change_relative_last_mark": 0.003165033448422398,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.1287551139684395,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.003165033448422398,
+      "profit_ttm_change_global_last_mark": 0.129573348918761,
+      "profit_ttm_change_relative_last_mark": 0.010051911785267431,
+      "profit_ttm_change_global_unresolved_zero": 0.129573348918761,
+      "profit_ttm_change_relative_unresolved_zero": 0.010051911785267431
+    },
+    {
+      "year": 2019,
+      "n": 175,
+      "before_group_min": 248,
+      "cash_ttm_margin_change_global_last_mark": 0.03254814151365876,
+      "cash_ttm_margin_change_relative_last_mark": -0.01007959387103253,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.015873300208952036,
+      "cash_ttm_margin_change_relative_unresolved_zero": -0.025568108066739235,
+      "profit_ttm_change_global_last_mark": 0.2996126287505598,
+      "profit_ttm_change_relative_last_mark": 0.18418136434905047,
+      "profit_ttm_change_global_unresolved_zero": 0.30161733456711204,
+      "profit_ttm_change_relative_unresolved_zero": 0.17973617195187477
+    },
+    {
+      "year": 2020,
+      "n": 262,
+      "before_group_min": 340,
+      "cash_ttm_margin_change_global_last_mark": 0.044303900933172,
+      "cash_ttm_margin_change_relative_last_mark": 0.07300369461833323,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.03406979234716355,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.06386678351597656,
+      "profit_ttm_change_global_last_mark": -0.012283600747445047,
+      "profit_ttm_change_relative_last_mark": -0.005949616051535485,
+      "profit_ttm_change_global_unresolved_zero": 0.0022916481784614954,
+      "profit_ttm_change_relative_unresolved_zero": 0.008552983659832569
+    },
+    {
+      "year": 2021,
+      "n": 277,
+      "before_group_min": 347,
+      "cash_ttm_margin_change_global_last_mark": -0.07257650166164352,
+      "cash_ttm_margin_change_relative_last_mark": -0.04586304807188473,
+      "cash_ttm_margin_change_global_unresolved_zero": -0.031975175087554146,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.005447051450964642,
+      "profit_ttm_change_global_last_mark": -0.1786647906600163,
+      "profit_ttm_change_relative_last_mark": -0.14652410213891914,
+      "profit_ttm_change_global_unresolved_zero": -0.15217680975946363,
+      "profit_ttm_change_relative_unresolved_zero": -0.1233476821853754
+    },
+    {
+      "year": 2022,
+      "n": 288,
+      "before_group_min": 363,
+      "cash_ttm_margin_change_global_last_mark": -0.09725202850150104,
+      "cash_ttm_margin_change_relative_last_mark": -0.046741571461819655,
+      "cash_ttm_margin_change_global_unresolved_zero": -0.0879434270121248,
+      "cash_ttm_margin_change_relative_unresolved_zero": -0.039671865434308076,
+      "profit_ttm_change_global_last_mark": -0.026855290179199378,
+      "profit_ttm_change_relative_last_mark": -0.007848891355607724,
+      "profit_ttm_change_global_unresolved_zero": -0.016294322607091617,
+      "profit_ttm_change_relative_unresolved_zero": 0.00151967522229137
+    },
+    {
+      "year": 2023,
+      "n": 290,
+      "before_group_min": 361,
+      "cash_ttm_margin_change_global_last_mark": 0.11506758660052131,
+      "cash_ttm_margin_change_relative_last_mark": 0.07152162110558868,
+      "cash_ttm_margin_change_global_unresolved_zero": 0.12346956774815798,
+      "cash_ttm_margin_change_relative_unresolved_zero": 0.08344406540559043,
+      "profit_ttm_change_global_last_mark": 0.11917948919807567,
+      "profit_ttm_change_relative_last_mark": 0.11472048926257306,
+      "profit_ttm_change_global_unresolved_zero": 0.15614339068040703,
+      "profit_ttm_change_relative_unresolved_zero": 0.13750949936839857
+    },
+    {
+      "year": 2024,
+      "n": 293,
+      "before_group_min": 367,
+      "cash_ttm_margin_change_global_last_mark": -0.05745180862564298,
+      "cash_ttm_margin_change_relative_last_mark": -0.05002329219523776,
+      "cash_ttm_margin_change_global_unresolved_zero": -0.039047915741455684,
+      "cash_ttm_margin_change_relative_unresolved_zero": -0.020317469708136464,
+      "profit_ttm_change_global_last_mark": -0.025726078920978838,
+      "profit_ttm_change_relative_last_mark": -0.010724475376115697,
+      "profit_ttm_change_global_unresolved_zero": -0.008315852597946389,
+      "profit_ttm_change_relative_unresolved_zero": 0.01160333544144824
+    }
+  ],
+  "mean_ic": {
+    "cash_ttm_margin_change_global_last_mark": 0.02030580492095134,
+    "cash_ttm_margin_change_relative_last_mark": 0.01874037056041863,
+    "cash_ttm_margin_change_global_unresolved_zero": 0.023143679140575555,
+    "cash_ttm_margin_change_relative_unresolved_zero": 0.022648360757377882,
+    "profit_ttm_change_global_last_mark": -0.0025904120432930352,
+    "profit_ttm_change_relative_last_mark": -0.006240103848332527,
+    "profit_ttm_change_global_unresolved_zero": 0.005099503741969541,
+    "profit_ttm_change_relative_unresolved_zero": -0.0014569055885078489
+  },
+  "events": [
+    [
+      "CVC-201606",
+      "2016-06-21",
+      "https://www.sec.gov/Archives/edgar/data/1053112/000094787116001286/ss1506472_8k.htm"
+    ],
+    [
+      "Q-201103",
+      "2011-04-01",
+      "UNVERIFIED"
+    ],
+    [
+      "AGN-201503",
+      "2015-03-17",
+      "UNVERIFIED"
+    ],
+    [
+      "HSP-201509",
+      "2015-09-03",
+      "https://www.sec.gov/Archives/edgar/data/1274057/000127405715000029/hsp8k93v.htm"
+    ],
+    [
+      "FOX-201903",
+      "2019-03-20",
+      "UNVERIFIED"
+    ],
+    [
+      "FOXA-201903",
+      "2019-03-20",
+      "UNVERIFIED"
+    ],
+    [
+      "GR-201207",
+      "2012-07-27",
+      "https://www.sec.gov/Archives/edgar/data/101829/000119312512420409/d421919dex993.htm"
+    ],
+    [
+      "BRCM-201601",
+      "2016-02-01",
+      "UNVERIFIED"
+    ],
+    [
+      "JAVA-201001",
+      "2010-01-27",
+      "https://www.sec.gov/Archives/edgar/data/709519/000119312510017049/d8k.htm"
+    ],
+    [
+      "EP-201205",
+      "2012-05-25",
+      "UNVERIFIED"
+    ],
+    [
+      "COV-201501",
+      "2015-01-27",
+      "UNVERIFIED"
+    ],
+    [
+      "TEG-201506",
+      "2015-06-30",
+      "UNVERIFIED"
+    ],
+    [
+      "CFN-201503",
+      "2015-03-17",
+      "UNVERIFIED"
+    ],
+    [
+      "TE-201606",
+      "2016-07-01",
+      "https://www.sec.gov/Archives/edgar/data/96271/000119312516639262/d210786d8k.htm"
+    ],
+    [
+      "SE-201702",
+      "2017-02-27",
+      "UNVERIFIED"
+    ],
+    [
+      "LLTC-201703",
+      "2017-03-13",
+      "UNVERIFIED"
+    ],
+    [
+      "RHT",
+      "2019-07-09",
+      "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm"
+    ]
+  ]
+}

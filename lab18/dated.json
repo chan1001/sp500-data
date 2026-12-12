@@ -1,0 +1,193 @@
+{
+  "counts": {
+    "sic": 7981,
+    "cash_ttm_margin_change": 4368,
+    "profit_ttm_change": 6300,
+    "reject_cash_ttm_margin_change": 36,
+    "reject_profit_ttm_change": 37,
+    "blocked_sample": [
+      "ABT",
+      "AMD",
+      "AAL",
+      "ADP",
+      "HRB",
+      "CL",
+      "DAL",
+      "FLS",
+      "RVTY",
+      "HUM",
+      "IPG",
+      "LEG"
+    ]
+  },
+  "rows": [
+    {
+      "year": 2009,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2010,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2011,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2012,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2013,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2014,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2015,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2016,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2017,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2018,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2019,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2020,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2021,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2022,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2023,
+      "n": 0,
+      "before_group_min": 0
+    },
+    {
+      "year": 2024,
+      "n": 0,
+      "before_group_min": 0
+    }
+  ],
+  "mean_ic": {},
+  "events": [
+    [
+      "CVC-201606",
+      "2016-06-21",
+      "https://www.sec.gov/Archives/edgar/data/1053112/000094787116001286/ss1506472_8k.htm"
+    ],
+    [
+      "Q-201103",
+      "2011-04-01",
+      "UNVERIFIED"
+    ],
+    [
+      "AGN-201503",
+      "2015-03-17",
+      "UNVERIFIED"
+    ],
+    [
+      "HSP-201509",
+      "2015-09-03",
+      "https://www.sec.gov/Archives/edgar/data/1274057/000127405715000029/hsp8k93v.htm"
+    ],
+    [
+      "FOX-201903",
+      "2019-03-20",
+      "UNVERIFIED"
+    ],
+    [
+      "FOXA-201903",
+      "2019-03-20",
+      "UNVERIFIED"
+    ],
+    [
+      "GR-201207",
+      "2012-07-27",
+      "https://www.sec.gov/Archives/edgar/data/101829/000119312512420409/d421919dex993.htm"
+    ],
+    [
+      "BRCM-201601",
+      "2016-02-01",
+      "UNVERIFIED"
+    ],
+    [
+      "JAVA-201001",
+      "2010-01-27",
+      "https://www.sec.gov/Archives/edgar/data/709519/000119312510017049/d8k.htm"
+    ],
+    [
+      "EP-201205",
+      "2012-05-25",
+      "UNVERIFIED"
+    ],
+    [
+      "COV-201501",
+      "2015-01-27",
+      "UNVERIFIED"
+    ],
+    [
+      "TEG-201506",
+      "2015-06-30",
+      "UNVERIFIED"
+    ],
+    [
+      "CFN-201503",
+      "2015-03-17",
+      "UNVERIFIED"
+    ],
+    [
+      "TE-201606",
+      "2016-07-01",
+      "https://www.sec.gov/Archives/edgar/data/96271/000119312516639262/d210786d8k.htm"
+    ],
+    [
+      "SE-201702",
+      "2017-02-27",
+      "UNVERIFIED"
+    ],
+    [
+      "LLTC-201703",
+      "2017-03-13",
+      "UNVERIFIED"
+    ],
+    [
+      "RHT",
+      "2019-07-09",
+      "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm"
+    ]
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "run_id": 48952198553,
+  "job_id": 150561822862,
+  "executed_commit": "bce657a54bd66eb608a52787c05b47f6765e548c",
+  "result": {
+    "status": "CANDIDATE_ONLY",
+    "sample": {
+      "status": "OK",
+      "n": 200,
+      "fields": [
+        "accessionNumber",
+        "cik",
+        "confidence",
+        "effectiveDelistingDate",
+        "exchange",
+        "exchangeRaw",
+        "fileDate",
+        "filingUrl",
+        "formType",
+        "id",
+        "identifierType",
+        "ingestRunId",
+        "ingestedAt",
+        "isCommonEquity",
+        "isLatestVersion",
+        "issuerName",
+        "resolutionStatus",
+        "resolutionStrategy",
+        "securityType",
+        "supersedes",
+        "ticker",
+        "updatedAt",
+        "version",
+        "year"
+      ],
+      "sha256": "5ca94ee14d82cc03da54639584b5c8d11b821137a41d139e4365b350a28f61e0",
+      "url": "https://api.apify.com/v2/datasets/nKdbdRjuYPmBDPNJT/items?limit=200"
+    },
+    "annual": [
+      {
+        "date": "2009-12-31",
+        "exact_unique": 21,
+        "suffix_candidate": 5,
+        "unresolved": 4
+      },
+      {
+        "date": "2010-12-31",
+        "exact_unique": 22,
+        "suffix_candidate": 5,
+        "unresolved": 3
+      },
+      {
+        "date": "2011-12-30",
+        "exact_unique": 24,
+        "suffix_candidate": 5,
+        "unresolved": 1
+      },
+      {
+        "date": "2012-12-31",
+        "exact_unique": 25,
+        "suffix_candidate": 1,
+        "unresolved": 4
+      },
+      {
+        "date": "2013-12-31",
+        "exact_unique": 26,
+        "suffix_candidate": 2,
+        "unresolved": 2
+      },
+      {
+        "date": "2014-12-31",
+        "exact_unique": 19,
+        "suffix_candidate": 8,
+        "unresolved": 3
+      },
+      {
+        "date": "2015-12-31",
+        "exact_unique": 25,
+        "suffix_candidate": 4,
+        "unresolved": 1
+      },
+      {
+        "date": "2016-12-30",
+        "exact_unique": 27,
+        "suffix_candidate": 3,
+        "unresolved": 0
+      },
+      {
+        "date": "2017-12-29",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2018-12-31",
+        "exact_unique": 28,
+        "suffix_candidate": 0,
+        "unresolved": 2
+      },
+      {
+        "date": "2019-12-31",
+        "exact_unique": 29,
+        "suffix_candidate": 0,
+        "unresolved": 1
+      },
+      {
+        "date": "2020-12-31",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2021-12-31",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2022-12-30",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2023-12-29",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2024-12-31",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2025-12-31",
+        "exact_unique": 30,
+        "suffix_candidate": 0,
+        "unresolved": 0
+      }
+    ],
+    "unique_ciks": 313,
+    "suffix_unique_ciks": 31,
+    "sec_checks": [
+      {
+        "cik": "0000034408",
+        "source_name": "Family Dollar Stores",
+        "sec_name": "FAMILY DOLLAR STORES INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "ffd6bf2df737dcaf8e01d9e9448baa2dcaeb1c222c7baab1c817808ee30afadb"
+      },
+      {
+        "cik": "0000037748",
+        "source_name": "Massey Energy Company",
+        "sec_name": "Alpha Appalachia Holdings, Inc.",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "MASSEY ENERGY CO",
+            "from": "2000-12-15T00:00:00.000Z",
+            "to": "2011-06-14T00:00:00.000Z"
+          },
+          {
+            "name": "FLUOR CORP/DE/",
+            "from": "1994-06-14T00:00:00.000Z",
+            "to": "2000-09-21T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "ef65f411f33583119e62b4fb9b705b2d423120e1dabc47c85107e43a241882d4"
+      },
+      {
+        "cik": "0000042542",
+        "source_name": "Goodrich Corporation",
+        "sec_name": "GOODRICH CORP",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "GOODRICH B F CO",
+            "from": "1994-02-10T00:00:00.000Z",
+            "to": "2001-01-31T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "dfa1a9365db4e5bf1ef042bbbf726aea9421ac0c7d9d70f4a1443bf758ba431f"
+      },
+      {
+        "cik": "0000086144",
+        "source_name": "Safeway Inc.",
+        "sec_name": "SAFEWAY INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "7420a5cb7c55f1ea7b7ba293d29c0ed92f40b7725e6db264e3301f952a410f81"
+      },
+      {
+        "cik": "0000316206",
+        "source_name": "Starwood Hotels & Resorts",
+        "sec_name": "STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "STARWOOD HOTEL & RESORTS WORLDWIDE, INC",
+            "from": "2012-01-04T00:00:00.000Z",
+            "to": "2016-09-23T00:00:00.000Z"
+          },
+          {
+            "name": "STARWOOD HOTEL & RESORTS WORLDWIDE INC",
+            "from": "1998-04-10T00:00:00.000Z",
+            "to": "2011-12-12T00:00:00.000Z"
+          },
+          {
+            "name": "STARWOOD LODGING CORP",
+            "from": "1995-05-08T00:00:00.000Z",
+            "to": "1998-01-26T00:00:00.000Z"
+          },
+          {
+            "name": "HOTEL INVESTORS CORP",
+            "from": "1994-11-04T00:00:00.000Z",
+            "to": "1995-02-13T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "e2affb5bde7fc1bc331b26847ddc7cdc6d2111d8aaabd01edab898b26946d818"
+      },
+      {
+        "cik": "0000350563",
+        "source_name": "TECO Energy",
+        "sec_name": "TECO ENERGY INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "e0e965811c799ead9517ae97de283fc1a23e366af46fd96a8ba5c02869e6e558"
+      },
+      {
+        "cik": "0000709519",
+        "source_name": "Sun Microsystems",
+        "sec_name": "SUN MICROSYSTEMS, INC.",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "SUN MICROSYSTEMS INC",
+            "from": "1994-04-01T00:00:00.000Z",
+            "to": "2005-02-14T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "026002984756ec1ecf72f8241ff946f4b300353d467fac39cba802c3807c3b9e"
+      },
+      {
+        "cik": "0000750556",
+        "source_name": "SunTrust Banks",
+        "sec_name": "SUNTRUST BANKS INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "cfd085cce874c066e93e21c345503784518a502db4c4c3016c25cfa2f1409203"
+      },
+      {
+        "cik": "0000791907",
+        "source_name": "Linear Technology Corp.",
+        "sec_name": "LINEAR TECHNOLOGY CORP /CA/",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "cc222a4fbd8b7bb72bc2e066e2dc0e58f78380e206c81f96f2eabdc4eb32d7ff"
+      },
+      {
+        "cik": "0000794323",
+        "source_name": "Level 3 Communications",
+        "sec_name": "Level 3 Parent, LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "LEVEL 3 COMMUNICATIONS INC",
+            "from": "1998-05-05T00:00:00.000Z",
+            "to": "2017-11-03T00:00:00.000Z"
+          },
+          {
+            "name": "KIEWIT PETER SONS INC",
+            "from": "1994-04-25T00:00:00.000Z",
+            "to": "1998-03-31T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "c7cf4722ea14e75d4a680131c25967a972673dd3d63305e344f383838c8af456"
+      },
+      {
+        "cik": "0000800459",
+        "source_name": "Harman Int'l Industries",
+        "sec_name": "HARMAN INTERNATIONAL INDUSTRIES INC /DE/",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "4494001e03c3018764a9d2d85df51dff1137ad486a679c3d8de046eaa20147b5"
+      },
+      {
+        "cik": "0000850693",
+        "source_name": "Allergan Inc",
+        "sec_name": "ALLERGAN INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "a9316060afeb35650153cfb2878cfca723613a727e1ce018b9fa180ed5f5ea94"
+      },
+      {
+        "cik": "0000865436",
+        "source_name": "Whole Foods Market",
+        "sec_name": "WHOLE FOODS MARKET INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "615786852e22e5bfb9ac7cc60c69d5fdf7c2dc387899da6ad5cfbd141f7b42bd"
+      },
+      {
+        "cik": "0000875159",
+        "source_name": "XL Group",
+        "sec_name": "XL GROUP LTD",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "XL GROUP PLC",
+            "from": "2010-07-01T00:00:00.000Z",
+            "to": "2016-07-13T00:00:00.000Z"
+          },
+          {
+            "name": "XL CAPITAL LTD",
+            "from": "1999-05-21T00:00:00.000Z",
+            "to": "2010-07-01T00:00:00.000Z"
+          },
+          {
+            "name": "EXEL LTD",
+            "from": "1996-02-13T00:00:00.000Z",
+            "to": "1999-02-19T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "3bef6f1466c904469bbce5a90e359dd954463c45fb9698fe39dc8657ca310295"
+      },
+      {
+        "cik": "0000909954",
+        "source_name": "Keurig Green Mountain",
+        "sec_name": "KEURIG GREEN MOUNTAIN, INC.",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "GREEN MOUNTAIN COFFEE ROASTERS INC",
+            "from": "2003-03-04T00:00:00.000Z",
+            "to": "2014-03-06T00:00:00.000Z"
+          },
+          {
+            "name": "GREEN MOUNTAIN COFFEE INC",
+            "from": "1996-05-28T00:00:00.000Z",
+            "to": "2003-02-14T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "5e9e90358020405fdc52f82a6c557b2138f479673a123a90ff0d23d19ba91969"
+      },
+      {
+        "cik": "0000916863",
+        "source_name": "Integrys Energy Group Inc.",
+        "sec_name": "INTEGRYS HOLDING, INC.",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "INTEGRYS ENERGY GROUP, INC.",
+            "from": "2007-02-23T00:00:00.000Z",
+            "to": "2015-06-29T00:00:00.000Z"
+          },
+          {
+            "name": "WPS RESOURCES CORP",
+            "from": "1994-02-08T00:00:00.000Z",
+            "to": "2007-02-21T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "d95fcad28214288f153171d6e2545d01659357b191a55a80ce92c08ead03ab8a"
+      },
+      {
+        "cik": "0001000180",
+        "source_name": "SanDisk Corporation",
+        "sec_name": "SANDISK CORP",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "f2c42efde4edcf7a56d1f93bf0ebba165765cce31279ebbee044ccba7c4751e2"
+      },
+      {
+        "cik": "0001037949",
+        "source_name": "Qwest Communications Int",
+        "sec_name": "QWEST COMMUNICATIONS INTERNATIONAL INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "bf736b22c356c8b8be4279d68c8772ee63ec68c7460e0a421f1fcc996ab85907"
+      },
+      {
+        "cik": "0001053112",
+        "source_name": "Cablevision Systems Corp.",
+        "sec_name": "CABLEVISION SYSTEMS CORP /NY",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "CABLEVISIONS SYSTEM CORP /NY",
+            "from": "1998-03-12T00:00:00.000Z",
+            "to": "1998-03-16T00:00:00.000Z"
+          },
+          {
+            "name": "CSC PARENT CORP",
+            "from": "1998-03-04T00:00:00.000Z",
+            "to": "1998-03-04T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "583f38daeddf3023015fd43cb621ef63a571ef550891603d18e0c1df525e4dc3"
+      },
+      {
+        "cik": "0001054374",
+        "source_name": "Broadcom Corporation",
+        "sec_name": "BROADCOM CORP",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "1af549e1a8bc77ee70616e907032c5e4e864911fe960328223fb8b0004b2c87c"
+      },
+      {
+        "cik": "0001066107",
+        "source_name": "El Paso Corp.",
+        "sec_name": "EL PASO LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "EL PASO CORP/DE",
+            "from": "2001-04-26T00:00:00.000Z",
+            "to": "2017-08-07T00:00:00.000Z"
+          },
+          {
+            "name": "EL PASO ENERGY CORP/DE",
+            "from": "1998-09-04T00:00:00.000Z",
+            "to": "2001-02-06T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "baee7d1c6c64aee05a26d9e52a869d51df8ec3f2850dc6a77ae063b35f116c08"
+      },
+      {
+        "cik": "0001105705",
+        "source_name": "Time Warner Inc.",
+        "sec_name": "WARNER MEDIA, LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "TIME WARNER LLC",
+            "from": "2018-06-15T00:00:00.000Z",
+            "to": "2018-06-18T00:00:00.000Z"
+          },
+          {
+            "name": "TIME WARNER INC.",
+            "from": "2007-12-11T00:00:00.000Z",
+            "to": "2018-06-11T00:00:00.000Z"
+          },
+          {
+            "name": "TIME WARNER INC",
+            "from": "2003-10-01T00:00:00.000Z",
+            "to": "2007-11-09T00:00:00.000Z"
+          },
+          {
+            "name": "AOL TIME WARNER INC",
+            "from": "2000-04-25T00:00:00.000Z",
+            "to": "2003-10-14T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "c6d05eeec2dac0313acc48973961ce5708681cd7ff9722665c741d6d69d2bbfe"
+      },
+      {
+        "cik": "0001122304",
+        "source_name": "Aetna Inc",
+        "sec_name": "AETNA INC /PA/",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "AETNA U S HEALTHCARE INC",
+            "from": "2000-09-01T00:00:00.000Z",
+            "to": "2000-12-01T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "f2c22207aca00690967957a2c89f1461ec42fc2b29ae566713b331ceee0eab63"
+      },
+      {
+        "cik": "0001159297",
+        "source_name": "MeadWestvaco Corporation",
+        "sec_name": "MEADWESTVACO Corp",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "MW HOLDING CORP",
+            "from": "2001-10-05T00:00:00.000Z",
+            "to": "2002-01-25T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "6ba2334b04993de5d45aff6b3e521d1942ed881e03d63916a851412296f4fb57"
+      },
+      {
+        "cik": "0001274057",
+        "source_name": "Hospira Inc.",
+        "sec_name": "HOSPIRA INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "ba7eb299cf9c14dc0ed111cc4dc4aa2ea01e3560ae1ef58c91c318b1d3e2bdd7"
+      },
+      {
+        "cik": "0001275283",
+        "source_name": "Reynolds American Inc.",
+        "sec_name": "REYNOLDS AMERICAN INC",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "4bb75d81f6a2e9b4b65024aac293af7ec54645c440cbde720695bcccdd2af040"
+      },
+      {
+        "cik": "0001373835",
+        "source_name": "Spectra Energy Corp.",
+        "sec_name": "Spectra Energy Corp.",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "Gas SpinCo, Inc.",
+            "from": "2006-09-07T00:00:00.000Z",
+            "to": "2006-10-23T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "e5bba691da160afe95a535d5c1db351739903b6e0eff5f7f56f3baf3561df0fc"
+      },
+      {
+        "cik": "0001377013",
+        "source_name": "Time Warner Cable Inc.",
+        "sec_name": "SPECTRUM MANAGEMENT HOLDING COMPANY, LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "TIME WARNER CABLE INC.",
+            "from": "2006-10-18T00:00:00.000Z",
+            "to": "2016-06-01T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "ef5c4f74cc32f881fe1a9e261aeacefbbdb5e76105afacb11710ceb67506b782"
+      },
+      {
+        "cik": "0001385187",
+        "source_name": "Covidien plc",
+        "sec_name": "Covidien plc",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "Covidien Ltd.",
+            "from": "2007-03-26T00:00:00.000Z",
+            "to": "2009-06-18T00:00:00.000Z"
+          },
+          {
+            "name": "Tyco Healthcare Ltd.",
+            "from": "2007-01-18T00:00:00.000Z",
+            "to": "2007-01-18T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "266de7c019b84d69e5cee59955603d346931daed713ac983b83801340ba7ed10"
+      },
+      {
+        "cik": "0001424847",
+        "source_name": "Lorillard Inc.",
+        "sec_name": "LORILLARD, LLC",
+        "tickers": [],
+        "former_names": [
+          {
+            "name": "LORILLARD, INC.",
+            "from": "2008-02-05T00:00:00.000Z",
+            "to": "2015-06-12T00:00:00.000Z"
+          }
+        ],
+        "status": "OK",
+        "sha256": "aa7522a9e5ce3d6541a0f67729f5d3c039df6dd9683f2349c1d08a2f88b367d3"
+      },
+      {
+        "cik": "0001457543",
+        "source_name": "Carefusion",
+        "sec_name": "CAREFUSION Corp",
+        "tickers": [],
+        "former_names": [],
+        "status": "OK",
+        "sha256": "597547db5efa65895c915e9b5875956d2734533af2b583185bf6303a1eaf0022"
+      }
+    ],
+    "limits": [
+      "No paid Apify call. Public sample only. Suffix date tolerance 62 days is a candidate heuristic, not proven identity. SEC submissions establishes legal issuer metadata, not historical security mapping. No return tests."
+    ]
+  }
+}

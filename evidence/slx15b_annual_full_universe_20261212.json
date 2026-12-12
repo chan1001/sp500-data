@@ -1,0 +1,5210 @@
+{
+  "run_id": 48994129404,
+  "job_id": 150695205032,
+  "result": {
+    "mode": "annual",
+    "coverage": [
+      {
+        "year": 2009,
+        "counts": {
+          "cash_margin_improve": 2,
+          "accrual_improve": 2,
+          "ocf_improve": 2
+        }
+      },
+      {
+        "year": 2010,
+        "counts": {
+          "cash_margin_improve": 12,
+          "accrual_improve": 13,
+          "ocf_improve": 13
+        }
+      },
+      {
+        "year": 2011,
+        "counts": {
+          "cash_margin_improve": 22,
+          "accrual_improve": 24,
+          "ocf_improve": 24
+        }
+      },
+      {
+        "year": 2012,
+        "counts": {
+          "cash_margin_improve": 16,
+          "accrual_improve": 21,
+          "ocf_improve": 21
+        }
+      },
+      {
+        "year": 2013,
+        "counts": {
+          "cash_margin_improve": 14,
+          "accrual_improve": 18,
+          "ocf_improve": 18
+        }
+      },
+      {
+        "year": 2014,
+        "counts": {
+          "cash_margin_improve": 14,
+          "accrual_improve": 15,
+          "ocf_improve": 15
+        }
+      },
+      {
+        "year": 2015,
+        "counts": {
+          "cash_margin_improve": 13,
+          "accrual_improve": 17,
+          "ocf_improve": 17
+        }
+      },
+      {
+        "year": 2016,
+        "counts": {
+          "cash_margin_improve": 16,
+          "accrual_improve": 18,
+          "ocf_improve": 18
+        }
+      },
+      {
+        "year": 2017,
+        "counts": {
+          "cash_margin_improve": 21,
+          "accrual_improve": 21,
+          "ocf_improve": 21
+        }
+      },
+      {
+        "year": 2018,
+        "counts": {
+          "cash_margin_improve": 17,
+          "accrual_improve": 20,
+          "ocf_improve": 20
+        }
+      },
+      {
+        "year": 2019,
+        "counts": {
+          "cash_margin_improve": 24,
+          "accrual_improve": 26,
+          "ocf_improve": 26
+        }
+      },
+      {
+        "year": 2020,
+        "counts": {
+          "cash_margin_improve": 27,
+          "accrual_improve": 27,
+          "ocf_improve": 27
+        }
+      },
+      {
+        "year": 2021,
+        "counts": {
+          "cash_margin_improve": 21,
+          "accrual_improve": 22,
+          "ocf_improve": 22
+        }
+      },
+      {
+        "year": 2022,
+        "counts": {
+          "cash_margin_improve": 21,
+          "accrual_improve": 24,
+          "ocf_improve": 24
+        }
+      },
+      {
+        "year": 2023,
+        "counts": {
+          "cash_margin_improve": 28,
+          "accrual_improve": 28,
+          "ocf_improve": 28
+        }
+      },
+      {
+        "year": 2024,
+        "counts": {
+          "cash_margin_improve": 27,
+          "accrual_improve": 28,
+          "ocf_improve": 28
+        }
+      },
+      {
+        "year": 2025,
+        "counts": {
+          "cash_margin_improve": 30,
+          "accrual_improve": 30,
+          "ocf_improve": 30
+        }
+      }
+    ],
+    "results": [
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 6,
+        "delta": 0.015898994272707904,
+        "cagr": 0.234969144430762,
+        "baseline": 0.2187581995403538,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.003779269496230711,
+          0.04061863257516295
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03179798854541581,
+          "cagr": 0.28758028375635036,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 6,
+        "delta": 0.01580360030707166,
+        "cagr": 0.22755932956417735,
+        "baseline": 0.2114456503431117,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.0037565938792533254,
+          0.04037492077971199
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03160720061414332,
+          "cagr": 0.2798548020538123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 6,
+        "delta": 0.015898994272707904,
+        "cagr": 0.17152299575107688,
+        "baseline": 0.15614488302039775,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.003779269496230711,
+          0.04061863257516295
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03179798854541581,
+          "cagr": 0.28758028375635036,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 6,
+        "delta": 0.01580360030707166,
+        "cagr": 0.16449385777657044,
+        "baseline": 0.14920801372227532,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.0037565938792533254,
+          0.04037492077971199
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03160720061414332,
+          "cagr": 0.2798548020538123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 1,
+        "delta": 0.0004075576844662712,
+        "cagr": 0.2192703183362461,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012226730533988137
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0008151153689325424,
+          "cagr": 0.25505311839248,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 1,
+        "delta": 0.0004051123383594715,
+        "cagr": 0.21195469642622866,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012153370150784146
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.000810224676718943,
+          "cagr": 0.2475227996821252,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 1,
+        "delta": 0.0004075576844662712,
+        "cagr": 0.1566306918753395,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012226730533988137
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0008151153689325424,
+          "cagr": 0.25505311839248,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 1,
+        "delta": 0.0004051123383594715,
+        "cagr": 0.14969090772408733,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012153370150784146
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.000810224676718943,
+          "cagr": 0.2475227996821252,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 8,
+        "delta": -0.03081889048778263,
+        "cagr": 0.18385584000874977,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.07020946110180297,
+          0.002365646655049042
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": -0.008881959540980117,
+          "cagr": 0.17501270317446238,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05275582143458514,
+          "cagr": 0.19276553022485032,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 8,
+        "delta": -0.030633977144855926,
+        "cagr": 0.17675270496869722,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.06978820433519213,
+          0.002351452775118737
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": -0.008828667783734229,
+          "cagr": 0.16796262695541575,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05243928650597762,
+          "cagr": 0.18560893704350123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 8,
+        "changed": 8,
+        "delta": -0.03081889048778262,
+        "cagr": 0.1221495958022989,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.07020946110180296,
+          0.0023656466550490488
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": -0.008881959540980103,
+          "cagr": 0.055714374242425535,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05275582143458514,
+          "cagr": 0.19276553022485032,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 8,
+        "changed": 8,
+        "delta": -0.03063397714485592,
+        "cagr": 0.11541669822748513,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.06978820433519212,
+          0.002351452775118744
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": -0.008828667783734215,
+          "cagr": 0.04938008799697102,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05243928650597762,
+          "cagr": 0.18560893704350123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 3,
+        "delta": 0.008713985488168832,
+        "cagr": 0.22624663506200848,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.019457185133792895
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017427970976337664,
+          "cagr": 0.2694563177306142,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 3,
+        "delta": 0.008661701575239808,
+        "cagr": 0.21888915525163632,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.01934044202299011
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017323403150479616,
+          "cagr": 0.26183957982423034,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 3,
+        "delta": 0.008713985488168832,
+        "cagr": 0.1632486025387192,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.019457185133792895
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017427970976337664,
+          "cagr": 0.2694563177306142,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 3,
+        "delta": 0.008661701575239808,
+        "cagr": 0.15626911092348683,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.01934044202299011
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017323403150479616,
+          "cagr": 0.26183957982423034,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.2187581995403538,
+        "baseline": 0.2187581995403538,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.2539990431790866,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.2114456503431117,
+        "baseline": 0.2114456503431117,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.24647504892001204,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.15614488302039775,
+        "baseline": 0.15614488302039775,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.2539990431790866,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.14920801372227532,
+        "baseline": 0.14920801372227532,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.24647504892001204,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 5,
+        "delta": -0.01305592351377488,
+        "cagr": 0.20740396913968362,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.05757116863971051,
+          0.0182960469407958
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02611184702754976,
+          "cagr": 0.23074279608085035,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 5,
+        "delta": -0.012977587972692231,
+        "cagr": 0.20015954532484548,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.05722574162787224,
+          0.018186270659151002
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.025955175945384462,
+          "cagr": 0.22335833930436522,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 4,
+        "changed": 5,
+        "delta": -0.01305592351377488,
+        "cagr": 0.14537397261067064,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.05757116863971051,
+          0.0182960469407958
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02611184702754976,
+          "cagr": 0.23074279608085035,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 4,
+        "changed": 5,
+        "delta": -0.012977587972692231,
+        "cagr": 0.13850172877500655,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.05722574162787224,
+          0.018186270659151002
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.025955175945384462,
+          "cagr": 0.22335833930436522,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 6,
+        "delta": 0.015898994272707904,
+        "cagr": 0.234969144430762,
+        "baseline": 0.2187581995403538,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.003779269496230711,
+          0.04061863257516295
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03179798854541581,
+          "cagr": 0.28758028375635036,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 6,
+        "delta": 0.01580360030707166,
+        "cagr": 0.22755932956417735,
+        "baseline": 0.2114456503431117,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.0037565938792533254,
+          0.04037492077971199
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03160720061414332,
+          "cagr": 0.2798548020538123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 6,
+        "delta": 0.015898994272707904,
+        "cagr": 0.17152299575107688,
+        "baseline": 0.15614488302039775,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.003779269496230711,
+          0.04061863257516295
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03179798854541581,
+          "cagr": 0.28758028375635036,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 6,
+        "delta": 0.01580360030707166,
+        "cagr": 0.16449385777657044,
+        "baseline": 0.14920801372227532,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.0037565938792533254,
+          0.04037492077971199
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.03160720061414332,
+          "cagr": 0.2798548020538123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 1,
+        "delta": 0.0004075576844662712,
+        "cagr": 0.2192703183362461,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012226730533988137
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0008151153689325424,
+          "cagr": 0.25505311839248,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 1,
+        "delta": 0.0004051123383594715,
+        "cagr": 0.21195469642622866,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012153370150784146
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.000810224676718943,
+          "cagr": 0.2475227996821252,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 1,
+        "delta": 0.0004075576844662712,
+        "cagr": 0.1566306918753395,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012226730533988137
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0008151153689325424,
+          "cagr": 0.25505311839248,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 1,
+        "delta": 0.0004051123383594715,
+        "cagr": 0.14969090772408733,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0012153370150784146
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.000810224676718943,
+          "cagr": 0.2475227996821252,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 7,
+        "delta": -0.02637791071729257,
+        "cagr": 0.18862945448111468,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 4,
+        "ci": [
+          -0.06670051233279269,
+          0.0068066264255391
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05275582143458514,
+          "cagr": 0.19276553022485032,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 7,
+        "delta": -0.02621964325298881,
+        "cagr": 0.1814976777542281,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 4,
+        "ci": [
+          -0.0663003092587959,
+          0.006765786666985851
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05243928650597762,
+          "cagr": 0.18560893704350123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 7,
+        "changed": 7,
+        "delta": -0.02637791071729257,
+        "cagr": 0.1275639926967862,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 4,
+        "ci": [
+          -0.06670051233279269,
+          0.0068066264255391
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05275582143458514,
+          "cagr": 0.19276553022485032,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 7,
+        "changed": 7,
+        "delta": -0.02621964325298881,
+        "cagr": 0.12079860874060544,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 4,
+        "ci": [
+          -0.0663003092587959,
+          0.006765786666985851
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.05243928650597762,
+          "cagr": 0.18560893704350123,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 3,
+        "delta": 0.008713985488168832,
+        "cagr": 0.22624663506200848,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.019457185133792895
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017427970976337664,
+          "cagr": 0.2694563177306142,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 3,
+        "delta": 0.008661701575239808,
+        "cagr": 0.21888915525163632,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.01934044202299011
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017323403150479616,
+          "cagr": 0.26183957982423034,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 3,
+        "delta": 0.008713985488168832,
+        "cagr": 0.1632486025387192,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.019457185133792895
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017427970976337664,
+          "cagr": 0.2694563177306142,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 3,
+        "delta": 0.008661701575239808,
+        "cagr": 0.15626911092348683,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.01934044202299011
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.017323403150479616,
+          "cagr": 0.26183957982423034,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.2187581995403538,
+        "baseline": 0.2187581995403538,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.2539990431790866,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.2114456503431117,
+        "baseline": 0.2114456503431117,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.24647504892001204,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.15614488302039775,
+        "baseline": 0.15614488302039775,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.2539990431790866,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 0,
+        "delta": 0,
+        "cagr": 0.14920801372227532,
+        "baseline": 0.14920801372227532,
+        "wins": 0,
+        "losses": 0,
+        "ci": [
+          0,
+          0
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.24647504892001204,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 4,
+        "delta": -0.01294857235618481,
+        "cagr": 0.20749415093595358,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.05746381748212044,
+          0.018618100413566013
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02589714471236962,
+          "cagr": 0.2309266529239853,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 4,
+        "delta": -0.01287088092204769,
+        "cagr": 0.20024918603033792,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.057119034577227695,
+          0.018506391811084627
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02574176184409538,
+          "cagr": 0.22354109300644143,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 3,
+        "changed": 4,
+        "delta": -0.01294857235618481,
+        "cagr": 0.14545952134571793,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.05746381748212044,
+          0.018618100413566013
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02589714471236962,
+          "cagr": 0.2309266529239853,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "cash_margin_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 3,
+        "changed": 4,
+        "delta": -0.01287088092204769,
+        "cagr": 0.1385867642176437,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.057119034577227695,
+          0.018506391811084627
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02574176184409538,
+          "cagr": 0.22354109300644143,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 12,
+        "delta": 0.008950654890136175,
+        "cagr": 0.22930124778896732,
+        "baseline": 0.2187581995403538,
+        "wins": 6,
+        "losses": 3,
+        "ci": [
+          -0.018483271223073708,
+          0.03366873735230641
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0.008236885559026269,
+          "cagr": 0.1916641325065216,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.009664424221246082,
+          "cagr": 0.2681270809392611,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 12,
+        "delta": 0.008896950960795368,
+        "cagr": 0.2219254403022335,
+        "baseline": 0.2114456503431117,
+        "wins": 6,
+        "losses": 3,
+        "ci": [
+          -0.018372371595735265,
+          0.03346672492819259
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0.008187464245672127,
+          "cagr": 0.18451414771148222,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.009606437675918608,
+          "cagr": 0.2605183184536255,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 12,
+        "delta": -0.0022751603584572344,
+        "cagr": 0.15446008436474812,
+        "baseline": 0.15614488302039775,
+        "wins": 6,
+        "losses": 3,
+        "ci": [
+          -0.047139198613590935,
+          0.03183640434895933
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0.008236885559026269,
+          "cagr": 0.07236662605460387,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.012787206275940738,
+          "cagr": 0.24283808728265832,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 12,
+        "delta": -0.0022615093963064756,
+        "cagr": 0.14753332385855966,
+        "baseline": 0.14920801372227532,
+        "wins": 6,
+        "losses": 3,
+        "ci": [
+          -0.046856363421909374,
+          0.03164538592286556
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0.008187464245672127,
+          "cagr": 0.06593242629827634,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.012710483038285078,
+          "cagr": 0.23538105875896242,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.22148555745689036,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.21415664411214896,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.15873212378772816,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.15177973104500175,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 15,
+        "delta": -0.02157029265404254,
+        "cagr": 0.19365169166896234,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 7,
+        "ci": [
+          -0.05489767647543418,
+          0.009934352178008823
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0.006379985638188812,
+          "cagr": 0.19042829208914935,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04952057094627389,
+          "cagr": 0.1968838194560265,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 15,
+        "delta": -0.02144087089811829,
+        "cagr": 0.18648978151894857,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 7,
+        "ci": [
+          -0.054568290416581566,
+          0.009874746064940737
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0.006341705724359686,
+          "cagr": 0.18328572233661444,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.049223447520596264,
+          "cagr": 0.1897025165392905,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 15,
+        "delta": -0.02157029265404254,
+        "cagr": 0.13232821403965334,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 7,
+        "ci": [
+          -0.05489767647543418,
+          0.009934352178008823
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0.006379985638188812,
+          "cagr": 0.07125450563193758,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04952057094627389,
+          "cagr": 0.1968838194560265,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 15,
+        "delta": -0.02144087089811829,
+        "cagr": 0.12553424475541552,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 7,
+        "ci": [
+          -0.054568290416581566,
+          0.009874746064940737
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0.006341705724359686,
+          "cagr": 0.0648269785981459,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.049223447520596264,
+          "cagr": 0.1897025165392905,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 7,
+        "delta": -0.0007194587169719879,
+        "cagr": 0.21714471779404887,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022852658614829574,
+          0.01735189679855681
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014389174339439759,
+          "cagr": 0.2506809686551741,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 7,
+        "delta": -0.0007151419646701518,
+        "cagr": 0.20984184948728468,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022715542663140575,
+          0.017247785417765463
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014302839293403036,
+          "cagr": 0.24317688284324301,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 7,
+        "delta": -0.0007194587169719879,
+        "cagr": 0.15461429338781874,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022852658614829574,
+          0.01735189679855681
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014389174339439759,
+          "cagr": 0.2506809686551741,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 7,
+        "delta": -0.0007151419646701518,
+        "cagr": 0.14768660762749186,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022715542663140575,
+          0.017247785417765463
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014302839293403036,
+          "cagr": 0.24317688284324301,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.22148555745689036,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.21415664411214896,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.15873212378772816,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.15177973104500175,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": -0.014423517734926339,
+        "cagr": 0.20204049666291435,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.04091421031058562,
+          0.01068188118826982
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.028847035469852678,
+          "cagr": 0.21983278777443993,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": -0.014336976628516795,
+        "cagr": 0.19482825368293688,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.0406687250487221,
+          0.010617789901140179
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02867395325703359,
+          "cagr": 0.21251379104779344,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": -0.014423517734926339,
+        "cagr": 0.14028604683378054,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.04091421031058562,
+          0.01068188118826982
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.028847035469852678,
+          "cagr": 0.21983278777443993,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": -0.014336976628516795,
+        "cagr": 0.13344433055277793,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.0406687250487221,
+          0.010617789901140179
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02867395325703359,
+          "cagr": 0.21251379104779344,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 10,
+        "delta": 0.004832212110623041,
+        "cagr": 0.22560447076465828,
+        "baseline": 0.2187581995403538,
+        "wins": 4,
+        "losses": 3,
+        "ci": [
+          -0.02171407712092964,
+          0.029834243598689747
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.009664424221246082,
+          "cagr": 0.2681270809392611,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 10,
+        "delta": 0.004803218837959304,
+        "cagr": 0.21825084394007055,
+        "baseline": 0.2114456503431117,
+        "wins": 4,
+        "losses": 3,
+        "ci": [
+          -0.021583792658204044,
+          0.029655238137097605
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.009606437675918608,
+          "cagr": 0.2605183184536255,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 10,
+        "delta": -0.006393603137970369,
+        "cagr": 0.15098837104546425,
+        "baseline": 0.15614488302039775,
+        "wins": 4,
+        "losses": 3,
+        "ci": [
+          -0.04905620105728531,
+          0.028060468127527036
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.012787206275940738,
+          "cagr": 0.24283808728265832,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 10,
+        "delta": -0.006355241519142539,
+        "cagr": 0.14408244081919142,
+        "baseline": 0.14920801372227532,
+        "wins": 4,
+        "losses": 3,
+        "ci": [
+          -0.048761863850941584,
+          0.02789210531876188
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.012710483038285078,
+          "cagr": 0.23538105875896242,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.22148555745689036,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.21415664411214896,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.15873212378772816,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.15177973104500175,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 12,
+        "delta": -0.02447069555958612,
+        "cagr": 0.1909351837299329,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 6,
+        "ci": [
+          -0.056345312869925966,
+          0.005091003779917794
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04894139111917224,
+          "cagr": 0.19739752348910677,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 12,
+        "delta": -0.0243238713862286,
+        "cagr": 0.18378957262755335,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 6,
+        "ci": [
+          -0.05600724099270639,
+          0.005060457757238276
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0486477427724572,
+          "cagr": 0.190213138348172,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 12,
+        "delta": -0.02447069555958612,
+        "cagr": 0.1297512658356721,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 6,
+        "ci": [
+          -0.056345312869925966,
+          0.005091003779917794
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04894139111917224,
+          "cagr": 0.19739752348910677,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 12,
+        "delta": -0.0243238713862286,
+        "cagr": 0.1229727582406579,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 6,
+        "ci": [
+          -0.05600724099270639,
+          0.005060457757238276
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0486477427724572,
+          "cagr": 0.190213138348172,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 7,
+        "delta": -0.0007194587169719879,
+        "cagr": 0.21714471779404887,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022852658614829574,
+          0.01735189679855681
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014389174339439759,
+          "cagr": 0.2506809686551741,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 7,
+        "delta": -0.0007151419646701518,
+        "cagr": 0.20984184948728468,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022715542663140575,
+          0.017247785417765463
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014302839293403036,
+          "cagr": 0.24317688284324301,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 7,
+        "delta": -0.0007194587169719879,
+        "cagr": 0.15461429338781874,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022852658614829574,
+          0.01735189679855681
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014389174339439759,
+          "cagr": 0.2506809686551741,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 7,
+        "delta": -0.0007151419646701518,
+        "cagr": 0.14768660762749186,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 2,
+        "ci": [
+          -0.022715542663140575,
+          0.017247785417765463
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0014302839293403036,
+          "cagr": 0.24317688284324301,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.22148555745689036,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.21415664411214896,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 2,
+        "delta": 0.0020957462097054985,
+        "cagr": 0.15873212378772816,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.011868103796523422,
+          0.01605959621593442
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.004191492419410997,
+          "cagr": 0.2596177639439661,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 2,
+        "delta": 0.0020831717324472643,
+        "cagr": 0.15177973104500175,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 1,
+        "ci": [
+          -0.01179689517374427,
+          0.0159632386386388
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0041663434648945286,
+          "cagr": 0.25206005736030246,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 8,
+        "delta": -0.014133927821375514,
+        "cagr": 0.20229842763250483,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.04091421031058562,
+          0.01068188118826982
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.028267855642751027,
+          "cagr": 0.22035634153344041,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 8,
+        "delta": -0.014049124254447265,
+        "cagr": 0.19508463706670964,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.0406687250487221,
+          0.010617789901140179
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02809824850889453,
+          "cagr": 0.21303420348423985,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 8,
+        "delta": -0.014133927821375514,
+        "cagr": 0.14053072668149524,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.04091421031058562,
+          0.01068188118826982
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.028267855642751027,
+          "cagr": 0.22035634153344041,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "accrual_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 8,
+        "delta": -0.014049124254447265,
+        "cagr": 0.13368754232140612,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 3,
+        "ci": [
+          -0.0406687250487221,
+          0.010617789901140179
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02809824850889453,
+          "cagr": 0.21303420348423985,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.0051392259535384816,
+        "cagr": 0.21212188007692667,
+        "baseline": 0.2187581995403538,
+        "wins": 4,
+        "losses": 5,
+        "ci": [
+          -0.03133073933446272,
+          0.017447817094453158
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0.010155365729850846,
+          "cagr": 0.19402145176295882,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02043381763692781,
+          "cagr": 0.23049669668154493,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.005108390597817251,
+        "cagr": 0.2048491487964652,
+        "baseline": 0.2114456503431117,
+        "wins": 4,
+        "losses": 5,
+        "ci": [
+          -0.031142754898455957,
+          0.017343130191886387
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0.010094433535471764,
+          "cagr": 0.1868573230523809,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.020311214731106267,
+          "cagr": 0.22311371650145562,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.016365041202131884,
+        "cagr": 0.13848937212167,
+        "baseline": 0.15614488302039775,
+        "wins": 4,
+        "losses": 5,
+        "ci": [
+          -0.05914413858663664,
+          0.014887063234805147
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0.01015536572985086,
+          "cagr": 0.07479523548301859,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04288544813411463,
+          "cagr": 0.20595812824895354,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.016266850954919095,
+        "cagr": 0.13165843588893988,
+        "baseline": 0.14920801372227532,
+        "wins": 4,
+        "losses": 5,
+        "ci": [
+          -0.05878927375511682,
+          0.014797740855396299
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0.010094433535471764,
+          "cagr": 0.06834646407012057,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04262813544530995,
+          "cagr": 0.19872237947945992,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.00843735579243348,
+        "cagr": 0.22660366286515776,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0244969520083679
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01687471158486696,
+          "cagr": 0.2701956423780558,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.008386731657678871,
+        "cagr": 0.21924404088796678,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.02434997029631767
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.016773463315357742,
+          "cagr": 0.2625744685237874,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.00843735579243348,
+        "cagr": 0.16358728815155277,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0244969520083679
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01687471158486696,
+          "cagr": 0.2701956423780558,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 2,
+        "delta": 0.008386731657678871,
+        "cagr": 0.1566057644226433,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.02434997029631767
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.016773463315357742,
+          "cagr": 0.2625744685237874,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.03410008350407074,
+        "cagr": 0.18319292619128769,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.08579875633254033,
+          0.008680465617191713
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0.0024594506360432755,
+          "cagr": 0.187183672856706,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.07065961764418476,
+          "cagr": 0.1792155945174263,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.03389548300304632,
+        "cagr": 0.17609376863413995,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.08528396379454509,
+          0.008628382823488545
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0.0024446939322270156,
+          "cagr": 0.18006057081956572,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.07023565993831965,
+          "cagr": 0.17214030095032173,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.03410008350407074,
+        "cagr": 0.12240676432609732,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.08579875633254033,
+          0.008680465617191713
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0.0024594506360432755,
+          "cagr": 0.06833470525848129,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.07065961764418476,
+          "cagr": 0.1792155945174263,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 12,
+        "changed": 13,
+        "delta": -0.03389548300304632,
+        "cagr": 0.11567232374014069,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 5,
+        "ci": [
+          -0.08528396379454509,
+          0.008628382823488545
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0.0024446939322270156,
+          "cagr": 0.061924697026930264,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.07023565993831965,
+          "cagr": 0.17214030095032173,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": 0.0008116575785592911,
+        "cagr": 0.21933896524096164,
+        "baseline": 0.2187581995403538,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.02045304628129259,
+          0.02078999038536114
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0.0017499654526595687,
+          "cagr": 0.18631711802418338,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0001266502955409865,
+          "cagr": 0.253279995344879,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": 0.0008067876330879326,
+        "cagr": 0.21202293144951567,
+        "baseline": 0.2114456503431117,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.02033032800360482,
+          0.02066525044304897
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0.0017394656599436231,
+          "cagr": 0.17919921531603844,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.000125890393767758,
+          "cagr": 0.24576031537280962,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": 0.000811657578559298,
+        "cagr": 0.15686119583227498,
+        "baseline": 0.15614488302039775,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.020453046281292582,
+          0.020789990385361147
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0.0017499654526595826,
+          "cagr": 0.06786019995013048,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0001266502955409865,
+          "cagr": 0.253279995344879,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 8,
+        "delta": 0.0008067876330879326,
+        "cagr": 0.14992002865728127,
+        "baseline": 0.14920801372227532,
+        "wins": 3,
+        "losses": 2,
+        "ci": [
+          -0.02033032800360482,
+          0.02066525044304897
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0.0017394656599436231,
+          "cagr": 0.061453038750429734,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.000125890393767758,
+          "cagr": 0.24576031537280962,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 1,
+        "delta": 0.00802979810796721,
+        "cagr": 0.22608846391262305,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.024089394323901628
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01605959621593442,
+          "cagr": 0.26912884948844007,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 1,
+        "delta": 0.0079816193193194,
+        "cagr": 0.2187319331291473,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0239448579579582
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0159632386386388,
+          "cagr": 0.26151407639150936,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 1,
+        "delta": 0.00802979810796721,
+        "cagr": 0.1630985573820405,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.024089394323901628
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01605959621593442,
+          "cagr": 0.26912884948844007,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 1,
+        "delta": 0.0079816193193194,
+        "cagr": 0.15611996603774836,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0239448579579582
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0159632386386388,
+          "cagr": 0.26151407639150936,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 6,
+        "delta": -0.02200782161857469,
+        "cagr": 0.20052626557977216,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 2,
+        "ci": [
+          -0.07035821725067005,
+          0.013238375301645705
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04401564323714938,
+          "cagr": 0.21676143483533616,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 6,
+        "delta": -0.021875774688863245,
+        "cagr": 0.19332310798629337,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 2,
+        "ci": [
+          -0.06993606794716603,
+          0.013158945049835821
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04375154937772649,
+          "cagr": 0.20946086622632398,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 6,
+        "changed": 6,
+        "delta": -0.02200782161857469,
+        "cagr": 0.13884960889297693,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 2,
+        "ci": [
+          -0.07035821725067005,
+          0.013238375301645705
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04401564323714938,
+          "cagr": 0.21676143483533616,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "broad",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 6,
+        "changed": 6,
+        "delta": -0.021875774688863245,
+        "cagr": 0.132016511239619,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 2,
+        "ci": [
+          -0.06993606794716603,
+          0.013158945049835821
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04375154937772649,
+          "cagr": 0.20946086622632398,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.0006041451111294394,
+        "cagr": 0.21491102346783286,
+        "baseline": 0.2187581995403538,
+        "wins": 3,
+        "losses": 3,
+        "ci": [
+          -0.02368663624634379,
+          0.020292638205188035
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0012082902222588787,
+          "cagr": 0.24609470128574484,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.0006005202404626778,
+        "cagr": 0.20762155732702592,
+        "baseline": 0.2114456503431117,
+        "wins": 3,
+        "losses": 3,
+        "ci": [
+          -0.02354451642886571,
+          0.020170882375956878
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0012010404809253555,
+          "cagr": 0.23861813307803037,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.01182996035972285,
+        "cagr": 0.14094595215859895,
+        "baseline": 0.15614488302039775,
+        "wins": 3,
+        "losses": 3,
+        "ci": [
+          -0.05468136816528643,
+          0.018299924142900464
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0236599207194457,
+          "cagr": 0.22124507740341182,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.011758980597564521,
+        "cagr": 0.13410027644564737,
+        "baseline": 0.14920801372227532,
+        "wins": 3,
+        "losses": 3,
+        "ci": [
+          -0.05435327995629471,
+          0.018190124598043034
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.023517961195129042,
+          "cagr": 0.2139176069389912,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.00843735579243348,
+        "cagr": 0.22660366286515776,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0244969520083679
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01687471158486696,
+          "cagr": 0.2701956423780558,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.008386731657678871,
+        "cagr": 0.21924404088796678,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.02434997029631767
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.016773463315357742,
+          "cagr": 0.2625744685237874,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.00843735579243348,
+        "cagr": 0.16358728815155277,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0244969520083679
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01687471158486696,
+          "cagr": 0.2701956423780558,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 2,
+        "delta": 0.008386731657678871,
+        "cagr": 0.1566057644226433,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 0,
+        "ci": [
+          0,
+          0.02434997029631767
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.016773463315357742,
+          "cagr": 0.2625744685237874,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.02467196389755385,
+        "cagr": 0.18968146341144188,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 3,
+        "ci": [
+          -0.07324014802129193,
+          0.014141206587546105
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0493439277951077,
+          "cagr": 0.1948778037711223,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.02452393211416852,
+        "cagr": 0.18254337463097325,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 3,
+        "ci": [
+          -0.07280070713316417,
+          0.014056359348020839
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04904786422833704,
+          "cagr": 0.18770853694849565,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.02467196389755385,
+        "cagr": 0.12856195500148937,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 3,
+        "ci": [
+          -0.07324014802129193,
+          0.014141206587546105
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.0493439277951077,
+          "cagr": 0.1948778037711223,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 18,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 9,
+        "changed": 8,
+        "delta": -0.02452393211416852,
+        "cagr": 0.12179058327148051,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 3,
+        "ci": [
+          -0.07280070713316417,
+          0.014056359348020839
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.04904786422833704,
+          "cagr": 0.18770853694849565,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": 0.009549438559563972,
+        "cagr": 0.22610679806444867,
+        "baseline": 0.2187581995403538,
+        "wins": 3,
+        "losses": 1,
+        "ci": [
+          -0.006372950296695323,
+          0.027557151445100778
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.019098877119127944,
+          "cagr": 0.2691668052733094,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": 0.009492141928206577,
+        "cagr": 0.21875015727606195,
+        "baseline": 0.2114456503431117,
+        "wins": 3,
+        "losses": 1,
+        "ci": [
+          -0.006334712594915137,
+          0.027391808536430126
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.018984283856413153,
+          "cagr": 0.26155180444166937,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": 0.009549438559563972,
+        "cagr": 0.16311594962262266,
+        "baseline": 0.15614488302039775,
+        "wins": 3,
+        "losses": 1,
+        "ci": [
+          -0.006372950296695323,
+          0.027557151445100778
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.019098877119127944,
+          "cagr": 0.2691668052733094,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.25,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": 0.009492141928206577,
+        "cagr": 0.15613725392488687,
+        "baseline": 0.14920801372227532,
+        "wins": 3,
+        "losses": 1,
+        "ci": [
+          -0.006334712594915137,
+          0.027391808536430126
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.018984283856413153,
+          "cagr": 0.26155180444166937,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 1,
+        "delta": 0.00802979810796721,
+        "cagr": 0.22608846391262305,
+        "baseline": 0.2187581995403538,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.024089394323901628
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01605959621593442,
+          "cagr": 0.26912884948844007,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 1,
+        "delta": 0.0079816193193194,
+        "cagr": 0.2187319331291473,
+        "baseline": 0.2114456503431117,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0239448579579582
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0159632386386388,
+          "cagr": 0.26151407639150936,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 1,
+        "delta": 0.00802979810796721,
+        "cagr": 0.1630985573820405,
+        "baseline": 0.15614488302039775,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.024089394323901628
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.01605959621593442,
+          "cagr": 0.26912884948844007,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "blend",
+        "weight": 0.1,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 1,
+        "delta": 0.0079816193193194,
+        "cagr": 0.15611996603774836,
+        "baseline": 0.14920801372227532,
+        "wins": 1,
+        "losses": 0,
+        "ci": [
+          0,
+          0.0239448579579582
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": 0.0159632386386388,
+          "cagr": 0.26151407639150936,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": -0.01134997669403616,
+        "cagr": 0.2084725946505681,
+        "baseline": 0.2187581995403538,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.061513123873172273,
+          0.023896220226184234
+        ],
+        "worst": -0.26245769954782694,
+        "baseline_worst": -0.26245769954782694,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.18450772113923808,
+          "baseline": 0.18450772113923808
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02269995338807232,
+          "cagr": 0.23292232372861554,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": -0.01128187683387194,
+        "cagr": 0.20122175908266482,
+        "baseline": 0.2114456503431117,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.06114404512993324,
+          0.023752842904827126
+        ],
+        "worst": -0.26688295335054,
+        "baseline_worst": -0.26688295335054,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.17740067481240263,
+          "baseline": 0.17740067481240263
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02256375366774388,
+          "cagr": 0.2255247897862438,
+          "baseline": 0.24647504892001204
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 0,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": -0.01134997669403616,
+        "cagr": 0.1463876978243679,
+        "baseline": 0.15614488302039775,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.061513123873172273,
+          0.023896220226184234
+        ],
+        "worst": -0.4121699674244915,
+        "baseline_worst": -0.4121699674244915,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.0659266430902341,
+          "baseline": 0.0659266430902341
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02269995338807232,
+          "cagr": 0.23292232372861554,
+          "baseline": 0.2539990431790866
+        }
+      },
+      {
+        "factor": "ocf_improve",
+        "tier": "strict",
+        "gate": 24,
+        "method": "veto",
+        "weight": 0,
+        "scenario": "ret_stress",
+        "bp": 30,
+        "n": 16,
+        "active": 5,
+        "changed": 6,
+        "delta": -0.01128187683387194,
+        "cagr": 0.1395093716374216,
+        "baseline": 0.14920801372227532,
+        "wins": 2,
+        "losses": 1,
+        "ci": [
+          -0.06114404512993324,
+          0.023752842904827126
+        ],
+        "worst": -0.4156969476199446,
+        "baseline_worst": -0.4156969476199446,
+        "early": {
+          "n": 8,
+          "delta": 0,
+          "cagr": 0.05953108323169265,
+          "baseline": 0.05953108323169265
+        },
+        "late": {
+          "n": 8,
+          "delta": -0.02256375366774388,
+          "cagr": 0.2255247897862438,
+          "baseline": 0.24647504892001204
+        }
+      }
+    ],
+    "permutation": [
+      {
+        "factor": "cash_margin_improve",
+        "actual": 0.01589899427270791,
+        "null_mean": 0.0037368960718198,
+        "fraction_null_ge_actual": 0.17
+      },
+      {
+        "factor": "accrual_improve",
+        "actual": 0.00895065489013619,
+        "null_mean": -0.005504469971344823,
+        "fraction_null_ge_actual": 0.142
+      },
+      {
+        "factor": "ocf_improve",
+        "actual": -0.005139225953538471,
+        "null_mean": -0.004708817513848179,
+        "fraction_null_ge_actual": 0.508
+      }
+    ],
+    "limits": [
+      "Full Top30 each year, no sample-year skipping; missing scores neutral, below gate fallback pure momentum. Annual return snapshots omit first trading-day gap between cohorts and cash interest, not continuous daily NAV. Cost 30bps per side assumes entire sleeve round trip, equal drag. Retrospective candidate identity and last-mark/zero-recovery assumptions. Permutation descriptive, not independent OOS or multiplicity-adjusted. No new production changes."
+    ]
+  }
+}

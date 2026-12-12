@@ -5,11 +5,11 @@ import numpy as np,pandas as pd
 from pqm_signal_lab_sl04a import load
 from normalize import read,prepare,F,P
 from collections import defaultdict
-def run(w,out):
+def run(w,out,strict=True):
     from revenue import diagnosis
     counts=prepare(w)
     counts['blocked_sample']=diagnosis()
-    ids={(r['date'],r['ticker']):r for r in read(w/'slx16b/identity_candidates.json')}
+    lookup={(r['date'],r['ticker']):r for r in read(w/'slx16b/identity_candidates.json')}
     rows=[r for i in range(8) for r in read(w/'clean'/f'slx17a-{i}/panel.json')['rows']]
     root=w/'input'
     dates,names,px,spy,m,hashes=load(root);ix={k:i for i,k in enumerate(names)}
@@ -38,8 +38,8 @@ def run(w,out):
 
         groups=defaultdict(list);seen=set()
         for r in sorted(g,key=lambda x:x['ticker']):
-            u=ids[r['date'],r['ticker']]
-            if not (u['figi'] and u['dated'] and u['dated']==u['cik'] and u['observed'] and max(str(x)[:10] for x in u['observed'])<r['date']):continue
+            u=lookup[r['date'],r['ticker']]
+            if strict and not (u['figi'] and u['dated'] and u['dated']==u['cik'] and u['observed'] and max(str(x)[:10] for x in u['observed'])<r['date']):continue
             if not r.get('sic_record') or any(r['change'][k] is None for k in (F,P)) or u['cik'] in seen:continue
             seen.add(u['cik']);groups[r['sic_record'][1][:2]].append(r)
         pool=sum([v for v in groups.values() if len(v)>=5],[])
@@ -61,5 +61,6 @@ def run(w,out):
         cases.append([e['ticker'],e['gap'],matches[0]['url'] if matches else 'UNVERIFIED'])
     df=pd.DataFrame(yearrows)
     summary=dict(counts=counts,rows=yearrows,mean_ic=df.iloc[:,3:].mean().to_dict(),events=cases)
-    (out/'dated.json').write_text(json.dumps(summary,indent=2,allow_nan=False))
-if __name__=='__main__':run(Path(sys.argv[1]),Path('lab18'))
+    (out/('dated.json' if strict else 'broad_ic.json')).write_text(json.dumps(summary,indent=2,allow_nan=False))
+if __name__=='__main__':
+    for strict in (True,False):run(Path(sys.argv[1]),Path('lab18'),strict)

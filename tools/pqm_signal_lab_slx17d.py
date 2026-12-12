@@ -40,7 +40,8 @@ def main():
         for r in g:
             i=ix[r["ticker"]];r["mom"]=float(px[j,i]/px[j-252,i]-1);r["vol"]=float(np.std(np.diff(np.log(px[j-252:j+1,i])),ddof=1));r["returns"]={}
             for h in (1,3,12):
-                end=dates.searchsorted(t+pd.offsets.MonthEnd(h),side="right")-1
+                end=dates.searchsorted((t.to_period("M")+h).end_time,side="right")-1
+                assert end>j+1 and dates[end].to_period("M")==t.to_period("M")+h
                 v=px[j+1:end+1,i]
                 if not np.isfinite(v[0]):base=stress=0.
                 else:

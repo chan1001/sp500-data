@@ -1,0 +1,42 @@
+name: SLX03D isolated gold risk controls (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx03d-20261212']
+    paths: ['tools/pqm_signal_lab_slx03d.py', '.github/workflows/pqm-slx03d.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+      - run: python tools/pqm_signal_lab_slx03d.py --selftest
+      - name: Verify fixed historical mirror
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/sl03-input" "$RUNNER_TEMP/sl03-out" "$RUNNER_TEMP/sl03-prior"
+          gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$RUNNER_TEMP/sl03-input"
+          (cd "$RUNNER_TEMP/sl03-input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          python tools/pqm_mirror_unpack.py "$RUNNER_TEMP/sl03-input/sp500-pqm-research.zip" "$RUNNER_TEMP/sl03-input" "$RUNNER_TEMP/sl03-out"
+      - name: Run isolated gold risk and timing attribution
+        run: |
+          set -euo pipefail
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python tools/pqm_signal_lab_slx03d.py --root "$RUNNER_TEMP/sl03-input" --bridge evidence/sl02b_frozen_state_bridge.json --targets evidence/sl03b2_frozen_target_bridge.json --out "$RUNNER_TEMP/sl03-out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx03d-research
+          path: ${{ runner.temp }}/sl03-out/
+          retention-days: 30

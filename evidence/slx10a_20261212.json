@@ -1,0 +1,239 @@
+{
+  "run_id": 48950870714,
+  "job_id": 150557502003,
+  "executed_commit": "1f36d6987d4847075f53bc456dd2f9e0c5847cf4",
+  "result": {
+    "assets": [
+      "prices.parquet",
+      "membership_intervals.parquet",
+      "members.parquet",
+      "no_trade_days.csv",
+      "exit_gaps.csv",
+      "recycled_tickers.csv",
+      "verification_report.txt",
+      "full_check_report.txt",
+      "full_check_flagged.csv",
+      "full_check_drift.csv",
+      "crsp_identity.csv",
+      "cross_source_ledger.csv",
+      "nightly_guard.txt",
+      "nightly_alert.txt"
+    ],
+    "membership": {
+      "columns": [
+        "ticker",
+        "start",
+        "end"
+      ],
+      "rows": 1804,
+      "tickers": 1745,
+      "sample": [
+        {
+          "ticker": "A",
+          "start": "2000-06-05T00:00:00.000",
+          "end": null
+        },
+        {
+          "ticker": "A-197701",
+          "start": "1970-01-02T00:00:00.000",
+          "end": "1977-01-20T00:00:00.000"
+        },
+        {
+          "ticker": "AABA",
+          "start": "1999-12-08T00:00:00.000",
+          "end": "2017-06-19T00:00:00.000"
+        }
+      ]
+    },
+    "crsp_identity.csv": {
+      "columns": [
+        "label",
+        "permno",
+        "first",
+        "last",
+        "exch",
+        "shrcd",
+        "last_prc",
+        "mcap_m",
+        "rivals",
+        "rival_list"
+      ],
+      "rows": 391,
+      "nonnull": {
+        "label": 391,
+        "permno": 391,
+        "first": 391,
+        "last": 391,
+        "exch": 391,
+        "shrcd": 391,
+        "last_prc": 391,
+        "mcap_m": 391,
+        "rivals": 391,
+        "rival_list": 100
+      },
+      "sample": [
+        {
+          "label": "AAL-199702",
+          "permno": "63845",
+          "first": "1972-12-14",
+          "last": "1997-02-21",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "17.375",
+          "mcap_m": "784.4",
+          "rivals": "1",
+          "rival_list": "76782:1997-02-20:19.5:283"
+        },
+        {
+          "label": "AAMRQ-201312_crsp",
+          "permno": "21020",
+          "first": "1968-01-02",
+          "last": "2024-12-31",
+          "exch": "3.0",
+          "shrcd": "11.0",
+          "last_prc": "17.43",
+          "mcap_m": "11453.8",
+          "rivals": "123",
+          "rival_list": "46703:2024-12-31:17.52:12247 89858:2024-12-31:17.08:12019 19849:2024-12-31:17.845:13160 85414:2024-12-31:18.3:10258 19583:2024-12-31:17.48:7856"
+        },
+        {
+          "label": "ABI-200811",
+          "permno": "27713",
+          "first": "1968-01-02",
+          "last": "2008-11-21",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "27.81",
+          "mcap_m": "4734.9",
+          "rivals": "0",
+          "rival_list": null
+        },
+        {
+          "label": "ABKFQ-201304",
+          "permno": "76757",
+          "first": "1991-07-11",
+          "last": "2010-11-08",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "0.52",
+          "mcap_m": "157.1",
+          "rivals": "0",
+          "rival_list": null
+        },
+        {
+          "label": "ABS-200606",
+          "permno": "50032",
+          "first": "1970-02-10",
+          "last": "2006-06-01",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "25.67",
+          "mcap_m": "9539.7",
+          "rivals": "0",
+          "rival_list": null
+        },
+        {
+          "label": "ABX-201812",
+          "permno": "71298",
+          "first": "1985-01-31",
+          "last": "2024-12-31",
+          "exch": "1.0",
+          "shrcd": "12.0",
+          "last_prc": "15.5",
+          "mcap_m": "27094.8",
+          "rivals": "26",
+          "rival_list": "93094:2024-12-31:15.15:27673 42906:2024-12-31:16.27:23637 20067:2024-12-31:15.4:16711 23169:2024-12-31:15.6:15350 18298:2024-12-31:13.24:26480"
+        },
+        {
+          "label": "ACKH-200211",
+          "permno": "19692",
+          "first": "1968-01-02",
+          "last": "2002-11-04",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "1.75",
+          "mcap_m": "71.2",
+          "rivals": "0",
+          "rival_list": null
+        },
+        {
+          "label": "ACS-201002",
+          "permno": "80913",
+          "first": "1994-09-27",
+          "last": "2010-02-05",
+          "exch": "1.0",
+          "shrcd": "11.0",
+          "last_prc": "59.64",
+          "mcap_m": "5432.5",
+          "rivals": "0",
+          "rival_list": null
+        }
+      ]
+    },
+    "members.parquet": {
+      "columns": [
+        "date",
+        "ticker"
+      ],
+      "rows": 1524709,
+      "nonnull": {
+        "date": 1524709,
+        "ticker": 1524709
+      },
+      "sample": [
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "A-197701"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "AAMRQ-201312"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ABA-198612"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ABC-198601"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ABT"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ACF-198406"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ACKH-200211"
+        },
+        {
+          "date": "1970-01-02T00:00:00.000",
+          "ticker": "ACN-197601"
+        }
+      ],
+      "tickers": 1745
+    },
+    "recycled_tickers.csv": {
+      "columns": [
+        "ticker",
+        "left",
+        "px_start"
+      ],
+      "rows": 0,
+      "nonnull": {
+        "ticker": 0,
+        "left": 0,
+        "px_start": 0
+      },
+      "sample": [],
+      "tickers": 0
+    },
+    "current_ticker_map": {
+      "status": "BLOCKED",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}

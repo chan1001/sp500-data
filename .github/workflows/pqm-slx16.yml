@@ -1,0 +1,44 @@
+name: SLX16 daily portfolio architecture (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx16-20261212']
+    paths: ['tools/pqm_signal_lab_slx16.py','.github/workflows/pqm-slx16.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  portfolio:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [overlay, independent]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+      - name: Download fixed research inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/input" "$RUNNER_TEMP/panel" "$RUNNER_TEMP/results"
+          gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$RUNNER_TEMP/input"
+          (cd "$RUNNER_TEMP/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          python tools/pqm_mirror_unpack.py "$RUNNER_TEMP/input/sp500-pqm-research.zip" "$RUNNER_TEMP/input" "$RUNNER_TEMP/results"
+          gh run download 48994042923 --repo "$GITHUB_REPOSITORY" --pattern 'slx15-*' --dir "$RUNNER_TEMP/panel"
+      - name: Daily portfolio ledger
+        run: |
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python tools/pqm_signal_lab_slx16.py --root "$RUNNER_TEMP/input" --panel "$RUNNER_TEMP/panel" --bridge evidence/sl02b_frozen_state_bridge.json --targets evidence/sl03b2_frozen_target_bridge.json --out "$RUNNER_TEMP/results" --mode ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx16-${{ matrix.mode }}
+          path: ${{ runner.temp }}/results/
+          retention-days: 30

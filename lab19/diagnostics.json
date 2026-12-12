@@ -1,0 +1,1096 @@
+{
+  "age": {
+    "1-92": 0,
+    "93-180": 0,
+    "181-270": 6690,
+    "271-365": 6
+  },
+  "pin_cik": 201,
+  "pin_figi": 0,
+  "n": 6696,
+  "results": [
+    {
+      "model": "margin_broad",
+      "control": "margin_mom_broad",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.010919892657783004,
+      "active_annual_log": 0.034943656504905614,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.017405385502261877,
+        0.041384990464051356
+      ]
+    },
+    {
+      "model": "mix_margin_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.003041925292500829,
+      "active_annual_log": 0.009734160936002653,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.004170237753304452,
+        0.0109003821968719
+      ]
+    },
+    {
+      "model": "margin_blend_broad",
+      "control": "margin_mom_broad",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.0015895267134283483,
+      "active_annual_log": 0.0050864854829707155,
+      "active_wins": 4,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.008388521220557856,
+        0.011765468280028174
+      ]
+    },
+    {
+      "model": "mix_margin_blend_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.00044798269585582986,
+      "active_annual_log": 0.0014335446267386555,
+      "active_wins": 4,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0019619322092251992,
+        0.002987038505867594
+      ]
+    },
+    {
+      "model": "margin_broad",
+      "control": "margin_mom_broad",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.010954968648019352,
+      "active_annual_log": 0.035055899673661926,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.017422684157178334,
+        0.04150711092019599
+      ]
+    },
+    {
+      "model": "mix_margin_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.003071092971530994,
+      "active_annual_log": 0.009827497508899182,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.004173300449019851,
+        0.010976773799722457
+      ]
+    },
+    {
+      "model": "margin_blend_broad",
+      "control": "margin_mom_broad",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.0015450425409553035,
+      "active_annual_log": 0.00494413613105697,
+      "active_wins": 4,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.008439463353365399,
+        0.011726096179201846
+      ]
+    },
+    {
+      "model": "mix_margin_blend_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.00044063292558795615,
+      "active_annual_log": 0.0014100253618814593,
+      "active_wins": 4,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.001980727262007043,
+        0.002988843573356112
+      ]
+    },
+    {
+      "model": "margin_broad",
+      "control": "margin_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": 0.00829845240700177,
+      "active_annual_log": 0.02655504770240566,
+      "active_wins": 2,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.01934208405101415,
+        0.037137224962619224
+      ]
+    },
+    {
+      "model": "mix_margin_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": 0.0024811241969529604,
+      "active_annual_log": 0.007939597430249473,
+      "active_wins": 2,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.004313588760013282,
+        0.009855214650961107
+      ]
+    },
+    {
+      "model": "margin_blend_broad",
+      "control": "margin_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": -0.0011471743375231274,
+      "active_annual_log": -0.003670957880074008,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.011674534905991423,
+        0.009890992449315234
+      ]
+    },
+    {
+      "model": "mix_margin_blend_broad",
+      "control": "mix_margin_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": -0.00012836622865990133,
+      "active_annual_log": -0.00041077193171168425,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.002668738752532596,
+        0.002586408033272828
+      ]
+    },
+    {
+      "model": "margin_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.015250225216753989,
+      "active_annual_log": 0.04880072069361276,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.01451445533792837,
+        0.046760328509836
+      ]
+    },
+    {
+      "model": "mix_margin_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": 0.003991749157871387,
+      "active_annual_log": 0.012773597305188438,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0037911662511090067,
+        0.012273133747919716
+      ]
+    },
+    {
+      "model": "margin_blend_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": -0.0007722153252060264,
+      "active_annual_log": -0.002471089040659284,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.014814456901363744,
+        0.012185028815006133
+      ]
+    },
+    {
+      "model": "mix_margin_blend_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "primary",
+      "active_years": 5,
+      "full_annual_log": -0.00016390873656226056,
+      "active_annual_log": -0.0005245079569992338,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0036022602240974567,
+        0.0030910906909523066
+      ]
+    },
+    {
+      "model": "margin_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.015296466346097479,
+      "active_annual_log": 0.048948692307511935,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.014324537060289962,
+        0.046701848645947716
+      ]
+    },
+    {
+      "model": "mix_margin_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": 0.004029769829843293,
+      "active_annual_log": 0.012895263455498537,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.003742711722455947,
+        0.012308313858665567
+      ]
+    },
+    {
+      "model": "margin_blend_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": -0.0007916155570243366,
+      "active_annual_log": -0.0025331697824778772,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.014827881747025522,
+        0.012155467915689621
+      ]
+    },
+    {
+      "model": "mix_margin_blend_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 5,
+      "full_annual_log": -0.00017108475459040243,
+      "active_annual_log": -0.0005474712146892879,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.003609978264746052,
+        0.0030974597796702553
+      ]
+    },
+    {
+      "model": "margin_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": 0.012652839755355468,
+      "active_annual_log": 0.0404890872171375,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.015395572365935174,
+        0.04237201624143172
+      ]
+    },
+    {
+      "model": "mix_margin_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": 0.003432056785832626,
+      "active_annual_log": 0.010982581714664406,
+      "active_wins": 3,
+      "active_losses": 2,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0036023261653872923,
+        0.011073676885700049
+      ]
+    },
+    {
+      "model": "margin_blend_prior365",
+      "control": "margin_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": -0.003602035981884152,
+      "active_annual_log": -0.011526515142029287,
+      "active_wins": 2,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.019021587232756047,
+        0.009658866038185106
+      ]
+    },
+    {
+      "model": "mix_margin_blend_prior365",
+      "control": "mix_margin_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 5,
+      "full_annual_log": -0.0007443251479686978,
+      "active_annual_log": -0.002381840473499833,
+      "active_wins": 2,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.004435427598840905,
+        0.002562955938595404
+      ]
+    },
+    {
+      "model": "profit_broad",
+      "control": "profit_mom_broad",
+      "scenario": "primary",
+      "active_years": 14,
+      "full_annual_log": -0.02974949533555556,
+      "active_annual_log": -0.03399942324063492,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.039895905576507185,
+      "ci12": [
+        -0.07508207305135575,
+        0.015095315592929459
+      ]
+    },
+    {
+      "model": "mix_profit_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "primary",
+      "active_years": 14,
+      "full_annual_log": -0.005587232471826659,
+      "active_annual_log": -0.006385408539230467,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.009589776852379495,
+      "ci12": [
+        -0.01631081968202847,
+        0.004904244368497832
+      ]
+    },
+    {
+      "model": "profit_blend_broad",
+      "control": "profit_mom_broad",
+      "scenario": "primary",
+      "active_years": 14,
+      "full_annual_log": -0.02447892694098157,
+      "active_annual_log": -0.02797591650397893,
+      "active_wins": 5,
+      "active_losses": 9,
+      "year2019_log": 0.01645204072254086,
+      "ci12": [
+        -0.051447706329684116,
+        0.0007562788522205075
+      ]
+    },
+    {
+      "model": "mix_profit_blend_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "primary",
+      "active_years": 14,
+      "full_annual_log": -0.005936633196369508,
+      "active_annual_log": -0.006784723652993723,
+      "active_wins": 5,
+      "active_losses": 9,
+      "year2019_log": 0.004418197234111743,
+      "ci12": [
+        -0.012316250417717374,
+        0.00013173615832135104
+      ]
+    },
+    {
+      "model": "profit_broad",
+      "control": "profit_mom_broad",
+      "scenario": "cost30",
+      "active_years": 14,
+      "full_annual_log": -0.02973217808082606,
+      "active_annual_log": -0.03397963209237264,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.03986481398486791,
+      "ci12": [
+        -0.07505212102480996,
+        0.015126036908676359
+      ]
+    },
+    {
+      "model": "mix_profit_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "cost30",
+      "active_years": 14,
+      "full_annual_log": -0.005628798270196083,
+      "active_annual_log": -0.006432912308795523,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.009576175209965232,
+      "ci12": [
+        -0.01640172044651987,
+        0.004902082830324221
+      ]
+    },
+    {
+      "model": "profit_blend_broad",
+      "control": "profit_mom_broad",
+      "scenario": "cost30",
+      "active_years": 14,
+      "full_annual_log": -0.024569936201407593,
+      "active_annual_log": -0.028079927087322962,
+      "active_wins": 5,
+      "active_losses": 9,
+      "year2019_log": 0.01585383628704673,
+      "ci12": [
+        -0.05165416960823519,
+        0.0007047425061952938
+      ]
+    },
+    {
+      "model": "mix_profit_blend_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "cost30",
+      "active_years": 14,
+      "full_annual_log": -0.00599733934618568,
+      "active_annual_log": -0.0068541021099264915,
+      "active_wins": 5,
+      "active_losses": 9,
+      "year2019_log": 0.0043050861425949286,
+      "ci12": [
+        -0.012414104199744001,
+        9.73346433218018e-05
+      ]
+    },
+    {
+      "model": "profit_broad",
+      "control": "profit_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 14,
+      "full_annual_log": -0.02673790787771911,
+      "active_annual_log": -0.030557609003107555,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.03989590557650641,
+      "ci12": [
+        -0.08052180217502951,
+        0.026976820912813594
+      ]
+    },
+    {
+      "model": "mix_profit_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 14,
+      "full_annual_log": -0.004693602866727737,
+      "active_annual_log": -0.005364117561974557,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.009589776852378065,
+      "ci12": [
+        -0.01754680715434867,
+        0.007985544880769756
+      ]
+    },
+    {
+      "model": "profit_blend_broad",
+      "control": "profit_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 14,
+      "full_annual_log": -0.015445628408848305,
+      "active_annual_log": -0.017652146752969493,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.016452040722540973,
+      "ci12": [
+        -0.04584344421828706,
+        0.012688371393219454
+      ]
+    },
+    {
+      "model": "mix_profit_blend_broad",
+      "control": "mix_profit_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 14,
+      "full_annual_log": -0.003797190661234631,
+      "active_annual_log": -0.004339646469982435,
+      "active_wins": 6,
+      "active_losses": 8,
+      "year2019_log": 0.004418197234110938,
+      "ci12": [
+        -0.010913665688224028,
+        0.0026136968700505546
+      ]
+    },
+    {
+      "model": "profit_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "primary",
+      "active_years": 11,
+      "full_annual_log": -0.03331391747462311,
+      "active_annual_log": -0.048456607235815435,
+      "active_wins": 5,
+      "active_losses": 6,
+      "year2019_log": 0.03932006650712688,
+      "ci12": [
+        -0.06958677737981826,
+        0.0007712058288094194
+      ]
+    },
+    {
+      "model": "mix_profit_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "primary",
+      "active_years": 11,
+      "full_annual_log": -0.006776491242007258,
+      "active_annual_log": -0.009856714533828739,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.009785874315481335,
+      "ci12": [
+        -0.015278597340318044,
+        0.0012134827552334937
+      ]
+    },
+    {
+      "model": "profit_blend_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "primary",
+      "active_years": 11,
+      "full_annual_log": -0.021692138981254334,
+      "active_annual_log": -0.03155220215455176,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.015546836903521988,
+      "ci12": [
+        -0.048286711056845004,
+        0.004024771871811353
+      ]
+    },
+    {
+      "model": "mix_profit_blend_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "primary",
+      "active_years": 11,
+      "full_annual_log": -0.00525427013943057,
+      "active_annual_log": -0.007642574748262646,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.004211650197079891,
+      "ci12": [
+        -0.011668347240693199,
+        0.0009386903142627467
+      ]
+    },
+    {
+      "model": "profit_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 11,
+      "full_annual_log": -0.03329167751139354,
+      "active_annual_log": -0.0484242581983906,
+      "active_wins": 5,
+      "active_losses": 6,
+      "year2019_log": 0.03927613754061754,
+      "ci12": [
+        -0.06956635401139653,
+        0.0008246475610231453
+      ]
+    },
+    {
+      "model": "mix_profit_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 11,
+      "full_annual_log": -0.006817464525459265,
+      "active_annual_log": -0.009916312037031659,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.00978176103152556,
+      "ci12": [
+        -0.015343086556912439,
+        0.0012058678920167818
+      ]
+    },
+    {
+      "model": "profit_blend_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 11,
+      "full_annual_log": -0.02173223486414262,
+      "active_annual_log": -0.031610523438752904,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.014948632468028078,
+      "ci12": [
+        -0.04833873953657147,
+        0.004099334202125459
+      ]
+    },
+    {
+      "model": "mix_profit_blend_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 11,
+      "full_annual_log": -0.0052985965378399644,
+      "active_annual_log": -0.007707049509585403,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.004098007251091149,
+      "ci12": [
+        -0.01177541883654037,
+        0.0009284373444843187
+      ]
+    },
+    {
+      "model": "profit_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 11,
+      "full_annual_log": -0.030915185880867366,
+      "active_annual_log": -0.044967543099443445,
+      "active_wins": 5,
+      "active_losses": 6,
+      "year2019_log": 0.039320066507127494,
+      "ci12": [
+        -0.07761297810395458,
+        0.014683659587350038
+      ]
+    },
+    {
+      "model": "mix_profit_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 11,
+      "full_annual_log": -0.006201372843609929,
+      "active_annual_log": -0.009020178681614442,
+      "active_wins": 4,
+      "active_losses": 7,
+      "year2019_log": 0.009785874315479157,
+      "ci12": [
+        -0.01707882529733613,
+        0.004381254709701629
+      ]
+    },
+    {
+      "model": "profit_blend_prior365",
+      "control": "profit_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 11,
+      "full_annual_log": -0.009168007431113435,
+      "active_annual_log": -0.013335283536164998,
+      "active_wins": 5,
+      "active_losses": 6,
+      "year2019_log": 0.01554683690352246,
+      "ci12": [
+        -0.03556401808763589,
+        0.015587024170628674
+      ]
+    },
+    {
+      "model": "mix_profit_blend_prior365",
+      "control": "mix_profit_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 11,
+      "full_annual_log": -0.0024598819380807655,
+      "active_annual_log": -0.0035780100917538406,
+      "active_wins": 5,
+      "active_losses": 6,
+      "year2019_log": 0.004211650197077761,
+      "ci12": [
+        -0.008745449756165107,
+        0.0033841096505668835
+      ]
+    },
+    {
+      "model": "cash_assets_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "primary",
+      "active_years": 8,
+      "full_annual_log": -0.00461384009644426,
+      "active_annual_log": -0.010652984712079913,
+      "active_wins": 5,
+      "active_losses": 3,
+      "year2019_log": 0.06026407452644895,
+      "ci12": [
+        -0.03175010545402242,
+        0.02110033013838926
+      ]
+    },
+    {
+      "model": "mix_cash_assets_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "primary",
+      "active_years": 8,
+      "full_annual_log": -0.00021182279448795673,
+      "active_annual_log": -0.0007880794182040965,
+      "active_wins": 5,
+      "active_losses": 3,
+      "year2019_log": 0.017121198218865354,
+      "ci12": [
+        -0.00648295719456472,
+        0.005946373426825679
+      ]
+    },
+    {
+      "model": "cash_assets_blend_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "primary",
+      "active_years": 8,
+      "full_annual_log": 0.007232660949005121,
+      "active_annual_log": 0.013806783255671152,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.01670536743207899,
+      "ci12": [
+        -0.006735735122206202,
+        0.020855268285397494
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "primary",
+      "active_years": 8,
+      "full_annual_log": 0.0018034074812825717,
+      "active_annual_log": 0.0034317133353371446,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.004672190619970793,
+      "ci12": [
+        -0.0016559451609629847,
+        0.005038069420790296
+      ]
+    },
+    {
+      "model": "cash_assets_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "cost30",
+      "active_years": 8,
+      "full_annual_log": -0.004681248446420585,
+      "active_annual_log": -0.010776499084232323,
+      "active_wins": 5,
+      "active_losses": 3,
+      "year2019_log": 0.06026407452644908,
+      "ci12": [
+        -0.0317822471705302,
+        0.020983075334928433
+      ]
+    },
+    {
+      "model": "mix_cash_assets_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "cost30",
+      "active_years": 8,
+      "full_annual_log": -0.0002367318469349807,
+      "active_annual_log": -0.0008362669725427959,
+      "active_wins": 5,
+      "active_losses": 3,
+      "year2019_log": 0.017238060962801637,
+      "ci12": [
+        -0.006543531116860409,
+        0.005919510757292651
+      ]
+    },
+    {
+      "model": "cash_assets_blend_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "cost30",
+      "active_years": 8,
+      "full_annual_log": 0.0072769248782550595,
+      "active_annual_log": 0.01390661344197125,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.016705367432078275,
+      "ci12": [
+        -0.006746928645613668,
+        0.02086476926169791
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "cost30",
+      "active_years": 8,
+      "full_annual_log": 0.001821610483067043,
+      "active_annual_log": 0.0034709865646749523,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.004704281323897127,
+      "ci12": [
+        -0.0016454089439304435,
+        0.005046068650322119
+      ]
+    },
+    {
+      "model": "cash_assets_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 8,
+      "full_annual_log": -0.012503263095986813,
+      "active_annual_log": -0.02643183071116502,
+      "active_wins": 3,
+      "active_losses": 5,
+      "year2019_log": 0.01835171460894658,
+      "ci12": [
+        -0.036675584017302164,
+        0.010551281108354496
+      ]
+    },
+    {
+      "model": "mix_cash_assets_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 8,
+      "full_annual_log": -0.002099683434503694,
+      "active_annual_log": -0.0046082469113588025,
+      "active_wins": 3,
+      "active_losses": 5,
+      "year2019_log": 0.005135692134114681,
+      "ci12": [
+        -0.00773034276802984,
+        0.003527986312976819
+      ]
+    },
+    {
+      "model": "cash_assets_blend_broad",
+      "control": "cash_assets_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 8,
+      "full_annual_log": 0.007232660949005121,
+      "active_annual_log": 0.013806783255671152,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.01670536743207899,
+      "ci12": [
+        -0.006735735122206202,
+        0.020855268285397494
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_broad",
+      "control": "mix_cash_assets_mom_broad",
+      "scenario": "unresolved_zero",
+      "active_years": 8,
+      "full_annual_log": 0.0018976796254357444,
+      "active_annual_log": 0.0036006443300927397,
+      "active_wins": 7,
+      "active_losses": 1,
+      "year2019_log": 0.004672190619971702,
+      "ci12": [
+        -0.001593330354632617,
+        0.00520277674261946
+      ]
+    },
+    {
+      "model": "cash_assets_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "primary",
+      "active_years": 6,
+      "full_annual_log": -0.00666206677182898,
+      "active_annual_log": -0.017765511391543944,
+      "active_wins": 3,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.030765048435265997,
+        0.012397248638782719
+      ]
+    },
+    {
+      "model": "mix_cash_assets_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "primary",
+      "active_years": 6,
+      "full_annual_log": -0.0010013405263322992,
+      "active_annual_log": -0.002670241403552798,
+      "active_wins": 3,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.00670354155211403,
+        0.003414676754317411
+      ]
+    },
+    {
+      "model": "cash_assets_blend_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "primary",
+      "active_years": 6,
+      "full_annual_log": 0.0031807396423450874,
+      "active_annual_log": 0.0084819723795869,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.008819486868195203,
+        0.014081488957531123
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "primary",
+      "active_years": 6,
+      "full_annual_log": 0.000746227332598736,
+      "active_annual_log": 0.001989939553596629,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0021081505223363183,
+        0.003329923445803633
+      ]
+    },
+    {
+      "model": "cash_assets_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 6,
+      "full_annual_log": -0.006691534644862282,
+      "active_annual_log": -0.01784409238629942,
+      "active_wins": 3,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.030777059891869806,
+        0.012368574253076003
+      ]
+    },
+    {
+      "model": "mix_cash_assets_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 6,
+      "full_annual_log": -0.0010164461475796745,
+      "active_annual_log": -0.0027105230602124646,
+      "active_wins": 3,
+      "active_losses": 3,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.0067183203271947,
+        0.003415985636435752
+      ]
+    },
+    {
+      "model": "cash_assets_blend_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 6,
+      "full_annual_log": 0.003255574944059779,
+      "active_annual_log": 0.00868153318415941,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.008745940022538949,
+        0.014156730077643016
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "cost30",
+      "active_years": 6,
+      "full_annual_log": 0.0007675627764505143,
+      "active_annual_log": 0.0020468340705347052,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.002095697193420026,
+        0.003353720095022678
+      ]
+    },
+    {
+      "model": "cash_assets_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 6,
+      "full_annual_log": -0.011924038583475903,
+      "active_annual_log": -0.03179743622260241,
+      "active_wins": 2,
+      "active_losses": 4,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.035060313748170986,
+        0.004677652544017888
+      ]
+    },
+    {
+      "model": "mix_cash_assets_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 6,
+      "full_annual_log": -0.0022380378103523265,
+      "active_annual_log": -0.005968100827606204,
+      "active_wins": 2,
+      "active_losses": 4,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.007585445841363595,
+        0.001621877459547451
+      ]
+    },
+    {
+      "model": "cash_assets_blend_prior365",
+      "control": "cash_assets_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 6,
+      "full_annual_log": 0.0031807396423450874,
+      "active_annual_log": 0.0084819723795869,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.008819486868195203,
+        0.014081488957531123
+      ]
+    },
+    {
+      "model": "mix_cash_assets_blend_prior365",
+      "control": "mix_cash_assets_mom_prior365",
+      "scenario": "unresolved_zero",
+      "active_years": 6,
+      "full_annual_log": 0.0007462273325987496,
+      "active_annual_log": 0.0019899395535966655,
+      "active_wins": 5,
+      "active_losses": 1,
+      "year2019_log": 0.0,
+      "ci12": [
+        -0.002108150522336335,
+        0.0033299234458034513
+      ]
+    }
+  ],
+  "limits": [
+    "Post-result diagnostic, not independent validation. Pins are original input fields but their vintage is not independently certified. Active-year log differences retain carryover and annual rebalance effects. Bootstrap across full monthly series, including fallback periods."
+  ]
+}

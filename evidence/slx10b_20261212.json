@@ -1,0 +1,392 @@
+{
+  "run_id": 48950870714,
+  "job_id": 150557501656,
+  "executed_commit": "1f36d6987d4847075f53bc456dd2f9e0c5847cf4",
+  "result": {
+    "sources": [
+      {
+        "ticker": "AAPL",
+        "cik": "0000320193",
+        "name": "Apple Inc.",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+      },
+      {
+        "ticker": "MSFT",
+        "cik": "0000789019",
+        "name": "MICROSOFT CORP",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+        "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+      },
+      {
+        "ticker": "JPM",
+        "cik": "0000019617",
+        "name": "JPMORGAN CHASE & CO",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+        "sha256": "92980e341d89c4fa2a15026fc64b9b3d04524047ff4b9cc7a1d844c19111f87d"
+      },
+      {
+        "ticker": "XOM",
+        "cik": "0000034088",
+        "name": "Exxon Mobil Corporation",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
+        "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8"
+      },
+      {
+        "ticker": "WMT",
+        "cik": "0000104169",
+        "name": "Walmart Inc.",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+        "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b"
+      },
+      {
+        "ticker": "LEH",
+        "cik": "0000806085",
+        "status": "BLOCKED",
+        "error": "HTTP Error 404: Not Found",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000806085.json"
+      },
+      {
+        "ticker": "S",
+        "cik": "0000101830",
+        "name": "SPRINT CORP",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101830.json",
+        "sha256": "e11be9551008f575546ff514920a0d74de099176af8ba5755a2734455c662f12"
+      },
+      {
+        "ticker": "TWTR",
+        "cik": "0001418091",
+        "name": "Twitter, Inc.",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001418091.json",
+        "sha256": "e17a03a92792456e8d392299092e3278842feb749013032027e145b66cacb1db"
+      },
+      {
+        "ticker": "YHOO",
+        "cik": "0001011006",
+        "name": "YAHOO INC",
+        "status": "OK",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001011006.json",
+        "sha256": "5fce87c0fb5b80a023bef6d3cb29a311f150b722d08162603bfb9f068d471905"
+      }
+    ],
+    "n": 136,
+    "admitted": 104,
+    "coverage": {
+      "roa": 104,
+      "roe": 104,
+      "gross_assets": 36,
+      "ocf_assets": 86,
+      "fcf_assets": 61,
+      "accrual_quality": 86,
+      "revenue_growth": 101,
+      "asset_growth": 104
+    },
+    "by_issuer": {
+      "AAPL": 17,
+      "MSFT": 16,
+      "JPM": 16,
+      "XOM": 16,
+      "WMT": 16,
+      "LEH": 0,
+      "S": 7,
+      "TWTR": 8,
+      "YHOO": 8
+    },
+    "sample": [
+      {
+        "ticker": "AAPL",
+        "cik": "0000320193",
+        "cut": "2010-12-30",
+        "data": {
+          "period_end": "2010-09-25",
+          "start": "2009-09-27",
+          "prior_end": "2009-09-26",
+          "fields": {
+            "assets": {
+              "end": "2010-09-25",
+              "start": null,
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "Assets",
+              "v": 75183000000
+            },
+            "equity": {
+              "end": "2010-09-25",
+              "start": null,
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "StockholdersEquity",
+              "v": 47791000000
+            },
+            "income": {
+              "end": "2010-09-25",
+              "start": "2009-09-27",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "NetIncomeLoss",
+              "v": 14013000000
+            },
+            "revenue": {
+              "end": "2010-09-25",
+              "start": "2009-09-27",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 1,
+              "tag": "SalesRevenueNet",
+              "v": 65225000000
+            },
+            "gross": {
+              "end": "2010-09-25",
+              "start": "2009-09-27",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "GrossProfit",
+              "v": 25684000000
+            },
+            "ocf": {
+              "end": "2010-09-25",
+              "start": "2009-09-27",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "v": 18595000000
+            },
+            "capex": null
+          },
+          "prior": {
+            "assets": {
+              "end": "2009-09-26",
+              "start": null,
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "Assets",
+              "v": 47501000000
+            },
+            "equity": {
+              "end": "2009-09-26",
+              "start": null,
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "StockholdersEquity",
+              "v": 31640000000
+            },
+            "income": {
+              "end": "2009-09-26",
+              "start": "2008-09-28",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "NetIncomeLoss",
+              "v": 8235000000
+            },
+            "revenue": {
+              "end": "2009-09-26",
+              "start": "2008-09-28",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 1,
+              "tag": "SalesRevenueNet",
+              "v": 42905000000
+            },
+            "gross": {
+              "end": "2009-09-26",
+              "start": "2008-09-28",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "GrossProfit",
+              "v": 17222000000
+            },
+            "ocf": {
+              "end": "2009-09-26",
+              "start": "2008-09-28",
+              "filed": "2010-10-27",
+              "accn": "0001193125-10-238044",
+              "rank": 0,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "v": 10159000000
+            },
+            "capex": null
+          },
+          "factors": {
+            "roa": 0.22844054644452413,
+            "roe": 0.3528345356347018,
+            "gross_assets": 0.4187017051938313,
+            "ocf_assets": 0.3031365133187702,
+            "fcf_assets": null,
+            "accrual_quality": 0.07469596687424603,
+            "revenue_growth": 0.5202190886843026,
+            "asset_growth": 0.58276667859624
+          }
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "cik": "0000320193",
+        "cut": "2025-12-30",
+        "data": {
+          "period_end": "2025-09-27",
+          "start": "2024-09-29",
+          "prior_end": "2024-09-28",
+          "fields": {
+            "assets": {
+              "end": "2025-09-27",
+              "start": null,
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "Assets",
+              "v": 359241000000
+            },
+            "equity": {
+              "end": "2025-09-27",
+              "start": null,
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "StockholdersEquity",
+              "v": 73733000000
+            },
+            "income": {
+              "end": "2025-09-27",
+              "start": "2024-09-29",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "NetIncomeLoss",
+              "v": 112010000000
+            },
+            "revenue": {
+              "end": "2025-09-27",
+              "start": "2024-09-29",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "v": 416161000000
+            },
+            "gross": {
+              "end": "2025-09-27",
+              "start": "2024-09-29",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "GrossProfit",
+              "v": 195201000000
+            },
+            "ocf": {
+              "end": "2025-09-27",
+              "start": "2024-09-29",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "v": 111482000000
+            },
+            "capex": {
+              "end": "2025-09-27",
+              "start": "2024-09-29",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "v": 12715000000
+            }
+          },
+          "prior": {
+            "assets": {
+              "end": "2024-09-28",
+              "start": null,
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "Assets",
+              "v": 364980000000
+            },
+            "equity": {
+              "end": "2024-09-28",
+              "start": null,
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "StockholdersEquity",
+              "v": 56950000000
+            },
+            "income": {
+              "end": "2024-09-28",
+              "start": "2023-10-01",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "NetIncomeLoss",
+              "v": 93736000000
+            },
+            "revenue": {
+              "end": "2024-09-28",
+              "start": "2023-10-01",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "v": 391035000000
+            },
+            "gross": {
+              "end": "2024-09-28",
+              "start": "2023-10-01",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "GrossProfit",
+              "v": 180683000000
+            },
+            "ocf": {
+              "end": "2024-09-28",
+              "start": "2023-10-01",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "v": 118254000000
+            },
+            "capex": {
+              "end": "2024-09-28",
+              "start": "2023-10-01",
+              "filed": "2025-10-31",
+              "accn": "0000320193-25-000079",
+              "rank": 0,
+              "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+              "v": 9447000000
+            }
+          },
+          "factors": {
+            "roa": 0.3093254683307996,
+            "roe": 1.7142244974480232,
+            "gross_assets": 0.5390647330027712,
+            "ocf_assets": 0.30786734988353004,
+            "fcf_assets": 0.2727537588664234,
+            "accrual_quality": -0.0014581184472695489,
+            "revenue_growth": 0.06425511782832749,
+            "asset_growth": -0.015724149268453114
+          }
+        }
+      }
+    ],
+    "limits": [
+      "Pilot issuers, not an eligible historical universe. Current CIK aliases are not historical identity proof. Strict annual form, adjacent fiscal year endpoints, no quarter data, no ratio from future filings. Latest published observations can use different accessions for same fiscal period; no restatement knowledge after cutoff. No factor returns."
+    ]
+  }
+}

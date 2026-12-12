@@ -1,0 +1,566 @@
+{
+  "run_id": 49003150668,
+  "job_id": 150724414039,
+  "result": {
+    "status": "IDENTITY_COVERAGE_ONLY",
+    "source_hashes": {
+      "lawcal": "36d167bbd100499a28ebbac5febbfd5571fdfd94b1f9c3adbf5be0c9f2a46bf8",
+      "obs": "cd42c6bd3dd6f8db59b6e70ffa65de0b723e59bf417de3b778895603fa5ffaeb",
+      "sec": "fc0825683581ba9f2dede4a9564d283ac5f11cdda7584c35c7e3ac92fb7ec0d9",
+      "events": "6235743f59d4fd4f5355836aca7c5dc4408b68dc7bdf2d0eba48eaf076a10742"
+    },
+    "price_hashes": {
+      "prices": "6ef9671e9fed082d9614ffb83fe8696e3b1ce4229b4eeeeeccbba76708a7142e",
+      "membership": "bcf51260bc24cba1be9fe436ee86f10867587bdb69ce251f3060d63db64354aa",
+      "no_trade": "e6ce9efaeea91b3e3e8198a6a3b20bf56d217e82fe83c83b133fab27492de2f1",
+      "recycled": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375"
+    },
+    "annual": [
+      {
+        "year": 2009,
+        "group": "top30",
+        "n": 30,
+        "candidate": 28,
+        "strict": 5,
+        "conflict": 0,
+        "existing_cik": 28,
+        "unique_ciks": 28
+      },
+      {
+        "year": 2009,
+        "group": "top100",
+        "n": 100,
+        "candidate": 94,
+        "strict": 18,
+        "conflict": 0,
+        "existing_cik": 59,
+        "unique_ciks": 94
+      },
+      {
+        "year": 2009,
+        "group": "all_eligible",
+        "n": 498,
+        "candidate": 471,
+        "strict": 79,
+        "conflict": 1,
+        "existing_cik": 188,
+        "unique_ciks": 471
+      },
+      {
+        "year": 2010,
+        "group": "top30",
+        "n": 30,
+        "candidate": 28,
+        "strict": 5,
+        "conflict": 0,
+        "existing_cik": 28,
+        "unique_ciks": 28
+      },
+      {
+        "year": 2010,
+        "group": "top100",
+        "n": 100,
+        "candidate": 94,
+        "strict": 14,
+        "conflict": 0,
+        "existing_cik": 57,
+        "unique_ciks": 94
+      },
+      {
+        "year": 2010,
+        "group": "all_eligible",
+        "n": 499,
+        "candidate": 474,
+        "strict": 73,
+        "conflict": 0,
+        "existing_cik": 196,
+        "unique_ciks": 474
+      },
+      {
+        "year": 2011,
+        "group": "top30",
+        "n": 30,
+        "candidate": 29,
+        "strict": 5,
+        "conflict": 0,
+        "existing_cik": 29,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2011,
+        "group": "top100",
+        "n": 100,
+        "candidate": 96,
+        "strict": 14,
+        "conflict": 0,
+        "existing_cik": 57,
+        "unique_ciks": 96
+      },
+      {
+        "year": 2011,
+        "group": "all_eligible",
+        "n": 496,
+        "candidate": 473,
+        "strict": 71,
+        "conflict": 0,
+        "existing_cik": 201,
+        "unique_ciks": 473
+      },
+      {
+        "year": 2012,
+        "group": "top30",
+        "n": 30,
+        "candidate": 28,
+        "strict": 18,
+        "conflict": 0,
+        "existing_cik": 28,
+        "unique_ciks": 28
+      },
+      {
+        "year": 2012,
+        "group": "top100",
+        "n": 100,
+        "candidate": 94,
+        "strict": 70,
+        "conflict": 1,
+        "existing_cik": 55,
+        "unique_ciks": 94
+      },
+      {
+        "year": 2012,
+        "group": "all_eligible",
+        "n": 497,
+        "candidate": 473,
+        "strict": 375,
+        "conflict": 10,
+        "existing_cik": 206,
+        "unique_ciks": 473
+      },
+      {
+        "year": 2013,
+        "group": "top30",
+        "n": 30,
+        "candidate": 28,
+        "strict": 24,
+        "conflict": 0,
+        "existing_cik": 28,
+        "unique_ciks": 28
+      },
+      {
+        "year": 2013,
+        "group": "top100",
+        "n": 100,
+        "candidate": 95,
+        "strict": 70,
+        "conflict": 2,
+        "existing_cik": 63,
+        "unique_ciks": 95
+      },
+      {
+        "year": 2013,
+        "group": "all_eligible",
+        "n": 496,
+        "candidate": 475,
+        "strict": 381,
+        "conflict": 9,
+        "existing_cik": 206,
+        "unique_ciks": 475
+      },
+      {
+        "year": 2014,
+        "group": "top30",
+        "n": 30,
+        "candidate": 28,
+        "strict": 25,
+        "conflict": 0,
+        "existing_cik": 28,
+        "unique_ciks": 27
+      },
+      {
+        "year": 2014,
+        "group": "top100",
+        "n": 100,
+        "candidate": 98,
+        "strict": 89,
+        "conflict": 0,
+        "existing_cik": 54,
+        "unique_ciks": 97
+      },
+      {
+        "year": 2014,
+        "group": "all_eligible",
+        "n": 501,
+        "candidate": 480,
+        "strict": 431,
+        "conflict": 11,
+        "existing_cik": 216,
+        "unique_ciks": 479
+      },
+      {
+        "year": 2015,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 28,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2015,
+        "group": "top100",
+        "n": 100,
+        "candidate": 99,
+        "strict": 92,
+        "conflict": 0,
+        "existing_cik": 61,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2015,
+        "group": "all_eligible",
+        "n": 496,
+        "candidate": 479,
+        "strict": 437,
+        "conflict": 9,
+        "existing_cik": 219,
+        "unique_ciks": 476
+      },
+      {
+        "year": 2016,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 30,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2016,
+        "group": "top100",
+        "n": 100,
+        "candidate": 98,
+        "strict": 92,
+        "conflict": 1,
+        "existing_cik": 54,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2016,
+        "group": "all_eligible",
+        "n": 503,
+        "candidate": 484,
+        "strict": 446,
+        "conflict": 11,
+        "existing_cik": 220,
+        "unique_ciks": 481
+      },
+      {
+        "year": 2017,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 30,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2017,
+        "group": "top100",
+        "n": 100,
+        "candidate": 96,
+        "strict": 87,
+        "conflict": 2,
+        "existing_cik": 64,
+        "unique_ciks": 95
+      },
+      {
+        "year": 2017,
+        "group": "all_eligible",
+        "n": 502,
+        "candidate": 485,
+        "strict": 449,
+        "conflict": 10,
+        "existing_cik": 219,
+        "unique_ciks": 481
+      },
+      {
+        "year": 2018,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 30,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2018,
+        "group": "top100",
+        "n": 100,
+        "candidate": 100,
+        "strict": 97,
+        "conflict": 0,
+        "existing_cik": 57,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2018,
+        "group": "all_eligible",
+        "n": 505,
+        "candidate": 492,
+        "strict": 461,
+        "conflict": 7,
+        "existing_cik": 226,
+        "unique_ciks": 488
+      },
+      {
+        "year": 2019,
+        "group": "top30",
+        "n": 30,
+        "candidate": 29,
+        "strict": 28,
+        "conflict": 0,
+        "existing_cik": 29,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2019,
+        "group": "top100",
+        "n": 100,
+        "candidate": 99,
+        "strict": 94,
+        "conflict": 0,
+        "existing_cik": 66,
+        "unique_ciks": 99
+      },
+      {
+        "year": 2019,
+        "group": "all_eligible",
+        "n": 500,
+        "candidate": 489,
+        "strict": 464,
+        "conflict": 6,
+        "existing_cik": 225,
+        "unique_ciks": 486
+      },
+      {
+        "year": 2020,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 29,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2020,
+        "group": "top100",
+        "n": 100,
+        "candidate": 98,
+        "strict": 94,
+        "conflict": 1,
+        "existing_cik": 68,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2020,
+        "group": "all_eligible",
+        "n": 502,
+        "candidate": 492,
+        "strict": 472,
+        "conflict": 6,
+        "existing_cik": 228,
+        "unique_ciks": 488
+      },
+      {
+        "year": 2021,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 29,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2021,
+        "group": "top100",
+        "n": 100,
+        "candidate": 99,
+        "strict": 96,
+        "conflict": 1,
+        "existing_cik": 63,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2021,
+        "group": "all_eligible",
+        "n": 504,
+        "candidate": 497,
+        "strict": 476,
+        "conflict": 4,
+        "existing_cik": 231,
+        "unique_ciks": 493
+      },
+      {
+        "year": 2022,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 30,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2022,
+        "group": "top100",
+        "n": 100,
+        "candidate": 100,
+        "strict": 98,
+        "conflict": 0,
+        "existing_cik": 57,
+        "unique_ciks": 100
+      },
+      {
+        "year": 2022,
+        "group": "all_eligible",
+        "n": 502,
+        "candidate": 499,
+        "strict": 483,
+        "conflict": 3,
+        "existing_cik": 232,
+        "unique_ciks": 496
+      },
+      {
+        "year": 2023,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 29,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 30
+      },
+      {
+        "year": 2023,
+        "group": "top100",
+        "n": 100,
+        "candidate": 100,
+        "strict": 97,
+        "conflict": 0,
+        "existing_cik": 72,
+        "unique_ciks": 99
+      },
+      {
+        "year": 2023,
+        "group": "all_eligible",
+        "n": 501,
+        "candidate": 497,
+        "strict": 484,
+        "conflict": 4,
+        "existing_cik": 232,
+        "unique_ciks": 494
+      },
+      {
+        "year": 2024,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 30,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2024,
+        "group": "top100",
+        "n": 100,
+        "candidate": 100,
+        "strict": 98,
+        "conflict": 0,
+        "existing_cik": 61,
+        "unique_ciks": 99
+      },
+      {
+        "year": 2024,
+        "group": "all_eligible",
+        "n": 500,
+        "candidate": 498,
+        "strict": 487,
+        "conflict": 2,
+        "existing_cik": 227,
+        "unique_ciks": 495
+      },
+      {
+        "year": 2025,
+        "group": "top30",
+        "n": 30,
+        "candidate": 30,
+        "strict": 29,
+        "conflict": 0,
+        "existing_cik": 30,
+        "unique_ciks": 29
+      },
+      {
+        "year": 2025,
+        "group": "top100",
+        "n": 100,
+        "candidate": 100,
+        "strict": 96,
+        "conflict": 0,
+        "existing_cik": 69,
+        "unique_ciks": 98
+      },
+      {
+        "year": 2025,
+        "group": "all_eligible",
+        "n": 501,
+        "candidate": 499,
+        "strict": 489,
+        "conflict": 2,
+        "existing_cik": 226,
+        "unique_ciks": 496
+      }
+    ],
+    "totals": [
+      {
+        "group": "top30",
+        "n": 510,
+        "candidate": 498,
+        "strict": 404,
+        "unique_ciks": 319,
+        "new_ciks": 0,
+        "existing_cik_rows": 498,
+        "unresolved_conflicts": 0
+      },
+      {
+        "group": "top100",
+        "n": 1700,
+        "candidate": 1660,
+        "strict": 1316,
+        "unique_ciks": 637,
+        "new_ciks": 318,
+        "existing_cik_rows": 1037,
+        "unresolved_conflicts": 8
+      },
+      {
+        "group": "all_eligible",
+        "n": 8503,
+        "candidate": 8257,
+        "strict": 6558,
+        "unique_ciks": 779,
+        "new_ciks": 460,
+        "existing_cik_rows": 3698,
+        "unresolved_conflicts": 95
+      }
+    ],
+    "limits": [
+      "Candidate CIK coverage not financial data coverage. Existing historical prices require 253 consecutive valid closes. Top30 prior resolved identities reused. Date-proximate observations and suffix events retrospective, not verified independently for new universe. No new SEC downloads, no independent alpha returns."
+    ]
+  }
+}

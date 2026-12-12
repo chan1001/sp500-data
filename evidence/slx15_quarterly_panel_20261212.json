@@ -1,0 +1,93 @@
+{
+  "run_id": 48994042923,
+  "shards": [
+    {
+      "job_id": 150694926694,
+      "shard": 0,
+      "n": 155,
+      "access": 87,
+      "ok": 86,
+      "coverage": {
+        "profit_ttm_change": 101,
+        "cash_ttm_change": 86,
+        "accrual_ttm_change": 86,
+        "cash_ttm_margin_change": 72,
+        "revenue_ttm_growth": 82,
+        "profit_q_accel": 88,
+        "revenue_q_accel": 79,
+        "cash_q_accel": 16,
+        "profit_q_yoy": 93,
+        "revenue_q_yoy": 83,
+        "cash_q_yoy": 20,
+        "annual_roa_change": 94
+      },
+      "feature_errors": []
+    },
+    {
+      "job_id": 150694926514,
+      "shard": 1,
+      "n": 134,
+      "access": 82,
+      "ok": 82,
+      "coverage": {
+        "profit_ttm_change": 111,
+        "cash_ttm_change": 99,
+        "accrual_ttm_change": 98,
+        "cash_ttm_margin_change": 87,
+        "revenue_ttm_growth": 99,
+        "profit_q_accel": 80,
+        "revenue_q_accel": 75,
+        "cash_q_accel": 0,
+        "profit_q_yoy": 98,
+        "revenue_q_yoy": 93,
+        "cash_q_yoy": 17,
+        "annual_roa_change": 107
+      },
+      "feature_errors": []
+    },
+    {
+      "job_id": 150694926666,
+      "shard": 2,
+      "n": 101,
+      "access": 66,
+      "ok": 65,
+      "coverage": {
+        "profit_ttm_change": 74,
+        "cash_ttm_change": 67,
+        "accrual_ttm_change": 67,
+        "cash_ttm_margin_change": 53,
+        "revenue_ttm_growth": 56,
+        "profit_q_accel": 72,
+        "revenue_q_accel": 60,
+        "cash_q_accel": 0,
+        "profit_q_yoy": 73,
+        "revenue_q_yoy": 63,
+        "cash_q_yoy": 1,
+        "annual_roa_change": 73
+      },
+      "feature_errors": []
+    },
+    {
+      "job_id": 150694926698,
+      "shard": 3,
+      "n": 120,
+      "access": 84,
+      "ok": 83,
+      "coverage": {
+        "profit_ttm_change": 98,
+        "cash_ttm_change": 86,
+        "accrual_ttm_change": 86,
+        "cash_ttm_margin_change": 77,
+        "revenue_ttm_growth": 86,
+        "profit_q_accel": 78,
+        "revenue_q_accel": 73,
+        "cash_q_accel": 3,
+        "profit_q_yoy": 89,
+        "revenue_q_yoy": 84,
+        "cash_q_yoy": 12,
+        "annual_roa_change": 95
+      },
+      "feature_errors": []
+    }
+  ]
+}

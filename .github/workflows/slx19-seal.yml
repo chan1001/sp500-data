@@ -1,0 +1,32 @@
+name: SLX19 seal calculated evidence (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx19-20261212']
+    paths: ['.github/workflows/slx19-seal.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Recover exact completed calculation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16631401109 --jq .digest)" = "sha256:c55100c9467f9355303acac774cec4ce5227956411b6b371bf8eafe0a41ce6a6"
+          mkdir -p "$RUNNER_TEMP/slx19" lab19/results
+          gh run download 49008212411 --repo "$GITHUB_REPOSITORY" --name slx19-evidence --dir "$RUNNER_TEMP/slx19"
+          cp "$RUNNER_TEMP/slx19/"{identity.json,identity_proofs.json.gz,result.json,nav.csv.gz} lab19/results/
+          sha256sum lab19/results/* > lab19/results.sha
+          sha256sum -c lab19/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab19/results/{identity.json,identity_proofs.json.gz,result.json,nav.csv.gz} lab19/results.sha
+          git commit -m 'Seal existing SLX19 result without replay'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx19-20261212

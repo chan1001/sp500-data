@@ -1,0 +1,42 @@
+name: SLX19 prior-identity and single-factor validation (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx19-20261212']
+    paths: ['.github/workflows/slx19.yml']
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay sealed data and run new tests
+        run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+          sha256sum -c lab18/results.sha
+          bash lab18/run.sh "$RUNNER_TEMP" prepare
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=tools:lab18 python lab19/research.py --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/slx19"
+      - name: Seal new research evidence only
+        run: |
+          set -euo pipefail
+          mkdir -p lab19/results
+          cp "$RUNNER_TEMP/slx19/"{identity.json,identity_proofs.json.gz,result.json,nav.csv.gz} lab19/results/
+          sha256sum lab19/results/* > lab19/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add lab19/results lab19/results.sha
+          git commit -m 'Seal SLX19 prior identity and factor evaluation'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx19-20261212
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx19-evidence
+          path: ${{ runner.temp }}/slx19/
+          retention-days: 30

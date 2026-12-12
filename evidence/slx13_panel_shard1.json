@@ -1,0 +1,4219 @@
+{
+  "run_id": 48984620264,
+  "job_id": 150665125420,
+  "result": {
+    "shard": 1,
+    "n": 134,
+    "rows": [
+      {
+        "date": "2009-12-31",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 3,
+        "cik": "0000723125",
+        "level": "single",
+        "ret": -0.2608294768854843,
+        "ret_stress": -0.2608294768854843,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": null
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "PXD",
+        "lawcal": "0001038357",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 1.9870068758215562,
+        "cik": "0001038357",
+        "level": "single",
+        "ret": 0.7053334140320386,
+        "ret_stress": 0.7053334140320386,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": null
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "JWN",
+        "lawcal": "0000072333",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 1.9090063872640242,
+        "cik": "0000072333",
+        "level": "single",
+        "ret": 0.14111774933743448,
+        "ret_stress": 0.14111774933743448,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": null
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "MWV-201507",
+        "lawcal": "0001159297",
+        "dated": null,
+        "figi": null,
+        "event": "0001159297",
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 1.6996968652179332,
+        "cik": "0001159297",
+        "level": "two_source",
+        "ret": -0.06447933355005953,
+        "ret_stress": -0.06447933355005953,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": null
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "JBL",
+        "lawcal": "0000898293",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 1.6607172580442628,
+        "cik": "0000898293",
+        "level": "single",
+        "ret": 0.15989790869929443,
+        "ret_stress": 0.15989790869929443,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": null
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "AAPL",
+        "lawcal": "0000320193",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2009,
+        "mom": 1.4690101067364476,
+        "cik": "0000320193",
+        "level": "single",
+        "ret": 0.5072193605308184,
+        "ret_stress": 0.5072193605308184,
+        "missing_exit": false,
+        "spy": 0.13138278943185666,
+        "factors": {
+          "roa": 0.12211125739914154,
+          "roe": 0.23347386517129876,
+          "gross_assets": 0.2813011785106451,
+          "ocf_assets": 0.21748391723665478,
+          "fcf_assets": null,
+          "accrual_quality": 0.09537265983751325,
+          "revenue_growth": 0.1249422703900982,
+          "asset_growth": 0.3608359446072982
+        }
+      },
+      {
+        "date": "2010-12-31",
+        "ticker": "Q-201103",
+        "lawcal": "0001037949",
+        "dated": null,
+        "figi": null,
+        "event": "0001037949",
+        "conflict": false,
+        "observed": [],
+        "year": 2010,
+        "mom": 0.9161099517907816,
+        "cik": "0001037949",
+        "level": "two_source",
+        "ret": -0.10172639274001272,
+        "ret_stress": -1,
+        "missing_exit": true,
+        "spy": 0.008453195634649413,
+        "factors": {
+          "roa": 0.03267441573505096,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.16322400730485428,
+          "fcf_assets": null,
+          "accrual_quality": 0.1305495915698033,
+          "revenue_growth": -0.08638218923933205,
+          "asset_growth": 0.01186634228687744
+        }
+      },
+      {
+        "date": "2010-12-31",
+        "ticker": "BBWI",
+        "lawcal": "0000701985",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2010,
+        "mom": 0.8616639160732478,
+        "cik": "0000701985",
+        "level": "single",
+        "ret": 0.4498030097379202,
+        "ret_stress": 0.4498030097379202,
+        "missing_exit": false,
+        "spy": 0.008453195634649413,
+        "factors": {
+          "roa": 0.06334393778720396,
+          "roe": 0.22085284693122997,
+          "gross_assets": 0.4281371509367268,
+          "ocf_assets": 0.1659950512548604,
+          "fcf_assets": 0.1374337221633086,
+          "accrual_quality": 0.10265111346765642,
+          "revenue_growth": -0.04544951896494531,
+          "asset_growth": 0.028829604130808928
+        }
+      },
+      {
+        "date": "2010-12-31",
+        "ticker": "PXD",
+        "lawcal": "0001038357",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2010,
+        "mom": 0.8048141467169052,
+        "cik": "0001038357",
+        "level": "single",
+        "ret": 0.013430379122880032,
+        "ret_stress": 0.013430379122880032,
+        "missing_exit": false,
+        "spy": 0.008453195634649413,
+        "factors": {
+          "roa": -0.00578022691156772,
+          "roe": -0.01465074783314804,
+          "gross_assets": null,
+          "ocf_assets": 0.060242663922946575,
+          "fcf_assets": null,
+          "accrual_quality": 0.06602289083451429,
+          "revenue_growth": null,
+          "asset_growth": -0.032146574057348
+        }
+      },
+      {
+        "date": "2010-12-31",
+        "ticker": "TWC-201605",
+        "lawcal": "0001377013",
+        "dated": null,
+        "figi": null,
+        "event": "0001377013",
+        "conflict": false,
+        "observed": [],
+        "year": 2010,
+        "mom": 0.6444873683467123,
+        "cik": "0001377013",
+        "level": "two_source",
+        "ret": -0.026329706643591022,
+        "ret_stress": -0.026329706643591022,
+        "missing_exit": false,
+        "spy": 0.008453195634649413,
+        "factors": null
+      },
+      {
+        "date": "2011-12-30",
+        "ticker": "BIIB",
+        "lawcal": "0000875045",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2011,
+        "mom": 0.6413124242038748,
+        "cik": "0000875045",
+        "level": "single",
+        "ret": 0.2896034812087003,
+        "ret_stress": 0.2896034812087003,
+        "missing_exit": false,
+        "spy": 0.14171848028976952,
+        "factors": {
+          "roa": 0.12079452561281016,
+          "roe": 0.1730538621157655,
+          "gross_assets": 0.5186385503738897,
+          "ocf_assets": 0.19522219766266588,
+          "fcf_assets": 0.17442775015445183,
+          "accrual_quality": 0.07442767204985573,
+          "revenue_growth": 0.07746128477790659,
+          "asset_growth": -0.05371478512144856
+        }
+      },
+      {
+        "date": "2011-12-30",
+        "ticker": "V",
+        "lawcal": "0001403161",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2011,
+        "mom": 0.45426425003007864,
+        "cik": "0001403161",
+        "level": "single",
+        "ret": 0.4833747620115372,
+        "ret_stress": 0.4833747620115372,
+        "missing_exit": false,
+        "spy": 0.14171848028976952,
+        "factors": {
+          "roa": 0.10708836990963502,
+          "roe": 0.14189084123775464,
+          "gross_assets": null,
+          "ocf_assets": 0.11360168994249502,
+          "fcf_assets": null,
+          "accrual_quality": 0.006513320032859993,
+          "revenue_growth": 0.1392436453812771,
+          "asset_growth": 0.04046934865900376
+        }
+      },
+      {
+        "date": "2011-12-30",
+        "ticker": "BBWI",
+        "lawcal": "0000701985",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2011,
+        "mom": 0.4479158077652845,
+        "cik": "0000701985",
+        "level": "single",
+        "ret": 0.33164263138859607,
+        "ret_stress": 0.33164263138859607,
+        "missing_exit": false,
+        "spy": 0.14171848028976952,
+        "factors": {
+          "roa": 0.11817381092190253,
+          "roe": 0.44001093194861984,
+          "gross_assets": 0.5330299471520845,
+          "ocf_assets": 0.18849089841456254,
+          "fcf_assets": 0.14826776277157958,
+          "accrual_quality": 0.07031708749266001,
+          "revenue_growth": 0.11364689527340133,
+          "asset_growth": -0.10065523490868533
+        }
+      },
+      {
+        "date": "2011-12-30",
+        "ticker": "PM",
+        "lawcal": "0001413329",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2011,
+        "mom": 0.3975248833992022,
+        "cik": "0001413329",
+        "level": "single",
+        "ret": 0.10478866378859353,
+        "ret_stress": 0.10478866378859353,
+        "missing_exit": false,
+        "spy": 0.14171848028976952,
+        "factors": {
+          "roa": 0.20858596017355824,
+          "roe": 1.5742788982867058,
+          "gross_assets": 0.502715439211517,
+          "ocf_assets": 0.271170368667567,
+          "fcf_assets": 0.25068245165368813,
+          "accrual_quality": 0.06258440849400879,
+          "revenue_growth": 0.0907377577319588,
+          "asset_growth": 0.014413058578374605
+        }
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "STX",
+        "lawcal": "0001137789",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2012,
+        "mom": 1.0544071144534084,
+        "cik": "0001137789",
+        "level": "single",
+        "ret": 0.8073783734822244,
+        "ret_stress": 0.8073783734822244,
+        "missing_exit": false,
+        "spy": 0.29000393801500146,
+        "factors": {
+          "roa": 0.29610470229165586,
+          "roe": 0.9604026845637584,
+          "gross_assets": null,
+          "ocf_assets": 0.33748900729398373,
+          "fcf_assets": 0.2716879623402825,
+          "accrual_quality": 0.04138430500232787,
+          "revenue_growth": 0.36168079482271454,
+          "asset_growth": 0.09550135501355017
+        }
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "LYB",
+        "lawcal": "0001489393",
+        "dated": "0001489393",
+        "figi": "BBG000WCFV84",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2012-12-31"
+        ],
+        "year": 2012,
+        "mom": 0.9405338733219071,
+        "cik": "0001489393",
+        "level": "two_source",
+        "ret": 0.3964238749001474,
+        "ret_stress": 0.3964238749001474,
+        "missing_exit": false,
+        "spy": 0.29000393801500146,
+        "factors": {
+          "roa": null,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": null,
+          "asset_growth": null
+        }
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "EMN",
+        "lawcal": "0000915389",
+        "dated": "0000915389",
+        "figi": "BBG000BLW530",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2012-12-31"
+        ],
+        "year": 2012,
+        "mom": 0.8012227570993344,
+        "cik": "0000915389",
+        "level": "two_source",
+        "ret": 0.1763422592235624,
+        "ret_stress": 0.1763422592235624,
+        "missing_exit": false,
+        "spy": 0.29000393801500146,
+        "factors": {
+          "roa": 0.11437962202136401,
+          "roe": 0.3980554761223906,
+          "gross_assets": 0.2695152013147083,
+          "ocf_assets": 0.10271158586688578,
+          "fcf_assets": 0.027608874281018898,
+          "accrual_quality": -0.011668036154478225,
+          "revenue_growth": null,
+          "asset_growth": 0.03307718008686944
+        }
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "RF",
+        "lawcal": "0001281761",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2012,
+        "mom": 0.6918562785147508,
+        "cik": "0001281761",
+        "level": "single",
+        "ret": 0.36767270716454914,
+        "ret_stress": 0.36767270716454914,
+        "missing_exit": false,
+        "spy": 0.29000393801500146,
+        "factors": {
+          "roa": null,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": null,
+          "asset_growth": null
+        }
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2013-12-31"
+        ],
+        "year": 2013,
+        "mom": 2.430599286519257,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": 0.6163434241997985,
+        "ret_stress": 0.6163434241997985,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": {
+          "roa": 0.07115948095437422,
+          "roe": 0.14131338320864506,
+          "gross_assets": 0.11044669018716738,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.10189458343453972,
+          "asset_growth": 0.3343104410943607
+        }
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "BSX",
+        "lawcal": "0000885725",
+        "dated": "0000885725",
+        "figi": "BBG000C0LW92",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2013-12-31"
+        ],
+        "year": 2013,
+        "mom": 1.0977313119987127,
+        "cik": "0000885725",
+        "level": "two_source",
+        "ret": 0.11251050963523368,
+        "ret_stress": 0.11251050963523368,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": null
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "META",
+        "lawcal": "0001326801",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2013,
+        "mom": 1.0529676860616024,
+        "cik": "0001326801",
+        "level": "single",
+        "ret": 0.42606466731251347,
+        "ret_stress": 0.42606466731251347,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": {
+          "roa": 0.004945413828496781,
+          "roe": 0.006364837276330011,
+          "gross_assets": null,
+          "ocf_assets": 0.15041522814220398,
+          "fcf_assets": 0.03517775496874125,
+          "accrual_quality": 0.1454698143137072,
+          "revenue_growth": 0.37132848288870934,
+          "asset_growth": 1.3855631021955457
+        }
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "HPQ",
+        "lawcal": "0000047217",
+        "dated": "0000047217",
+        "figi": "BBG000KHWT55",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2013-12-31"
+        ],
+        "year": 2013,
+        "mom": 1.011064724306928,
+        "cik": "0000047217",
+        "level": "two_source",
+        "ret": 0.47718723258912665,
+        "ret_stress": 0.47718723258912665,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": null
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "BIIB",
+        "lawcal": "0000875045",
+        "dated": "0000875045",
+        "figi": "BBG000C17X76",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2013-12-31"
+        ],
+        "year": 2013,
+        "mom": 0.9100226593598504,
+        "cik": "0000875045",
+        "level": "two_source",
+        "ret": 0.21089440468947207,
+        "ret_stress": 0.21089440468947207,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": {
+          "roa": 0.14390542261248626,
+          "roe": 0.2061747564170732,
+          "gross_assets": 0.5183599637158454,
+          "ocf_assets": 0.19602964005421977,
+          "fcf_assets": 0.16948618963298842,
+          "accrual_quality": 0.05212421744173351,
+          "revenue_growth": 0.09266407507456464,
+          "asset_growth": 0.11939903668713026
+        }
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "STX",
+        "lawcal": "0001137789",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2013,
+        "mom": 0.8982820600542376,
+        "cik": "0001137789",
+        "level": "single",
+        "ret": 0.24093933958769664,
+        "ret_stress": 0.24093933958769664,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": {
+          "roa": 0.1899839785001809,
+          "roe": 0.5257437070938215,
+          "gross_assets": null,
+          "ocf_assets": 0.31495167708925526,
+          "fcf_assets": 0.23370716832911262,
+          "accrual_quality": 0.12496769858907437,
+          "revenue_growth": -0.03936006426132943,
+          "asset_growth": -0.0853948149614091
+        }
+      },
+      {
+        "date": "2013-12-31",
+        "ticker": "SCHW",
+        "lawcal": "0000316709",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2013,
+        "mom": 0.8329077446178805,
+        "cik": "0000316709",
+        "level": "single",
+        "ret": 0.17988572186561513,
+        "ret_stress": 0.17988572186561513,
+        "missing_exit": false,
+        "spy": 0.14560382353513934,
+        "factors": {
+          "roa": 0.00766340476485404,
+          "roe": 0.10726463619025603,
+          "gross_assets": null,
+          "ocf_assets": 0.010454601758949585,
+          "fcf_assets": 0.009232420826623726,
+          "accrual_quality": 0.0027911969940955447,
+          "revenue_growth": 0.04092943935195059,
+          "asset_growth": 0.23107606422669114
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "AGN-201503",
+        "lawcal": "0000850693",
+        "dated": "0000850693",
+        "figi": "BBG000BHQ1H0",
+        "event": "0000850693",
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.9162518301243108,
+        "cik": "0000850693",
+        "level": "two_source",
+        "ret": 0.1296128414981743,
+        "ret_stress": -1,
+        "missing_exit": true,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.09973878179167342,
+          "roe": 0.16017495508239638,
+          "gross_assets": null,
+          "ocf_assets": 0.17165478697553863,
+          "fcf_assets": 0.15425036449052323,
+          "accrual_quality": 0.07191600518386522,
+          "revenue_growth": 0.11578649098572602,
+          "asset_growth": 0.15197237262100605
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "KR",
+        "lawcal": "0000056873",
+        "dated": "0000056873",
+        "figi": "BBG000BMY992",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.6480091449576313,
+        "cik": "0000056873",
+        "level": "two_source",
+        "ret": 0.33110098154979695,
+        "ret_stress": 0.33110098154979695,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.05634795511453213,
+          "roe": 0.3167552914190387,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": null,
+          "asset_growth": 0.18864171470325575
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.6096550952429061,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": -0.5925179900025292,
+        "ret_stress": -0.5925179900025292,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.1463379469434833,
+          "roe": 0.30583036207502634,
+          "gross_assets": 0.26129373317954635,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.8029317755979279,
+          "asset_growth": 0.17679673606025736
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "UAA",
+        "lawcal": "0001336917",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2014,
+        "mom": 0.555555536134926,
+        "cik": "0001336917",
+        "level": "single",
+        "ret": 0.20511289200021077,
+        "ret_stress": 0.20511289200021077,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.11871330659669507,
+          "roe": 0.17358935258753252,
+          "gross_assets": 0.8312564172319681,
+          "ocf_assets": 0.08780820996159168,
+          "fcf_assets": 0.023577385601413474,
+          "accrual_quality": -0.030905096635103393,
+          "revenue_growth": 0.272008334543667,
+          "asset_growth": 0.36355041081754713
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "AGN",
+        "lawcal": null,
+        "dated": "0000850693",
+        "figi": "BBG000BHQ1H0",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.5335621237832318,
+        "cik": "0000850693",
+        "level": "single",
+        "ret": 0.20638560311993914,
+        "ret_stress": 0.20638560311993914,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.09973878179167342,
+          "roe": 0.16017495508239638,
+          "gross_assets": null,
+          "ocf_assets": 0.17165478697553863,
+          "fcf_assets": 0.15425036449052323,
+          "accrual_quality": 0.07191600518386522,
+          "revenue_growth": 0.11578649098572602,
+          "asset_growth": 0.15197237262100605
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "ORLY",
+        "lawcal": "0000898173",
+        "dated": "0000898173",
+        "figi": "BBG000BGYWY6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.49654264343542387,
+        "cik": "0000898173",
+        "level": "two_source",
+        "ret": 0.31914011149515886,
+        "ret_stress": 0.31914011149515886,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.11345118371550714,
+          "roe": 0.3290077032799068,
+          "gross_assets": 0.5702248443793559,
+          "ocf_assets": 0.15368917508258653,
+          "fcf_assets": 0.08668379823118641,
+          "accrual_quality": 0.04023799136707938,
+          "revenue_growth": 0.07554822049942223,
+          "asset_growth": 0.055315821176107116
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "REGN",
+        "lawcal": "0000872589",
+        "dated": "0000872589",
+        "figi": "BBG000C734W3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.49051741954597494,
+        "cik": "0000872589",
+        "level": "two_source",
+        "ret": 0.32355663709327653,
+        "ret_stress": 0.32355663709327653,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": {
+          "roa": 0.16868200217708307,
+          "roe": 0.2654368575566676,
+          "gross_assets": null,
+          "ocf_assets": 0.2319974766983146,
+          "fcf_assets": null,
+          "accrual_quality": 0.06331547452123153,
+          "revenue_growth": 0.5268626172217599,
+          "asset_growth": 0.4184221024854722
+        }
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "HSP-201509",
+        "lawcal": "0001274057",
+        "dated": "0001274057",
+        "figi": "BBG000P1F8Q7",
+        "event": "0001274057",
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.48376937984496116,
+        "cik": "0001274057",
+        "level": "two_source",
+        "ret": 0.4538548569581382,
+        "ret_stress": -1,
+        "missing_exit": true,
+        "spy": 0.013063175994637577,
+        "factors": null
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "IRM",
+        "lawcal": "0001020569",
+        "dated": "0001020569",
+        "figi": "BBG000KCZPC3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ],
+        "year": 2014,
+        "mom": 0.481442295517285,
+        "cik": "0001020569",
+        "level": "two_source",
+        "ret": -0.26261026217089245,
+        "ret_stress": -0.26261026217089245,
+        "missing_exit": false,
+        "spy": 0.013063175994637577,
+        "factors": null
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "ATVI",
+        "lawcal": "0000718877",
+        "dated": "0000718877",
+        "figi": "BBG000CVWGS6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.9407471101966569,
+        "cik": "0000718877",
+        "level": "two_source",
+        "ret": -0.03237331888299699,
+        "ret_stress": -0.03237331888299699,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.058070797691077265,
+          "roe": 0.12053410321183688,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": -0.03818459524329043,
+          "asset_growth": 0.05238367113902376
+        }
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "HRL",
+        "lawcal": "0000048465",
+        "dated": "0000048465",
+        "figi": "BBG000BLF8D2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.5444268296746078,
+        "cik": "0000048465",
+        "level": "two_source",
+        "ret": -0.09637300177725272,
+        "ret_stress": -0.09637300177725272,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.11833745132789154,
+          "roe": 0.1804574403896118,
+          "gross_assets": 0.31194666873644405,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": -0.005623825708524932,
+          "asset_growth": 0.12541418306520313
+        }
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "VRSN",
+        "lawcal": "0001014473",
+        "dated": "0001014473",
+        "figi": "BBG000BGKHZ3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.5326315896552904,
+        "cik": "0001014473",
+        "level": "two_source",
+        "ret": -0.09386536676441137,
+        "ret_stress": -0.09386536676441137,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": null
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "VMC",
+        "lawcal": "0001396009",
+        "dated": "0001396009",
+        "figi": "BBG000BWGYF8",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.45113046277856994,
+        "cik": "0001396009",
+        "level": "two_source",
+        "ret": 0.3636541839418064,
+        "ret_stress": 0.3636541839418064,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.02511150480866881,
+          "roe": 0.05050595793737496,
+          "gross_assets": 0.0720029875537994,
+          "ocf_assets": 0.03190187883190078,
+          "fcf_assets": 0.004348250985154443,
+          "accrual_quality": 0.0067903740232319685,
+          "revenue_growth": 0.08065083702402531,
+          "asset_growth": -0.023881533471450944
+        }
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "CI",
+        "lawcal": "0001739940",
+        "dated": "0000701221",
+        "figi": "BBG000BFMBQ6",
+        "event": null,
+        "conflict": true,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.42239676068945897,
+        "cik": "0000701221",
+        "level": "primary",
+        "ret": -0.0895388361919468,
+        "ret_stress": -0.0895388361919468,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": null
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "EFX",
+        "lawcal": "0000033185",
+        "dated": "0000033185",
+        "figi": "BBG000BHPL78",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.39288378037238436,
+        "cik": "0000033185",
+        "level": "two_source",
+        "ret": 0.09218176354425434,
+        "ret_stress": 0.09218176354425434,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.07974734374491269,
+          "roe": 0.16325986491290437,
+          "gross_assets": null,
+          "ocf_assets": 0.13375153297663364,
+          "fcf_assets": null,
+          "accrual_quality": 0.05400418923172095,
+          "revenue_growth": null,
+          "asset_growth": 0.02958214938655046
+        }
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "BSX",
+        "lawcal": "0000885725",
+        "dated": "0000885725",
+        "figi": "BBG000C0LW92",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.39169815351378245,
+        "cik": "0000885725",
+        "level": "two_source",
+        "ret": 0.20233459899717343,
+        "ret_stress": 0.20233459899717343,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": null
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "TSN",
+        "lawcal": "0000100493",
+        "dated": "0000100493",
+        "figi": "BBG000DKCC19",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2015-12-31"
+        ],
+        "year": 2015,
+        "mom": 0.3437383382639052,
+        "cik": "0000100493",
+        "level": "two_source",
+        "ret": 0.17682476233931577,
+        "ret_stress": 0.17682476233931577,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.051959114139693355,
+          "roe": 0.13131693665572358,
+          "gross_assets": 0.1668228279386712,
+          "ocf_assets": 0.10945485519591142,
+          "fcf_assets": 0.07308347529812606,
+          "accrual_quality": 0.05749574105621806,
+          "revenue_growth": 0.10093134646088342,
+          "asset_growth": -0.039739522457839405
+        }
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "META",
+        "lawcal": "0001326801",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2015,
+        "mom": 0.341451014679202,
+        "cik": "0001326801",
+        "level": "single",
+        "ret": 0.12551361453570564,
+        "ret_stress": 0.12551361453570564,
+        "missing_exit": false,
+        "spy": 0.13589198436133998,
+        "factors": {
+          "roa": 0.10124141255875618,
+          "roe": 0.11402862351161618,
+          "gross_assets": null,
+          "ocf_assets": 0.18791645861671172,
+          "fcf_assets": 0.12486440882246595,
+          "accrual_quality": 0.08667504605795555,
+          "revenue_growth": 0.5835873983739837,
+          "asset_growth": 1.2455434478904723
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "ALB",
+        "lawcal": "0000915913",
+        "dated": "0000915913",
+        "figi": "BBG000BJ26K7",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.562134057131795,
+        "cik": "0000915913",
+        "level": "two_source",
+        "ret": 0.4684407126434291,
+        "ret_stress": 0.4684407126434291,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": 0.04514130735052163,
+          "roe": 0.1451739835023062,
+          "gross_assets": 0.16132397392472372,
+          "ocf_assets": 0.04861654615609245,
+          "fcf_assets": 0.01793219449610756,
+          "accrual_quality": 0.0034752388055708148,
+          "revenue_growth": 0.4930539085718211,
+          "asset_growth": 0.8408624145455297
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.5480226209395094,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": 0.8235033402708383,
+        "ret_stress": 0.8235033402708383,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": -0.010680494553334752,
+          "roe": -0.022639652202444425,
+          "gross_assets": 0.09693709730472302,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": -0.23425148221343872,
+          "asset_growth": 0.14070330944787313
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "RF",
+        "lawcal": "0001281761",
+        "dated": "0001281761",
+        "figi": "BBG000Q3JN03",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.5339800487898185,
+        "cik": "0001281761",
+        "level": "two_source",
+        "ret": 0.22353274370742238,
+        "ret_stress": 0.22353274370742238,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": 0.008647750729806647,
+          "roe": 0.06299492837441054,
+          "gross_assets": null,
+          "ocf_assets": 0.012800625374064076,
+          "fcf_assets": null,
+          "accrual_quality": 0.0041528746442574295,
+          "revenue_growth": null,
+          "asset_growth": 0.05425591529151985
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "TWX-201806",
+        "lawcal": "0001105705",
+        "dated": "0001105705",
+        "figi": "BBG000F0PF65",
+        "event": "0001105705",
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.5240816037918548,
+        "cik": "0001105705",
+        "level": "two_source",
+        "ret": -0.03939554865974171,
+        "ret_stress": -0.03939554865974171,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": 0.06036505661684804,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.02774224204101028,
+          "asset_growth": 0.01111709371931724
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "NUE",
+        "lawcal": "0000073309",
+        "dated": "0000073309",
+        "figi": "BBG000BQ8KV2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.5211365461914841,
+        "cik": "0000073309",
+        "level": "two_source",
+        "ret": 0.09410297066387163,
+        "ret_stress": 0.09410297066387163,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": 0.02395065265141752,
+          "roe": 0.04709339729394573,
+          "gross_assets": null,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": -0.22107717735692933,
+          "asset_growth": -0.08744456861254535
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "HP",
+        "lawcal": "0000046765",
+        "dated": "0000046765",
+        "figi": "BBG000BLCPY4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.5172791542529667,
+        "cik": "0000046765",
+        "level": "two_source",
+        "ret": -0.13696903581092623,
+        "ret_stress": -0.13696903581092623,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": -0.008130329636166032,
+          "roe": -0.012018478611779857,
+          "gross_assets": null,
+          "ocf_assets": 0.10781642892281645,
+          "fcf_assets": 0.07102349687869766,
+          "accrual_quality": 0.11594675855898248,
+          "revenue_growth": -0.4862792255563617,
+          "asset_growth": -0.044104145347254264
+        }
+      },
+      {
+        "date": "2016-12-30",
+        "ticker": "FMC",
+        "lawcal": "0000037785",
+        "dated": "0000037785",
+        "figi": "BBG000BJP882",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2016-12-30"
+        ],
+        "year": 2016,
+        "mom": 0.46592721044953445,
+        "cik": "0000037785",
+        "level": "two_source",
+        "ret": 0.6739816871044946,
+        "ret_stress": 0.6739816871044946,
+        "missing_exit": false,
+        "spy": 0.2077633211350698,
+        "factors": {
+          "roa": 0.08393480891528421,
+          "roe": 0.28796890642482775,
+          "gross_assets": 0.18458792128322418,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.00546230091754385,
+          "asset_growth": 0.18773939166353726
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "ALGN",
+        "lawcal": "0001097149",
+        "dated": "0001097149",
+        "figi": "BBG000BRNLL2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 1.2915635781703316,
+        "cik": "0001097149",
+        "level": "two_source",
+        "ret": -0.06762533510643787,
+        "ret_stress": -0.06762533510643787,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.14849161416385886,
+          "roe": 0.20580530186104926,
+          "gross_assets": 0.6382488695717524,
+          "ocf_assets": 0.1938747072159525,
+          "fcf_assets": 0.1386246351942082,
+          "accrual_quality": 0.04538309305209364,
+          "revenue_growth": 0.27722280439889,
+          "asset_growth": 0.20499847665309034
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.8464300892077301,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": -0.2734142232046114,
+        "ret_stress": -0.2734142232046114,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.1618741650232203,
+          "roe": 0.33152014592358553,
+          "gross_assets": 0.2683376805140276,
+          "ocf_assets": 0.2593358356129525,
+          "fcf_assets": 0.1087537375151091,
+          "accrual_quality": 0.09746167058973217,
+          "revenue_growth": 0.6390031454149527,
+          "asset_growth": 0.2830791575889615
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "PYPL",
+        "lawcal": "0001633917",
+        "dated": "0001633917",
+        "figi": "BBG0077VNXV6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.8423424532857087,
+        "cik": "0001633917",
+        "level": "two_source",
+        "ret": 0.13881365802208578,
+        "ret_stress": 0.13881365802208578,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.04520521424883841,
+          "roe": 0.09841593200098346,
+          "gross_assets": null,
+          "ocf_assets": 0.10189726381001549,
+          "fcf_assets": 0.0803110480123903,
+          "accrual_quality": 0.05669204956117708,
+          "revenue_growth": 0.1723615916955017,
+          "asset_growth": 0.1461860738894083
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "ATVI",
+        "lawcal": "0000718877",
+        "dated": "0000718877",
+        "figi": "BBG000CVWGS6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.7462103182997688,
+        "cik": "0000718877",
+        "level": "two_source",
+        "ret": -0.27211918584348727,
+        "ret_stress": -0.27211918584348727,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.05908618264114013,
+          "roe": 0.1124105428521557,
+          "gross_assets": null,
+          "ocf_assets": 0.13181234326258487,
+          "fcf_assets": 0.12349379166921524,
+          "accrual_quality": 0.07272616062144474,
+          "revenue_growth": 0.4168096054888508,
+          "asset_growth": 0.14469369014823563
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "LRCX",
+        "lawcal": "0000707549",
+        "dated": "0000707549",
+        "figi": "BBG000BNFLM9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.7385792623322522,
+        "cik": "0000707549",
+        "level": "two_source",
+        "ret": -0.2644313124854133,
+        "ret_stress": -0.2644313124854133,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.13923462751588137,
+          "roe": 0.26711253521091305,
+          "gross_assets": 0.29551377204650986,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.3614960380693295,
+          "asset_growth": -0.011541614839475356
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "FMC",
+        "lawcal": "0000037785",
+        "dated": "0000037785",
+        "figi": "BBG000BJP882",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.6819446394722732,
+        "cik": "0000037785",
+        "level": "two_source",
+        "ret": -0.21854662820840254,
+        "ret_stress": -0.21854662820840254,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.033549401533870295,
+          "roe": 0.10937908667677983,
+          "gross_assets": 0.1925039309437474,
+          "ocf_assets": null,
+          "fcf_assets": null,
+          "accrual_quality": null,
+          "revenue_growth": 0.001800701968563967,
+          "asset_growth": -0.029497778972162103
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "PGR",
+        "lawcal": "0000080661",
+        "dated": "0000080661",
+        "figi": "BBG000BR37X2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.6152711507299311,
+        "cik": "0000080661",
+        "level": "two_source",
+        "ret": 0.11265766746255679,
+        "ret_stress": 0.11265766746255679,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.03260243996534212,
+          "roe": 0.13524415439609092,
+          "gross_assets": null,
+          "ocf_assets": 0.085439895773383,
+          "fcf_assets": 0.07864113283201679,
+          "accrual_quality": 0.05283745580804088,
+          "revenue_growth": 0.12408290095809882,
+          "asset_growth": 0.12100216973570799
+        }
+      },
+      {
+        "date": "2017-12-29",
+        "ticker": "URI",
+        "lawcal": "0001067701",
+        "dated": "0001067701",
+        "figi": "BBG000BXMFC3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2017-12-31"
+        ],
+        "year": 2017,
+        "mom": 0.6111528451636143,
+        "cik": "0001067701",
+        "level": "two_source",
+        "ret": -0.4093213636494297,
+        "ret_stress": -0.4093213636494297,
+        "missing_exit": false,
+        "spy": -0.052351399000767684,
+        "factors": {
+          "roa": 0.04702754351709526,
+          "roe": 0.36235595390524966,
+          "gross_assets": 0.19965934111586556,
+          "ocf_assets": 0.16226995139379335,
+          "fcf_assets": 0.15454281085123178,
+          "accrual_quality": 0.11524240787669811,
+          "revenue_growth": -0.009455045556128638,
+          "asset_growth": -0.007862285856161555
+        }
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "AAP",
+        "lawcal": "0001158449",
+        "dated": "0001158449",
+        "figi": "BBG000F7RCJ1",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.5818889851744085,
+        "cik": "0001158449",
+        "level": "two_source",
+        "ret": 0.015729362891441445,
+        "ret_stress": 0.015729362891441445,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": {
+          "roa": 0.05661672262991258,
+          "roe": 0.15020561052331652,
+          "gross_assets": 0.4863925430071224,
+          "ocf_assets": 0.07153575680521683,
+          "fcf_assets": 0.048941933285365405,
+          "accrual_quality": 0.014919034175304248,
+          "revenue_growth": -0.020265625550355493,
+          "asset_growth": 0.02011633627912235
+        }
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "ORLY",
+        "lawcal": "0000898173",
+        "dated": "0000898173",
+        "figi": "BBG000BGYWY6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.42073776521951833,
+        "cik": "0000898173",
+        "level": "two_source",
+        "ret": 0.2846547949242444,
+        "ret_stress": 0.2846547949242444,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": {
+          "roa": 0.15346485135361396,
+          "roe": 0.9944855279096142,
+          "gross_assets": 0.6389630966926668,
+          "ocf_assets": 0.18999458178133108,
+          "fcf_assets": 0.12692776173156686,
+          "accrual_quality": 0.036529730427717136,
+          "revenue_growth": 0.04476035179869986,
+          "asset_growth": 0.051039194002267196
+        }
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "FOX-201903",
+        "lawcal": null,
+        "dated": "0001308161",
+        "figi": "CIK1308161-COMMON-90130A200",
+        "event": "0001308161",
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.41456671515564536,
+        "cik": "0001308161",
+        "level": "primary",
+        "ret": 0.047752507267748046,
+        "ret_stress": -1,
+        "missing_exit": true,
+        "spy": 0.310856513385793,
+        "factors": null
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "FOXA-201903",
+        "lawcal": null,
+        "dated": "0001308161",
+        "figi": "CIK1308161-COMMON-65248E104",
+        "event": "0001308161",
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.4079496880549658,
+        "cik": "0001308161",
+        "level": "primary",
+        "ret": 0.04748043419125336,
+        "ret_stress": -1,
+        "missing_exit": true,
+        "spy": 0.310856513385793,
+        "factors": null
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "BSX",
+        "lawcal": "0000885725",
+        "dated": "0000885725",
+        "figi": "BBG000C0LW92",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.40293764999358284,
+        "cik": "0000885725",
+        "level": "two_source",
+        "ret": 0.31224615270169354,
+        "ret_stress": 0.31224615270169354,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": null
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "AES",
+        "lawcal": "0000874761",
+        "dated": "0000874761",
+        "figi": "BBG000C23KJ3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.3989523534553532,
+        "cik": "0000874761",
+        "level": "two_source",
+        "ret": 0.4496342180686481,
+        "ret_stress": 0.4496342180686481,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": {
+          "roa": -0.03353746605812005,
+          "roe": -0.4415288077581289,
+          "gross_assets": 0.07117684441619966,
+          "ocf_assets": 0.07189901207464325,
+          "fcf_assets": 0.009012652377375932,
+          "accrual_quality": 0.1054364781327633,
+          "revenue_growth": 0.024219433907207488,
+          "asset_growth": -0.08337947071199203
+        }
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "LW",
+        "lawcal": "0001679273",
+        "dated": "0001679273",
+        "figi": "BBG003CVMLQ2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.33206098482550983,
+        "cik": "0001679273",
+        "level": "two_source",
+        "ret": 0.1812434689320257,
+        "ret_stress": 0.1812434689320257,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": {
+          "roa": 0.15913863540911,
+          "roe": null,
+          "gross_assets": 0.3358023748615937,
+          "ocf_assets": 0.18372723454621817,
+          "fcf_assets": 0.06658775915390783,
+          "accrual_quality": 0.024588599137108168,
+          "revenue_growth": null,
+          "asset_growth": 0.10741873189571938
+        }
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "MSI",
+        "lawcal": "0000068505",
+        "dated": "0000068505",
+        "figi": "BBG000BP8Z50",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ],
+        "year": 2018,
+        "mom": 0.2930379706828412,
+        "cik": "0000068505",
+        "level": "two_source",
+        "ret": 0.4251009820926246,
+        "ret_stress": 0.4251009820926246,
+        "missing_exit": false,
+        "spy": 0.310856513385793,
+        "factors": {
+          "roa": -0.018595165257033173,
+          "roe": null,
+          "gross_assets": 0.3627856757243117,
+          "ocf_assets": 0.16147801571591386,
+          "fcf_assets": null,
+          "accrual_quality": 0.18007318097294703,
+          "revenue_growth": 0.056641271944352534,
+          "asset_growth": -0.030131159163417243
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "LRCX",
+        "lawcal": "0000707549",
+        "dated": "0000707549",
+        "figi": "BBG000BNFLM9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 1.1931484466868678,
+        "cik": "0000707549",
+        "level": "two_source",
+        "ret": 0.6095223117163386,
+        "ret_stress": 0.6095223117163386,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.17903246751098237,
+          "roe": 0.392177109726124,
+          "gross_assets": 0.35607145531248946,
+          "ocf_assets": 0.25946959028440686,
+          "fcf_assets": null,
+          "accrual_quality": 0.08043712277342446,
+          "revenue_growth": -0.12850404053517028,
+          "asset_growth": -0.038314503218804474
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "KLAC",
+        "lawcal": "0000319201",
+        "dated": "0000319201",
+        "figi": "BBG000BMTFR4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 1.0398583208800019,
+        "cik": "0000319201",
+        "level": "two_source",
+        "ret": 0.444162261535648,
+        "ret_stress": 0.444162261535648,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.16052518120437886,
+          "roe": 0.5494026454224079,
+          "gross_assets": null,
+          "ocf_assets": 0.15738668347086307,
+          "fcf_assets": 0.13956777212745017,
+          "accrual_quality": -0.0031384977335158037,
+          "revenue_growth": 0.13184107517500054,
+          "asset_growth": 0.5976458065352528
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "AAPL",
+        "lawcal": "0000320193",
+        "dated": "0000320193",
+        "figi": "BBG000B9XRY4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.8896655915260716,
+        "cik": "0000320193",
+        "level": "two_source",
+        "ret": 0.7824238503971159,
+        "ret_stress": 0.7824238503971159,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.1569235531586488,
+          "roe": 0.5591722113998027,
+          "gross_assets": 0.2794270711304795,
+          "ocf_assets": 0.1970660611921203,
+          "fcf_assets": 0.16726092346228066,
+          "accrual_quality": 0.0401425080334715,
+          "revenue_growth": -0.0204107758052674,
+          "asset_growth": -0.07439742976279995
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "TDG",
+        "lawcal": "0001260221",
+        "dated": "0001260221",
+        "figi": "BBG000L8CBX4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.8428816105200003,
+        "cik": "0001260221",
+        "level": "two_source",
+        "ret": 0.0905998394955243,
+        "ret_stress": 0.0905998394955243,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.06254490426363545,
+          "roe": null,
+          "gross_assets": 0.1974730388140839,
+          "ocf_assets": 0.07138091756566575,
+          "fcf_assets": 0.06423974696084991,
+          "accrual_quality": 0.008836013302030304,
+          "revenue_growth": 0.3705143834131961,
+          "asset_growth": 0.3326316849227795
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "HWM",
+        "lawcal": "0000004281",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2019,
+        "mom": 0.8356685054879718,
+        "cik": "0000004281",
+        "level": "single",
+        "ret": 0.02412912118436905,
+        "ret_stress": 0.02412912118436905,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.03432145625618134,
+          "roe": 0.12248402174949918,
+          "gross_assets": null,
+          "ocf_assets": 0.01160086605543824,
+          "fcf_assets": -0.029456576942610464,
+          "accrual_quality": -0.022720590200743098,
+          "revenue_growth": 0.08132716049382727,
+          "asset_growth": -0.0013356127791430694
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "MKTX",
+        "lawcal": "0001278021",
+        "dated": "0001278021",
+        "figi": "BBG000BJBZ23",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.8067708757093979,
+        "cik": "0001278021",
+        "level": "two_source",
+        "ret": 0.508394161534903,
+        "ret_stress": 0.508394161534903,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.27076429524166823,
+          "roe": 0.30793678505958244,
+          "gross_assets": null,
+          "ocf_assets": 0.35075514716421347,
+          "fcf_assets": 0.294538331462729,
+          "accrual_quality": 0.07999085192254524,
+          "revenue_growth": 0.10711907315808467,
+          "asset_growth": 0.19666329451922815
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "COTY",
+        "lawcal": "0001024305",
+        "dated": "0001024305",
+        "figi": "BBG000F395V1",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.7913745932919314,
+        "cik": "0001024305",
+        "level": "two_source",
+        "ret": -0.357746055940492,
+        "ret_stress": -0.357746055940492,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": -0.1878219954535979,
+          "roe": -0.5632674932646652,
+          "gross_assets": 0.26514061088555574,
+          "ocf_assets": 0.03174540148304033,
+          "fcf_assets": null,
+          "accrual_quality": 0.21956739693663824,
+          "revenue_growth": -0.0797510108533731,
+          "asset_growth": -0.21938825109809013
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "CDW",
+        "lawcal": "0001402057",
+        "dated": "0001402057",
+        "figi": "BBG001P63B80",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.7825071030863271,
+        "cik": "0001402057",
+        "level": "two_source",
+        "ret": -0.07226110611651937,
+        "ret_stress": -0.07226110611651937,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.09098369934344577,
+          "roe": 0.6558547531619747,
+          "gross_assets": 0.3830229793977813,
+          "ocf_assets": 0.12818372198324654,
+          "fcf_assets": 0.1160006791940231,
+          "accrual_quality": 0.03720002263980077,
+          "revenue_growth": 0.09489715429888967,
+          "asset_growth": 0.028851536595518645
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "TSN",
+        "lawcal": "0000100493",
+        "dated": "0000100493",
+        "figi": "BBG000DKCC19",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.7387346240819992,
+        "cik": "0000100493",
+        "level": "two_source",
+        "ret": -0.26465060664498297,
+        "ret_stress": -0.26465060664498297,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.06500980612802623,
+          "roe": 0.1504184489492282,
+          "gross_assets": 0.16146352441886636,
+          "ocf_assets": 0.08079606468829373,
+          "fcf_assets": 0.04031765424557117,
+          "accrual_quality": 0.0157862585602675,
+          "revenue_growth": 0.058748626785179336,
+          "asset_growth": 0.13700230169363437
+        }
+      },
+      {
+        "date": "2019-12-31",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2019-12-31"
+        ],
+        "year": 2019,
+        "mom": 0.6949259235793379,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": 0.35728472889685214,
+        "ret_stress": 0.35728472889685214,
+        "missing_exit": false,
+        "spy": 0.17276506546538117,
+        "factors": {
+          "roa": 0.13684792386980696,
+          "roe": 0.1851998533186652,
+          "gross_assets": 0.23198898800169082,
+          "ocf_assets": 0.2859000899602224,
+          "fcf_assets": 0.07389744534645525,
+          "accrual_quality": 0.14905216609041544,
+          "revenue_growth": -0.22983778092198348,
+          "asset_growth": 0.12705182589450392
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "TSLA",
+        "lawcal": "0001318605",
+        "dated": "0001318605",
+        "figi": "BBG000N9MNX3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 7.200506467423963,
+        "cik": "0001318605",
+        "level": "two_source",
+        "ret": 0.4481001179959765,
+        "ret_stress": 0.4481001179959765,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": -0.02691689175475027,
+          "roe": -0.14938046963001472,
+          "gross_assets": 0.12705897047572953,
+          "ocf_assets": 0.07509875251760371,
+          "fcf_assets": 0.03366172773969929,
+          "accrual_quality": 0.10201564427235398,
+          "revenue_growth": 0.14524020315921904,
+          "asset_growth": 0.15363147276395428
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "ETSY",
+        "lawcal": "0001370637",
+        "dated": "0001370637",
+        "figi": "BBG000N7MXL8",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 2.9369331504462117,
+        "cik": "0001370637",
+        "level": "two_source",
+        "ret": 0.2723152028807969,
+        "ret_stress": 0.2723152028807969,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.07846647762072136,
+          "roe": 0.23749894741013358,
+          "gross_assets": 0.4478703282828799,
+          "ocf_assets": 0.16931490551316727,
+          "fcf_assets": 0.16315502435763315,
+          "accrual_quality": 0.09084842789244592,
+          "revenue_growth": 0.35562115181060583,
+          "asset_growth": 0.7102071184707894
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "BBWI",
+        "lawcal": "0000701985",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2020,
+        "mom": 1.1535956593328005,
+        "cik": "0000701985",
+        "level": "single",
+        "ret": 1.2954683156364952,
+        "ret_stress": 1.2954683156364952,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": -0.040186659346692286,
+          "roe": null,
+          "gross_assets": 0.4886082898709854,
+          "ocf_assets": 0.13571232500686248,
+          "fcf_assets": 0.08542410101564644,
+          "accrual_quality": 0.17589898435355475,
+          "revenue_growth": -0.02440129938807889,
+          "asset_growth": 0.2515451174289245
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "PYPL",
+        "lawcal": "0001633917",
+        "dated": "0001633917",
+        "figi": "BBG0077VNXV6",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 1.114672658674873,
+        "cik": "0001633917",
+        "level": "two_source",
+        "ret": -0.18687477009343112,
+        "ret_stress": -0.18687477009343112,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.05195161886652934,
+          "roe": 0.15239688884757213,
+          "gross_assets": null,
+          "ocf_assets": 0.09636085142344056,
+          "fcf_assets": 0.08148735012940368,
+          "accrual_quality": 0.04440923255691121,
+          "revenue_growth": 0.15021681444566704,
+          "asset_growth": 0.1846441428967045
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "ALB",
+        "lawcal": "0000915913",
+        "dated": "0000915913",
+        "figi": "BBG000BJ26K7",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 1.0677950318984086,
+        "cik": "0000915913",
+        "level": "two_source",
+        "ret": 0.5440837907193818,
+        "ret_stress": 0.5440837907193818,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.06114110579212187,
+          "roe": 0.1418617795561891,
+          "gross_assets": 0.14421961667617503,
+          "ocf_assets": 0.08248501923774047,
+          "fcf_assets": -0.015183800384084036,
+          "accrual_quality": 0.021343913445618604,
+          "revenue_growth": 0.06354968221751434,
+          "asset_growth": 0.300618174825243
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "ALGN",
+        "lawcal": "0001097149",
+        "dated": "0001097149",
+        "figi": "BBG000BRNLL2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.883742310630828,
+        "cik": "0001097149",
+        "level": "two_source",
+        "ret": 0.24829989979735712,
+        "ret_stress": 0.24829989979735712,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.19449173760640961,
+          "roe": 0.3407201065000423,
+          "gross_assets": 0.7660161294573439,
+          "ocf_assets": 0.328242363545318,
+          "fcf_assets": 0.2624827592265591,
+          "accrual_quality": 0.13375062593890835,
+          "revenue_growth": 0.22390327547734756,
+          "asset_growth": 0.21839375032278374
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "SNPS",
+        "lawcal": "0000883241",
+        "dated": "0000883241",
+        "figi": "BBG000BSFRF3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.814516687158394,
+        "cik": "0000883241",
+        "level": "two_source",
+        "ret": 0.44680017438273945,
+        "ret_stress": 0.44680017438273945,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.09204527647721664,
+          "roe": 0.14779003020660778,
+          "gross_assets": 0.4004913814280099,
+          "ocf_assets": 0.13734641559374702,
+          "fcf_assets": 0.11591037533056298,
+          "accrual_quality": 0.04530113911653039,
+          "revenue_growth": 0.0965833247537562,
+          "asset_growth": 0.25368640283771215
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "AAPL",
+        "lawcal": "0000320193",
+        "dated": "0000320193",
+        "figi": "BBG000B9XRY4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.7824238503971159,
+        "cik": "0000320193",
+        "level": "two_source",
+        "ret": 0.3806062750946375,
+        "ret_stress": 0.3806062750946375,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.1733413445570981,
+          "roe": 0.7368556155223421,
+          "gross_assets": 0.3168942216532509,
+          "ocf_assets": 0.2435794469840158,
+          "fcf_assets": 0.22151134353053423,
+          "accrual_quality": 0.0702381024269177,
+          "revenue_growth": 0.05512080376978479,
+          "asset_growth": -0.04321213768330001
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "POOL",
+        "lawcal": "0000945841",
+        "dated": "0000945841",
+        "figi": "BBG000BCVG28",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.7576035498692124,
+        "cik": "0000945841",
+        "level": "two_source",
+        "ret": 0.59656358640458,
+        "ret_stress": 0.59656358640458,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.1920424706980596,
+          "roe": 0.8254571847831232,
+          "gross_assets": 0.679059092842981,
+          "ocf_assets": 0.21935460661486555,
+          "fcf_assets": 0.19486097799046084,
+          "accrual_quality": 0.027312135916805945,
+          "revenue_growth": 0.06718261617285903,
+          "asset_growth": 0.19534262626816168
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "TTWO",
+        "lawcal": "0000946581",
+        "dated": "0000946581",
+        "figi": "BBG000BS1YV5",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.7020805223585378,
+        "cik": "0000946581",
+        "level": "two_source",
+        "ret": -0.11954423657751989,
+        "ret_stress": -0.11954423657751989,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.08800337949826896,
+          "roe": 0.17662643804652756,
+          "gross_assets": 0.3364963728379463,
+          "ocf_assets": 0.14919183711479797,
+          "fcf_assets": 0.13757638929156843,
+          "accrual_quality": 0.061188457616528996,
+          "revenue_growth": 0.15761390559265243,
+          "asset_growth": 0.1663342418746825
+        }
+      },
+      {
+        "date": "2020-12-31",
+        "ticker": "DXCM",
+        "lawcal": "0001093557",
+        "dated": "0001093557",
+        "figi": "BBG000QTF8K1",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2020-12-31"
+        ],
+        "year": 2020,
+        "mom": 0.6852948901072302,
+        "cik": "0001093557",
+        "level": "two_source",
+        "ret": 0.5009504860086957,
+        "ret_stress": 0.5009504860086957,
+        "missing_exit": false,
+        "spy": 0.30521080809444867,
+        "factors": {
+          "roa": 0.04690327070285317,
+          "roe": null,
+          "gross_assets": 0.4321503131524008,
+          "ocf_assets": 0.14590582231500812,
+          "fcf_assets": 0.0623985154256553,
+          "accrual_quality": 0.09900255161215495,
+          "revenue_growth": 0.43078712679333075,
+          "asset_growth": 0.25
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "BBWI",
+        "lawcal": "0000701985",
+        "dated": "0000701985",
+        "figi": "BBG000BNGTQ7",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 1.4442201897133953,
+        "cik": "0000701985",
+        "level": "two_source",
+        "ret": -0.3831104544039281,
+        "ret_stress": -0.3831104544039281,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": 0.0778023598820059,
+          "roe": null,
+          "gross_assets": 0.43021755162241887,
+          "ocf_assets": 0.1879609144542773,
+          "fcf_assets": 0.16694321533923304,
+          "accrual_quality": 0.11015855457227139,
+          "revenue_growth": -0.08262350936967633,
+          "asset_growth": 0.14281481481481473
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "NUE",
+        "lawcal": "0000073309",
+        "dated": "0000073309",
+        "figi": "BBG000BQ8KV2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 1.1844660483657972,
+        "cik": "0000073309",
+        "level": "two_source",
+        "ret": 0.18554540608001857,
+        "ret_stress": 0.18554540608001857,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": 0.037508129698783935,
+          "roe": 0.06823530535575788,
+          "gross_assets": null,
+          "ocf_assets": 0.14020653983903325,
+          "fcf_assets": 0.059976927511940455,
+          "accrual_quality": 0.10269841014024933,
+          "revenue_growth": -0.1084251359674756,
+          "asset_growth": 0.0970706144227429
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "SPG",
+        "lawcal": "0001063761",
+        "dated": "0001063761",
+        "figi": "BBG000BJ2D31",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.9576723606059732,
+        "cik": "0001063761",
+        "level": "two_source",
+        "ret": -0.2216649801226408,
+        "ret_stress": -0.2216649801226408,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": null
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "EOG",
+        "lawcal": "0000821189",
+        "dated": "0000821189",
+        "figi": "BBG000BZ9223",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.8871506091294592,
+        "cik": "0000821189",
+        "level": "two_source",
+        "ret": 0.528787679827208,
+        "ret_stress": 0.528787679827208,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": -0.01657969442668712,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.1373327112323404,
+          "fcf_assets": null,
+          "accrual_quality": 0.1539124056590275,
+          "revenue_growth": -0.36524366292168575,
+          "asset_growth": -0.03555611954205684
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "IRM",
+        "lawcal": "0001020569",
+        "dated": "0001020569",
+        "figi": "BBG000KCZPC3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.8779035000562103,
+        "cik": "0001020569",
+        "level": "two_source",
+        "ret": 0.019476956192726602,
+        "ret_stress": 0.019476956192726602,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": null
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "STX",
+        "lawcal": "0001137789",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2021,
+        "mom": 0.8756347541664322,
+        "cik": "0001137789",
+        "level": "single",
+        "ret": -0.5148277439432257,
+        "ret_stress": -0.5148277439432257,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": 0.1492757739278614,
+          "roe": 1.086848635235732,
+          "gross_assets": null,
+          "ocf_assets": 0.18472024992899744,
+          "fcf_assets": 0.12814541323487647,
+          "accrual_quality": 0.03544447600113604,
+          "revenue_growth": 0.016366923589304472,
+          "asset_growth": -0.028555431131018993
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "COP",
+        "lawcal": "0001163165",
+        "dated": "0001163165",
+        "figi": "BBG000BQQH30",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.8669667999097368,
+        "cik": "0001163165",
+        "level": "two_source",
+        "ret": 0.6775896377124502,
+        "ret_stress": 0.6775896377124502,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": -0.04057627016795361,
+          "roe": -0.08332562085454265,
+          "gross_assets": null,
+          "ocf_assets": 0.07213892978397381,
+          "fcf_assets": null,
+          "accrual_quality": 0.11271519995192741,
+          "revenue_growth": -0.42321982374796574,
+          "asset_growth": -0.11197776328105058
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "RHI",
+        "lawcal": "0000315213",
+        "dated": "0000315213",
+        "figi": "BBG000BS5DR2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.8133903209330491,
+        "cik": "0000315213",
+        "level": "two_source",
+        "ret": -0.31204297656542923,
+        "ret_stress": -0.31204297656542923,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": 0.1258108720941696,
+          "roe": 0.2607745005049017,
+          "gross_assets": 0.8267325715900651,
+          "ocf_assets": 0.2450394673712299,
+          "fcf_assets": 0.23132899225111894,
+          "accrual_quality": 0.11922859527706028,
+          "revenue_growth": -0.15893370771127246,
+          "asset_growth": 0.10643555789371684
+        }
+      },
+      {
+        "date": "2021-12-31",
+        "ticker": "PLD",
+        "lawcal": "0001045609",
+        "dated": "0001045609",
+        "figi": "BBG000B9Z0J8",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2021-12-31"
+        ],
+        "year": 2021,
+        "mom": 0.7232949545282745,
+        "cik": "0001045609",
+        "level": "two_source",
+        "ret": -0.29879534894491644,
+        "ret_stress": -0.29879534894491644,
+        "missing_exit": false,
+        "spy": -0.18642881305898007,
+        "factors": {
+          "roa": 0.030840010320837243,
+          "roe": 0.05425438328474052,
+          "gross_assets": null,
+          "ocf_assets": 0.0611259338299885,
+          "fcf_assets": null,
+          "accrual_quality": 0.030285923509151262,
+          "revenue_growth": 0.3327049219950273,
+          "asset_growth": 0.4005099689372338
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "COP",
+        "lawcal": "0001163165",
+        "dated": "0001163165",
+        "figi": "BBG000BQQH30",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.7169160601254059,
+        "cik": "0001163165",
+        "level": "two_source",
+        "ret": 0.06358328541836111,
+        "ret_stress": 0.06358328541836111,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.10541561466345684,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.22176553865826368,
+          "fcf_assets": null,
+          "accrual_quality": 0.11634992399480686,
+          "revenue_growth": 1.4397359454855194,
+          "asset_growth": 0.44784247341020156
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "EOG",
+        "lawcal": "0000821189",
+        "dated": "0000821189",
+        "figi": "BBG000BZ9223",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.5627303208648633,
+        "cik": "0000821189",
+        "level": "two_source",
+        "ret": 0.020018597002663174,
+        "ret_stress": 0.020018597002663174,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.12598425196850394,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.2374630272416634,
+          "fcf_assets": null,
+          "accrual_quality": 0.11147877527315947,
+          "revenue_growth": 0.689811457577955,
+          "asset_growth": 0.06789554531490016
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "EQT",
+        "lawcal": "0000033213",
+        "dated": "0000033213",
+        "figi": "BBG000BHZ5J9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.5594994029248674,
+        "cik": "0000033213",
+        "level": "two_source",
+        "ret": 0.2355148607925368,
+        "ret_stress": 0.2355148607925368,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": -0.058194061623594875,
+          "roe": -0.11986237635124138,
+          "gross_assets": null,
+          "ocf_assets": 0.08370655245429372,
+          "fcf_assets": 0.03057940064082706,
+          "accrual_quality": 0.1419006140778886,
+          "revenue_growth": 1.5672650519809275,
+          "asset_growth": 0.1928906605355385
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "MCK",
+        "lawcal": "0000927653",
+        "dated": "0000927653",
+        "figi": "BBG000DYGNW7",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.5162128211907613,
+        "cik": "0000927653",
+        "level": "two_source",
+        "ret": 0.24394603680323934,
+        "ret_stress": 0.24394603680323934,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.017363790107003965,
+          "roe": null,
+          "gross_assets": 0.2046558026076859,
+          "ocf_assets": 0.06911224895373033,
+          "fcf_assets": 0.06306453749814905,
+          "accrual_quality": 0.05174845884672637,
+          "revenue_growth": 0.10803935725439495,
+          "asset_growth": -0.02640929016380833
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "PSX",
+        "lawcal": "0001534701",
+        "dated": "0001534701",
+        "figi": "BBG00286S4N9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.4963253013152147,
+        "cik": "0001534701",
+        "level": "two_source",
+        "ret": 0.37147026743787603,
+        "ret_stress": 0.37147026743787603,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.02387707927299098,
+          "roe": 0.069043250327654,
+          "gross_assets": null,
+          "ocf_assets": 0.10908761274532022,
+          "fcf_assets": null,
+          "accrual_quality": 0.08521053347232924,
+          "revenue_growth": 0.7383087214832602,
+          "asset_growth": 0.01595365581769337
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "NOC",
+        "lawcal": "0001133421",
+        "dated": "0001133421",
+        "figi": "BBG000BQ2C28",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.43937317595104686,
+        "cik": "0001133421",
+        "level": "two_source",
+        "ret": -0.11943061219888595,
+        "ret_stress": -0.11943061219888595,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.16094568513923352,
+          "roe": 0.5960433950223357,
+          "gross_assets": null,
+          "ocf_assets": 0.08195478356768679,
+          "fcf_assets": 0.04944398492785589,
+          "accrual_quality": -0.07899090157154673,
+          "revenue_growth": -0.03076170548112722,
+          "asset_growth": -0.042501517911353925
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "LW",
+        "lawcal": "0001679273",
+        "dated": "0001679273",
+        "figi": "BBG003CVMLQ2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.437370813271001,
+        "cik": "0001679273",
+        "level": "two_source",
+        "ret": 0.25270048596128114,
+        "ret_stress": 0.25270048596128114,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.04812437119724045,
+          "roe": 0.47770776364284867,
+          "gross_assets": 0.19930053178747664,
+          "ocf_assets": 0.10015330810137499,
+          "fcf_assets": 0.030661620274996408,
+          "accrual_quality": 0.05202893690413453,
+          "revenue_growth": null,
+          "asset_growth": -0.016534422958141337
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "ENPH",
+        "lawcal": "0001463101",
+        "dated": "0001463101",
+        "figi": "BBG001R3MNY9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.42138289925335815,
+        "cik": "0001463101",
+        "level": "two_source",
+        "ret": -0.47834668720849516,
+        "ret_stress": -0.47834668720849516,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.0887057771673602,
+          "roe": 0.31821309375482,
+          "gross_assets": 0.3381283775665847,
+          "ocf_assets": 0.21469324178695953,
+          "fcf_assets": 0.18282236950037173,
+          "accrual_quality": 0.12598746461959934,
+          "revenue_growth": 0.7846131000419667,
+          "asset_growth": 0.7325660652177899
+        }
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "PXD",
+        "lawcal": "0001038357",
+        "dated": "0001038357",
+        "figi": "BBG000BXRPH1",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2022-12-31"
+        ],
+        "year": 2022,
+        "mom": 0.3932678546709063,
+        "cik": "0001038357",
+        "level": "two_source",
+        "ret": 0.08874347224485879,
+        "ret_stress": 0.08874347224485879,
+        "missing_exit": false,
+        "spy": 0.26722802335090057,
+        "factors": {
+          "roa": 0.07558886509635974,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.2162384011420414,
+          "fcf_assets": null,
+          "accrual_quality": 0.14064953604568164,
+          "revenue_growth": 1.1904263275991025,
+          "asset_growth": 0.9143481200270425
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "META",
+        "lawcal": "0001326801",
+        "dated": "0001326801",
+        "figi": "BBG000MM2P62",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 2.0614079142593855,
+        "cik": "0001326801",
+        "level": "two_source",
+        "ret": 0.6972401359365321,
+        "ret_stress": 0.6972401359365321,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": 0.1319253711822674,
+          "roe": 0.18516153747924913,
+          "gross_assets": null,
+          "ocf_assets": 0.28702297889762707,
+          "fcf_assets": 0.10829253313771985,
+          "accrual_quality": 0.15509760771535963,
+          "revenue_growth": -0.011193175554782941,
+          "asset_growth": 0.11892497605234142
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "CCL",
+        "lawcal": "0000815097",
+        "dated": "0000815097",
+        "figi": "BBG000BF6LY3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 1.4172100040559132,
+        "cik": "0000815097",
+        "level": "two_source",
+        "ret": 0.4412954746528934,
+        "ret_stress": 0.4412954746528934,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": -0.11600521671251916,
+          "roe": -0.6343901296267375,
+          "gross_assets": null,
+          "ocf_assets": -0.031795291631365005,
+          "fcf_assets": -0.12584842975049262,
+          "accrual_quality": 0.08420992508115414,
+          "revenue_growth": 5.377358490566038,
+          "asset_growth": -0.030762597480503917
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "TSLA",
+        "lawcal": "0001318605",
+        "dated": "0001318605",
+        "figi": "BBG000N9MNX3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 1.2045958454964674,
+        "cik": "0001318605",
+        "level": "two_source",
+        "ret": 0.6256340041643804,
+        "ret_stress": 0.6256340041643804,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": 0.1738227578234777,
+          "roe": 0.3353050351835285,
+          "gross_assets": 0.28868476974298984,
+          "ocf_assets": 0.20383611709086377,
+          "fcf_assets": 0.1047421938270494,
+          "accrual_quality": 0.030013359267386082,
+          "revenue_growth": 0.5135165263920629,
+          "asset_growth": 0.3252321707360255
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "GE",
+        "lawcal": "0000040545",
+        "dated": "0000040545",
+        "figi": "BBG000BK6MB5",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 1.0102394417263447,
+        "cik": "0000040545",
+        "level": "two_source",
+        "ret": 0.6750643581153832,
+        "ret_stress": 0.6750643581153832,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": 0.0011638071493966307,
+          "roe": 0.005868850748604518,
+          "gross_assets": null,
+          "ocf_assets": 0.030600369314802076,
+          "fcf_assets": 0.02350890441781194,
+          "accrual_quality": 0.029436562165405446,
+          "revenue_growth": 0.031794166801444756,
+          "asset_growth": -0.05574383780685255
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "LRCX",
+        "lawcal": "0000707549",
+        "dated": "0000707549",
+        "figi": "BBG000BNFLM9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 0.9680735295408116,
+        "cik": "0000707549",
+        "level": "two_source",
+        "ret": -0.026473307657658096,
+        "ret_stress": -0.026473307657658096,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": 0.25076557354607876,
+          "roe": 0.6226896047068379,
+          "gross_assets": 0.4323242935992234,
+          "ocf_assets": 0.28790051497785757,
+          "fcf_assets": null,
+          "accrual_quality": 0.03713494143177881,
+          "revenue_growth": 0.01169539350320159,
+          "asset_growth": 0.09223336484521183
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "JBL",
+        "lawcal": "0000898293",
+        "dated": "0000898293",
+        "figi": "BBG000BJNGN9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 0.9001339585694725,
+        "cik": "0000898293",
+        "level": "two_source",
+        "ret": 0.12593207925486993,
+        "ret_stress": 0.12593207925486993,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": 0.04179760353593419,
+          "roe": 0.3076923076923077,
+          "gross_assets": 0.1464960016351141,
+          "ocf_assets": 0.08860274392580669,
+          "fcf_assets": 0.03597250964461818,
+          "accrual_quality": 0.04680514038987251,
+          "revenue_growth": 0.03656132385447153,
+          "asset_growth": -0.014860272860982904
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2023-12-31"
+        ],
+        "year": 2023,
+        "mom": 0.7533364976494032,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": 0.026527105843297205,
+        "ret_stress": 0.026527105843297205,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": -0.08936929759378567,
+          "roe": -0.12407074563689154,
+          "gross_assets": -0.0216949983529574,
+          "ocf_assets": 0.02388594804538177,
+          "fcf_assets": -0.09372055432559351,
+          "accrual_quality": 0.11325524563916745,
+          "revenue_growth": -0.4947655894401457,
+          "asset_growth": -0.03061116726762514
+        }
+      },
+      {
+        "date": "2023-12-29",
+        "ticker": "STX",
+        "lawcal": "0001137789",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2023,
+        "mom": 0.743405465635423,
+        "cik": "0001137789",
+        "level": "single",
+        "ret": 0.0743343265771712,
+        "ret_stress": 0.0743343265771712,
+        "missing_exit": false,
+        "spy": 0.25588198006390805,
+        "factors": {
+          "roa": -0.06412121212121212,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.11418181818181818,
+          "fcf_assets": 0.07587878787878788,
+          "accrual_quality": 0.1783030303030303,
+          "revenue_growth": -0.36677814938684505,
+          "asset_growth": -0.1551878354203936
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "UAL",
+        "lawcal": "0000100517",
+        "dated": "0000100517",
+        "figi": "BBG000M65M61",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 1.3533689390250294,
+        "cik": "0000100517",
+        "level": "two_source",
+        "ret": 0.17174891896924271,
+        "ret_stress": 0.17174891896924271,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.03781542950412387,
+          "roe": 0.3228113440197287,
+          "gross_assets": null,
+          "ocf_assets": 0.09982522280481287,
+          "fcf_assets": null,
+          "accrual_quality": 0.062009793300688995,
+          "revenue_growth": 0.1949060171282393,
+          "asset_growth": 0.05561329018082484
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "HWM",
+        "lawcal": "0000004281",
+        "dated": "0000004281",
+        "figi": "BBG00DYNJGH9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 1.0269852011447216,
+        "cik": "0000004281",
+        "level": "two_source",
+        "ret": 0.8554607848452511,
+        "ret_stress": 0.8554607848452511,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.07397379490402746,
+          "roe": 0.20031421838177532,
+          "gross_assets": null,
+          "ocf_assets": 0.08712469177585457,
+          "fcf_assets": 0.06594787990136827,
+          "accrual_quality": 0.013150896871827104,
+          "revenue_growth": 0.17252339749249512,
+          "asset_growth": 0.01686981960019507
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "DECK",
+        "lawcal": "0000910521",
+        "dated": "0000910521",
+        "figi": "BBG000BKXYX5",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.8229881833240698,
+        "cik": "0000910521",
+        "level": "two_source",
+        "ret": -0.4931553653474485,
+        "ret_stress": -0.4931553653474485,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.2668981348899167,
+          "roe": 0.39221460492238847,
+          "gross_assets": 0.8382218433523982,
+          "ocf_assets": 0.36304412220988086,
+          "fcf_assets": 0.3316427087333984,
+          "accrual_quality": 0.09614598731996411,
+          "revenue_growth": 0.18208572469885187,
+          "asset_growth": 0.22665492529349196
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "APO",
+        "lawcal": "0001858681",
+        "dated": "0001858681",
+        "figi": "BBG00ZNLTFK3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.7988673983906867,
+        "cik": "0001858681",
+        "level": "two_source",
+        "ret": -0.11478903451421374,
+        "ret_stress": -0.11478903451421374,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.01768689603210065,
+          "roe": 0.48801005608199577,
+          "gross_assets": null,
+          "ocf_assets": 0.022155053836921002,
+          "fcf_assets": null,
+          "accrual_quality": 0.004468157804820354,
+          "revenue_growth": 1.976294675419402,
+          "asset_growth": 0.2187685883903474
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "WMT",
+        "lawcal": "0000104169",
+        "dated": "0000104169",
+        "figi": "BBG000BWXBC2",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.7398461364478177,
+        "cik": "0000104169",
+        "level": "two_source",
+        "ret": 0.24972383334261328,
+        "ret_stress": 0.24972383334261328,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.06259533975254038,
+          "roe": 0.1932184810095046,
+          "gross_assets": null,
+          "ocf_assets": 0.14417388356645333,
+          "fcf_assets": 0.0610174416258404,
+          "accrual_quality": 0.08157854381391294,
+          "revenue_growth": 0.06066537818482498,
+          "asset_growth": 0.03783763779980842
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "FOX",
+        "lawcal": "0001754301",
+        "dated": "0001754301",
+        "figi": "BBG00JHNKJY8",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.6823956874470707,
+        "cik": "0001754301",
+        "level": "two_source",
+        "ret": 0.41860978887222045,
+        "ret_stress": 0.41860978887222045,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": null
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "FOXA",
+        "lawcal": "0001754301",
+        "dated": "0001754301",
+        "figi": "BBG00JHNJW99",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.6629477265828454,
+        "cik": "0001754301",
+        "level": "two_source",
+        "ret": 0.5056612396518156,
+        "ret_stress": 0.5056612396518156,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": null
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "META",
+        "lawcal": "0001326801",
+        "dated": "0001326801",
+        "figi": "BBG000MM2P62",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.660462525044549,
+        "cik": "0001326801",
+        "level": "two_source",
+        "ret": 0.10497373391227072,
+        "ret_stress": 0.10497373391227072,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.18826531840616348,
+          "roe": 0.2803919951520541,
+          "gross_assets": null,
+          "ocf_assets": 0.3424244612977007,
+          "fcf_assets": 0.2111327795834838,
+          "accrual_quality": 0.15415914289153726,
+          "revenue_growth": 0.15687468377226454,
+          "asset_growth": 0.23634689625094896
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "GE",
+        "lawcal": "0000040545",
+        "dated": "0000040545",
+        "figi": "BBG000BK6MB5",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.6530154020438605,
+        "cik": "0000040545",
+        "level": "two_source",
+        "ret": 0.8375374443569037,
+        "ret_stress": 0.8375374443569037,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.05388523882056062,
+          "roe": 0.3104758162229427,
+          "gross_assets": null,
+          "ocf_assets": 0.029434833018846477,
+          "fcf_assets": null,
+          "accrual_quality": -0.024450405801714144,
+          "revenue_growth": 0.16960413080894998,
+          "asset_growth": -0.13664740986280188
+        }
+      },
+      {
+        "date": "2024-12-31",
+        "ticker": "TSLA",
+        "lawcal": "0001318605",
+        "dated": "0001318605",
+        "figi": "BBG000N9MNX3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2024-12-31"
+        ],
+        "year": 2024,
+        "mom": 0.6252414813331912,
+        "cik": "0001318605",
+        "level": "two_source",
+        "ret": 0.185720319205114,
+        "ret_stress": 0.185720319205114,
+        "missing_exit": false,
+        "spy": 0.1800497752384358,
+        "factors": {
+          "roa": 0.15873536696373758,
+          "roe": 0.2794350556186998,
+          "gross_assets": 0.18692182306992103,
+          "ocf_assets": 0.1403077965240585,
+          "fcf_assets": 0.046127140710006564,
+          "accrual_quality": -0.01842757043967908,
+          "revenue_growth": 0.18795266504627928,
+          "asset_growth": 0.29488207146153655
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "MU",
+        "lawcal": "0000723125",
+        "dated": "0000723125",
+        "figi": "BBG000C5Z1S3",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 2.2351888735724756,
+        "cik": "0000723125",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.11219730116809229,
+          "roe": 0.17199081533999355,
+          "gross_assets": 0.19542223448565835,
+          "ocf_assets": 0.2302679122813933,
+          "fcf_assets": 0.021916512278765423,
+          "accrual_quality": 0.11807061111330101,
+          "revenue_growth": 0.4885110111106685,
+          "asset_growth": 0.19277976259075724
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "STX",
+        "lawcal": "0001137789",
+        "dated": null,
+        "figi": null,
+        "event": null,
+        "conflict": false,
+        "observed": [],
+        "year": 2025,
+        "mom": 2.2113481528083625,
+        "cik": "0001137789",
+        "level": "single",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.1863976652709047,
+          "roe": null,
+          "gross_assets": null,
+          "ocf_assets": 0.13741910925009518,
+          "fcf_assets": 0.10379393477985027,
+          "accrual_quality": -0.04897855602080954,
+          "revenue_growth": 0.38864295527400405,
+          "asset_growth": 0.03669724770642202
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "LRCX",
+        "lawcal": "0000707549",
+        "dated": "0000707549",
+        "figi": "BBG000BNFLM9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 1.3533449702763765,
+        "cik": "0000707549",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.26730948385417325,
+          "roe": 0.5823809296338317,
+          "gross_assets": 0.44794520766631307,
+          "ocf_assets": 0.3079703590831706,
+          "fcf_assets": null,
+          "accrual_quality": 0.04066087522899733,
+          "revenue_growth": 0.23684089764599192,
+          "asset_growth": 0.1387340483148114
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "APH",
+        "lawcal": "0000820313",
+        "dated": "0000820313",
+        "figi": "BBG000B9YJ35",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.9250976573431651,
+        "cik": "0000820313",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.12769118119610395,
+          "roe": 0.2672767869448962,
+          "gross_assets": 0.2707484999973661,
+          "ocf_assets": 0.14827242892437037,
+          "fcf_assets": 0.11322056755147945,
+          "accrual_quality": 0.020581247728266423,
+          "revenue_growth": 0.21251005599496597,
+          "asset_growth": 0.2973303320747409
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "KLAC",
+        "lawcal": "0000319201",
+        "dated": "0000319201",
+        "figi": "BBG000BMTFR4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.9005551103351146,
+        "cik": "0000319201",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.2578698812107058,
+          "roe": 1.0077542114095397,
+          "gross_assets": null,
+          "ocf_assets": 0.2591561694919085,
+          "fcf_assets": 0.23787089195648256,
+          "accrual_quality": 0.0012862882812026807,
+          "revenue_growth": 0.2388764775285417,
+          "asset_growth": 0.04110262009440979
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "GLW",
+        "lawcal": "0000024741",
+        "dated": "0000024741",
+        "figi": "BBG000BKFZM4",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.8672936416465253,
+        "cik": "0000024741",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.0179959100204499,
+          "roe": 0.045509736025543014,
+          "gross_assets": 0.15207610918467146,
+          "ocf_assets": 0.06896061171868054,
+          "fcf_assets": null,
+          "accrual_quality": 0.05096470169823064,
+          "revenue_growth": 0.04210359072132186,
+          "asset_growth": -0.02684210526315789
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "HWM",
+        "lawcal": "0000004281",
+        "dated": "0000004281",
+        "figi": "BBG00DYNJGH9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.8481209731880883,
+        "cik": "0000004281",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.11027832147801594,
+          "roe": 0.26888604353393086,
+          "gross_assets": null,
+          "ocf_assets": 0.12393182794672268,
+          "fcf_assets": 0.09328304769179357,
+          "accrual_quality": 0.013653506468706736,
+          "revenue_growth": 0.11897590361445776,
+          "asset_growth": 0.008726505561948539
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "HII",
+        "lawcal": "0001501585",
+        "dated": "0001501585",
+        "figi": "BBG001KJ2HM9",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.8275500362115897,
+        "cik": "0001501585",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.0470971056687789,
+          "roe": 0.1255851124557598,
+          "gross_assets": null,
+          "ocf_assets": 0.033653022777872924,
+          "fcf_assets": 0.0022264086316150025,
+          "accrual_quality": -0.013444082890905977,
+          "revenue_growth": 0.007071765322158141,
+          "asset_growth": 0.08256798930004461
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "GE",
+        "lawcal": "0000040545",
+        "dated": "0000040545",
+        "figi": "BBG000BK6MB5",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.8214394854169331,
+        "cik": "0000040545",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.044231547699365804,
+          "roe": 0.2805005882982137,
+          "gross_assets": null,
+          "ocf_assets": 0.03177708811226555,
+          "fcf_assets": null,
+          "accrual_quality": -0.012454459587100257,
+          "revenue_growth": 0.09488514201652154,
+          "asset_growth": -0.28944027697634156
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "C",
+        "lawcal": "0000831001",
+        "dated": "0000831001",
+        "figi": "BBG000FY4S11",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.6890634572887722,
+        "cik": "0000831001",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": 0.005323226953443171,
+          "roe": 0.0612581541887352,
+          "gross_assets": null,
+          "ocf_assets": -0.008255996762913873,
+          "fcf_assets": -0.010984349956209932,
+          "accrual_quality": -0.013579223716357045,
+          "revenue_growth": 0.03411842675435239,
+          "asset_growth": -0.024416688710748757
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "ticker": "ALB",
+        "lawcal": "0000915913",
+        "dated": "0000915913",
+        "figi": "BBG000BJ26K7",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2025-12-31"
+        ],
+        "year": 2025,
+        "mom": 0.634976198165941,
+        "cik": "0000915913",
+        "level": "two_source",
+        "ret": null,
+        "ret_stress": null,
+        "missing_exit": false,
+        "spy": null,
+        "factors": {
+          "roa": -0.06762837281708091,
+          "roe": -0.12175776259946669,
+          "gross_assets": 0.003585920889845532,
+          "ocf_assets": 0.04025584526922517,
+          "fcf_assets": -0.05640559122468582,
+          "accrual_quality": 0.10788421808630608,
+          "revenue_growth": -0.44084303929115354,
+          "asset_growth": -0.09091098664678199
+        }
+      }
+    ],
+    "access": [
+      {
+        "cik": "0000004281",
+        "status": "OK",
+        "sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5"
+      },
+      {
+        "cik": "0000024741",
+        "status": "OK",
+        "sha256": "76e82ad0d8b2fcae3cd6b14cf5d75f950c0f5be54a6cb744127592faa8cc93fb"
+      },
+      {
+        "cik": "0000033185",
+        "status": "OK",
+        "sha256": "fa133e3ed2ee80a4aee1b4d0377dc8dfe7d245533c3b9a9fab2a71df6f5a43d7"
+      },
+      {
+        "cik": "0000033213",
+        "status": "OK",
+        "sha256": "b06f02151b263f2dca8ae6592eeafb378661ae79358f5d12328608edc7e91985"
+      },
+      {
+        "cik": "0000037785",
+        "status": "OK",
+        "sha256": "57bec3e74ffd9d53d58d5bd397b77d31baa0fea9069dbaeeb2a29e08eaef8083"
+      },
+      {
+        "cik": "0000040545",
+        "status": "OK",
+        "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+      },
+      {
+        "cik": "0000046765",
+        "status": "OK",
+        "sha256": "3d731eab23f8ae0573f1cb6fc60a63fec8816e573d817108b1a5650bac4dce78"
+      },
+      {
+        "cik": "0000047217",
+        "status": "OK",
+        "sha256": "95ce51b43b7d49a115d42227847f59ef11a19112cc7d7c52260f582a9768f4b3"
+      },
+      {
+        "cik": "0000048465",
+        "status": "OK",
+        "sha256": "7486eaabd09fced83c2d469a62afb2ab14ebb629fcae17654934853de4c91b13"
+      },
+      {
+        "cik": "0000056873",
+        "status": "OK",
+        "sha256": "c459e75eb91436402c548c52dd11a34ea480ffc2c7f131fa5873c4c18cb46036"
+      },
+      {
+        "cik": "0000068505",
+        "status": "OK",
+        "sha256": "638927485cb4ee563e18fc325d6d0408ff5975a669967edd885b052d3ff697dc"
+      },
+      {
+        "cik": "0000072333",
+        "status": "OK",
+        "sha256": "a72970b5bc5f46bd40049d73663bfc2a4d84f91aa7c7c43d8169da953942d59d"
+      },
+      {
+        "cik": "0000073309",
+        "status": "OK",
+        "sha256": "7a8ed4a66082eb2d497764f546f99a4ce5238e6d6155508da84d359dd0f6113e"
+      },
+      {
+        "cik": "0000080661",
+        "status": "OK",
+        "sha256": "26495558eb833e768e3b0b2d280b15bd7452acfb8fa027ea5c20e93cf7257a18"
+      },
+      {
+        "cik": "0000100493",
+        "status": "OK",
+        "sha256": "20209f13695672f43b5132427b3a07e866b508b507d4eacec7d6748a643cb880"
+      },
+      {
+        "cik": "0000100517",
+        "status": "OK",
+        "sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0"
+      },
+      {
+        "cik": "0000104169",
+        "status": "OK",
+        "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b"
+      },
+      {
+        "cik": "0000315213",
+        "status": "OK",
+        "sha256": "ec5d5e41f05b26c4971fc30671a1c1cb140a7e86af6b89a1bc1d63ca46aaba42"
+      },
+      {
+        "cik": "0000316709",
+        "status": "OK",
+        "sha256": "55ba2c693da17a4f00ec4050154f31146ea0a3983902b444aae844cd41df7923"
+      },
+      {
+        "cik": "0000319201",
+        "status": "OK",
+        "sha256": "8ea6c6f7736584ef70736dfcaea371bcad8d442708a590ad93332f13cff9125f"
+      },
+      {
+        "cik": "0000320193",
+        "status": "OK",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+      },
+      {
+        "cik": "0000701221",
+        "status": "OK",
+        "sha256": "012a67368b56a1f3db5adcb279a4a250cff1104a5797757a09b4a0cd72aca4d9"
+      },
+      {
+        "cik": "0000701985",
+        "status": "OK",
+        "sha256": "784721e1a5fa74f540b54e2afbf426e0ad425c74a0b8f9440e3695f4b705f016"
+      },
+      {
+        "cik": "0000707549",
+        "status": "OK",
+        "sha256": "46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626"
+      },
+      {
+        "cik": "0000718877",
+        "status": "OK",
+        "sha256": "351f5b80a2330a60ec16c6fcca4d6df1e6926dd843918a510dd1fa597644cf0d"
+      },
+      {
+        "cik": "0000723125",
+        "status": "OK",
+        "sha256": "56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f"
+      },
+      {
+        "cik": "0000815097",
+        "status": "OK",
+        "sha256": "c207466469f69d3af50817c174fb9dc501bb65e4d2f64fdd51f2b3a3b9f3e5c9"
+      },
+      {
+        "cik": "0000820313",
+        "status": "OK",
+        "sha256": "e2f254c81670b79471a615be4fd7b602663d737f96164bfdca03d226353aff3c"
+      },
+      {
+        "cik": "0000821189",
+        "status": "OK",
+        "sha256": "fa2e9b2550a36481305e3a627fcc9e4540a9387f8c8e8249ba6e5b0c499d5786"
+      },
+      {
+        "cik": "0000831001",
+        "status": "OK",
+        "sha256": "ca6b143a7e6f9118c431670042793666ec45d09076e75cd4b3531933a54069ec"
+      },
+      {
+        "cik": "0000850693",
+        "status": "OK",
+        "sha256": "56c5cff7d44743988cf48905237d367519124f05b55e2a7cf6f248aaf771cd73"
+      },
+      {
+        "cik": "0000872589",
+        "status": "OK",
+        "sha256": "d47a08403f501788b73699104a957f2d6d7877282e690058c932754a96d1455e"
+      },
+      {
+        "cik": "0000874761",
+        "status": "OK",
+        "sha256": "007d8a1840ff2a0a646147c52c93f9656713e9b0475789497ed678f3bbbc7cb0"
+      },
+      {
+        "cik": "0000875045",
+        "status": "OK",
+        "sha256": "61389e4963242629c5440129978761851e52624625fecff6fa504cf852b1fc5e"
+      },
+      {
+        "cik": "0000883241",
+        "status": "OK",
+        "sha256": "7e9b6e13ac2481586b56f1db93af14b9b014a1b7f92af2a09075d7cbd51526d4"
+      },
+      {
+        "cik": "0000885725",
+        "status": "OK",
+        "sha256": "db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e"
+      },
+      {
+        "cik": "0000898173",
+        "status": "OK",
+        "sha256": "d8455ae8b64585f733c464df366495c4dd2a4ba99e323437a357fe1ce2e1e69e"
+      },
+      {
+        "cik": "0000898293",
+        "status": "OK",
+        "sha256": "1f22f88fd212bb32b1c3099e00c5d41c95a3b180db96bd5a44cb96bc9d26d037"
+      },
+      {
+        "cik": "0000910521",
+        "status": "OK",
+        "sha256": "1b12d2ca83a74f796726decba28a56bfaa31378a005d9216bbfda326baa701f0"
+      },
+      {
+        "cik": "0000915389",
+        "status": "OK",
+        "sha256": "466bbc577ba46d977feed0f23610d5113bdb6b00fb1d8887c50da4c195c9b6d7"
+      },
+      {
+        "cik": "0000915913",
+        "status": "OK",
+        "sha256": "ad660babec3a033d70547f3b90e731fba965a837926e7f47d5de508534f3d0c7"
+      },
+      {
+        "cik": "0000927653",
+        "status": "OK",
+        "sha256": "e6d67430aae92b8cbc7bf08e0b5df96c5af533fc85947fa5a74e9d99c31b9604"
+      },
+      {
+        "cik": "0000945841",
+        "status": "OK",
+        "sha256": "a74c3ae2156edcf980a823c7af4ecf8ceee0ae8c0305b288987ecf5f6bd31700"
+      },
+      {
+        "cik": "0000946581",
+        "status": "OK",
+        "sha256": "cd0eb49c1e2ec26a189ea7d7b14fd93d1480548f2600ab2084b2afda47419409"
+      },
+      {
+        "cik": "0001014473",
+        "status": "OK",
+        "sha256": "05e685f8317fb5b3ada932917c10491ea152a49c34b18c87ecc807183c3925c6"
+      },
+      {
+        "cik": "0001020569",
+        "status": "OK",
+        "sha256": "e2652f5b8e114d37ca73200d46a4f43c33427987470f2955fb6d1c1dae29e225"
+      },
+      {
+        "cik": "0001024305",
+        "status": "OK",
+        "sha256": "7ceb72142fa39bc536c9839ebb1a4db6de386063f9f4cfa7fa9fa761d872fd15"
+      },
+      {
+        "cik": "0001037949",
+        "status": "OK",
+        "sha256": "b1e7518611315032d4f02acb44bb5eb482511efd49b5d2fc4426075eac219aca"
+      },
+      {
+        "cik": "0001038357",
+        "status": "OK",
+        "sha256": "3e432ecbe7e3c79d6c975a83c834867d85b8fa693b1932d598c5f02d489db4e8"
+      },
+      {
+        "cik": "0001045609",
+        "status": "OK",
+        "sha256": "bf02fc24ba58c247ecabb4cd90539833f2823d85d3c925b9aa587081881cc00d"
+      },
+      {
+        "cik": "0001063761",
+        "status": "OK",
+        "sha256": "e4f43ff40c09100b97b57f7e57333907aa651008b58f29cac0aec34f8bff1dbe"
+      },
+      {
+        "cik": "0001067701",
+        "status": "OK",
+        "sha256": "79e2ce1d675e620c256486b2f00c9601f2ea80ee3943dc56cfe5ab6677794ccb"
+      },
+      {
+        "cik": "0001093557",
+        "status": "OK",
+        "sha256": "df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472"
+      },
+      {
+        "cik": "0001097149",
+        "status": "OK",
+        "sha256": "6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50"
+      },
+      {
+        "cik": "0001105705",
+        "status": "OK",
+        "sha256": "57ebaf0366dd3eeae6ecbd61dda820acf7691be23ffe11f8103646cc1ff8af45"
+      },
+      {
+        "cik": "0001133421",
+        "status": "OK",
+        "sha256": "4b2d23018cc5e052fe2453ec6c8607d0bf198997ee6a77cf1fd7eaf4b361cd2f"
+      },
+      {
+        "cik": "0001137789",
+        "status": "OK",
+        "sha256": "427554dd43058a9b743b8cfabff1e59f481448c3bd99927b100a87c403955829"
+      },
+      {
+        "cik": "0001158449",
+        "status": "OK",
+        "sha256": "3888c11bc162ccdfc1526c9615bc4da614aab480285ea1fadf76b196f490f283"
+      },
+      {
+        "cik": "0001159297",
+        "status": "OK",
+        "sha256": "6c55497b3a859b4c7bdf8f89941e246da4b6efa1fa07567e67d7cc04d3737235"
+      },
+      {
+        "cik": "0001163165",
+        "status": "OK",
+        "sha256": "ff9fe5718463fb92148c7a1c1d8d55118337258af6533d896723d4935729b4c2"
+      },
+      {
+        "cik": "0001260221",
+        "status": "OK",
+        "sha256": "b7274fecc041af37f5255baa597d6889f52e35e82854009010704e12e1dcab3c"
+      },
+      {
+        "cik": "0001274057",
+        "status": "OK",
+        "sha256": "3a14e50c8c3b9319c23dde00980dcd1b5298a0694d331a2c8c476336082ceb40"
+      },
+      {
+        "cik": "0001278021",
+        "status": "OK",
+        "sha256": "3f47b0e2379fdcf92b8293311e1184923f1727dba29b61e3c2a9d1674cca31d6"
+      },
+      {
+        "cik": "0001281761",
+        "status": "OK",
+        "sha256": "1c1e0d7c91e8afe729c6e46e71f02e4d36e96ba8f2d588971708c3c290888736"
+      },
+      {
+        "cik": "0001308161",
+        "status": "OK",
+        "sha256": "71db2f039aad575bf9b55a810e6c4e98e35ab2c3288a0b3c76f353c8ac9d08c6"
+      },
+      {
+        "cik": "0001318605",
+        "status": "OK",
+        "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1"
+      },
+      {
+        "cik": "0001326801",
+        "status": "OK",
+        "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7"
+      },
+      {
+        "cik": "0001336917",
+        "status": "OK",
+        "sha256": "577905685afc47a167371cf283003f07ffb46a562b49bdac9ff32a17c34444f7"
+      },
+      {
+        "cik": "0001370637",
+        "status": "OK",
+        "sha256": "f2fa649ea3b99ecd48386255ae45259b545549d51281f0a32f8b36036e14a3b8"
+      },
+      {
+        "cik": "0001377013",
+        "status": "OK",
+        "sha256": "b43f3f8ba36db6ace9c481f67c0070fe6b6a67784e842621a6d1d7c3ab10fd12"
+      },
+      {
+        "cik": "0001396009",
+        "status": "OK",
+        "sha256": "f21a0a7b057ed607b28fca5394bcb8bbbad4d1c1b2e59d059f24c6dc8593e14c"
+      },
+      {
+        "cik": "0001402057",
+        "status": "OK",
+        "sha256": "b2af9df23455df5608379c082784d59870917207ff1b865024964232e1abd6b0"
+      },
+      {
+        "cik": "0001403161",
+        "status": "OK",
+        "sha256": "ee7a0ed9219778eec48220f160c7650949fe002b6cf786c716ddbbb648a1181b"
+      },
+      {
+        "cik": "0001413329",
+        "status": "OK",
+        "sha256": "f58cd15a2dadd8202ce34e64dbba0b73ab8710032a0b52ea973cb241a6138709"
+      },
+      {
+        "cik": "0001463101",
+        "status": "OK",
+        "sha256": "36ff47ed471f1b56691220f9b3e344cc42529058e2736490b7ed2ccdd008d1f4"
+      },
+      {
+        "cik": "0001489393",
+        "status": "OK",
+        "sha256": "a7dccdac1a57250e0f11f25532bee770d3e726c838b056337e6e385d8fc32cc5"
+      },
+      {
+        "cik": "0001501585",
+        "status": "OK",
+        "sha256": "09121cdf98f002a6e7d6a9049eb5f8061e5b0ec5e16e158c89eea09f193738f8"
+      },
+      {
+        "cik": "0001534701",
+        "status": "OK",
+        "sha256": "02eb06ab4e8ee39f1e46400ead103eeee7f158ca19a0ae956e749430498c97a8"
+      },
+      {
+        "cik": "0001633917",
+        "status": "OK",
+        "sha256": "629b6b2b1214630c1da3bff44fb1edf7187d3f61c97ece88d10982fecf3843e1"
+      },
+      {
+        "cik": "0001679273",
+        "status": "OK",
+        "sha256": "035e2696163c810feaf0d0481d75723992a2c64d4ce19cc17ca8ed053f45c9d6"
+      },
+      {
+        "cik": "0001754301",
+        "status": "OK",
+        "sha256": "b7642e9635c53c3956992b620e19be8393d79e7e7b74d8b4ee71a12ab051797d"
+      },
+      {
+        "cik": "0001858681",
+        "status": "OK",
+        "sha256": "e6d998d9788801fc40eae6c336b242cd4cee7cc12f6f026387eed1ab7a7ef325"
+      }
+    ],
+    "hashes": {
+      "lawcal": "36d167bbd100499a28ebbac5febbfd5571fdfd94b1f9c3adbf5be0c9f2a46bf8",
+      "obs": "cd42c6bd3dd6f8db59b6e70ffa65de0b723e59bf417de3b778895603fa5ffaeb",
+      "sec": "fc0825683581ba9f2dede4a9564d283ac5f11cdda7584c35c7e3ac92fb7ec0d9",
+      "events": "6235743f59d4fd4f5355836aca7c5dc4408b68dc7bdf2d0eba48eaf076a10742"
+    },
+    "limits": [
+      "Candidate identity only; primary overrides limited to named eras. Strict annual filing before anchor. Entry next close; exit next calendar year final session close (not next rebalance close). First missing quote settles at last mark or zero stress; no interest thereafter. No costs, portfolio stops or sector controls. 2025 formation coverage only."
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+name: SLX14A annual fundamental change and veto (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx14-20261212']
+    paths: ['tools/pqm_signal_lab_slx14a.py','.github/workflows/pqm-slx14a.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  annual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download exact previous run artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/slx13" "$RUNNER_TEMP/slx14a"
+          gh run download 48984620264 --repo "$GITHUB_REPOSITORY" --pattern 'slx13-*' --dir "$RUNNER_TEMP/slx13"
+      - run: python tools/pqm_signal_lab_slx14a.py --inputs "$RUNNER_TEMP/slx13" --out "$RUNNER_TEMP/slx14a"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx14a
+          path: ${{ runner.temp }}/slx14a/
+          retention-days: 30

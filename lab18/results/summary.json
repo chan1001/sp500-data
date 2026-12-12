@@ -1,0 +1,313 @@
+{
+  "valid": {
+    "sic": 7981,
+    "cash_ttm_margin_change": 4368,
+    "profit_ttm_change": 6300,
+    "reject_cash_ttm_margin_change": 36,
+    "reject_profit_ttm_change": 37
+  },
+  "shape": [
+    4025,
+    63
+  ],
+  "max_abs": 0.0,
+  "coverage": [
+    [
+      2009,
+      14,
+      0,
+      false,
+      false
+    ],
+    [
+      2010,
+      207,
+      132,
+      false,
+      false
+    ],
+    [
+      2011,
+      249,
+      176,
+      false,
+      false
+    ],
+    [
+      2012,
+      238,
+      169,
+      false,
+      false
+    ],
+    [
+      2013,
+      225,
+      156,
+      false,
+      false
+    ],
+    [
+      2014,
+      217,
+      153,
+      false,
+      false
+    ],
+    [
+      2015,
+      215,
+      149,
+      false,
+      false
+    ],
+    [
+      2016,
+      216,
+      147,
+      false,
+      false
+    ],
+    [
+      2017,
+      223,
+      144,
+      false,
+      false
+    ],
+    [
+      2018,
+      101,
+      59,
+      false,
+      false
+    ],
+    [
+      2019,
+      250,
+      175,
+      false,
+      false
+    ],
+    [
+      2020,
+      343,
+      262,
+      true,
+      false
+    ],
+    [
+      2021,
+      351,
+      277,
+      true,
+      false
+    ],
+    [
+      2022,
+      366,
+      288,
+      true,
+      false
+    ],
+    [
+      2023,
+      364,
+      290,
+      true,
+      false
+    ],
+    [
+      2024,
+      370,
+      293,
+      true,
+      false
+    ],
+    [
+      2025,
+      383,
+      296,
+      true,
+      false
+    ]
+  ],
+  "metrics": {
+    "R35": {
+      "cagr": 0.23970004792046917,
+      "mdd": -0.23443712760376934,
+      "vol": 0.23836833526796009,
+      "sharpe_zero": 1.0211771274061967,
+      "calmar": 1.0224491759069616,
+      "beta": 0.6108661630391322,
+      "terminal": 30.910316755960817,
+      "sessions": 4024
+    },
+    "raw_all": {
+      "cagr": 0.18442002980220074,
+      "mdd": -0.3887622307361073,
+      "vol": 0.24601621577832633,
+      "sharpe_zero": 0.8116540810043795,
+      "calmar": 0.474377434898982,
+      "beta": 1.2317019431502376,
+      "terminal": 14.919641060266388,
+      "sessions": 4024
+    },
+    "SPY": {
+      "cagr": 0.13924513928707216,
+      "mdd": -0.33699813656214517,
+      "vol": 0.17206707539917998,
+      "sharpe_zero": 0.8440862251890157,
+      "calmar": 0.41319260903804506,
+      "beta": 0.9993780222421995,
+      "terminal": 8.018212794690669,
+      "sessions": 4024
+    },
+    "raw_matched": {
+      "cagr": 0.1484787846239266,
+      "mdd": -0.33699813656214517,
+      "vol": 0.20179862388354022,
+      "sharpe_zero": 0.7873528363268291,
+      "calmar": 0.44059230160326396,
+      "beta": 1.0672535223595987,
+      "terminal": 9.121346775423628,
+      "sessions": 4024
+    },
+    "cash_margin": {
+      "cagr": 0.16053665363447656,
+      "mdd": -0.33699813656214517,
+      "vol": 0.18660698471704953,
+      "sharpe_zero": 0.8916479194118998,
+      "calmar": 0.47637252618716575,
+      "beta": 1.0195323946289094,
+      "terminal": 10.776782588389086,
+      "sessions": 4024
+    },
+    "profit": {
+      "cagr": 0.15143578751497588,
+      "mdd": -0.33699813656214517,
+      "vol": 0.18779481488756994,
+      "sharpe_zero": 0.8452258998908142,
+      "calmar": 0.4493668394129233,
+      "beta": 1.0221436449975945,
+      "terminal": 9.50367242209994,
+      "sessions": 4024
+    },
+    "joint": {
+      "cagr": 0.16551490139969616,
+      "mdd": -0.33699813656214517,
+      "vol": 0.18744244266401408,
+      "sharpe_zero": 0.9113191616209128,
+      "calmar": 0.49114485643208855,
+      "beta": 1.0359789730525994,
+      "terminal": 11.53914445365808,
+      "sessions": 4024
+    },
+    "joint_price": {
+      "cagr": 0.15084109895172282,
+      "mdd": -0.33699813656214517,
+      "vol": 0.19433931622392644,
+      "sharpe_zero": 0.8205573253276944,
+      "calmar": 0.4476021751648662,
+      "beta": 1.0416475710313409,
+      "terminal": 9.425595832160989,
+      "sessions": 4024
+    },
+    "divergence": {
+      "cagr": 0.12895915424987692,
+      "mdd": -0.33699813656214517,
+      "vol": 0.1863710246603513,
+      "sharpe_zero": 0.7443678389213141,
+      "calmar": 0.3826702294720132,
+      "beta": 0.997793895268821,
+      "terminal": 6.937122221379625,
+      "sessions": 4024
+    },
+    "joint_lowvol": {
+      "cagr": 0.12254172977757882,
+      "mdd": -0.33699813656214517,
+      "vol": 0.1616228904254121,
+      "sharpe_zero": 0.7965021411885602,
+      "calmar": 0.36362732158603833,
+      "beta": 0.8565472164560991,
+      "terminal": 6.333535127045948,
+      "sessions": 4024
+    },
+    "lowvol": {
+      "cagr": 0.12177348547501787,
+      "mdd": -0.33699813656214517,
+      "vol": 0.1584270343370224,
+      "sharpe_zero": 0.8050207057094346,
+      "calmar": 0.36134765229647453,
+      "beta": 0.8057498314741314,
+      "terminal": 6.26467347894289,
+      "sessions": 4024
+    },
+    "sic_global_cash": {
+      "cagr": 0.13924513928707216,
+      "mdd": -0.33699813656214517,
+      "vol": 0.17206707539917998,
+      "sharpe_zero": 0.8440862251890157,
+      "calmar": 0.41319260903804506,
+      "beta": 0.9993780222421995,
+      "terminal": 8.018212794690669,
+      "sessions": 4024
+    },
+    "sic_relative_cash": {
+      "cagr": 0.13924513928707216,
+      "mdd": -0.33699813656214517,
+      "vol": 0.17206707539917998,
+      "sharpe_zero": 0.8440862251890157,
+      "calmar": 0.41319260903804506,
+      "beta": 0.9993780222421995,
+      "terminal": 8.018212794690669,
+      "sessions": 4024
+    },
+    "sic_global_profit": {
+      "cagr": 0.13924513928707216,
+      "mdd": -0.33699813656214517,
+      "vol": 0.17206707539917998,
+      "sharpe_zero": 0.8440862251890157,
+      "calmar": 0.41319260903804506,
+      "beta": 0.9993780222421995,
+      "terminal": 8.018212794690669,
+      "sessions": 4024
+    },
+    "sic_relative_profit": {
+      "cagr": 0.13924513928707216,
+      "mdd": -0.33699813656214517,
+      "vol": 0.17206707539917998,
+      "sharpe_zero": 0.8440862251890157,
+      "calmar": 0.41319260903804506,
+      "beta": 0.9993780222421995,
+      "terminal": 8.018212794690669,
+      "sessions": 4024
+    }
+  },
+  "changed": [
+    "joint__primary",
+    "joint__cost30",
+    "joint__unresolved_zero",
+    "divergence__primary",
+    "divergence__cost30",
+    "divergence__unresolved_zero",
+    "joint_lowvol__primary",
+    "joint_lowvol__cost30",
+    "joint_lowvol__unresolved_zero",
+    "lowvol__primary",
+    "lowvol__cost30",
+    "lowvol__unresolved_zero",
+    "mix_joint__primary",
+    "mix_joint__cost30",
+    "mix_joint__unresolved_zero",
+    "mix_divergence__primary",
+    "mix_divergence__cost30",
+    "mix_divergence__unresolved_zero",
+    "mix_joint_lowvol__primary",
+    "mix_joint_lowvol__cost30",
+    "mix_joint_lowvol__unresolved_zero",
+    "mix_lowvol__primary",
+    "mix_lowvol__cost30",
+    "mix_lowvol__unresolved_zero"
+  ]
+}

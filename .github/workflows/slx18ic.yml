@@ -1,0 +1,29 @@
+name: slx18ic (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx18-20261212']
+    paths: ['.github/workflows/slx18ic.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          pip -q install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+          sha256sum -c lab18/results.sha
+          bash lab18/run.sh "$RUNNER_TEMP" dated
+          git add lab18/dated.json lab18/broad_ic.json
+          git commit -m 'Seal historical industry IC and dated coverage exceptions'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx18-20261212

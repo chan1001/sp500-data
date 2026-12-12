@@ -1,0 +1,138 @@
+{
+  "run_id": 49003553726,
+  "shards": [
+    {
+      "job_id": 150725707694,
+      "shard": 1,
+      "n": 1059,
+      "access": 99,
+      "ok": 99,
+      "stopped": false,
+      "not_attempted": 0,
+      "errors": [],
+      "feature_errors": 0,
+      "coverage": {
+        "profit_ttm_change": 825,
+        "cash_ttm_change": 700,
+        "cash_ttm_margin_change": 539,
+        "accrual_ttm_change": 699,
+        "profit_q_accel": 647,
+        "revenue_ttm_growth": 642,
+        "annual_roa_change": 787
+      }
+    },
+    {
+      "job_id": 150725707900,
+      "shard": 2,
+      "n": 694,
+      "access": 74,
+      "ok": 74,
+      "stopped": false,
+      "not_attempted": 0,
+      "errors": [],
+      "feature_errors": 0,
+      "coverage": {
+        "profit_ttm_change": 518,
+        "cash_ttm_change": 420,
+        "cash_ttm_margin_change": 330,
+        "accrual_ttm_change": 419,
+        "profit_q_accel": 503,
+        "revenue_ttm_growth": 388,
+        "annual_roa_change": 507
+      }
+    },
+    {
+      "job_id": 150725707922,
+      "shard": 6,
+      "n": 983,
+      "access": 86,
+      "ok": 85,
+      "stopped": false,
+      "not_attempted": 0,
+      "errors": [
+        {
+          "cik": "0000076406",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "feature_errors": 0,
+      "coverage": {
+        "profit_ttm_change": 713,
+        "cash_ttm_change": 604,
+        "cash_ttm_margin_change": 495,
+        "accrual_ttm_change": 602,
+        "profit_q_accel": 638,
+        "revenue_ttm_growth": 579,
+        "annual_roa_change": 695
+      }
+    },
+    {
+      "job_id": 150725707995,
+      "shard": 7,
+      "n": 1019,
+      "access": 99,
+      "ok": 96,
+      "stopped": false,
+      "not_attempted": 0,
+      "errors": [
+        {
+          "cik": "0000002135",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "cik": "0000066479",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "cik": "0000709519",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "feature_errors": 0,
+      "coverage": {
+        "profit_ttm_change": 841,
+        "cash_ttm_change": 742,
+        "cash_ttm_margin_change": 632,
+        "accrual_ttm_change": 737,
+        "profit_q_accel": 767,
+        "revenue_ttm_growth": 711,
+        "annual_roa_change": 810
+      }
+    },
+    {
+      "job_id": 150725708030,
+      "shard": 3,
+      "n": 884,
+      "access": 95,
+      "ok": 93,
+      "stopped": false,
+      "not_attempted": 0,
+      "errors": [
+        {
+          "cik": "0001058083",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "cik": "0001132979",
+          "status": "BLOCKED",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "feature_errors": 0,
+      "coverage": {
+        "profit_ttm_change": 667,
+        "cash_ttm_change": 560,
+        "cash_ttm_margin_change": 459,
+        "accrual_ttm_change": 559,
+        "profit_q_accel": 535,
+        "revenue_ttm_growth": 536,
+        "annual_roa_change": 633
+      }
+    }
+  ]
+}

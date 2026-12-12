@@ -46,7 +46,9 @@ def main():
     for x in terms:
         e=next(r for r in audit if r["ticker"]==x["ticker"] and r["last"]==x["last"]);j=ix[e["ticker"]]
         if j in u:verified.setdefault(dates.get_loc(pd.Timestamp(e["gap"]))-start,[]).append((u[j],x["cash"]/x["raw_close"]))
-    old=pd.read_csv("lab19/results/nav.csv.gz",index_col=0,parse_dates=True);assert old.index.equals(d)
+    old=pd.read_csv("lab19/results/nav.csv.gz",index_col=0,parse_dates=True)
+    assert old.index.is_unique and np.array_equal(old.index.to_numpy(dtype="datetime64[ns]"),d.to_numpy(dtype="datetime64[ns]")), (str(old.index),str(d))
+    old.index=d
     paths={"actual":gp[start:].copy()};real=(paths["actual"][-1]/paths["actual"][0])**(252/n)-1
     for key,target in (("flat",0.),("bear_drift",-.042691890473025795)):
         paths[key]=paths["actual"]*np.exp((np.log1p(target)-np.log1p(real))/252*np.arange(len(d)))

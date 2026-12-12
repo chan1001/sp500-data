@@ -1,0 +1,33 @@
+name: SLX15B no-skip annual candidate evaluation (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx15-20261212']
+    paths: ['tools/pqm_signal_lab_slx15_eval.py','.github/workflows/pqm-slx15b.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  annual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download original annual artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/slx13" "$RUNNER_TEMP/slx15b"
+          gh run download 48984620264 --repo "$GITHUB_REPOSITORY" --pattern 'slx13-*' --dir "$RUNNER_TEMP/slx13"
+      - run: python tools/pqm_signal_lab_slx15_eval.py --inputs "$RUNNER_TEMP/slx13" --mode annual --out "$RUNNER_TEMP/slx15b"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx15b
+          path: ${{ runner.temp }}/slx15b/
+          retention-days: 30

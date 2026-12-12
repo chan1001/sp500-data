@@ -1,0 +1,31 @@
+name: SLX14B quarterly TTM data pilot (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx14-20261212']
+    paths: ['tools/pqm_signal_lab_slx14b.py','.github/workflows/pqm-slx14b.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  quarterly:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/pqm_signal_lab_slx14b.py --out "$RUNNER_TEMP/slx14b" --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx14b-${{ matrix.shard }}
+          path: ${{ runner.temp }}/slx14b/
+          retention-days: 30

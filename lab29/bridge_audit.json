@@ -1,0 +1,191 @@
+{
+  "targets": {
+    "verified_gzip_crc": true,
+    "rows": 6539,
+    "fixture_match": true,
+    "hits": [
+      {
+        "ticker": "RNB-199912",
+        "removal": "2000-01-04",
+        "member_last": "2000-01-03",
+        "last_in": "",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "CBS-200005",
+        "removal": "2000-05-05",
+        "member_last": "2000-05-04",
+        "last_in": "2000-05-03",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "RLM-200005",
+        "removal": "2000-05-05",
+        "member_last": "2000-05-04",
+        "last_in": "2000-05-03",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "UMG-200006",
+        "removal": "2000-06-16",
+        "member_last": "2000-06-15",
+        "last_in": "2000-06-14",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "CSR-200006",
+        "removal": "2000-06-19",
+        "member_last": "2000-06-16",
+        "last_in": "2000-06-15",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "WLA-200006",
+        "removal": "2000-06-21",
+        "member_last": "2000-06-20",
+        "last_in": "2000-06-19",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "USW-200006",
+        "removal": "2000-07-06",
+        "member_last": "2000-07-05",
+        "last_in": "2000-06-30",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "AFS-A-200011",
+        "removal": "2000-12-05",
+        "member_last": "2000-12-04",
+        "last_in": "2000-12-01",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "TWX-200101",
+        "removal": "2001-01-16",
+        "member_last": "2001-01-12",
+        "last_in": "2001-01-11",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "AGC-200108",
+        "removal": "2001-08-30",
+        "member_last": "2001-08-29",
+        "last_in": "2001-08-28",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "TOS-200109",
+        "removal": "2001-09-21",
+        "member_last": "2001-09-20",
+        "last_in": "2001-09-10",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "RAL-200112",
+        "removal": "2001-12-14",
+        "member_last": "2001-12-13",
+        "last_in": "2001-12-12",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "IMNX-200207",
+        "removal": "2002-07-17",
+        "member_last": "2002-07-16",
+        "last_in": "2002-07-15",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "COC-B-200208",
+        "removal": "2002-09-04",
+        "member_last": "2002-09-03",
+        "last_in": "2002-08-30",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "RATL-200302",
+        "removal": "2003-02-24",
+        "member_last": "2003-02-21",
+        "last_in": "2003-02-20",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "EHC",
+        "removal": "2003-03-21",
+        "member_last": "2003-03-20",
+        "last_in": "2003-03-18",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "MIR-201012",
+        "removal": "2003-07-17",
+        "member_last": "2003-07-16",
+        "last_in": "2003-07-14",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "CMX-200703",
+        "removal": "2007-03-23",
+        "member_last": "2007-03-22",
+        "last_in": "2007-03-21",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "HET-200801",
+        "removal": "2008-01-29",
+        "member_last": "2008-01-28",
+        "last_in": "2008-01-25",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "WAMUQ-201203",
+        "removal": "2008-09-30",
+        "member_last": "2008-09-29",
+        "last_in": "2008-09-26",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "MTLQQ-201103",
+        "removal": "2009-06-03",
+        "member_last": "2009-06-02",
+        "last_in": "2009-06-01",
+        "requested_target_hits": []
+      },
+      {
+        "ticker": "SGP-200911",
+        "removal": "2009-11-06",
+        "member_last": "2009-11-05",
+        "last_in": "2009-11-03",
+        "requested_target_hits": []
+      }
+    ]
+  },
+  "identity": {
+    "total": 6825,
+    "rows2018": 465,
+    "example": {
+      "date": "2018-12-31",
+      "ticker": "AMD",
+      "candidate": "0000002488",
+      "prior_cik": "0000002488",
+      "sec_id": "BBG000BBQCY0",
+      "last": "2018-06-30",
+      "age": 184,
+      "n": 2,
+      "stable": true,
+      "agrees": true,
+      "pin_cik": [
+        ""
+      ],
+      "pin_sec_id": [
+        ""
+      ]
+    },
+    "passing": 456,
+    "unstable": 1,
+    "disagree": 8,
+    "age_outside": 0,
+    "last_not_before": 0,
+    "limits": "overlapping reason counts; candidate records, not unique securities"
+  }
+}

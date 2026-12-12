@@ -1,0 +1,139 @@
+{
+  "run_id": 48986900316,
+  "job_id": 150672348318,
+  "result": {
+    "shard": 0,
+    "n": 21,
+    "access": [
+      {
+        "cik": "0000002488",
+        "status": "OK",
+        "sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8"
+      },
+      {
+        "cik": "0000097210",
+        "status": "OK",
+        "sha256": "2fd91361ee3902917c0a1e3d72dfae1c4113bc809c0f4f375a302b7a965119fb"
+      },
+      {
+        "cik": "0000105770",
+        "status": "OK",
+        "sha256": "0f0ccb5caf9038a68f85c6231ffd7b1583edef2f974f2e51c0d82d12491e2766"
+      },
+      {
+        "cik": "0000804328",
+        "status": "OK",
+        "sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe"
+      },
+      {
+        "cik": "0000813672",
+        "status": "OK",
+        "sha256": "977d8d6f1e734ae36782942fe5dcd7a2428633ae81589c7777d1ea88af5b44da"
+      },
+      {
+        "cik": "0000815094",
+        "status": "OK",
+        "sha256": "4a6a5e691ae54b1315137c28d34622541a74a9aa95615029bfca17a08e6ba4f8"
+      },
+      {
+        "cik": "0000874716",
+        "status": "OK",
+        "sha256": "7744c87025441e0703b0778d4f80a6690661522e03fd5a0cb7b4f9347dae3ce1"
+      },
+      {
+        "cik": "0001018724",
+        "status": "OK",
+        "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd"
+      },
+      {
+        "cik": "0001037038",
+        "status": "OK",
+        "sha256": "660fec696166b17059697399699b3369d41fc7a63160e1209e86032c675a2f8b"
+      },
+      {
+        "cik": "0001045810",
+        "status": "OK",
+        "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66"
+      },
+      {
+        "cik": "0001065280",
+        "status": "OK",
+        "sha256": "fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61"
+      },
+      {
+        "cik": "0001116132",
+        "status": "OK",
+        "sha256": "4d165f7517b02359551200aa5225a495a12cb91006f3a1174595904142c258e4"
+      },
+      {
+        "cik": "0001121788",
+        "status": "OK",
+        "sha256": "567204c4d80bc5faa014f1f2b9c5c89b0b2caa81943bea46678c5b72d4854171"
+      },
+      {
+        "cik": "0001389170",
+        "status": "OK",
+        "sha256": "7e9329408950ebe51686c98904cda86840452a14dd5c0954790748cd18aa1d4e"
+      },
+      {
+        "cik": "0001404912",
+        "status": "OK",
+        "sha256": "c6bd3dd63e650e74207841ab0c9a9f6f2c780e69c943cc5dbb5300e708885a6e"
+      },
+      {
+        "cik": "0001408198",
+        "status": "OK",
+        "sha256": "aca20794f56b4262ca4fa85cbf2e62c953670abefcee8ed17d2a74d2288bc091"
+      },
+      {
+        "cik": "0001596532",
+        "status": "OK",
+        "sha256": "3c6e88dae7c6ee8891f2c4eacdfff23599876320021bb2c568754ace3015a457"
+      },
+      {
+        "cik": "0001601712",
+        "status": "OK",
+        "sha256": "b56b3494241ae4242ec00997634ea336e3012880022e4205bfd5f265e7718dfb"
+      },
+      {
+        "cik": "0001730168",
+        "status": "OK",
+        "sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf"
+      },
+      {
+        "cik": "0001811074",
+        "status": "OK",
+        "sha256": "e2b97277647fb13e21caa8e160a784b61d87789d29f0228e1de2f5c7c1dc4a4b"
+      }
+    ],
+    "coverage": {
+      "2020": {
+        "income_ttm": 8,
+        "revenue_ttm": 7,
+        "ocf_ttm": 8,
+        "income_ytd_change": 8,
+        "revenue_ytd_change": 8,
+        "ocf_ytd_change": 8,
+        "income_quarter_yoy_change": 8,
+        "revenue_quarter_yoy_change": 8
+      },
+      "2024": {
+        "income_ttm": 10,
+        "revenue_ttm": 8,
+        "ocf_ttm": 10,
+        "income_ytd_change": 10,
+        "revenue_ytd_change": 9,
+        "ocf_ytd_change": 10,
+        "income_quarter_yoy_change": 10,
+        "revenue_quarter_yoy_change": 9
+      }
+    },
+    "by_year": {
+      "2020": 10,
+      "2024": 11
+    },
+    "limits": [
+      "Two fixed pilot years; no factor return test. TTM is FY + current YTD - comparable prior YTD; strict tags, exact fiscal start. Quarter cash flow often not directly reported; no cumulative subtraction in this pilot. No quarterly acceleration claimed yet."
+    ]
+  }
+}

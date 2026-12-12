@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "ticker": "JAVA-201001",
+      "cash": 9.5,
+      "url": "https://www.sec.gov/Archives/edgar/data/709519/000119312510017049/d8k.htm",
+      "last": "2010-01-26",
+      "raw_close": 9.49,
+      "adj_close": 9.49,
+      "mark_return": 0.011727078891258014,
+      "payout_return": 0.01279317697228155,
+      "delta": 0.0010660980810234411
+    },
+    {
+      "ticker": "CVC-201606",
+      "cash": 34.9,
+      "url": "https://www.sec.gov/Archives/edgar/data/1053112/000094787116001286/ss1506472_8k.htm",
+      "last": "2016-06-20",
+      "raw_close": 34.87,
+      "adj_close": 34.87,
+      "mark_return": 0.10278304870335209,
+      "payout_return": 0.10373181530676767,
+      "delta": 0.0009487666034154869
+    },
+    {
+      "ticker": "HSP-201509",
+      "cash": 90,
+      "url": "https://www.sec.gov/Archives/edgar/data/1274057/000127405715000029/hsp8k93v.htm",
+      "last": "2015-09-02",
+      "raw_close": 89.95,
+      "adj_close": 89.95,
+      "mark_return": 0.4538548569581382,
+      "payout_return": 0.4546630030709553,
+      "delta": 0.0008081461128171945
+    },
+    {
+      "ticker": "GR-201207",
+      "cash": 127.5,
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312512420409/d421919dex993.htm",
+      "last": "2012-07-26",
+      "raw_close": 127.48,
+      "adj_close": 127.48,
+      "mark_return": 0.03750009931781806,
+      "payout_return": 0.037662869964086854,
+      "delta": 0.0001627706462688549
+    },
+    {
+      "ticker": "TE-201606",
+      "cash": 27.55,
+      "url": "https://www.sec.gov/Archives/edgar/data/96271/000119312516639262/d210786d8k.htm",
+      "last": "2016-06-30",
+      "raw_close": 27.64,
+      "adj_close": 27.64,
+      "mark_return": 0.048384941679028515,
+      "payout_return": 0.04497124252016049,
+      "delta": -0.003413699158868026
+    },
+    {
+      "ticker": "RHT",
+      "cash": 190,
+      "url": "https://www.sec.gov/Archives/edgar/data/1087423/000095014219001516/eh1900894_8k-rh.htm",
+      "last": "2019-07-08",
+      "raw_close": 187.71,
+      "adj_close": 187.71,
+      "mark_return": 0.07767826386496735,
+      "payout_return": 0.09082558273050867,
+      "delta": 0.013147318865541293
+    }
+  ],
+  "complex": [
+    {
+      "ticker": "BRCM-201601",
+      "url": "https://www.sec.gov/Archives/edgar/data/1649338/000164933816000019/avgo-01312016x10q.htm",
+      "note": "Cash election oversubscribed; not pure cash. Do not use $54.50 automatically."
+    },
+    {
+      "ticker": "FOX-201903/FOXA-201903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000095015719000308/form8k.htm",
+      "note": "Spin-off plus merger; require share-class distribution valuation."
+    },
+    {
+      "ticker": "LLTC-201703",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628120000156/adi-20201031.htm",
+      "note": "$46 plus 0.2321 ADI share; need aligned raw closing ADI price."
+    }
+  ],
+  "limits": "Cash-only verified terms; payout return assumes immediate settlement and no further cash interest; complex terms not applied."
+}

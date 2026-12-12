@@ -1,0 +1,680 @@
+{
+  "run_id": 48952529289,
+  "job_id": 150562900095,
+  "executed_commit": "de3c0ebe7f749b4c0c87ac056a9b29d08b93e0f5",
+  "result": {
+    "status": "CANDIDATE_ONLY",
+    "sources": {
+      "lawcal": [
+        "https://raw.githubusercontent.com/lawcal/sp500-components-history/main/data/components_history.csv",
+        "c21dfdca53e0fc948c0c3ca640b6435de829861a"
+      ],
+      "obs": [
+        "https://raw.githubusercontent.com/royelee/delist-detection/main/output/observation_map.csv",
+        "cba0cfd92b26e2b7f846712ebe9581443d0e5802"
+      ],
+      "sec": [
+        "https://raw.githubusercontent.com/royelee/delist-detection/main/output/securities.csv",
+        "e1a87748fa00fc7c6361d9e30cdd922d36153d1c"
+      ],
+      "events": [
+        "https://raw.githubusercontent.com/royelee/delist-detection/main/output/delistings.csv",
+        "7a5916b226d0f85cd8283a2899a5ca9e3845e180"
+      ]
+    },
+    "hashes": {
+      "lawcal": "36d167bbd100499a28ebbac5febbfd5571fdfd94b1f9c3adbf5be0c9f2a46bf8",
+      "obs": "cd42c6bd3dd6f8db59b6e70ffa65de0b723e59bf417de3b778895603fa5ffaeb",
+      "sec": "fc0825683581ba9f2dede4a9564d283ac5f11cdda7584c35c7e3ac92fb7ec0d9",
+      "events": "6235743f59d4fd4f5355836aca7c5dc4408b68dc7bdf2d0eba48eaf076a10742"
+    },
+    "source_rows": {
+      "lawcal": 1008,
+      "obs": 35955,
+      "sec": 2232,
+      "events": 1029
+    },
+    "annual": [
+      {
+        "date": "2009-12-31",
+        "lawcal": 26,
+        "dated": 0,
+        "agree": 0,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 6,
+        "unresolved": 2
+      },
+      {
+        "date": "2010-12-31",
+        "lawcal": 27,
+        "dated": 0,
+        "agree": 0,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 6,
+        "unresolved": 2
+      },
+      {
+        "date": "2011-12-30",
+        "lawcal": 29,
+        "dated": 0,
+        "agree": 0,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 5,
+        "unresolved": 1
+      },
+      {
+        "date": "2012-12-31",
+        "lawcal": 26,
+        "dated": 19,
+        "agree": 18,
+        "conflict": 0,
+        "new_dated": 1,
+        "event_match": 3,
+        "unresolved": 2
+      },
+      {
+        "date": "2013-12-31",
+        "lawcal": 28,
+        "dated": 23,
+        "agree": 23,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 2,
+        "unresolved": 2
+      },
+      {
+        "date": "2014-12-31",
+        "lawcal": 27,
+        "dated": 26,
+        "agree": 24,
+        "conflict": 1,
+        "new_dated": 1,
+        "event_match": 8,
+        "unresolved": 3
+      },
+      {
+        "date": "2015-12-31",
+        "lawcal": 29,
+        "dated": 28,
+        "agree": 26,
+        "conflict": 2,
+        "new_dated": 0,
+        "event_match": 5,
+        "unresolved": 2
+      },
+      {
+        "date": "2016-12-30",
+        "lawcal": 30,
+        "dated": 30,
+        "agree": 30,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 3,
+        "unresolved": 0
+      },
+      {
+        "date": "2017-12-29",
+        "lawcal": 30,
+        "dated": 30,
+        "agree": 30,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2018-12-31",
+        "lawcal": 28,
+        "dated": 30,
+        "agree": 28,
+        "conflict": 0,
+        "new_dated": 2,
+        "event_match": 2,
+        "unresolved": 0
+      },
+      {
+        "date": "2019-12-31",
+        "lawcal": 29,
+        "dated": 28,
+        "agree": 28,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 1
+      },
+      {
+        "date": "2020-12-31",
+        "lawcal": 30,
+        "dated": 29,
+        "agree": 29,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2021-12-31",
+        "lawcal": 30,
+        "dated": 29,
+        "agree": 29,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2022-12-30",
+        "lawcal": 30,
+        "dated": 30,
+        "agree": 29,
+        "conflict": 1,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 1
+      },
+      {
+        "date": "2023-12-29",
+        "lawcal": 30,
+        "dated": 29,
+        "agree": 29,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2024-12-31",
+        "lawcal": 30,
+        "dated": 30,
+        "agree": 30,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      },
+      {
+        "date": "2025-12-31",
+        "lawcal": 30,
+        "dated": 29,
+        "agree": 29,
+        "conflict": 0,
+        "new_dated": 0,
+        "event_match": 0,
+        "unresolved": 0
+      }
+    ],
+    "conflicts": [
+      {
+        "date": "2014-12-31",
+        "ticker": "AVGO",
+        "lawcal": "0001730168",
+        "dated": "0001441634",
+        "figi": "BBG000C4DPX1",
+        "event": null,
+        "conflict": true,
+        "observed": [
+          "2014-12-31"
+        ]
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "AVGO",
+        "lawcal": "0001730168",
+        "dated": "0001441634",
+        "figi": "BBG000C4DPX1",
+        "event": null,
+        "conflict": true,
+        "observed": [
+          "2015-12-31"
+        ]
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "CI",
+        "lawcal": "0001739940",
+        "dated": "0000701221",
+        "figi": "BBG000BFMBQ6",
+        "event": null,
+        "conflict": true,
+        "observed": [
+          "2015-12-31"
+        ]
+      },
+      {
+        "date": "2022-12-30",
+        "ticker": "XOM",
+        "lawcal": "0002115436",
+        "dated": "0000034088",
+        "figi": "BBG000GZQ728",
+        "event": null,
+        "conflict": true,
+        "observed": [
+          "2022-12-31"
+        ]
+      }
+    ],
+    "new_candidates": [
+      {
+        "date": "2009-12-31",
+        "ticker": "WFM-201708",
+        "lawcal": null,
+        "dated": null,
+        "figi": null,
+        "event": "0000865436",
+        "conflict": false,
+        "observed": []
+      },
+      {
+        "date": "2009-12-31",
+        "ticker": "FTI-201701",
+        "lawcal": null,
+        "dated": null,
+        "figi": null,
+        "event": "0001135152",
+        "conflict": false,
+        "observed": []
+      },
+      {
+        "date": "2010-12-31",
+        "ticker": "WFM-201708",
+        "lawcal": null,
+        "dated": null,
+        "figi": null,
+        "event": "0000865436",
+        "conflict": false,
+        "observed": []
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "S-202004",
+        "lawcal": null,
+        "dated": "0000101830",
+        "figi": "BBG000C240W1",
+        "event": "0000101830",
+        "conflict": false,
+        "observed": [
+          "2012-12-31"
+        ]
+      },
+      {
+        "date": "2012-12-31",
+        "ticker": "ANDV-201809",
+        "lawcal": null,
+        "dated": null,
+        "figi": null,
+        "event": "0000050104",
+        "conflict": false,
+        "observed": []
+      },
+      {
+        "date": "2014-12-31",
+        "ticker": "AGN",
+        "lawcal": null,
+        "dated": "0000850693",
+        "figi": "BBG000BHQ1H0",
+        "event": null,
+        "conflict": false,
+        "observed": [
+          "2014-12-31"
+        ]
+      },
+      {
+        "date": "2015-12-31",
+        "ticker": "ANDV-201809",
+        "lawcal": null,
+        "dated": null,
+        "figi": null,
+        "event": "0000050104",
+        "conflict": false,
+        "observed": []
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "FOX-201903",
+        "lawcal": null,
+        "dated": "0001308161",
+        "figi": "CIK1308161-COMMON-90130A200",
+        "event": "0001308161",
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ]
+      },
+      {
+        "date": "2018-12-31",
+        "ticker": "FOXA-201903",
+        "lawcal": null,
+        "dated": "0001308161",
+        "figi": "CIK1308161-COMMON-65248E104",
+        "event": "0001308161",
+        "conflict": false,
+        "observed": [
+          "2018-12-31"
+        ]
+      }
+    ],
+    "pilot_coverage": {
+      "2020": {
+        "n": 30,
+        "admitted": 27,
+        "factors": {
+          "roa": 27,
+          "roe": 22,
+          "gross_assets": 17,
+          "ocf_assets": 27,
+          "fcf_assets": 22,
+          "accrual_quality": 27,
+          "revenue_growth": 27,
+          "asset_growth": 27
+        }
+      },
+      "2024": {
+        "n": 30,
+        "admitted": 28,
+        "factors": {
+          "roa": 28,
+          "roe": 24,
+          "gross_assets": 10,
+          "ocf_assets": 28,
+          "fcf_assets": 19,
+          "accrual_quality": 28,
+          "revenue_growth": 27,
+          "asset_growth": 28
+        }
+      }
+    },
+    "pilot_access": [
+      {
+        "cik": "0000002488",
+        "status": "OK",
+        "sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8"
+      },
+      {
+        "cik": "0000004281",
+        "status": "OK",
+        "sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5"
+      },
+      {
+        "cik": "0000040545",
+        "status": "OK",
+        "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+      },
+      {
+        "cik": "0000084839",
+        "status": "OK",
+        "sha256": "51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7"
+      },
+      {
+        "cik": "0000097210",
+        "status": "OK",
+        "sha256": "2fd91361ee3902917c0a1e3d72dfae1c4113bc809c0f4f375a302b7a965119fb"
+      },
+      {
+        "cik": "0000100517",
+        "status": "OK",
+        "sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0"
+      },
+      {
+        "cik": "0000104169",
+        "status": "OK",
+        "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b"
+      },
+      {
+        "cik": "0000105770",
+        "status": "OK",
+        "sha256": "0f0ccb5caf9038a68f85c6231ffd7b1583edef2f974f2e51c0d82d12491e2766"
+      },
+      {
+        "cik": "0000320193",
+        "status": "OK",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+      },
+      {
+        "cik": "0000701985",
+        "status": "OK",
+        "sha256": "784721e1a5fa74f540b54e2afbf426e0ad425c74a0b8f9440e3695f4b705f016"
+      },
+      {
+        "cik": "0000804328",
+        "status": "OK",
+        "sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe"
+      },
+      {
+        "cik": "0000813672",
+        "status": "OK",
+        "sha256": "977d8d6f1e734ae36782942fe5dcd7a2428633ae81589c7777d1ea88af5b44da"
+      },
+      {
+        "cik": "0000814547",
+        "status": "OK",
+        "sha256": "9c68dc7d4e26e3dc00fa95420e15a8444a50bef0bd79321b70ca078e156a0894"
+      },
+      {
+        "cik": "0000815094",
+        "status": "OK",
+        "sha256": "4a6a5e691ae54b1315137c28d34622541a74a9aa95615029bfca17a08e6ba4f8"
+      },
+      {
+        "cik": "0000831259",
+        "status": "OK",
+        "sha256": "f05706467b417185e1d3642922d33ecdfc84f6feda5c69fecb3ac1e84b436bb6"
+      },
+      {
+        "cik": "0000874716",
+        "status": "OK",
+        "sha256": "7744c87025441e0703b0778d4f80a6690661522e03fd5a0cb7b4f9347dae3ce1"
+      },
+      {
+        "cik": "0000883241",
+        "status": "OK",
+        "sha256": "7e9b6e13ac2481586b56f1db93af14b9b014a1b7f92af2a09075d7cbd51526d4"
+      },
+      {
+        "cik": "0000884887",
+        "status": "OK",
+        "sha256": "deb91409d270b8cb379468e4067bdaf7407618e406237a092fcd36e27ce60720"
+      },
+      {
+        "cik": "0000910521",
+        "status": "OK",
+        "sha256": "1b12d2ca83a74f796726decba28a56bfaa31378a005d9216bbfda326baa701f0"
+      },
+      {
+        "cik": "0000915913",
+        "status": "OK",
+        "sha256": "ad660babec3a033d70547f3b90e731fba965a837926e7f47d5de508534f3d0c7"
+      },
+      {
+        "cik": "0000945841",
+        "status": "OK",
+        "sha256": "a74c3ae2156edcf980a823c7af4ecf8ceee0ae8c0305b288987ecf5f6bd31700"
+      },
+      {
+        "cik": "0000946581",
+        "status": "OK",
+        "sha256": "cd0eb49c1e2ec26a189ea7d7b14fd93d1480548f2600ab2084b2afda47419409"
+      },
+      {
+        "cik": "0001013871",
+        "status": "OK",
+        "sha256": "e6c3a79986c8c58b21fb882ccc6dc669c11d5b82bb173df1283da9bf54b57c68"
+      },
+      {
+        "cik": "0001018724",
+        "status": "OK",
+        "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd"
+      },
+      {
+        "cik": "0001037038",
+        "status": "OK",
+        "sha256": "660fec696166b17059697399699b3369d41fc7a63160e1209e86032c675a2f8b"
+      },
+      {
+        "cik": "0001045810",
+        "status": "OK",
+        "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66"
+      },
+      {
+        "cik": "0001048911",
+        "status": "OK",
+        "sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8"
+      },
+      {
+        "cik": "0001050915",
+        "status": "OK",
+        "sha256": "3209aeb6ae940090ef8f4908a9c1c057b4e2d1ed747f602207de61785878a868"
+      },
+      {
+        "cik": "0001065280",
+        "status": "OK",
+        "sha256": "fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61"
+      },
+      {
+        "cik": "0001069183",
+        "status": "OK",
+        "sha256": "26c59c6d23e394a33f8f3c4d7e9a9a7e57974900fe18ee90dd9b045ac0c03abc"
+      },
+      {
+        "cik": "0001093557",
+        "status": "OK",
+        "sha256": "df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472"
+      },
+      {
+        "cik": "0001097149",
+        "status": "OK",
+        "sha256": "6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50"
+      },
+      {
+        "cik": "0001116132",
+        "status": "OK",
+        "sha256": "4d165f7517b02359551200aa5225a495a12cb91006f3a1174595904142c258e4"
+      },
+      {
+        "cik": "0001121788",
+        "status": "OK",
+        "sha256": "567204c4d80bc5faa014f1f2b9c5c89b0b2caa81943bea46678c5b72d4854171"
+      },
+      {
+        "cik": "0001283699",
+        "status": "OK",
+        "sha256": "37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4"
+      },
+      {
+        "cik": "0001318605",
+        "status": "OK",
+        "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1"
+      },
+      {
+        "cik": "0001321655",
+        "status": "OK",
+        "sha256": "2065b0809667e777bd4d328054beef84f271da4ec2f29481765a63009f19f7f8"
+      },
+      {
+        "cik": "0001326801",
+        "status": "OK",
+        "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7"
+      },
+      {
+        "cik": "0001370637",
+        "status": "OK",
+        "sha256": "f2fa649ea3b99ecd48386255ae45259b545549d51281f0a32f8b36036e14a3b8"
+      },
+      {
+        "cik": "0001373715",
+        "status": "OK",
+        "sha256": "427e2a9a58b944b34e0c7bb9560fdb7183de326e4fa9d880b5957e3025a0687e"
+      },
+      {
+        "cik": "0001389170",
+        "status": "OK",
+        "sha256": "7e9329408950ebe51686c98904cda86840452a14dd5c0954790748cd18aa1d4e"
+      },
+      {
+        "cik": "0001404912",
+        "status": "OK",
+        "sha256": "c6bd3dd63e650e74207841ab0c9a9f6f2c780e69c943cc5dbb5300e708885a6e"
+      },
+      {
+        "cik": "0001408198",
+        "status": "OK",
+        "sha256": "aca20794f56b4262ca4fa85cbf2e62c953670abefcee8ed17d2a74d2288bc091"
+      },
+      {
+        "cik": "0001418091",
+        "status": "OK",
+        "sha256": "e17a03a92792456e8d392299092e3278842feb749013032027e145b66cacb1db"
+      },
+      {
+        "cik": "0001506307",
+        "status": "OK",
+        "sha256": "5ed99f3559ea50200ac7c0d1302ee5e42c8e16a47be5839802df893577f475f3"
+      },
+      {
+        "cik": "0001590955",
+        "status": "OK",
+        "sha256": "1349735a7d6fd6b36ccdf1eec5766623d622b5c83742e9bc82121fbef10984cf"
+      },
+      {
+        "cik": "0001596532",
+        "status": "OK",
+        "sha256": "3c6e88dae7c6ee8891f2c4eacdfff23599876320021bb2c568754ace3015a457"
+      },
+      {
+        "cik": "0001596783",
+        "status": "OK",
+        "sha256": "815907e84772de72ff1db69d5036ae3a7703b0777f86d78f1b054e113cf8ff4e"
+      },
+      {
+        "cik": "0001601712",
+        "status": "OK",
+        "sha256": "b56b3494241ae4242ec00997634ea336e3012880022e4205bfd5f265e7718dfb"
+      },
+      {
+        "cik": "0001609711",
+        "status": "OK",
+        "sha256": "7b92f306f816554dc29ebd98595e8546b58223893a6cab1353eb5602c332baf2"
+      },
+      {
+        "cik": "0001633917",
+        "status": "OK",
+        "sha256": "629b6b2b1214630c1da3bff44fb1edf7187d3f61c97ece88d10982fecf3843e1"
+      },
+      {
+        "cik": "0001692819",
+        "status": "OK",
+        "sha256": "4d2345d460a729356565747520cc82ee318f4e33f0525eb8d98f0a906d257308"
+      },
+      {
+        "cik": "0001730168",
+        "status": "OK",
+        "sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf"
+      },
+      {
+        "cik": "0001754301",
+        "status": "OK",
+        "sha256": "b7642e9635c53c3956992b620e19be8393d79e7e7b74d8b4ee71a12ab051797d"
+      },
+      {
+        "cik": "0001811074",
+        "status": "OK",
+        "sha256": "e2b97277647fb13e21caa8e160a784b61d87789d29f0228e1de2f5c7c1dc4a4b"
+      },
+      {
+        "cik": "0001858681",
+        "status": "OK",
+        "sha256": "e6d998d9788801fc40eae6c336b242cd4cee7cc12f6f026387eed1ab7a7ef325"
+      },
+      {
+        "cik": "0001868275",
+        "status": "OK",
+        "sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08"
+      }
+    ],
+    "limits": [
+      "Dated observations within 92 calendar days either side of anchor are retrospective identity evidence, not formation features. Delisting date suffix tolerance 62 days. Third-party reconstruction and SEC-derived data may share sources; no independent primary filing validation yet. Pilot uses candidate CIKs, not admitted universe. No return estimates."
+    ]
+  }
+}

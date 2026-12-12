@@ -1,0 +1,47 @@
+name: SLX21 reserve competition (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx21-20261212']
+    paths: ['.github/workflows/slx21.yml']
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reuse persisted price mirror and SLX19 NAV
+        run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+          sha256sum -c lab19/results.sha
+          sha256sum -c lab20/results.sha
+          sha256sum -c lab18/v1/price.sha
+          mkdir -p "$RUNNER_TEMP/input" "$RUNNER_TEMP/slx21"
+          cat lab18/v1/price/part* > "$RUNNER_TEMP/input/sp500-pqm-research.zip"
+          (cd "$RUNNER_TEMP/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          python tools/pqm_mirror_unpack.py "$RUNNER_TEMP/input/sp500-pqm-research.zip" "$RUNNER_TEMP/input" "$RUNNER_TEMP/slx21"
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=tools:lab18 python lab21/reserve.py --root "$RUNNER_TEMP/input" --out "$RUNNER_TEMP/slx21"
+      - name: Seal new evidence
+        run: |
+          set -euo pipefail
+          mkdir -p lab21/results
+          cp "$RUNNER_TEMP/slx21/"{result.json,nav.csv.gz} lab21/results/
+          sha256sum lab21/results/* > lab21/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab21/results/{result.json,nav.csv.gz} lab21/results.sha
+          git commit -m 'Seal SLX21 reserve competition results'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx21-20261212
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx21-evidence
+          path: ${{ runner.temp }}/slx21/
+          retention-days: 30

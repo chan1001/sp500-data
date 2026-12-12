@@ -1,0 +1,1213 @@
+{
+  "run_id": 49004287215,
+  "job_id": 150728064625,
+  "result": {
+    "eligible": 86,
+    "sample_n": 12,
+    "rows": [
+      {
+        "cik": "0000001800",
+        "ticker": "ABT",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-16",
+              "accn": "0001047469-18-000856",
+              "v": "27390000000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-16",
+              "accn": "0001047469-18-000856",
+              "v": "20853000000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-31",
+              "accn": "0001104659-18-065076",
+              "v": "22813000000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-31",
+              "accn": "0001104659-18-065076",
+              "v": "19801000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-02",
+              "accn": "0001104659-17-065654",
+              "v": "15520000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-16",
+              "accn": "0001047469-18-000856",
+              "v": "5570000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-16",
+              "accn": "0001047469-18-000856",
+              "v": "3203000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-31",
+              "accn": "0001104659-18-065076",
+              "v": "4535000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-31",
+              "accn": "0001104659-18-065076",
+              "v": "3930000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-02",
+              "accn": "0001104659-17-065654",
+              "v": "2033000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000002488",
+        "ticker": "AMD",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-30",
+              "filed": "2018-02-27",
+              "accn": "0000002488-18-000042",
+              "v": "5329000000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2015-12-27",
+              "end": "2016-12-31",
+              "filed": "2018-02-27",
+              "accn": "0000002488-18-000042",
+              "v": "4272000000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-12-31",
+              "end": "2018-09-29",
+              "filed": "2018-10-31",
+              "accn": "0000002488-18-000189",
+              "v": "5056000000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-31",
+              "accn": "0000002488-18-000189",
+              "v": "3913000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2015-12-27",
+              "end": "2016-09-24",
+              "filed": "2017-11-02",
+              "accn": "0000002488-17-000227",
+              "v": "3166000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-30",
+              "filed": "2018-02-27",
+              "accn": "0000002488-18-000042",
+              "v": "68000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2015-12-27",
+              "end": "2016-12-31",
+              "filed": "2018-02-27",
+              "accn": "0000002488-18-000042",
+              "v": "90000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-12-31",
+              "end": "2018-09-29",
+              "filed": "2018-10-31",
+              "accn": "0000002488-18-000189",
+              "v": "-36000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-31",
+              "accn": "0000002488-18-000189",
+              "v": "-312000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2015-12-27",
+              "end": "2016-09-24",
+              "filed": "2017-11-02",
+              "accn": "0000002488-17-000227",
+              "v": "-98000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000006201",
+        "ticker": "AAL",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "57ab99cb72b28b57c1ae035a687bc1bf9c3cedcf872d599409534047904fa0a7",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000006201-18-000009",
+              "v": "42207000000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000006201-18-000009",
+              "v": "40180000000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000006201-18-000039",
+              "v": "33603000000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000006201-18-000039",
+              "v": "32011000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-26",
+              "accn": "0001628280-17-010177",
+              "v": "30391000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000006201-18-000009",
+              "v": "4744000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000006201-18-000009",
+              "v": "6524000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000006201-18-000039",
+              "v": "2804000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000006201-18-000039",
+              "v": "4307000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-26",
+              "accn": "0001628280-17-010177",
+              "v": "5897000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000008670",
+        "ticker": "ADP",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "07750ac1435f5c4569011de779d0c4e42bd293b9355eba6b28d62fac77c68a6d",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-07-01",
+              "end": "2018-06-30",
+              "filed": "2018-08-03",
+              "accn": "0000008670-18-000011",
+              "v": "8985200000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-07-01",
+              "end": "2017-06-30",
+              "filed": "2018-08-03",
+              "accn": "0000008670-18-000011",
+              "v": "8518100000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-07-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-01",
+              "accn": "0000008670-18-000017",
+              "v": "3323200000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-07-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-01",
+              "accn": "0000008670-18-000017",
+              "v": "3077200000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-07-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-02",
+              "accn": "0000008670-17-000012",
+              "v": "2037400000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-07-01",
+              "end": "2018-06-30",
+              "filed": "2018-08-03",
+              "accn": "0000008670-18-000011",
+              "v": "2515200000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-07-01",
+              "end": "2017-06-30",
+              "filed": "2018-08-03",
+              "accn": "0000008670-18-000011",
+              "v": "2125900000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-07-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-01",
+              "accn": "0000008670-18-000017",
+              "v": "149200000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-07-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-01",
+              "accn": "0000008670-18-000017",
+              "v": "244700000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-07-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-02",
+              "accn": "0000008670-17-000012",
+              "v": "329800000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000012659",
+        "ticker": "HRB",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "ab64dab818cd960f2677c233e15ad59cd96c4467a6d3cf6e2837af0d03f82dc5",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "Revenues",
+              "start": "2017-05-01",
+              "end": "2018-04-30",
+              "filed": "2018-06-15",
+              "accn": "0001574842-18-000019",
+              "v": "3159931000.0"
+            },
+            "prior_annual": {
+              "tag": "Revenues",
+              "start": "2016-05-01",
+              "end": "2017-04-30",
+              "filed": "2018-06-15",
+              "accn": "0001574842-18-000019",
+              "v": "3036314000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-05-01",
+              "end": "2018-10-31",
+              "filed": "2018-12-07",
+              "accn": "0001574842-18-000037",
+              "v": "294054000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-05-01",
+              "end": "2017-10-31",
+              "filed": "2018-12-07",
+              "accn": "0001574842-18-000037",
+              "v": "278656000.0"
+            },
+            "two_year_ytd": {
+              "tag": "Revenues",
+              "start": "2016-05-01",
+              "end": "2016-10-31",
+              "filed": "2017-12-07",
+              "accn": "0001574842-17-000037",
+              "v": "256517000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-05-01",
+              "end": "2018-04-30",
+              "filed": "2018-06-15",
+              "accn": "0001574842-18-000019",
+              "v": "850003000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-05-01",
+              "end": "2017-04-30",
+              "filed": "2018-06-15",
+              "accn": "0001574842-18-000019",
+              "v": "552197000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-05-01",
+              "end": "2018-10-31",
+              "filed": "2018-12-07",
+              "accn": "0001574842-18-000037",
+              "v": "-627691000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-05-01",
+              "end": "2017-10-31",
+              "filed": "2018-12-07",
+              "accn": "0001574842-18-000037",
+              "v": "-648457000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-05-01",
+              "end": "2016-10-31",
+              "filed": "2017-12-07",
+              "accn": "0001574842-17-000037",
+              "v": "-720376000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000021665",
+        "ticker": "CL",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "334b53709b5e5d67c058029e4f6c27a8a6395c46b4e707b248e1f5b0b8fb49b2",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000021665-18-000006",
+              "v": "15454000000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000021665-18-000006",
+              "v": "15195000000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-26",
+              "accn": "0000021665-18-000018",
+              "v": "11733000000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-26",
+              "accn": "0000021665-18-000018",
+              "v": "11562000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-27",
+              "accn": "0000021665-17-000014",
+              "v": "11474000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000021665-18-000006",
+              "v": "3054000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-21",
+              "accn": "0000021665-18-000006",
+              "v": "3141000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-26",
+              "accn": "0000021665-18-000018",
+              "v": "2194000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-26",
+              "accn": "0000021665-18-000018",
+              "v": "2295000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-27",
+              "accn": "0000021665-17-000014",
+              "v": "2317000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000027904",
+        "ticker": "DAL",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "08a05d5964c562d66d720308669e646ae9c84b3cacb5b467c59b9db1947e04ba",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "Revenues",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-23",
+              "accn": "0000027904-18-000006",
+              "v": "41244000000.0"
+            },
+            "prior_annual": {
+              "tag": "Revenues",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-23",
+              "accn": "0000027904-18-000006",
+              "v": "39639000000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-11",
+              "accn": "0000027904-18-000020",
+              "v": "33696000000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-11",
+              "accn": "0000027904-18-000020",
+              "v": "30910000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "Revenues",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-11",
+              "accn": "0000027904-17-000017",
+              "v": "30181000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-23",
+              "accn": "0000027904-18-000006",
+              "v": "5148000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-23",
+              "accn": "0000027904-18-000006",
+              "v": "7205000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-11",
+              "accn": "0000027904-18-000020",
+              "v": "5650000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-11",
+              "accn": "0000027904-18-000020",
+              "v": "3132000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-11",
+              "accn": "0000027904-17-000017",
+              "v": "6080000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000030625",
+        "ticker": "FLS",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "15d9bf9d4170b9ba6bdd023a56bd0c545c50d2b9df1bda840beb8a4a61a9f4a2",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-28",
+              "accn": "0001628280-18-002486",
+              "v": "3660831000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-28",
+              "accn": "0001628280-18-002486",
+              "v": "3990487000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000030625-18-000075",
+              "v": "2845798000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000030625-18-000075",
+              "v": "2626762000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-01",
+              "accn": "0000030625-17-000130",
+              "v": "2919553000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-28",
+              "accn": "0001628280-18-002486",
+              "v": "311066000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-28",
+              "accn": "0001628280-18-002486",
+              "v": "240476000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000030625-18-000075",
+              "v": "26338000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000030625-18-000075",
+              "v": "72360000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-01",
+              "accn": "0000030625-17-000130",
+              "v": "70940000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000031791",
+        "ticker": "RVTY",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "322a824a1e793fa7adb869a4c71ae9df6512729dcbcd06050d3ee351fcded01f",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-02",
+              "end": "2017-12-31",
+              "filed": "2018-02-27",
+              "accn": "0000031791-18-000004",
+              "v": "2256982000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-04",
+              "end": "2017-01-01",
+              "filed": "2018-02-27",
+              "accn": "0000031791-18-000004",
+              "v": "2115517000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-06",
+              "accn": "0000031791-18-000018",
+              "v": "2021647000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-02",
+              "end": "2017-10-01",
+              "filed": "2018-11-06",
+              "accn": "0000031791-18-000018",
+              "v": "1615352000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-04",
+              "end": "2016-10-02",
+              "filed": "2017-11-07",
+              "accn": "0000031791-17-000012",
+              "v": "1548747000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-02",
+              "end": "2017-12-31",
+              "filed": "2018-02-27",
+              "accn": "0000031791-18-000004",
+              "v": "288453000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-04",
+              "end": "2017-01-01",
+              "filed": "2018-02-27",
+              "accn": "0000031791-18-000004",
+              "v": "350615000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-06",
+              "accn": "0000031791-18-000018",
+              "v": "151619000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-02",
+              "end": "2017-10-01",
+              "filed": "2018-11-06",
+              "accn": "0000031791-18-000018",
+              "v": "160357000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-04",
+              "end": "2016-10-02",
+              "filed": "2017-11-07",
+              "accn": "0000031791-17-000012",
+              "v": "201892000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000049071",
+        "ticker": "HUM",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "dbcb26838f1989b01eb88689b3a05b886d700bb8cf8ab0c70cd060228699b0e9",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-16",
+              "accn": "0000049071-18-000014",
+              "v": "53362000000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-16",
+              "accn": "0000049071-18-000014",
+              "v": "53990000000.0"
+            },
+            "current_ytd": {
+              "tag": "Revenues",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000049071-18-000123",
+              "v": "42744000000.0"
+            },
+            "prior_ytd": {
+              "tag": "Revenues",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000049071-18-000123",
+              "v": "40578000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-08",
+              "accn": "0000049071-17-000169",
+              "v": "41210000000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-16",
+              "accn": "0000049071-18-000014",
+              "v": "4051000000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-16",
+              "accn": "0000049071-18-000014",
+              "v": "1936000000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000049071-18-000123",
+              "v": "2506000000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000049071-18-000123",
+              "v": "6962000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-08",
+              "accn": "0000049071-17-000169",
+              "v": "4709000000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000051644",
+        "ticker": "IPG",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "832b5c122d0170c917558cc3a49534102d6b6c17c81b535a17eecc8999fe6559",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "Revenues",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-26",
+              "accn": "0000051644-18-000019",
+              "v": "7882400000.0"
+            },
+            "prior_annual": {
+              "tag": "Revenues",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-26",
+              "accn": "0000051644-18-000019",
+              "v": "7846600000.0"
+            },
+            "current_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000051644-18-000066",
+              "v": "5617900000.0"
+            },
+            "prior_ytd": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000051644-18-000066",
+              "v": "5342400000.0"
+            },
+            "two_year_ytd": {
+              "tag": "Revenues",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-26",
+              "accn": "0000051644-17-000042",
+              "v": "5582100000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-26",
+              "accn": "0000051644-18-000019",
+              "v": "881800000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-26",
+              "accn": "0000051644-18-000019",
+              "v": "512800000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000051644-18-000066",
+              "v": "-326700000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-10-25",
+              "accn": "0000051644-18-000066",
+              "v": "-139000000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-10-26",
+              "accn": "0000051644-17-000042",
+              "v": "-26900000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      },
+      {
+        "cik": "0000058492",
+        "ticker": "LEG",
+        "date": "2018-12-31",
+        "status": "OK",
+        "sha256": "6e3d239ee76a9f4e3a58b585207b5c8b77acc4aad7ed8015bc1655d93c37b137",
+        "recomputed": null,
+        "annual": true,
+        "interim": true,
+        "fields": {
+          "revenue": {
+            "annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-22",
+              "accn": "0000058492-18-000004",
+              "v": "3943800000.0"
+            },
+            "prior_annual": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-22",
+              "accn": "0000058492-18-000004",
+              "v": "3749900000.0"
+            },
+            "current_ytd": {
+              "tag": "Revenues",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000058492-18-000014",
+              "v": "3468400000.0"
+            },
+            "prior_ytd": {
+              "tag": "Revenues",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000058492-18-000014",
+              "v": "3185400000.0"
+            },
+            "two_year_ytd": {
+              "tag": "SalesRevenueNet",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-07",
+              "accn": "0000058492-17-000017",
+              "v": "2846200000.0"
+            }
+          },
+          "ocf": {
+            "annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-12-31",
+              "filed": "2018-02-22",
+              "accn": "0000058492-18-000004",
+              "v": "443700000.0"
+            },
+            "prior_annual": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-12-31",
+              "filed": "2018-02-22",
+              "accn": "0000058492-18-000004",
+              "v": "552600000.0"
+            },
+            "current_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2018-01-01",
+              "end": "2018-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000058492-18-000014",
+              "v": "251100000.0"
+            },
+            "prior_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2017-01-01",
+              "end": "2017-09-30",
+              "filed": "2018-11-07",
+              "accn": "0000058492-18-000014",
+              "v": "261500000.0"
+            },
+            "two_year_ytd": {
+              "tag": "NetCashProvidedByUsedInOperatingActivities",
+              "start": "2016-01-01",
+              "end": "2016-09-30",
+              "filed": "2017-11-07",
+              "accn": "0000058492-17-000017",
+              "v": "385700000.0"
+            }
+          }
+        },
+        "missing_fields": [],
+        "tag_mismatch": [
+          "revenue"
+        ]
+      }
+    ],
+    "limits": [
+      "Purposive deterministic sample of 2018 discontinuity, not a random sample or full root cause count. No cross-tag values imputed. No changed backtest results."
+    ]
+  }
+}

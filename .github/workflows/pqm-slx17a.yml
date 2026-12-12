@@ -1,0 +1,38 @@
+name: SLX17A full historical fundamental panel (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx17-20261212']
+    paths: ['.github/workflows/pqm-slx17a.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  panel:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download exact identity candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/identity" "$RUNNER_TEMP/result"
+          gh run download 49003150668 --repo "$GITHUB_REPOSITORY" --name slx16b --dir "$RUNNER_TEMP/identity"
+      - run: python tools/pqm_signal_lab_slx17a.py --identity "$RUNNER_TEMP/identity/identity_candidates.json" --shard ${{ matrix.shard }} --out "$RUNNER_TEMP/result"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx17a-${{ matrix.shard }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 30

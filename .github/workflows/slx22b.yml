@@ -1,0 +1,43 @@
+name: SLX22B lagged residual momentum (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx22b-20261212']
+    paths: ['.github/workflows/slx22b.yml']
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay sealed data and run new tests
+        run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+          sha256sum -c lab18/results.sha
+          sha256sum -c lab19/results.sha
+          bash lab18/run.sh "$RUNNER_TEMP" prepare
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=tools:lab18 python lab22b/residual.py --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/slx22b"
+      - name: Seal new research evidence only
+        run: |
+          set -euo pipefail
+          mkdir -p lab22b/results
+          cp "$RUNNER_TEMP/slx22b/"{result.json,nav.csv.gz} lab22b/results/
+          sha256sum lab22b/results/* > lab22b/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab22b/results lab22b/results.sha
+          git commit -m 'Seal SLX22B residual momentum'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx22b-20261212
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx22b-evidence
+          path: ${{ runner.temp }}/slx22b/
+          retention-days: 30

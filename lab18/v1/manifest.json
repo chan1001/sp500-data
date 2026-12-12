@@ -1,0 +1,112 @@
+{
+  "slx17b-broad": {
+    "run": {
+      "id": 49004088826,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "592615b562d28eea180e09a4f28f617267fe31f7"
+    },
+    "artifact": 16629960064,
+    "digest": "sha256:a4cfef8cc188c653ca85ed33d05441e364f12ea35556c23231c1ff7646dd2365"
+  },
+  "slx17a-6": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16629705508,
+    "digest": "sha256:7e6167bc83e4cb9162861c82cdd61da11317148b035bbaf47c911a3bd6b39453"
+  },
+  "slx17a-1": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16629616286,
+    "digest": "sha256:110ac66ff0a3501dbec4b8ef782d3314340ca74c8086e748df95452cd7eeb72a"
+  },
+  "slx17a-4": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16629258315,
+    "digest": "sha256:09eecf35f9c88dc4756343768c739ce98bb7630c4d8a98fde9e3fcbcb634a67f"
+  },
+  "slx17b-strict": {
+    "run": {
+      "id": 49004088826,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "592615b562d28eea180e09a4f28f617267fe31f7"
+    },
+    "artifact": 16629243744,
+    "digest": "sha256:f804afd13a66ce8a62e306b8c3c8473e8d9ef5afb0ecd7aaf4f11af2aa1f99bc"
+  },
+  "slx17a-2": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16629211834,
+    "digest": "sha256:9eecec78236609b80a0efc657a35e6d600ff721fe00f146e9580d5e824a0d993"
+  },
+  "slx17a-0": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16629057699,
+    "digest": "sha256:489b54eb0984d70f110781df67b9f9ca02128d5a72e4978443a74b1f9674156e"
+  },
+  "slx17a-5": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16628839361,
+    "digest": "sha256:8ff77b931f0b3f6f3444dc59d90b83d924b10d5f12189b7aa67f5f37d60aa3e4"
+  },
+  "slx17a-3": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16628509424,
+    "digest": "sha256:ca5e109cf47c07192c5d4664655e94faced3615b6ea1af093f4f3128b9e44b27"
+  },
+  "slx17a-7": {
+    "run": {
+      "id": 49003553726,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx17-20261212",
+      "head_sha": "523a2bc7c42348ca5de78a239ff88f07cd16dc30"
+    },
+    "artifact": 16628374827,
+    "digest": "sha256:8bdbbd262d177b129d47aae91168c9f6584d00ea533e41aa0dd32f62fb814cda"
+  }
+}

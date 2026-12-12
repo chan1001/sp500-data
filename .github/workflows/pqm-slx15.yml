@@ -1,0 +1,31 @@
+name: SLX15 quarterly acceleration and TTM panel (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx15-20261212']
+    paths: ['tools/pqm_signal_lab_slx15.py','.github/workflows/pqm-slx15.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  panel:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/pqm_signal_lab_slx15.py --out "$RUNNER_TEMP/slx15" --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx15-${{ matrix.shard }}
+          path: ${{ runner.temp }}/slx15/
+          retention-days: 30

@@ -1,0 +1,51 @@
+{
+  "status": "PRIMARY_FILING_IDENTITY_EVIDENCE_NOT_AUTOMATIC_ADMISSION",
+  "rows": [
+    {
+      "label": "AABA",
+      "cik": "0001011006",
+      "type": "investment company from 2017-06-16; exclude operating-company ratios after conversion, retain matched price-only fallback",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312518250240/d588281dncsrs.htm"
+    },
+    {
+      "label": "FBIN",
+      "cik": "0001519751",
+      "type": "renamed from FBHS after separation; check exact price-era and date",
+      "url": "https://www.sec.gov/Archives/edgar/data/1519751/000095017024021148/fbin-20231230.htm"
+    },
+    {
+      "label": "GAP",
+      "cik": "0000039911",
+      "type": "GPS to GAP on 2024-08-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/39911/000003991125000029/gap-20250201.htm"
+    },
+    {
+      "label": "VIAV",
+      "cik": "0000912093",
+      "type": "2019 annual filing cover identifies VIAV",
+      "url": "https://www.sec.gov/Archives/edgar/data/912093/000091209319000023/viavq4fy1910-k.htm"
+    },
+    {
+      "label": "WYND",
+      "cik": "0001361658",
+      "type": "2019 annual filing identifies WYND common stock",
+      "url": "https://www.sec.gov/Archives/edgar/data/1361658/000136165820000012/wynd-20191231x10k.htm"
+    },
+    {
+      "label": "FOX-201903 / FOXA-201903",
+      "cik": "0001308161",
+      "type": "2018 Twenty-First Century Fox filing identifies both historical share classes, do not use new Fox CIK",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000156459018021493/fox-10k_20180630.htm"
+    },
+    {
+      "label": "FTI-201701",
+      "cik": "0001157654",
+      "type": "FMC Technologies predecessor; FTI reused by TechnipFMC after 2017-01-16 merger; old CIK from FMC filed transaction document",
+      "url": "https://www.sec.gov/Archives/edgar/data/1157654/000095010316017281/dp69611_425.htm",
+      "boundary_source": "https://www.sec.gov/Archives/edgar/data/1681459/000168145918000049/technipfmc20171231-10k.htm"
+    }
+  ],
+  "limits": [
+    "Retrospective identity verification, not contemporaneous financial signal. Match price history era before admission. No blanket ticker alias."
+  ]
+}

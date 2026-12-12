@@ -1,0 +1,245 @@
+{
+  "coverage": [
+    {
+      "year": 2009,
+      "n": 498,
+      "prior365": 402,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 14,
+      "cash_ttm_margin_change_prior365": 11,
+      "profit_ttm_change": 16,
+      "profit_ttm_change_prior365": 13,
+      "cash_ttm_change": 14,
+      "cash_ttm_change_prior365": 11
+    },
+    {
+      "year": 2010,
+      "n": 499,
+      "prior365": 0,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 211,
+      "cash_ttm_margin_change_prior365": 0,
+      "profit_ttm_change": 278,
+      "profit_ttm_change_prior365": 0,
+      "cash_ttm_change": 264,
+      "cash_ttm_change_prior365": 0
+    },
+    {
+      "year": 2011,
+      "n": 496,
+      "prior365": 0,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 251,
+      "cash_ttm_margin_change_prior365": 0,
+      "profit_ttm_change": 344,
+      "profit_ttm_change_prior365": 0,
+      "cash_ttm_change": 320,
+      "cash_ttm_change_prior365": 0
+    },
+    {
+      "year": 2012,
+      "n": 497,
+      "prior365": 375,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 239,
+      "cash_ttm_margin_change_prior365": 188,
+      "profit_ttm_change": 333,
+      "profit_ttm_change_prior365": 265,
+      "cash_ttm_change": 291,
+      "cash_ttm_change_prior365": 234
+    },
+    {
+      "year": 2013,
+      "n": 496,
+      "prior365": 374,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 225,
+      "cash_ttm_margin_change_prior365": 183,
+      "profit_ttm_change": 335,
+      "profit_ttm_change_prior365": 268,
+      "cash_ttm_change": 271,
+      "cash_ttm_change_prior365": 223
+    },
+    {
+      "year": 2014,
+      "n": 501,
+      "prior365": 425,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 220,
+      "cash_ttm_margin_change_prior365": 198,
+      "profit_ttm_change": 381,
+      "profit_ttm_change_prior365": 339,
+      "cash_ttm_change": 272,
+      "cash_ttm_change_prior365": 247
+    },
+    {
+      "year": 2015,
+      "n": 496,
+      "prior365": 436,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 215,
+      "cash_ttm_margin_change_prior365": 198,
+      "profit_ttm_change": 398,
+      "profit_ttm_change_prior365": 369,
+      "cash_ttm_change": 260,
+      "cash_ttm_change_prior365": 240
+    },
+    {
+      "year": 2016,
+      "n": 503,
+      "prior365": 443,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 217,
+      "cash_ttm_margin_change_prior365": 201,
+      "profit_ttm_change": 409,
+      "profit_ttm_change_prior365": 378,
+      "cash_ttm_change": 262,
+      "cash_ttm_change_prior365": 241
+    },
+    {
+      "year": 2017,
+      "n": 502,
+      "prior365": 444,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 226,
+      "cash_ttm_margin_change_prior365": 212,
+      "profit_ttm_change": 403,
+      "profit_ttm_change_prior365": 377,
+      "cash_ttm_change": 276,
+      "cash_ttm_change_prior365": 257
+    },
+    {
+      "year": 2018,
+      "n": 505,
+      "prior365": 456,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 101,
+      "cash_ttm_margin_change_prior365": 92,
+      "profit_ttm_change": 410,
+      "profit_ttm_change_prior365": 385,
+      "cash_ttm_change": 316,
+      "cash_ttm_change_prior365": 295
+    },
+    {
+      "year": 2019,
+      "n": 500,
+      "prior365": 458,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 254,
+      "cash_ttm_margin_change_prior365": 242,
+      "profit_ttm_change": 413,
+      "profit_ttm_change_prior365": 390,
+      "cash_ttm_change": 380,
+      "cash_ttm_change_prior365": 358
+    },
+    {
+      "year": 2020,
+      "n": 502,
+      "prior365": 470,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 346,
+      "cash_ttm_margin_change_prior365": 333,
+      "profit_ttm_change": 420,
+      "profit_ttm_change_prior365": 404,
+      "cash_ttm_change": 408,
+      "cash_ttm_change_prior365": 392
+    },
+    {
+      "year": 2021,
+      "n": 504,
+      "prior365": 475,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 355,
+      "cash_ttm_margin_change_prior365": 342,
+      "profit_ttm_change": 423,
+      "profit_ttm_change_prior365": 406,
+      "cash_ttm_change": 408,
+      "cash_ttm_change_prior365": 391
+    },
+    {
+      "year": 2022,
+      "n": 502,
+      "prior365": 483,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 368,
+      "cash_ttm_margin_change_prior365": 357,
+      "profit_ttm_change": 431,
+      "profit_ttm_change_prior365": 417,
+      "cash_ttm_change": 415,
+      "cash_ttm_change_prior365": 401
+    },
+    {
+      "year": 2023,
+      "n": 501,
+      "prior365": 481,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 367,
+      "cash_ttm_margin_change_prior365": 357,
+      "profit_ttm_change": 431,
+      "profit_ttm_change_prior365": 418,
+      "cash_ttm_change": 414,
+      "cash_ttm_change_prior365": 401
+    },
+    {
+      "year": 2024,
+      "n": 500,
+      "prior365": 486,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 373,
+      "cash_ttm_margin_change_prior365": 366,
+      "profit_ttm_change": 437,
+      "profit_ttm_change_prior365": 427,
+      "cash_ttm_change": 419,
+      "cash_ttm_change_prior365": 409
+    },
+    {
+      "year": 2025,
+      "n": 501,
+      "prior365": 488,
+      "prior92": 0,
+      "old_all_dates_before": 0,
+      "cash_ttm_margin_change": 386,
+      "cash_ttm_margin_change_prior365": 378,
+      "profit_ttm_change": 438,
+      "profit_ttm_change_prior365": 428,
+      "cash_ttm_change": 424,
+      "cash_ttm_change_prior365": 414
+    }
+  ],
+  "source_hashes": {
+    "obs": "cd42c6bd3dd6f8db59b6e70ffa65de0b723e59bf417de3b778895603fa5ffaeb",
+    "sec": "fc0825683581ba9f2dede4a9564d283ac5f11cdda7584c35c7e3ac92fb7ec0d9"
+  },
+  "source_rows": 35955,
+  "figi_shape_rows": 34965,
+  "observation_range": [
+    "2008-01-16 00:00:00",
+    "2026-06-30 00:00:00"
+  ],
+  "prior_proofs": 6825,
+  "valid": {
+    "cash_assets": 5414
+  },
+  "cash_errors": {
+    "ValueError": 37
+  },
+  "limits": [
+    "Prior dated observations only; retrospective mapping and security master, historical universe and synthetic suffix labels not independent PIT proof. No future event added to prior rule, but agreement with old candidate is a retrospective sensitivity filter. 365-day lookback and all same-pair observations required. FIGI shape is not authoritative certification. No cross-tag revenue additions."
+  ]
+}

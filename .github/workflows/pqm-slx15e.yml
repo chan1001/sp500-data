@@ -1,0 +1,34 @@
+name: SLX15E verified cash merger sensitivity (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx15-20261212']
+    paths: ['.github/workflows/pqm-slx15e.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  payouts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download exact panels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/slx13" "$RUNNER_TEMP/slx15"
+          gh run download 48984620264 --repo "$GITHUB_REPOSITORY" --pattern 'slx13-*' --dir "$RUNNER_TEMP/slx13"
+          gh run download 48994042923 --repo "$GITHUB_REPOSITORY" --pattern 'slx15-*' --dir "$RUNNER_TEMP/slx15"
+      - run: python tools/pqm_signal_lab_slx15e.py --annual "$RUNNER_TEMP/slx13" --quarter "$RUNNER_TEMP/slx15" --out "$RUNNER_TEMP/slx15e"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx15e
+          path: ${{ runner.temp }}/slx15e/
+          retention-days: 30

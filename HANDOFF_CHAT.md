@@ -1,23 +1,51 @@
-# SLX-18 → Chat | 2026-12-12
-Branch research/pqm-signal-lab-slx18-20261212 in chan1001/sp500-data, based on SLX17 aabc7e5. Research only. Never merge into production. No scheduler dependency.
+# PQM Signal Lab 4.0 | SLX-28 → Chat | 2026-12-12 ET
 
-## Offline use
-Python 3.11, pip install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3. From repository root:
-```sh
-sha256sum -c lab18/results.sha
-bash lab18/run.sh /tmp/slx18 prepare
-# Only if regression or IC needs refreshing, in a disposable checkout
-bash lab18/run.sh /tmp/slx18 replay
-bash lab18/run.sh /tmp/slx18 dated
+【WORK阶段完成，可以转回CHAT】
+
+仓库 chan1001/sp500-data，分支 research/pqm-signal-lab-slx28-20261212。基于 SLX27 d5268f15，未来检验登记 886ed41f，工程和结果 e4e71219。只做独立研究。禁止合并至生产，禁止更改正式实盘、虚拟盘、定时任务。本轮没有新增工作流、付费源或自动观察任务。原交接可用 git show d5268f15:HANDOFF_CHAT.md 查看。
+
+## 复现和验收
+
+先读 lab28/{years,coverage,common}.csv 和 paired.json。所有输入已缓存，无须下载历史运行包。根目录执行，Python 3.12，duckdb 1.4.3、pandas 2.2.3、numpy 2.3.5。使用普通 Python，勿用 -O。先读结果，确需重建时才运行。
+
+```bash
+git switch research/pqm-signal-lab-slx28-20261212
+sha256sum -c lab28/frozen.sha
+w=$(mktemp -d)
+bash lab28/check.sh "$w"
+# 可选，另做全量引擎回归，耗时更长
+# bash lab28/check.sh "$w" replay
 ```
-Chat via GitHub: read lab18/results/summary.json, lab18/{dated,broad_ic}.json first. For new experiments fork this branch, copy .github/workflows/slx18ic.yml under a NEW name, change push branch/path to the new file and destination ref, use prepare instead of dated, run PYTHONPATH=tools:lab18 python your_script.py and commit only new evidence. No original artifact downloads. Use engine.run(args,selector,scenarios) as in accept.py, args.panel=/tmp/slx18/clean (adjust for runner), keep SPY/raw_matched keys and primary scenario. Allocation via SLX16, risk via SLX07, 75/25 sleeves via SLX17B. New signals require separate PIT admission.
 
-## Frozen v1
-lab18/v1/manifest.json binds 11 original ZIPs to run, commit and SHA256 (49003150668, 49003553726, 49004088826). Includes candidate IDs, factor inputs, accepted evidence and both original NAVs. price/ reassembles pqm-research-current/sp500-pqm-research.zip (SHA pinned in run.sh); sic.json.gz contains Q4 filing metadata, mirror URLs and source hashes. For updates create v2 alongside v1, reuse unchanged blobs, pin new run IDs/digests in a new manifest, retarget normalize.V and run.sh in a fork, rerun tests and compare. Do not replay one-off vault/inputs jobs. No full Companyfacts cache for rejected values.
+- check.sh 验证原阶段 results.sha，调用 lab18/run.sh prepare，合并 lab18/v1/price/part*，校验 ZIP b47ce438…eb1a，恢复 input/data、clean、原始证据，重建本轮 CSV 和检验结果，最后核对 22 个文件哈希。首轮实测全部通过。按需生成的逐证券面板在 $w/quality.csv，避免重复存储约 916 KB 的可再生明细。
+- 另在隔离副本实际运行 lab18/accept.py 和 lab18/engine.py。5 个营收测试、现金结算单测通过。原 SLX17B broad 回放 4025×63，清洗版对 lab18/results/nav.csv.gz 为 4025×87，最大绝对误差均为 0。只证明复现。研究代理不能代表正式 R35 LOCK + RSI70。
 
-## Acceptance and boundaries
-Archive jobs 49006470658, 49006567802. First verify 49006736703 passed calculations but ignored output path. Seal 49006884763 committed results before a later variable collision in dated.py. Fixed in 2c71c9c. Successful 49007052629 verified saved hashes, restored inputs and ran revenue tests and both IC panels. results/summary.json: original broad NAV 4025 x 63, max absolute error 0. Clean rerun changed 24 series. results/result.json + nav.csv.gz include costs 10/30 bp and unknown exit zero stress. ledger.json.gz columns date,ticker,CIK,level,SIC tuple,exclusions.
-- 8503 anchors. Recheck filing < formation, duration, alignment, same tags and flow arithmetic. 4368 cash margin and 6300 profit changes valid individually; 36/37 rejected. Quarter helper tested, no comprehensive standalone quarterly rebuild. revenue.py requires reviewed overlap. No actual cross-tag additions. SLX17E 12/12 examples quarantined. 2018 common pool 101, SPY fallback. Do not equate absent with zero.
-- SIC mirror 7981 matches, three accession spot checks only. Two-digit groups >=5. SIC portfolio never active at 60%. Broad cash and profit arms active only 2020–24 formations within replay. All in sample. broad_ic.json 15 annual 12m rank IC means global → within SIC: cash .0203 → .0187, profit -.0026 → -.0062. No demonstrated gain.
-- SLX16B ±92-day observations and later event links are retrospective. dated.json requires all listed dates strictly earlier and agreeing mapped CIK plus FIGI, financial and SIC coverage. Zero eligible, no strict IC. Financial filing cutoff does not certify identity PIT. 17 prior exit cases, 6 linked cash terms and 11 unresolved; no inferred stock swaps or spin-offs.
-- SLX19 first recover individual dated observations before formation and verify identity chain, then target 2018 missing filings. Only then revisit independent alpha, momentum, multi-sleeve and gold. Never change production.
+## 股票数据准入
+
+- 2000–09 使用 SPY 交易日期代理，按 [start,end) 展开 2,515 日、1,257,473 个成分股日、783 个标签。包内 members.parquet 的 1,106 个日期双向差集为零，两者同源。25 日少于 500 只，最少 498，见 thin_days.csv，尚未逐条核对公告。years.csv 和 sources.csv 区分缺价 14、no_trade 17（含 carried 15），禁止当成可成交价。exceptions.csv 合入原 full_check_flagged.csv 命中 255 条，其中 71 条偏差超过 2 个百分点，2000–01 占 47 条。未重新取得独立 CRSP 全库。
+- links.csv 按标签精确匹配包内局部 crsp_identity.csv，241 个唯一 PERMNO，221 个起止日期包住成员期，180 个还满足 rivals=0。其余标签缺这种佐证，不能推断都是错配。identity_review.csv 列出有候选冲突或日期不足的 61 个匹配。按价格反推的身份、事后后缀和今日 master 均不能证明当时可知。原 full_check_report 低相关案例 HOT-201609、HET-200801、MEA-200201 需重点复查。
+- exit_queue.csv 的 286 次指数移出按优先级互斥分为末日无有效价 22、其余无后续价 125、仅有后续报价 139。跨类别共 146 次无后续价。last_in 只看本窗口，RNB-199912 左截断。移出不等于退市。后续价也未证明可成交，禁止用其回填。没有整批核实结算。
+- 个案：包内 exit_gaps.csv 的 EHC 2003-03-18 至 03-26 跌 97.19%，移出日 03-21。SGP-200911 最后价 28.15，11 月 6 日移出，11 月 3 日[并购条款](https://www.sec.gov/Archives/edgar/data/310158/000095012309063977/y80491exv99w3.htm)为 10.50 美元加 0.5767 股新 Merck。[同期价格](https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm)30.67，对价约 28.19。库内 MRK close 29.265266 与公告口径不符，不能直接乘换股比例。MTLQQ 2009 年移出，[2011 年破产文件](https://www.sec.gov/Archives/edgar/data/40730/000090951811000138/mm04-0111_8k.htm)涉及权益注销及信托安排，不能倒填为 2009 年零回收。均未改原引擎。
+- 1970–99 个股本轮未验收。2000–09 限价格诊断与敏感性，2004–06 未见缺价或 no_trade，但仍有移出和身份问题。2000–03、2007–09 禁用无条件结算假设。2010–25 可复用配对回放，已见历史，保留 10/30bp 和未核实退出零回收压力。任何区间均未取得全市场逐笔结算认证。
+
+## 跨资产年库
+
+[NYU Stern Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html)，页面标注 January 2026，2026-12-12 采集。标题止于 2024，表内有 2025。annual.csv 为 1928–2025 表列 1、7、4、3 的名义美元年收益小数，reference_wealth.csv 为对应累计值，初始 100。更新时另存版本，一并核对两组列，禁止覆盖本次封存。
+- 默认仅 common.csv，1970–2024 连续 55 年。股票为含股息指数历史收益，黄金为价格代理（早期货币制度和投资限制，未扣保管费用），10 年美债按模型总收益代理管理，现金为年内平均 3 月国库券利率代理。均非账户实际收益。禁止将年均利率提前用于年初决策，禁止年转日插值。SLX20 transplant 路径属于合成压力，不拼入本表。
+- assets.py 以累计值反推，1970 年起容差 2bp。2025 债券列 7.80%，7752.88/7159.45−1 约 8.289%，差 48.88bp，整年隔离。annual_checks.csv 对照包内 SPY、evidence/inputs 下 Pink Sheet 黄金 12 月均价、FRED TB3MS 年均值，单位 bp。时点、费用和计息口径不同，差异不用于自动修补。仅适合年度周期比较，无法据此验证日内或月度交易。
+
+## 非价格信号可行性
+
+[SEC Companyfacts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) 和 [SEC 季度财报集](https://www.sec.gov/dera/data/financial-statement-data-sets.html) 为免费优先源。按 accession、申报可用时间、CIK、同口径期间和单位保留原版与修订版，形成日之后的修订不得倒填。季度批次公布晚于申报，需分清原文件和批量发布可用时间。暂未新增整库下载。
+
+- 盈利质量已试做。quality.py 复用 SLX18 flow 和 SLX19 prior365，要求 OCF 与净利润同期间同 accession、同资产证据，用 TTM 差额除以最近年报资产。8,503 个锚点中 5,312 个财务配对，叠加历史身份及排除同日重复 CIK 后 4,380 个。coverage.csv 的分母含缺失证据，2018 年 285/505，2019–25 七次年末达到沿用的 60% 门槛。2010、2011 年身份门槛下为零。2025 年末无完整后续年度。身份仍依赖事后映射，单位继承原缓存，非独立 PIT 证明。未测试收益。
+- 缓存 audit 仅见净利润、经营现金流、资产、三种营收标签。估值需增加当时股本和同基准未复权价格，缺少股本时拒绝估算市值。股东回报先核对普通股回购、发行和股息现金流，剔除优先股及并购影响。资本配置可试 CapEx/资产，缺失不得归零。后二者只做小样本标签核对后再决定是否扩展。
+- 盈利预期修正未找到本地历史一致预期快照。免费 8-K 中的管理层指引可单列，不能冒充分析师一致预期。没有具备时间戳、历史版本及退市覆盖的免费源之前暂停。
+
+## 反过拟合与 SLX-29
+
+- register.py 扫描 71 个旧证据 JSON，在 32 个文件定位 3,781 行候选或诊断记录（archive.csv，空白代表未识别）。arms.csv 按目录和模型记录 SLX18–27 的 20 份 NAV，860 组含基准、重复及合成路径，2,436 条情景列。SLX25 另有 108 条诊断。口径重叠，不求和，不把列数当独立假设数。未留档尝试未知，禁止声称已校正全部历史搜索。
+- 先独立提交 lock.json，再运行 test_family.py。两项固定 Top12 配对沿用 SLX24，2010–25 历史只验收计算。年度对数净收益差按相邻两年一组，8 组枚举 256 种符号，单侧 Holm 校正。要求块间独立、零假设下块符号对称，样本小，跨块相关会破坏推断。paired.json 中校正 p 分别 0.5234、0.8672，均未通过。第一组年均差 +0.694 个百分点，去掉最佳两年转为 −0.514 个百分点。两组检验均不支持升级。Holm 只覆盖登记的两项。
+- 未来方案是本轮选择的保守研究约定。首次形成 2026-12-31，2027–2042 共 16 个完整年度，沿用同样 8 块，仅期末检验一次。每次执行前封存源文件哈希、时点、两臂目标和版本，执行后追加成交、费用及退出证据。不得回填漏记年份。未启动采集，旧回放的截止日和冻结输入不能直接生成未来净值。错过首期则本登记作废，重新前瞻登记。新假设先提交独立登记，记入所有失败与放弃，注明关联家族并重新分配多重检验预算，不得拆组重复碰运气。
+- 将来仅在凭证和完整交易日历经独立复核后运行 python lab28/test_family.py FORWARD.csv。沿用 lab24/results/path_12/nav.csv.gz 的 date 和四模型三情景列，含起始净值。程序检查日期范围、密度、正值、锁文件哈希及配对门槛，拒绝旧样本冒充未来。无法自动证明来源时间、阻止偷看或验证完整市场日历。数值通过也不自动部署。
+- Chat 下一步只需决定未来记录是否值得维护，优先核对 22 个末日异常中实际影响持仓的事件和 2018 年身份缺口，再做盈利质量的行业覆盖偏差诊断。无可靠身份或结算则保留缺口，停止扩展。不要重跑整套搜索。

@@ -1,0 +1,508 @@
+{
+  "run_id": 48994182531,
+  "job_id": 150695377966,
+  "result": {
+    "n": 17,
+    "matched": 16,
+    "exact_price_date": 11,
+    "resumes": 0,
+    "rows": [
+      {
+        "ticker": "CVC-201606",
+        "date": "2015-12-31",
+        "cik": "0001053112",
+        "last": "2016-06-20",
+        "gap": "2016-06-21",
+        "raw_close": 34.87,
+        "adj_close": 34.87,
+        "resumes": false,
+        "last_mark_return": 0.10278304870335209,
+        "candidates": [
+          {
+            "cik": "0001053112",
+            "sec_id": "BBG000BGR5J0",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2016-07-01",
+            "last_trade_date": "2016-06-20",
+            "accession": "0000876661-16-001048",
+            "dlret": 0.00086,
+            "dlret_method": "cash_only",
+            "payout": "34.900000",
+            "stock_ratio": "",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      },
+      {
+        "ticker": "Q-201103",
+        "date": "2010-12-31",
+        "cik": "0001037949",
+        "last": "2011-03-31",
+        "gap": "2011-04-01",
+        "raw_close": 6.83,
+        "adj_close": 6.83,
+        "resumes": false,
+        "last_mark_return": -0.10172639274001272,
+        "candidates": [
+          {
+            "cik": "0001037949",
+            "sec_id": "BBG000C4Y9D6",
+            "bucket": "merger",
+            "confidence": "medium",
+            "delist_date": "2011-04-11",
+            "last_trade_date": "2011-03-31",
+            "accession": "0000876661-11-000164",
+            "dlret": -0.00232,
+            "dlret_method": "stock_only",
+            "payout": "",
+            "stock_ratio": "0.166400",
+            "review_flags": "ftd_close_prior:1",
+            "raw_close_match": false,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "AGN-201503",
+        "date": "2014-12-31",
+        "cik": "0000850693",
+        "last": "2015-03-16",
+        "gap": "2015-03-17",
+        "raw_close": 240.22,
+        "adj_close": 240.22,
+        "resumes": false,
+        "last_mark_return": 0.1296128414981743,
+        "candidates": [
+          {
+            "cik": "0000850693",
+            "sec_id": "BBG000BHQ1H0",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2015-03-27",
+            "last_trade_date": "2015-03-16",
+            "accession": "0000876661-15-000127",
+            "dlret": 0.005543,
+            "dlret_method": "cash_plus_stock",
+            "payout": "129.220000",
+            "stock_ratio": "0.368300",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "HSP-201509",
+        "date": "2014-12-31",
+        "cik": "0001274057",
+        "last": "2015-09-02",
+        "gap": "2015-09-03",
+        "raw_close": 89.95,
+        "adj_close": 89.95,
+        "resumes": false,
+        "last_mark_return": 0.4538548569581382,
+        "candidates": [
+          {
+            "cik": "0001274057",
+            "sec_id": "BBG000P1F8Q7",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2015-09-13",
+            "last_trade_date": "2015-09-02",
+            "accession": "0000876661-15-000403",
+            "dlret": null,
+            "dlret_method": "needs_last_trade",
+            "payout": "90.000000",
+            "stock_ratio": "",
+            "review_flags": "no_last_close",
+            "raw_close_match": false,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      },
+      {
+        "ticker": "FOX-201903",
+        "date": "2018-12-31",
+        "cik": "0001308161",
+        "last": "2019-03-19",
+        "gap": "2019-03-20",
+        "raw_close": 49.61,
+        "adj_close": 49.61,
+        "resumes": false,
+        "last_mark_return": 0.047752507267748046,
+        "candidates": [
+          {
+            "cik": "0001308161",
+            "sec_id": "CIK1308161-COMMON-90130A200",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2019-03-30",
+            "last_trade_date": "2019-03-19",
+            "accession": "0001354457-19-000136",
+            "dlret": null,
+            "dlret_method": "abstain_no_consideration",
+            "payout": "",
+            "stock_ratio": "",
+            "review_flags": "last_trade_date_unconfirmed;no_last_close;terms_gate_failed:no_last_close",
+            "raw_close_match": false,
+            "exact_last_date": true,
+            "payout_source": ""
+          }
+        ]
+      },
+      {
+        "ticker": "FOXA-201903",
+        "date": "2018-12-31",
+        "cik": "0001308161",
+        "last": "2019-03-19",
+        "gap": "2019-03-20",
+        "raw_close": 49.69,
+        "adj_close": 49.69,
+        "resumes": false,
+        "last_mark_return": 0.04748043419125336,
+        "candidates": [
+          {
+            "cik": "0001308161",
+            "sec_id": "CIK1308161-COMMON-65248E104",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2019-03-30",
+            "last_trade_date": "2019-03-19",
+            "accession": "0001354457-19-000136",
+            "dlret": null,
+            "dlret_method": "abstain_no_consideration",
+            "payout": "",
+            "stock_ratio": "",
+            "review_flags": "last_trade_date_unconfirmed;no_last_close;terms_gate_failed:no_last_close",
+            "raw_close_match": false,
+            "exact_last_date": true,
+            "payout_source": ""
+          }
+        ]
+      },
+      {
+        "ticker": "GR-201207",
+        "date": "2011-12-30",
+        "cik": "0000042542",
+        "last": "2012-07-26",
+        "gap": "2012-07-27",
+        "raw_close": 127.48,
+        "adj_close": 127.48,
+        "resumes": false,
+        "last_mark_return": 0.03750009931781806,
+        "candidates": [
+          {
+            "cik": "0000042542",
+            "sec_id": "BBG000BKLVK8",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2012-08-06",
+            "last_trade_date": "2012-07-26",
+            "accession": "0000876661-12-000451",
+            "dlret": 0.002358,
+            "dlret_method": "cash_only",
+            "payout": "127.500000",
+            "stock_ratio": "",
+            "review_flags": "ftd_close_prior:1",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      },
+      {
+        "ticker": "BRCM-201601",
+        "date": "2015-12-31",
+        "cik": "0001054374",
+        "last": "2016-01-29",
+        "gap": "2016-02-01",
+        "raw_close": 54.67,
+        "adj_close": 54.67,
+        "resumes": false,
+        "last_mark_return": -0.04905200904505136,
+        "candidates": [
+          {
+            "cik": "0001054374",
+            "sec_id": "BBG000BFDXW1",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2016-02-11",
+            "last_trade_date": "2016-01-29",
+            "accession": "0001354457-16-000282",
+            "dlret": -0.00311,
+            "dlret_method": "cash_only",
+            "payout": "54.500000",
+            "stock_ratio": "",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      },
+      {
+        "ticker": "JAVA-201001",
+        "date": "2009-12-31",
+        "cik": "0000709519",
+        "last": "2010-01-26",
+        "gap": "2010-01-27",
+        "raw_close": 9.49,
+        "adj_close": 9.49,
+        "resumes": false,
+        "last_mark_return": 0.011727078891258014,
+        "candidates": []
+      },
+      {
+        "ticker": "EP-201205",
+        "date": "2011-12-30",
+        "cik": "0001066107",
+        "last": "2012-05-24",
+        "gap": "2012-05-25",
+        "raw_close": 28.75,
+        "adj_close": 28.75,
+        "resumes": false,
+        "last_mark_return": 0.08529174780098048,
+        "candidates": [
+          {
+            "cik": "0001066107",
+            "sec_id": "BBG000DST2V3",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2012-06-04",
+            "last_trade_date": "2012-05-24",
+            "accession": "0000876661-12-000250",
+            "dlret": -0.034555,
+            "dlret_method": "cash_plus_stock",
+            "payout": "14.650000",
+            "stock_ratio": "0.418700",
+            "review_flags": "ftd_close_prior:3;contingent_right_unvalued",
+            "raw_close_match": false,
+            "exact_last_date": true,
+            "payout_source": "llm_election_package"
+          }
+        ]
+      },
+      {
+        "ticker": "COV-201501",
+        "date": "2014-12-31",
+        "cik": "0001385187",
+        "last": "2015-01-26",
+        "gap": "2015-01-27",
+        "raw_close": 106.71,
+        "adj_close": 106.71,
+        "resumes": false,
+        "last_mark_return": 0.045458998726364275,
+        "candidates": [
+          {
+            "cik": "0001385187",
+            "sec_id": "BBG000GC80B4",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2015-02-09",
+            "last_trade_date": "2015-01-26",
+            "accession": "0000876661-15-000047",
+            "dlret": 0.006973,
+            "dlret_method": "cash_plus_stock",
+            "payout": "35.190000",
+            "stock_ratio": "0.956000",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "TEG-201506",
+        "date": "2014-12-31",
+        "cik": "0000916863",
+        "last": "2015-06-29",
+        "gap": "2015-06-30",
+        "raw_close": 69.66,
+        "adj_close": 69.66,
+        "resumes": false,
+        "last_mark_return": -0.09223623227738242,
+        "candidates": [
+          {
+            "cik": "0000916863",
+            "sec_id": "BBG000BWYFX9",
+            "bucket": "merger",
+            "confidence": "medium",
+            "delist_date": "2015-07-10",
+            "last_trade_date": "2015-06-29",
+            "accession": "0000876661-15-000266",
+            "dlret": -0.002003,
+            "dlret_method": "cash_plus_stock",
+            "payout": "18.580000",
+            "stock_ratio": "1.128000",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "CFN-201503",
+        "date": "2014-12-31",
+        "cik": "0001457543",
+        "last": "2015-03-16",
+        "gap": "2015-03-17",
+        "raw_close": 59.91,
+        "adj_close": 59.91,
+        "resumes": false,
+        "last_mark_return": 0.008076728924785392,
+        "candidates": [
+          {
+            "cik": "0001457543",
+            "sec_id": "BBG000JB27Y9",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2015-03-27",
+            "last_trade_date": "2015-03-16",
+            "accession": "0000876661-15-000129",
+            "dlret": 0.002436,
+            "dlret_method": "cash_plus_stock",
+            "payout": "49.000000",
+            "stock_ratio": "0.077700",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "TE-201606",
+        "date": "2015-12-31",
+        "cik": "0000350563",
+        "last": "2016-06-30",
+        "gap": "2016-07-01",
+        "raw_close": 27.64,
+        "adj_close": 27.64,
+        "resumes": false,
+        "last_mark_return": 0.048384941679028515,
+        "candidates": [
+          {
+            "cik": "0000350563",
+            "sec_id": "BBG000BV1Y93",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2016-07-11",
+            "last_trade_date": "2016-06-30",
+            "accession": "0000876661-16-001067",
+            "dlret": -0.003256,
+            "dlret_method": "cash_only",
+            "payout": "27.550000",
+            "stock_ratio": "",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      },
+      {
+        "ticker": "SE-201702",
+        "date": "2016-12-30",
+        "cik": "0001373835",
+        "last": "2017-02-24",
+        "gap": "2017-02-27",
+        "raw_close": 40.68,
+        "adj_close": 40.68,
+        "resumes": false,
+        "last_mark_return": -0.009752851243239768,
+        "candidates": [
+          {
+            "cik": "0001373835",
+            "sec_id": "BBG000DNTSP4",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2017-03-09",
+            "last_trade_date": "2017-02-24",
+            "accession": "0000876661-17-000089",
+            "dlret": -0.000035,
+            "dlret_method": "stock_only",
+            "payout": "",
+            "stock_ratio": "0.984000",
+            "review_flags": "ftd_close_lagged",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "LLTC-201703",
+        "date": "2016-12-30",
+        "cik": "0000791907",
+        "last": "2017-03-10",
+        "gap": "2017-03-13",
+        "raw_close": 65,
+        "adj_close": 65,
+        "resumes": false,
+        "last_mark_return": 0.04832529931099527,
+        "candidates": [
+          {
+            "cik": "0000791907",
+            "sec_id": "BBG000BN9WT5",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2017-03-20",
+            "last_trade_date": "2017-03-10",
+            "accession": "0001354457-17-000054",
+            "dlret": 0.00121,
+            "dlret_method": "cash_plus_stock",
+            "payout": "46.000000",
+            "stock_ratio": "0.232100",
+            "review_flags": "",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "llm"
+          }
+        ]
+      },
+      {
+        "ticker": "RHT",
+        "date": "2018-12-31",
+        "cik": "0001087423",
+        "last": "2019-07-08",
+        "gap": "2019-07-09",
+        "raw_close": 187.71,
+        "adj_close": 187.71,
+        "resumes": false,
+        "last_mark_return": 0.07767826386496735,
+        "candidates": [
+          {
+            "cik": "0001087423",
+            "sec_id": "BBG000BWXL85",
+            "bucket": "merger",
+            "confidence": "high",
+            "delist_date": "2019-07-19",
+            "last_trade_date": "2019-07-08",
+            "accession": "0000876661-19-000723",
+            "dlret": 0.0122,
+            "dlret_method": "cash_only",
+            "payout": "190.000000",
+            "stock_ratio": "",
+            "review_flags": "ftd_close_lagged",
+            "raw_close_match": true,
+            "exact_last_date": true,
+            "payout_source": "8K_2.01"
+          }
+        ]
+      }
+    ],
+    "event_sha256": "6235743f59d4fd4f5355836aca7c5dc4408b68dc7bdf2d0eba48eaf076a10742",
+    "limits": [
+      "No third-party payout automatically admitted. Raw close check within 1% and exact last date are necessary but not sufficient. Event candidate may represent exchange transfer or incorrect issuer. First gap may be transient. Original filing and corporate actions required before changing returns."
+    ]
+  }
+}

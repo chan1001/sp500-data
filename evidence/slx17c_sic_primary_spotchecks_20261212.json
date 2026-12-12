@@ -1,0 +1,26 @@
+{
+  "status": "THREE_MATCHED_SPOT_CHECKS_ONLY",
+  "rows": [
+    {
+      "cik": "0000320193",
+      "adsh": "0000320193-19-000119",
+      "sic": "3571",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/0000320193-19-000119-index-headers.html"
+    },
+    {
+      "cik": "0000019617",
+      "adsh": "0000019617-24-000611",
+      "sic": "6021",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961724000611/0000019617-24-000611-index.htm"
+    },
+    {
+      "cik": "0000104169",
+      "adsh": "0000104169-19-000088",
+      "sic": "5331",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416919000088/0000104169-19-000088-index.htm"
+    }
+  ],
+  "limits": [
+    "Not full source validation or historical industry coverage. Microsoft 2009 index headers inaccessible in this check."
+  ]
+}

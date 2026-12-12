@@ -1,0 +1,50 @@
+name: slx18vault (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx18-20261212']
+    paths: ['.github/workflows/slx18vault.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          mkdir -p lab18/v1
+          ls evidence | grep slx1
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" > /tmp/list.json
+          python - <<'PY'
+          import json,hashlib,subprocess,os,pathlib,zipfile
+          p=pathlib.Path('lab18/v1')
+          seen={}
+          for a in json.load(open('/tmp/list.json'))['artifacts']:
+           n=a['name']
+           if n not in ['slx16b','slx17b-broad','slx17b-strict']+['slx17a-'+str(i) for i in range(8)] or n in seen:continue
+           run=a['workflow_run']
+           print(n,run['id'],a['size_in_bytes'])
+           if run['head_branch']!='research/pqm-signal-lab-slx17-20261212':continue
+           if n.startswith('slx17a') and run['id']!=49003553726:continue
+           if n=='slx16b' and run['id']!=49003150668:continue
+           f=p/(n+'.zip')
+           with f.open('wb') as o:subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(a['id'])+'/zip'],stdout=o,check=True)
+           assert 'sha256:'+hashlib.sha256(f.read_bytes()).hexdigest()==a['digest']
+           z=zipfile.ZipFile(f);print(z.namelist()[:10]);assert z.testzip() is None
+           if n=='slx16b':print(json.loads(z.read('identity_candidates.json'))[0])
+           seen[n]=dict(run=run,artifact=a['id'],digest=a['digest'])
+          assert len(seen)>=9
+          (p/'manifest.json').write_text(json.dumps(seen,indent=2))
+          PY
+          git add lab18/v1
+          git commit -m 'Archive verified SLX17 source packets before expiry; price mirror pending'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx18-20261212

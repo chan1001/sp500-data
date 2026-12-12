@@ -1,0 +1,12 @@
+{
+ "id":"SLX28-F01","registered_ET":"2026-12-12","code_base":"d5268f15a93bfdc1b3b4c3001a4c1b3ef7a9774f",
+ "reason":"Omitting the last month may reduce reversal contamination. Test standalone and incremental to residual momentum.",
+ "selector":"lab24/path_quality.py + lab24/engine_adapter.py, annual December, tier 12, unmixed, same eligible securities, execution and frozen risk rules",
+ "pairs":[["skipmonth","raw"],["dr_skipmonth","dual_res"]],
+ "stress":["cost30","unresolved_zero"],
+ "first":2027,"last":2042,"first_formation":"2026-12-31","looks":1,
+ "metric":"mean annual paired net log return, one-sided positive",
+ "test":"exact nonoverlapping adjacent 2-year block sign randomization; Holm FWER within 2 hypotheses",
+ "alpha":0.05,"required":"adjusted p <= alpha, positive mean in both halves, after removing best two years and in both stress scenarios",
+ "integrity":"No historical OOS. Seal targets, executable version and source hashes before each execution, both arms and daily cost/exit logs append-only. Missing vintage, unknown execution, retrospective edits or protocol change invalidate confirmation. No interim efficacy looks or automatic deployment."
+}

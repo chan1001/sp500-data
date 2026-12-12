@@ -1,0 +1,406 @@
+{
+  "mode": "seen_history_descriptive_only",
+  "source": "lab28/common.csv, lab28/coverage.csv, lab28/exit_queue.csv",
+  "stats": {
+    "1970-2024": {
+      "stock": {
+        "n": 55,
+        "cagr": 0.10858902294327022,
+        "year_end_mdd": -0.37427700083500015,
+        "vol": 0.16913176625608317,
+        "worst": -0.3655,
+        "negative": 11
+      },
+      "gold20": {
+        "n": 55,
+        "cagr": 0.11013952018162954,
+        "year_end_mdd": -0.28376,
+        "vol": 0.1361739240497648,
+        "worst": -0.28376,
+        "negative": 11
+      },
+      "bond20": {
+        "n": 55,
+        "cagr": 0.1021494210420344,
+        "year_end_mdd": -0.2886029447999999,
+        "vol": 0.13767814410345255,
+        "worst": -0.2522,
+        "negative": 12
+      },
+      "bill20": {
+        "n": 55,
+        "cagr": 0.09824254621399287,
+        "year_end_mdd": -0.29064035474636807,
+        "vol": 0.13574808591813628,
+        "worst": -0.28959999999999997,
+        "negative": 11
+      }
+    },
+    "1970-1979": {
+      "stock": {
+        "n": 10,
+        "cagr": 0.059170201746773676,
+        "year_end_mdd": -0.3650371,
+        "vol": 0.18996230883461535,
+        "worst": -0.259,
+        "negative": 3
+      },
+      "gold20": {
+        "n": 10,
+        "cagr": 0.12238041609436046,
+        "year_end_mdd": -0.07489999999999997,
+        "vol": 0.14528934993468878,
+        "worst": -0.07490000000000002,
+        "negative": 2
+      },
+      "bond20": {
+        "n": 10,
+        "cagr": 0.060690649072807634,
+        "year_end_mdd": -0.2886029447999999,
+        "vol": 0.1552820283799055,
+        "worst": -0.20322,
+        "negative": 3
+      },
+      "bill20": {
+        "n": 10,
+        "cagr": 0.06277859276081643,
+        "year_end_mdd": -0.27267340000000007,
+        "vol": 0.1509829529891813,
+        "worst": -0.19150000000000003,
+        "negative": 3
+      }
+    },
+    "1980-1999": {
+      "stock": {
+        "n": 20,
+        "cagr": 0.17696347846476557,
+        "year_end_mdd": -0.04700000000000004,
+        "vol": 0.12884027810881926,
+        "worst": -0.047,
+        "negative": 2
+      },
+      "gold20": {
+        "n": 20,
+        "cagr": 0.13833317546771084,
+        "year_end_mdd": -0.1028,
+        "vol": 0.1113171185350545,
+        "worst": -0.1028,
+        "negative": 2
+      },
+      "bond20": {
+        "n": 20,
+        "cagr": 0.162158252567973,
+        "year_end_mdd": -0.021200000000000108,
+        "vol": 0.1130936553667381,
+        "worst": -0.0212,
+        "negative": 3
+      },
+      "bill20": {
+        "n": 20,
+        "cagr": 0.15672074726806762,
+        "year_end_mdd": -0.009519999999999973,
+        "vol": 0.10252559477105166,
+        "worst": -0.00952,
+        "negative": 2
+      }
+    },
+    "2000-2009": {
+      "stock": {
+        "n": 10,
+        "cagr": -0.009541514763216519,
+        "year_end_mdd": -0.37427700083500004,
+        "vol": 0.2086127630057396,
+        "worst": -0.3655,
+        "negative": 4
+      },
+      "gold20": {
+        "n": 10,
+        "cagr": 0.023973544117706025,
+        "year_end_mdd": -0.28376,
+        "vol": 0.1793785346875893,
+        "worst": -0.28376,
+        "negative": 4
+      },
+      "bond20": {
+        "n": 10,
+        "cagr": 0.01183413756154339,
+        "year_end_mdd": -0.2522,
+        "vol": 0.15131901629779826,
+        "worst": -0.2522,
+        "negative": 4
+      },
+      "bill20": {
+        "n": 10,
+        "cagr": 0.0016474887668167515,
+        "year_end_mdd": -0.29064035474636807,
+        "vol": 0.16639447038087934,
+        "worst": -0.28959999999999997,
+        "negative": 4
+      }
+    },
+    "2010-2024": {
+      "stock": {
+        "n": 15,
+        "cagr": 0.13747039369558967,
+        "year_end_mdd": -0.1804,
+        "vol": 0.14232603148438885,
+        "worst": -0.1804,
+        "negative": 2
+      },
+      "gold20": {
+        "n": 15,
+        "cagr": 0.1247931542805214,
+        "year_end_mdd": -0.14322000000000001,
+        "vol": 0.12133833238785947,
+        "worst": -0.14322000000000001,
+        "negative": 3
+      },
+      "bond20": {
+        "n": 15,
+        "cagr": 0.11531106075706576,
+        "year_end_mdd": -0.17998000000000003,
+        "vol": 0.11887865911247886,
+        "worst": -0.17998,
+        "negative": 2
+      },
+      "bill20": {
+        "n": 15,
+        "cagr": 0.11382543913885868,
+        "year_end_mdd": -0.14014000000000004,
+        "vol": 0.1144196020835258,
+        "worst": -0.14014000000000001,
+        "negative": 2
+      }
+    }
+  },
+  "down_stock_years": [
+    1973,
+    1974,
+    1977,
+    1981,
+    1990,
+    2000,
+    2001,
+    2002,
+    2008,
+    2018,
+    2022
+  ],
+  "down": {
+    "stock": {
+      "mean": -0.14238181818181816,
+      "better_than_stock": 0,
+      "positive": 0
+    },
+    "gold20": {
+      "mean": -0.08647636363636364,
+      "better_than_stock": 9,
+      "positive": 1
+    },
+    "bond20": {
+      "mean": -0.10281818181818182,
+      "better_than_stock": 11,
+      "positive": 0
+    },
+    "bill20": {
+      "mean": -0.10326545454545455,
+      "better_than_stock": 11,
+      "positive": 0
+    }
+  },
+  "coverage": [
+    {
+      "date": "2009-12-31",
+      "n": 498,
+      "prior": 402,
+      "matched": 14,
+      "eligible": 11,
+      "required": 299,
+      "eligible_pct": 0.02208835341365462,
+      "shortfall": 288,
+      "matched_minus_eligible": 3
+    },
+    {
+      "date": "2010-12-31",
+      "n": 499,
+      "prior": 0,
+      "matched": 258,
+      "eligible": 0,
+      "required": 300,
+      "eligible_pct": 0,
+      "shortfall": 300,
+      "matched_minus_eligible": 258
+    },
+    {
+      "date": "2011-12-30",
+      "n": 496,
+      "prior": 0,
+      "matched": 316,
+      "eligible": 0,
+      "required": 298,
+      "eligible_pct": 0,
+      "shortfall": 298,
+      "matched_minus_eligible": 316
+    },
+    {
+      "date": "2012-12-31",
+      "n": 497,
+      "prior": 375,
+      "matched": 288,
+      "eligible": 231,
+      "required": 299,
+      "eligible_pct": 0.4647887323943662,
+      "shortfall": 68,
+      "matched_minus_eligible": 57
+    },
+    {
+      "date": "2013-12-31",
+      "n": 496,
+      "prior": 374,
+      "matched": 269,
+      "eligible": 221,
+      "required": 298,
+      "eligible_pct": 0.44556451612903225,
+      "shortfall": 77,
+      "matched_minus_eligible": 48
+    },
+    {
+      "date": "2014-12-31",
+      "n": 501,
+      "prior": 425,
+      "matched": 266,
+      "eligible": 241,
+      "required": 301,
+      "eligible_pct": 0.4810379241516966,
+      "shortfall": 60,
+      "matched_minus_eligible": 25
+    },
+    {
+      "date": "2015-12-31",
+      "n": 496,
+      "prior": 436,
+      "matched": 258,
+      "eligible": 238,
+      "required": 298,
+      "eligible_pct": 0.4798387096774194,
+      "shortfall": 60,
+      "matched_minus_eligible": 20
+    },
+    {
+      "date": "2016-12-30",
+      "n": 503,
+      "prior": 443,
+      "matched": 259,
+      "eligible": 236,
+      "required": 302,
+      "eligible_pct": 0.4691848906560636,
+      "shortfall": 66,
+      "matched_minus_eligible": 23
+    },
+    {
+      "date": "2017-12-29",
+      "n": 502,
+      "prior": 444,
+      "matched": 271,
+      "eligible": 248,
+      "required": 302,
+      "eligible_pct": 0.4940239043824701,
+      "shortfall": 54,
+      "matched_minus_eligible": 23
+    },
+    {
+      "date": "2018-12-31",
+      "n": 505,
+      "prior": 456,
+      "matched": 312,
+      "eligible": 285,
+      "required": 303,
+      "eligible_pct": 0.5643564356435643,
+      "shortfall": 18,
+      "matched_minus_eligible": 27
+    },
+    {
+      "date": "2019-12-31",
+      "n": 500,
+      "prior": 458,
+      "matched": 367,
+      "eligible": 340,
+      "required": 300,
+      "eligible_pct": 0.68,
+      "shortfall": 0,
+      "matched_minus_eligible": 27
+    },
+    {
+      "date": "2020-12-31",
+      "n": 502,
+      "prior": 470,
+      "matched": 401,
+      "eligible": 379,
+      "required": 302,
+      "eligible_pct": 0.7549800796812749,
+      "shortfall": 0,
+      "matched_minus_eligible": 22
+    },
+    {
+      "date": "2021-12-31",
+      "n": 504,
+      "prior": 475,
+      "matched": 399,
+      "eligible": 376,
+      "required": 303,
+      "eligible_pct": 0.746031746031746,
+      "shortfall": 0,
+      "matched_minus_eligible": 23
+    },
+    {
+      "date": "2022-12-30",
+      "n": 502,
+      "prior": 483,
+      "matched": 404,
+      "eligible": 387,
+      "required": 302,
+      "eligible_pct": 0.7709163346613546,
+      "shortfall": 0,
+      "matched_minus_eligible": 17
+    },
+    {
+      "date": "2023-12-29",
+      "n": 501,
+      "prior": 481,
+      "matched": 404,
+      "eligible": 387,
+      "required": 301,
+      "eligible_pct": 0.7724550898203593,
+      "shortfall": 0,
+      "matched_minus_eligible": 17
+    },
+    {
+      "date": "2024-12-31",
+      "n": 500,
+      "prior": 486,
+      "matched": 412,
+      "eligible": 398,
+      "required": 300,
+      "eligible_pct": 0.796,
+      "shortfall": 0,
+      "matched_minus_eligible": 14
+    },
+    {
+      "date": "2025-12-31",
+      "n": 501,
+      "prior": 488,
+      "matched": 414,
+      "eligible": 402,
+      "required": 301,
+      "eligible_pct": 0.8023952095808383,
+      "shortfall": 0,
+      "matched_minus_eligible": 12
+    }
+  ],
+  "stale_events": 22,
+  "limits": [
+    "Annual rebalancing, zero costs; modeled bond and bill proxy, gold price proxy; no annual return used as forecast.",
+    "Year-end drawdown only, not daily MDD. Same history used in previous research; no independent OOS.",
+    "Coverage counts not cross-tabulations; matched minus eligible includes both missing identity and duplicate CIK."
+  ]
+}

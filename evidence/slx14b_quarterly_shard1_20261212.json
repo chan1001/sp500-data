@@ -1,0 +1,224 @@
+{
+  "run_id": 48986900316,
+  "job_id": 150672347883,
+  "result": {
+    "shard": 1,
+    "n": 39,
+    "access": [
+      {
+        "cik": "0000004281",
+        "status": "OK",
+        "sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5"
+      },
+      {
+        "cik": "0000040545",
+        "status": "OK",
+        "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+      },
+      {
+        "cik": "0000084839",
+        "status": "OK",
+        "sha256": "51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7"
+      },
+      {
+        "cik": "0000100517",
+        "status": "OK",
+        "sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0"
+      },
+      {
+        "cik": "0000104169",
+        "status": "OK",
+        "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b"
+      },
+      {
+        "cik": "0000320193",
+        "status": "OK",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+      },
+      {
+        "cik": "0000701985",
+        "status": "OK",
+        "sha256": "784721e1a5fa74f540b54e2afbf426e0ad425c74a0b8f9440e3695f4b705f016"
+      },
+      {
+        "cik": "0000814547",
+        "status": "OK",
+        "sha256": "9c68dc7d4e26e3dc00fa95420e15a8444a50bef0bd79321b70ca078e156a0894"
+      },
+      {
+        "cik": "0000831259",
+        "status": "OK",
+        "sha256": "f05706467b417185e1d3642922d33ecdfc84f6feda5c69fecb3ac1e84b436bb6"
+      },
+      {
+        "cik": "0000883241",
+        "status": "OK",
+        "sha256": "7e9b6e13ac2481586b56f1db93af14b9b014a1b7f92af2a09075d7cbd51526d4"
+      },
+      {
+        "cik": "0000884887",
+        "status": "OK",
+        "sha256": "deb91409d270b8cb379468e4067bdaf7407618e406237a092fcd36e27ce60720"
+      },
+      {
+        "cik": "0000910521",
+        "status": "OK",
+        "sha256": "1b12d2ca83a74f796726decba28a56bfaa31378a005d9216bbfda326baa701f0"
+      },
+      {
+        "cik": "0000915913",
+        "status": "OK",
+        "sha256": "ad660babec3a033d70547f3b90e731fba965a837926e7f47d5de508534f3d0c7"
+      },
+      {
+        "cik": "0000945841",
+        "status": "OK",
+        "sha256": "a74c3ae2156edcf980a823c7af4ecf8ceee0ae8c0305b288987ecf5f6bd31700"
+      },
+      {
+        "cik": "0000946581",
+        "status": "OK",
+        "sha256": "cd0eb49c1e2ec26a189ea7d7b14fd93d1480548f2600ab2084b2afda47419409"
+      },
+      {
+        "cik": "0001013871",
+        "status": "OK",
+        "sha256": "e6c3a79986c8c58b21fb882ccc6dc669c11d5b82bb173df1283da9bf54b57c68"
+      },
+      {
+        "cik": "0001048911",
+        "status": "OK",
+        "sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8"
+      },
+      {
+        "cik": "0001050915",
+        "status": "OK",
+        "sha256": "3209aeb6ae940090ef8f4908a9c1c057b4e2d1ed747f602207de61785878a868"
+      },
+      {
+        "cik": "0001069183",
+        "status": "OK",
+        "sha256": "26c59c6d23e394a33f8f3c4d7e9a9a7e57974900fe18ee90dd9b045ac0c03abc"
+      },
+      {
+        "cik": "0001093557",
+        "status": "OK",
+        "sha256": "df15465e89f092e6b10c1ef309d5c529b07c13961153a7319b3ac1d84e926472"
+      },
+      {
+        "cik": "0001097149",
+        "status": "OK",
+        "sha256": "6b2cc56278b81b8f379ce2e42268246a6be0766956f2cc7c58f748250888ac50"
+      },
+      {
+        "cik": "0001283699",
+        "status": "OK",
+        "sha256": "37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4"
+      },
+      {
+        "cik": "0001318605",
+        "status": "OK",
+        "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1"
+      },
+      {
+        "cik": "0001321655",
+        "status": "OK",
+        "sha256": "2065b0809667e777bd4d328054beef84f271da4ec2f29481765a63009f19f7f8"
+      },
+      {
+        "cik": "0001326801",
+        "status": "OK",
+        "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7"
+      },
+      {
+        "cik": "0001370637",
+        "status": "OK",
+        "sha256": "f2fa649ea3b99ecd48386255ae45259b545549d51281f0a32f8b36036e14a3b8"
+      },
+      {
+        "cik": "0001373715",
+        "status": "OK",
+        "sha256": "427e2a9a58b944b34e0c7bb9560fdb7183de326e4fa9d880b5957e3025a0687e"
+      },
+      {
+        "cik": "0001418091",
+        "status": "OK",
+        "sha256": "e17a03a92792456e8d392299092e3278842feb749013032027e145b66cacb1db"
+      },
+      {
+        "cik": "0001506307",
+        "status": "OK",
+        "sha256": "5ed99f3559ea50200ac7c0d1302ee5e42c8e16a47be5839802df893577f475f3"
+      },
+      {
+        "cik": "0001590955",
+        "status": "OK",
+        "sha256": "1349735a7d6fd6b36ccdf1eec5766623d622b5c83742e9bc82121fbef10984cf"
+      },
+      {
+        "cik": "0001596783",
+        "status": "OK",
+        "sha256": "815907e84772de72ff1db69d5036ae3a7703b0777f86d78f1b054e113cf8ff4e"
+      },
+      {
+        "cik": "0001609711",
+        "status": "OK",
+        "sha256": "7b92f306f816554dc29ebd98595e8546b58223893a6cab1353eb5602c332baf2"
+      },
+      {
+        "cik": "0001633917",
+        "status": "OK",
+        "sha256": "629b6b2b1214630c1da3bff44fb1edf7187d3f61c97ece88d10982fecf3843e1"
+      },
+      {
+        "cik": "0001692819",
+        "status": "OK",
+        "sha256": "4d2345d460a729356565747520cc82ee318f4e33f0525eb8d98f0a906d257308"
+      },
+      {
+        "cik": "0001754301",
+        "status": "OK",
+        "sha256": "b7642e9635c53c3956992b620e19be8393d79e7e7b74d8b4ee71a12ab051797d"
+      },
+      {
+        "cik": "0001858681",
+        "status": "OK",
+        "sha256": "e6d998d9788801fc40eae6c336b242cd4cee7cc12f6f026387eed1ab7a7ef325"
+      },
+      {
+        "cik": "0001868275",
+        "status": "OK",
+        "sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08"
+      }
+    ],
+    "coverage": {
+      "2020": {
+        "income_ttm": 16,
+        "revenue_ttm": 15,
+        "ocf_ttm": 16,
+        "income_ytd_change": 16,
+        "revenue_ytd_change": 16,
+        "ocf_ytd_change": 16,
+        "income_quarter_yoy_change": 16,
+        "revenue_quarter_yoy_change": 16
+      },
+      "2024": {
+        "income_ttm": 16,
+        "revenue_ttm": 16,
+        "ocf_ttm": 16,
+        "income_ytd_change": 16,
+        "revenue_ytd_change": 16,
+        "ocf_ytd_change": 16,
+        "income_quarter_yoy_change": 16,
+        "revenue_quarter_yoy_change": 16
+      }
+    },
+    "by_year": {
+      "2020": 20,
+      "2024": 19
+    },
+    "limits": [
+      "Two fixed pilot years; no factor return test. TTM is FY + current YTD - comparable prior YTD; strict tags, exact fiscal start. Quarter cash flow often not directly reported; no cumulative subtraction in this pilot. No quarterly acceleration claimed yet."
+    ]
+  }
+}

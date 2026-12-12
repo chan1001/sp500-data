@@ -1,0 +1,813 @@
+{
+  "run_id": 48950369403,
+  "job_id": 150555870161,
+  "executed_commit": "12b32243e4f9f46fca286deec103f5b67614942c",
+  "result": {
+    "status": "PARTIAL_OR_BLOCKED",
+    "companies": [
+      {
+        "ticker": "AAPL",
+        "cik": "0000320193",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+        "status": "OK",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+        "bytes": 3859564,
+        "samples": {
+          "2010": {
+            "Assets": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 75183000000,
+              "accession": "0001193125-10-238044"
+            },
+            "StockholdersEquity": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 47791000000,
+              "accession": "0001193125-10-238044"
+            },
+            "NetIncomeLoss": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 14013000000,
+              "accession": "0001193125-10-238044"
+            },
+            "GrossProfit": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 25684000000,
+              "accession": "0001193125-10-238044"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": null,
+            "SalesRevenueNet": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 65225000000,
+              "accession": "0001193125-10-238044"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2010-09-25",
+              "filed": "2010-10-27",
+              "value": 18595000000,
+              "accession": "0001193125-10-238044"
+            }
+          },
+          "2015": {
+            "Assets": {
+              "end": "2015-09-26",
+              "filed": "2015-10-28",
+              "value": 290479000000,
+              "accession": "0001193125-15-356351"
+            },
+            "StockholdersEquity": {
+              "end": "2015-09-26",
+              "filed": "2015-10-28",
+              "value": 119355000000,
+              "accession": "0001193125-15-356351"
+            },
+            "NetIncomeLoss": {
+              "end": "2015-09-26",
+              "filed": "2015-10-28",
+              "value": 53394000000,
+              "accession": "0001193125-15-356351"
+            },
+            "GrossProfit": {
+              "end": "2015-09-26",
+              "filed": "2015-10-28",
+              "value": 93626000000,
+              "accession": "0001193125-15-356351"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": null,
+            "SalesRevenueNet": {
+              "end": "2015-09-26",
+              "filed": "2015-10-28",
+              "value": 233715000000,
+              "accession": "0001193125-15-356351"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": null
+          },
+          "2020": {
+            "Assets": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 323888000000,
+              "accession": "0000320193-20-000096"
+            },
+            "StockholdersEquity": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 65339000000,
+              "accession": "0000320193-20-000096"
+            },
+            "NetIncomeLoss": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 57411000000,
+              "accession": "0000320193-20-000096"
+            },
+            "GrossProfit": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 104956000000,
+              "accession": "0000320193-20-000096"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 274515000000,
+              "accession": "0000320193-20-000096"
+            },
+            "Revenues": null,
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2020-09-26",
+              "filed": "2020-10-30",
+              "value": 80674000000,
+              "accession": "0000320193-20-000096"
+            }
+          },
+          "2025": {
+            "Assets": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 359241000000,
+              "accession": "0000320193-25-000079"
+            },
+            "StockholdersEquity": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 73733000000,
+              "accession": "0000320193-25-000079"
+            },
+            "NetIncomeLoss": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 112010000000,
+              "accession": "0000320193-25-000079"
+            },
+            "GrossProfit": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 195201000000,
+              "accession": "0000320193-25-000079"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 416161000000,
+              "accession": "0000320193-25-000079"
+            },
+            "Revenues": null,
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2025-09-27",
+              "filed": "2025-10-31",
+              "value": 111482000000,
+              "accession": "0000320193-25-000079"
+            }
+          }
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "cik": "0000789019",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+        "status": "OK",
+        "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "bytes": 4938072,
+        "samples": {
+          "2010": {
+            "Assets": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 86113000000,
+              "accession": "0001193125-10-171791"
+            },
+            "StockholdersEquity": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 46175000000,
+              "accession": "0001193125-10-171791"
+            },
+            "NetIncomeLoss": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 18760000000,
+              "accession": "0001193125-10-171791"
+            },
+            "GrossProfit": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 50089000000,
+              "accession": "0001193125-10-171791"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 62484000000,
+              "accession": "0001193125-10-171791"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2010-06-30",
+              "filed": "2010-07-30",
+              "value": 24073000000,
+              "accession": "0001193125-10-171791"
+            }
+          },
+          "2015": {
+            "Assets": {
+              "end": "2015-06-30",
+              "filed": "2015-07-31",
+              "value": 176223000000,
+              "accession": "0001193125-15-272806"
+            },
+            "StockholdersEquity": {
+              "end": "2015-06-30",
+              "filed": "2015-07-31",
+              "value": 80083000000,
+              "accession": "0001193125-15-272806"
+            },
+            "NetIncomeLoss": {
+              "end": "2015-06-30",
+              "filed": "2015-07-31",
+              "value": 12193000000,
+              "accession": "0001193125-15-272806"
+            },
+            "GrossProfit": {
+              "end": "2015-06-30",
+              "filed": "2015-07-31",
+              "value": 60542000000,
+              "accession": "0001193125-15-272806"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": null,
+            "SalesRevenueNet": {
+              "end": "2015-06-30",
+              "filed": "2015-07-31",
+              "value": 93580000000,
+              "accession": "0001193125-15-272806"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": null
+          },
+          "2020": {
+            "Assets": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 301311000000,
+              "accession": "0001564590-20-034944"
+            },
+            "StockholdersEquity": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 118304000000,
+              "accession": "0001564590-20-034944"
+            },
+            "NetIncomeLoss": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 44281000000,
+              "accession": "0001564590-20-034944"
+            },
+            "GrossProfit": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 96937000000,
+              "accession": "0001564590-20-034944"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 143015000000,
+              "accession": "0001564590-20-034944"
+            },
+            "Revenues": null,
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2020-06-30",
+              "filed": "2020-07-30",
+              "value": 60675000000,
+              "accession": "0001564590-20-034944"
+            }
+          },
+          "2025": {
+            "Assets": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 619003000000,
+              "accession": "0000950170-25-100235"
+            },
+            "StockholdersEquity": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 343479000000,
+              "accession": "0000950170-25-100235"
+            },
+            "NetIncomeLoss": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 101832000000,
+              "accession": "0000950170-25-100235"
+            },
+            "GrossProfit": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 193893000000,
+              "accession": "0000950170-25-100235"
+            },
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 281724000000,
+              "accession": "0000950170-25-100235"
+            },
+            "Revenues": null,
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2025-06-30",
+              "filed": "2025-07-30",
+              "value": 136162000000,
+              "accession": "0000950170-25-100235"
+            }
+          }
+        }
+      },
+      {
+        "ticker": "JPM",
+        "cik": "0000019617",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+        "status": "OK",
+        "sha256": "92980e341d89c4fa2a15026fc64b9b3d04524047ff4b9cc7a1d844c19111f87d",
+        "bytes": 8198225,
+        "samples": {
+          "2010": {
+            "Assets": {
+              "end": "2009-12-31",
+              "filed": "2010-02-24",
+              "value": 2031989000000,
+              "accession": "0000950123-10-016029"
+            },
+            "StockholdersEquity": {
+              "end": "2009-12-31",
+              "filed": "2010-02-24",
+              "value": 165365000000,
+              "accession": "0000950123-10-016029"
+            },
+            "NetIncomeLoss": {
+              "end": "2009-12-31",
+              "filed": "2010-02-24",
+              "value": 11728000000,
+              "accession": "0000950123-10-016029"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2009-12-31",
+              "filed": "2010-02-24",
+              "value": 100434000000,
+              "accession": "0000950123-10-016029"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2009-12-31",
+              "filed": "2010-02-24",
+              "value": 121897000000,
+              "accession": "0000950123-10-016029"
+            }
+          },
+          "2015": {
+            "Assets": {
+              "end": "2014-12-31",
+              "filed": "2015-02-24",
+              "value": 2573126000000,
+              "accession": "0000019617-15-000272"
+            },
+            "StockholdersEquity": {
+              "end": "2014-12-31",
+              "filed": "2015-02-24",
+              "value": 232065000000,
+              "accession": "0000019617-15-000272"
+            },
+            "NetIncomeLoss": {
+              "end": "2014-12-31",
+              "filed": "2015-02-24",
+              "value": 21762000000,
+              "accession": "0000019617-15-000272"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2014-12-31",
+              "filed": "2015-02-24",
+              "value": 94205000000,
+              "accession": "0000019617-15-000272"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2014-12-31",
+              "filed": "2015-02-24",
+              "value": 36593000000,
+              "accession": "0000019617-15-000272"
+            }
+          },
+          "2020": {
+            "Assets": {
+              "end": "2019-12-31",
+              "filed": "2020-02-25",
+              "value": 2687379000000,
+              "accession": "0000019617-20-000257"
+            },
+            "StockholdersEquity": {
+              "end": "2019-12-31",
+              "filed": "2020-02-25",
+              "value": 261330000000,
+              "accession": "0000019617-20-000257"
+            },
+            "NetIncomeLoss": {
+              "end": "2019-12-31",
+              "filed": "2020-02-25",
+              "value": 36431000000,
+              "accession": "0000019617-20-000257"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2019-12-31",
+              "filed": "2020-02-25",
+              "value": 115627000000,
+              "accession": "0000019617-20-000257"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2019-12-31",
+              "filed": "2020-02-25",
+              "value": 6046000000,
+              "accession": "0000019617-20-000257"
+            }
+          },
+          "2025": {
+            "Assets": {
+              "end": "2024-12-31",
+              "filed": "2025-02-14",
+              "value": 4002814000000,
+              "accession": "0000019617-25-000270"
+            },
+            "StockholdersEquity": {
+              "end": "2024-12-31",
+              "filed": "2025-02-14",
+              "value": 344758000000,
+              "accession": "0000019617-25-000270"
+            },
+            "NetIncomeLoss": {
+              "end": "2024-12-31",
+              "filed": "2025-02-14",
+              "value": 58471000000,
+              "accession": "0000019617-25-000270"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2024-12-31",
+              "filed": "2025-02-14",
+              "value": 177556000000,
+              "accession": "0000019617-25-000270"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2024-12-31",
+              "filed": "2025-02-14",
+              "value": -42012000000,
+              "accession": "0000019617-25-000270"
+            }
+          }
+        }
+      },
+      {
+        "ticker": "XOM",
+        "cik": "0000034088",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000034088.json",
+        "status": "OK",
+        "sha256": "9b95535419e5662e3deed01de803e83deead477a4c81316e1c45186368fdd8b8",
+        "bytes": 3122723,
+        "samples": {
+          "2010": {
+            "Assets": {
+              "end": "2009-12-31",
+              "filed": "2010-02-26",
+              "value": 233323000000,
+              "accession": "0001193125-10-042929"
+            },
+            "StockholdersEquity": {
+              "end": "2009-12-31",
+              "filed": "2010-02-26",
+              "value": 110569000000,
+              "accession": "0001193125-10-042929"
+            },
+            "NetIncomeLoss": {
+              "end": "2009-12-31",
+              "filed": "2010-02-26",
+              "value": 19280000000,
+              "accession": "0001193125-10-042929"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": null,
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2009-12-31",
+              "filed": "2010-02-26",
+              "value": 28438000000,
+              "accession": "0001193125-10-042929"
+            }
+          },
+          "2015": {
+            "Assets": {
+              "end": "2014-12-31",
+              "filed": "2015-02-25",
+              "value": 349493000000,
+              "accession": "0000034088-15-000013"
+            },
+            "StockholdersEquity": {
+              "end": "2014-12-31",
+              "filed": "2015-02-25",
+              "value": 174399000000,
+              "accession": "0000034088-15-000013"
+            },
+            "NetIncomeLoss": {
+              "end": "2014-12-31",
+              "filed": "2015-02-25",
+              "value": 32520000000,
+              "accession": "0000034088-15-000013"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2014-12-31",
+              "filed": "2015-02-25",
+              "value": 394105000000,
+              "accession": "0000034088-15-000013"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": null
+          },
+          "2020": {
+            "Assets": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 362597000000,
+              "accession": "0000034088-20-000016"
+            },
+            "StockholdersEquity": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 191650000000,
+              "accession": "0000034088-20-000016"
+            },
+            "NetIncomeLoss": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 14340000000,
+              "accession": "0000034088-20-000016"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 255583000000,
+              "accession": "0000034088-20-000016"
+            },
+            "Revenues": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 264938000000,
+              "accession": "0000034088-20-000016"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2019-12-31",
+              "filed": "2020-02-26",
+              "value": 29716000000,
+              "accession": "0000034088-20-000016"
+            }
+          },
+          "2025": {
+            "Assets": {
+              "end": "2024-12-31",
+              "filed": "2025-02-19",
+              "value": 453475000000,
+              "accession": "0000034088-25-000010"
+            },
+            "StockholdersEquity": {
+              "end": "2024-12-31",
+              "filed": "2025-02-19",
+              "value": 263705000000,
+              "accession": "0000034088-25-000010"
+            },
+            "NetIncomeLoss": {
+              "end": "2024-12-31",
+              "filed": "2025-02-19",
+              "value": 33680000000,
+              "accession": "0000034088-25-000010"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2024-12-31",
+              "filed": "2025-02-19",
+              "value": 349585000000,
+              "accession": "0000034088-25-000010"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2024-12-31",
+              "filed": "2025-02-19",
+              "value": 55022000000,
+              "accession": "0000034088-25-000010"
+            }
+          }
+        }
+      },
+      {
+        "ticker": "WMT",
+        "cik": "0000104169",
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+        "status": "OK",
+        "sha256": "05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b",
+        "bytes": 3818425,
+        "samples": {
+          "2010": {
+            "Assets": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 170706000000,
+              "accession": "0001193125-10-071652"
+            },
+            "StockholdersEquity": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 70749000000,
+              "accession": "0001193125-10-071652"
+            },
+            "NetIncomeLoss": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 14335000000,
+              "accession": "0001193125-10-071652"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 408214000000,
+              "accession": "0001193125-10-071652"
+            },
+            "SalesRevenueNet": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 405046000000,
+              "accession": "0001193125-10-071652"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2010-01-31",
+              "filed": "2010-03-30",
+              "value": 26249000000,
+              "accession": "0001193125-10-071652"
+            }
+          },
+          "2015": {
+            "Assets": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 203706000000,
+              "accession": "0000104169-15-000011"
+            },
+            "StockholdersEquity": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 81394000000,
+              "accession": "0000104169-15-000011"
+            },
+            "NetIncomeLoss": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 16363000000,
+              "accession": "0000104169-15-000011"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": null,
+            "Revenues": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 485651000000,
+              "accession": "0000104169-15-000011"
+            },
+            "SalesRevenueNet": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 482229000000,
+              "accession": "0000104169-15-000011"
+            },
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2015-01-31",
+              "filed": "2015-04-01",
+              "value": 28564000000,
+              "accession": "0000104169-15-000011"
+            }
+          },
+          "2020": {
+            "Assets": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 236495000000,
+              "accession": "0000104169-20-000011"
+            },
+            "StockholdersEquity": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 74669000000,
+              "accession": "0000104169-20-000011"
+            },
+            "NetIncomeLoss": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 14881000000,
+              "accession": "0000104169-20-000011"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 519926000000,
+              "accession": "0000104169-20-000011"
+            },
+            "Revenues": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 523964000000,
+              "accession": "0000104169-20-000011"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2020-01-31",
+              "filed": "2020-03-20",
+              "value": 25255000000,
+              "accession": "0000104169-20-000011"
+            }
+          },
+          "2025": {
+            "Assets": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 260823000000,
+              "accession": "0000104169-25-000021"
+            },
+            "StockholdersEquity": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 91013000000,
+              "accession": "0000104169-25-000021"
+            },
+            "NetIncomeLoss": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 19436000000,
+              "accession": "0000104169-25-000021"
+            },
+            "GrossProfit": null,
+            "RevenueFromContractWithCustomerExcludingAssessedTax": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 674538000000,
+              "accession": "0000104169-25-000021"
+            },
+            "Revenues": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 680985000000,
+              "accession": "0000104169-25-000021"
+            },
+            "SalesRevenueNet": null,
+            "NetCashProvidedByUsedInOperatingActivities": {
+              "end": "2025-01-31",
+              "filed": "2025-03-14",
+              "value": 36443000000,
+              "accession": "0000104169-25-000021"
+            }
+          }
+        }
+      }
+    ],
+    "quarter": {
+      "status": "BLOCKED",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2015q1.zip",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "limits": [
+      "Known current company CIKs only, not historical universe mapping. No factor returns. Financial fact extraction is annual and exact-period alignment is still required before ratio construction."
+    ]
+  }
+}

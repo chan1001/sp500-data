@@ -1,0 +1,76 @@
+name: slx18inputs (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx18-20261212']
+    paths: ['.github/workflows/slx18inputs.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          cd lab18/v1
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16628599218/zip > slx16b.zip
+          echo '962df591eb55ad8043554f6a2ac2ddb786f737c6fba0140f7d30d4e5ebea4a87  slx16b.zip' | sha256sum -c -
+          python - <<'PY'
+          import json,zipfile,hashlib
+          m=json.load(open('manifest.json'))
+          m['slx16b']=json.loads('{"run":{"id":49003150668,"repository_id":1432907640,"head_repository_id":1432907640,"head_branch":"research/pqm-signal-lab-slx16-20261212","head_sha":"aa76beaf08be32277bc920109ffa980c46149b57"},"artifact":16628599218,"digest":"sha256:962df591eb55ad8043554f6a2ac2ddb786f737c6fba0140f7d30d4e5ebea4a87"}')
+          b=zipfile.ZipFile('slx16b.zip').read('identity_candidates.json')
+          assert hashlib.sha256(b).hexdigest()==json.loads(zipfile.ZipFile('slx17a-0.zip').read('panel.json'))['identity_sha256']
+          print('IDENT',json.loads(b)[0])
+          json.dump(m,open('manifest.json','w'),indent=2)
+          PY
+          git add .
+          git commit -m 'Bind prior-branch identity archive to financial panel by SHA256'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx18-20261212
+          cd ../..
+          pip -q install duckdb==1.4.3 pandas==2.2.3
+          python - <<'PY'
+          from pathlib import Path
+          import urllib.request,hashlib,json,duckdb,time
+          p=Path('lab18/v1')
+          out={}
+          db=duckdb.connect()
+          for y in range(2009,2026):
+           url='https://huggingface.co/datasets/syncster-data/economic-data/resolve/main/sec/financial_statements/sub/'+str(y)+'q4.parquet'
+           try:
+            b=urllib.request.urlopen(url,timeout=35).read(25000001)
+            assert len(b)<25000001
+            Path('/tmp/sub.parquet').write_bytes(b)
+            rows=db.sql("select cik,sic,filed,adsh,form from '/tmp/sub.parquet' where form in ('10-K','10-Q','10-K/A','10-Q/A') and try_cast(sic as integer) between 100 and 9999").fetchall()
+            out[y]=dict(url=url,sha256=hashlib.sha256(b).hexdigest(),rows=rows)
+            print('SIC',y,len(rows),rows[:1],flush=True)
+            time.sleep(.5)
+           except Exception as e:
+            out[y]=dict(url=url,error=str(e))
+            if getattr(e,'code',0) in (403,429):break
+          import gzip
+          (p/'sic.json.gz').write_bytes(gzip.compress(json.dumps(out,default=str).encode(),mtime=0))
+          PY
+          sha256sum lab18/v1/sic.json.gz > lab18/v1/sic.sha
+          git add lab18
+          git commit -m 'Archive Q4 filing SIC candidates only; admission requires date and accession checks'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx18-20261212
+          mkdir -p "$RUNNER_TEMP/input" "$RUNNER_TEMP/results"
+          gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$RUNNER_TEMP/input"
+          (cd "$RUNNER_TEMP/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          du -h "$RUNNER_TEMP/input/"*
+          mkdir lab18/v1/price
+          split -b 40m "$RUNNER_TEMP/input/sp500-pqm-research.zip" lab18/v1/price/part
+          sha256sum lab18/v1/price/part* > lab18/v1/price.sha
+          git add lab18
+          git commit -m 'Pin immutable price mirror chunks and digests for offline replay'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx18-20261212

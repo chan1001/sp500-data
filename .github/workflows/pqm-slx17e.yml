@@ -1,0 +1,33 @@
+name: SLX17E 2018 coverage diagnosis (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx17-20261212']
+    paths: ['.github/workflows/pqm-slx17e.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnosis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download exact panel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/panel" "$RUNNER_TEMP/results"
+          gh run download 49003553726 --repo "$GITHUB_REPOSITORY" --pattern 'slx17a-*' --dir "$RUNNER_TEMP/panel"
+      - run: python tools/pqm_signal_lab_slx17e.py --panel "$RUNNER_TEMP/panel" --out "$RUNNER_TEMP/results"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx17e
+          path: ${{ runner.temp }}/results/
+          retention-days: 30

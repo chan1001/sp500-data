@@ -1,0 +1,27 @@
+name: SLX17C historical SIC pilot (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx17-20261212']
+    paths: ['.github/workflows/pqm-slx17c.yml']
+permissions:
+  contents: read
+jobs:
+  sic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install duckdb==1.4.3 pandas==2.2.3
+      - run: python tools/pqm_signal_lab_slx17c.py --out "$RUNNER_TEMP/slx17c"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx17c
+          path: ${{ runner.temp }}/slx17c/
+          retention-days: 30

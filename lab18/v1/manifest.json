@@ -108,5 +108,16 @@
     },
     "artifact": 16628374827,
     "digest": "sha256:8bdbbd262d177b129d47aae91168c9f6584d00ea533e41aa0dd32f62fb814cda"
+  },
+  "slx16b": {
+    "run": {
+      "id": 49003150668,
+      "repository_id": 1432907640,
+      "head_repository_id": 1432907640,
+      "head_branch": "research/pqm-signal-lab-slx16-20261212",
+      "head_sha": "aa76beaf08be32277bc920109ffa980c46149b57"
+    },
+    "artifact": 16628599218,
+    "digest": "sha256:962df591eb55ad8043554f6a2ac2ddb786f737c6fba0140f7d30d4e5ebea4a87"
   }
 }

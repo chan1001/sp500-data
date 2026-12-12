@@ -1,0 +1,53 @@
+name: SLX10 historical identity and PIT admission (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx10-20261212']
+    paths: ['tools/pqm_signal_lab_slx10a.py','tools/pqm_signal_lab_slx10b.py','.github/workflows/pqm-slx10.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 pyarrow==19.0.1
+      - name: Verify mirror
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/input"
+          gh release download pqm-research-current --repo "$GITHUB_REPOSITORY" --pattern sp500-pqm-research.zip --dir "$RUNNER_TEMP/input"
+          (cd "$RUNNER_TEMP/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+      - run: python tools/pqm_signal_lab_slx10a.py --archive "$RUNNER_TEMP/input/sp500-pqm-research.zip" --out "$RUNNER_TEMP/slx10a"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx10a
+          path: ${{ runner.temp }}/slx10a/
+          retention-days: 30
+  pit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/pqm_signal_lab_slx10b.py --out "$RUNNER_TEMP/slx10b"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: slx10b
+          path: ${{ runner.temp }}/slx10b/
+          retention-days: 30

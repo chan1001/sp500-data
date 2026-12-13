@@ -1,0 +1,10 @@
+{
+  "original_queue": 463,
+  "resolved": 29,
+  "remaining": 434,
+  "resolved_record_references": 1137,
+  "remaining_record_references": 1547,
+  "structural_queue_unchanged": 73,
+  "original_rows_unchanged": true,
+  "limits": "Source-specific label adjudication only; no full formula certification or removal of factor; repeated record references overlap."
+}

@@ -1,0 +1,208 @@
+{
+  "sources": {
+    "mean.xlsx": {
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/data-files/files/Mean_RECESS_Level.xlsx?hash=177B473A08F05FE5EF62292B36352526&sc_lang=en",
+      "utc": "2026-12-13T03:34:41.935762+00:00",
+      "status": "ok",
+      "sha256": "57492debe6cb742e9456a6b930f5a798a4ade7a58ffca7d68f19a865666abf16",
+      "bytes": 16327
+    },
+    "dates.txt": {
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/spf-release-dates.txt?hash=673DDAC864F629E70FEF0DCB88934863&la=en&sc_lang=en",
+      "utc": "2026-12-13T03:34:42.355327+00:00",
+      "status": "ok",
+      "sha256": "b5dd7c4c4b9114e455c3cce4aa55f6d90283e10b6fd34d781e46f2533812f390",
+      "bytes": 8346
+    }
+  },
+  "status": "historical_diagnostic",
+  "sheets": [
+    "Mean_Level"
+  ],
+  "anchor_checks": {
+    "2008": {
+      "archived": 74.7755,
+      "published": 74.78,
+      "tolerance": 0.0051
+    },
+    "2022": {
+      "archived": 47.1733,
+      "published": 47.2,
+      "tolerance": 0.0501
+    }
+  },
+  "metrics": {
+    "full": {
+      "dynamic": {
+        "cagr": 0.0860091528582192,
+        "mdd": -0.16118,
+        "vol": 0.0994254940317528
+      },
+      "static": {
+        "cagr": 0.09132085924615074,
+        "mdd": -0.16118,
+        "vol": 0.10602175052340132
+      },
+      "matched": {
+        "cagr": 0.08767922927830951,
+        "mdd": -0.15229911764705883,
+        "vol": 0.09891624069396497
+      },
+      "cash_reserve": {
+        "cagr": 0.08714986356905041,
+        "mdd": -0.15964,
+        "vol": 0.1061717956260172
+      }
+    },
+    "early": {
+      "dynamic": {
+        "cagr": 0.09990158143480388,
+        "mdd": -0.06276291040000004,
+        "vol": 0.09208161826368401
+      },
+      "static": {
+        "cagr": 0.0992571279301031,
+        "mdd": -0.11983127678574401,
+        "vol": 0.10166837201960915
+      },
+      "matched": {
+        "cagr": 0.09606894324492399,
+        "mdd": -0.09770783668140093,
+        "vol": 0.09478085120206146
+      },
+      "cash_reserve": {
+        "cagr": 0.09730174509603051,
+        "mdd": -0.1314118138000001,
+        "vol": 0.10641505016084564
+      }
+    },
+    "late": {
+      "dynamic": {
+        "cagr": 0.07229219413731358,
+        "mdd": -0.1611800000000001,
+        "vol": 0.10750955890469624
+      },
+      "static": {
+        "cagr": 0.08344188776685035,
+        "mdd": -0.16118,
+        "vol": 0.11287151124502273
+      },
+      "matched": {
+        "cagr": 0.07935373326155593,
+        "mdd": -0.15229911764705872,
+        "vol": 0.10522290788821707
+      },
+      "cash_reserve": {
+        "cagr": 0.07709190397284127,
+        "mdd": -0.15964000000000012,
+        "vol": 0.1082772554738121
+      }
+    }
+  },
+  "pairs": {
+    "full": {
+      "static": {
+        "mean": -0.00487911055817381,
+        "wins": 1,
+        "dropbest2": -0.00745635446440333
+      },
+      "matched": {
+        "mean": -0.0015366294105765006,
+        "wins": 24,
+        "dropbest2": -0.003951475061816835
+      }
+    },
+    "early": {
+      "static": {
+        "mean": 0.0005860909632434065,
+        "wins": 1,
+        "dropbest2": -0.004183335833857273
+      },
+      "matched": {
+        "mean": 0.003490613410637896,
+        "wins": 13,
+        "dropbest2": -0.0008765969449759649
+      }
+    },
+    "late": {
+      "static": {
+        "mean": -0.010344312079591026,
+        "wins": 0,
+        "dropbest2": -0.011723553690203163
+      },
+      "matched": {
+        "mean": -0.006563872231790897,
+        "wins": 11,
+        "dropbest2": -0.009002311879317102
+      }
+    }
+  },
+  "conditions": {
+    "False": {
+      "n": 29,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "means": {
+        "stock_cash": 0.09189310344827586,
+        "stock_bond": 0.06392413793103448,
+        "gold_cash": 0.026996551724137924
+      }
+    },
+    "True": {
+      "n": 5,
+      "years": [
+        1991,
+        2002,
+        2009,
+        2023,
+        2024
+      ],
+      "means": {
+        "stock_cash": 0.1347,
+        "stock_bond": 0.1278,
+        "gold_cash": 0.12696000000000002
+      }
+    }
+  },
+  "correlations_2010_24": {
+    "cashflow_edge": -0.3690415136073507,
+    "momentum_edge": 0.1345576840281121,
+    "r35_edge": -0.11535514068627234,
+    "gold_cash": -0.23274300839584255
+  },
+  "mean_stock": 0.5558823529411764,
+  "limits": [
+    "All seen history. Survey table current historical compilation, two contemporary anchor checks not full vintage audit.",
+    "Next-quarter GDP decline probability not NBER recession. Annual holding mismatched horizon, fixed proxy asset returns and no costs, year-end drawdowns only.",
+    "No new promotion, no threshold search. Conditional results descriptive; historical correlation only."
+  ]
+}

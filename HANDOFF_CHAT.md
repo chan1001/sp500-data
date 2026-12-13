@@ -1,1 +1,2 @@
+10.0 through SLX160. Read lab160/PLAN.md and REPORT.md. F frozen cash mirror, A competitor. No new lookback tuning. Preserve SLX28 and production.
 Through SLX157 read lab157/REPORT.md. Fixed early SPY overlay rejected. Retain full exit, no parameter search. No formal changes.

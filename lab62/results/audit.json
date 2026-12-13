@@ -1,0 +1,433 @@
+[
+ {
+  "year": 2018,
+  "source_rows": {
+   "header": 86145,
+   "submission": 86145,
+   "owner": 114520,
+   "transaction": 226858,
+   "footnote": 215136
+  },
+  "header": 41008,
+  "submission": 41008,
+  "header_only": 0,
+  "submission_only": 0,
+  "header_conflict": 0,
+  "sub_conflict": 0,
+  "header_forms": {
+   "4": 37062,
+   "3": 3011,
+   "4/A": 698,
+   "5": 136,
+   "3/A": 94,
+   "5/A": 7
+  },
+  "forms": {
+   "4": 37062,
+   "3": 3011,
+   "4/A": 698,
+   "5": 136,
+   "3/A": 94,
+   "5/A": 7
+  },
+  "copies": {
+   "2": 39730,
+   "3": 346,
+   "4": 277,
+   "5": 201,
+   "6": 150,
+   "8": 73,
+   "7": 66,
+   "9": 62,
+   "11": 54,
+   "10": 43,
+   "1": 6
+  },
+  "url_duplicates": 0,
+  "missing_accept": 0,
+  "date_change_present": 41006,
+  "change_differs": 3,
+  "accept_earlier": 0,
+  "accept_later": 3,
+  "clock_ge16": 27414,
+  "doc_not_ok": 0,
+  "original": 37062,
+  "amend": 698,
+  "amend_original_date": 698,
+  "remarks": 3751,
+  "owner_single_copy_rows": 45143,
+  "owner_mirror_disagreement": 0,
+  "owner_orphan": 0,
+  "line_single_copy_rows": 104260,
+  "line_mirror_disagreement": 0,
+  "line_orphan": 0,
+  "note_single_copy_rows": 96388,
+  "note_mirror_disagreement": 0,
+  "note_orphan": 0,
+  "joint": 1272,
+  "joint4": 1066,
+  "missing_owner": 0,
+  "missing_owner_cik": 0,
+  "mirror_formula_exception": 6,
+  "mirror_issue": 6,
+  "officer": {
+   "1": 19345,
+   "0": 18381,
+   "": 5015,
+   "true": 1452,
+   "false": 950
+  },
+  "director": {
+   "1": 20269,
+   "0": 17031,
+   "": 5367,
+   "true": 1404,
+   "false": 1072
+  },
+  "duplicate_note_keys": 0,
+  "note_filings": 33663,
+  "mapped_issuers": 435,
+  "mapped4_issuers": 434,
+  "mapped4": 6140,
+  "symbol_diff": 116,
+  "proof_not_prior": 0,
+  "nonderiv_type": {
+   "nonDerivativeTransaction": 71126,
+   "nonDerivativeHolding": 33134
+  },
+  "code": {
+   "": 33134,
+   "P": 23879,
+   "S": 15260,
+   "A": 9341,
+   "M": 7931,
+   "F": 7141,
+   "G": 2309,
+   "J": 1957,
+   "D": 1923,
+   "C": 1051,
+   "X": 83,
+   "L": 80,
+   "U": 69,
+   "I": 62,
+   "W": 26,
+   "Z": 11,
+   "O": 3
+  },
+  "duplicate_line_keys": 0,
+  "repeated_economics_rows": 8943,
+  "P": 23879,
+  "p_joint": 1667,
+  "p_amend": 168,
+  "p_missing_tx": 0,
+  "p_negative_lag": 7,
+  "p_notes": 20235,
+  "p_ref": 19513,
+  "p_ref_unresolved": 0,
+  "p_private": 299,
+  "p_plan": 15199,
+  "p_market": 188,
+  "p_related": 14284,
+  "funnel_lines_filings_issuers": {
+   "original": [
+    23625,
+    7602,
+    1558
+   ],
+   "doc": [
+    23625,
+    7602,
+    1558
+   ],
+   "time": [
+    23618,
+    7598,
+    1557
+   ],
+   "lines": [
+    23618,
+    7598,
+    1557
+   ],
+   "direct": [
+    6258,
+    4065,
+    1323
+   ],
+   "economics": [
+    6188,
+    4001,
+    1306
+   ],
+   "common": [
+    4374,
+    2721,
+    945
+   ],
+   "solo": [
+    4158,
+    2643,
+    931
+   ],
+   "role": [
+    3894,
+    2485,
+    882
+   ],
+   "mapped": [
+    152,
+    134,
+    69
+   ]
+  },
+  "p_swap": {
+   "0": 23494,
+   "false": 384,
+   "1": 1
+  },
+  "struct_officer": 80,
+  "struct_notes": 91,
+  "struct_market": 1,
+  "struct_private": 0,
+  "struct_plan": 28,
+  "struct_owners": 111,
+  "struct_multi_cik_issuers": 22,
+  "struct_amounts": {
+   "count": 152.0,
+   "mean": 251474.33566364468,
+   "std": 510333.3719733733,
+   "min": 85.99736000000001,
+   "25%": 26043.975,
+   "50%": 91608.5,
+   "75%": 250060.77419999999,
+   "max": 3639167.37
+  },
+  "struct_stable": 150,
+  "struct_older_proof": 152,
+  "lag_days": {
+   "count": 152.0,
+   "mean": 3.7039473684210527,
+   "std": 13.673989818634702,
+   "min": 0.0,
+   "25%": 1.0,
+   "50%": 2.0,
+   "75%": 3.0,
+   "max": 156.0
+  }
+ },
+ {
+  "year": 2024,
+  "source_rows": {
+   "header": 81739,
+   "submission": 81739,
+   "owner": 114044,
+   "transaction": 187071,
+   "footnote": 215173
+  },
+  "header": 38547,
+  "submission": 38547,
+  "header_only": 0,
+  "submission_only": 0,
+  "header_conflict": 0,
+  "sub_conflict": 0,
+  "header_forms": {
+   "4": 35197,
+   "3": 2784,
+   "4/A": 461,
+   "3/A": 70,
+   "5": 34,
+   "5/A": 1
+  },
+  "forms": {
+   "4": 35197,
+   "3": 2784,
+   "4/A": 461,
+   "3/A": 70,
+   "5": 34,
+   "5/A": 1
+  },
+  "copies": {
+   "2": 36892,
+   "3": 785,
+   "4": 235,
+   "5": 154,
+   "6": 142,
+   "11": 95,
+   "7": 82,
+   "10": 57,
+   "9": 51,
+   "8": 48,
+   "1": 6
+  },
+  "url_duplicates": 0,
+  "missing_accept": 0,
+  "date_change_present": 38547,
+  "change_differs": 0,
+  "accept_earlier": 0,
+  "accept_later": 0,
+  "clock_ge16": 29997,
+  "doc_not_ok": 0,
+  "original": 35197,
+  "amend": 461,
+  "amend_original_date": 461,
+  "remarks": 4251,
+  "owner_single_copy_rows": 43198,
+  "owner_mirror_disagreement": 0,
+  "owner_orphan": 0,
+  "line_single_copy_rows": 83321,
+  "line_mirror_disagreement": 0,
+  "line_orphan": 0,
+  "note_single_copy_rows": 94667,
+  "note_mirror_disagreement": 0,
+  "note_orphan": 0,
+  "joint": 1649,
+  "joint4": 1477,
+  "missing_owner": 0,
+  "missing_owner_cik": 0,
+  "mirror_formula_exception": 6,
+  "mirror_issue": 6,
+  "officer": {
+   "1": 14781,
+   "0": 11816,
+   "true": 6928,
+   "false": 5825,
+   "": 3848
+  },
+  "director": {
+   "1": 13800,
+   "0": 12297,
+   "true": 7008,
+   "false": 5995,
+   "": 4098
+  },
+  "duplicate_note_keys": 0,
+  "note_filings": 32472,
+  "mapped_issuers": 471,
+  "mapped4_issuers": 471,
+  "mapped4": 6300,
+  "symbol_diff": 19,
+  "proof_not_prior": 0,
+  "nonderiv_type": {
+   "nonDerivativeTransaction": 63647,
+   "nonDerivativeHolding": 19674
+  },
+  "code": {
+   "S": 24412,
+   "": 19674,
+   "A": 9567,
+   "F": 8461,
+   "M": 8446,
+   "P": 6137,
+   "G": 2241,
+   "J": 1839,
+   "D": 1221,
+   "C": 998,
+   "L": 156,
+   "I": 66,
+   "X": 60,
+   "U": 31,
+   "W": 7,
+   "Z": 4,
+   "E": 1
+  },
+  "duplicate_line_keys": 0,
+  "repeated_economics_rows": 545,
+  "P": 6137,
+  "p_joint": 1637,
+  "p_amend": 141,
+  "p_missing_tx": 0,
+  "p_negative_lag": 1,
+  "p_notes": 4510,
+  "p_ref": 4045,
+  "p_ref_unresolved": 0,
+  "p_private": 297,
+  "p_plan": 950,
+  "p_market": 171,
+  "p_related": 2940,
+  "funnel_lines_filings_issuers": {
+   "original": [
+    5970,
+    2998,
+    1053
+   ],
+   "doc": [
+    5970,
+    2998,
+    1053
+   ],
+   "time": [
+    5969,
+    2997,
+    1053
+   ],
+   "lines": [
+    5968,
+    2996,
+    1052
+   ],
+   "direct": [
+    3055,
+    2143,
+    836
+   ],
+   "economics": [
+    3020,
+    2112,
+    817
+   ],
+   "common": [
+    2167,
+    1481,
+    577
+   ],
+   "solo": [
+    2087,
+    1423,
+    566
+   ],
+   "role": [
+    1945,
+    1313,
+    544
+   ],
+   "mapped": [
+    275,
+    66,
+    38
+   ]
+  },
+  "p_swap": {
+   "0": 5265,
+   "false": 872
+  },
+  "struct_officer": 16,
+  "struct_notes": 61,
+  "struct_market": 2,
+  "struct_private": 0,
+  "struct_plan": 30,
+  "struct_owners": 58,
+  "struct_multi_cik_issuers": 8,
+  "struct_amounts": {
+   "count": 275.0,
+   "mean": 448477.00981468364,
+   "std": 843801.0826685313,
+   "min": 97.94964,
+   "25%": 11861.76,
+   "50%": 88429.41,
+   "75%": 505726.94,
+   "max": 6249418.4
+  },
+  "struct_stable": 274,
+  "struct_older_proof": 275,
+  "lag_days": {
+   "count": 275.0,
+   "mean": 82.41818181818182,
+   "std": 279.15041146836865,
+   "min": 0.0,
+   "25%": 1.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 1414.0
+  }
+ }
+]

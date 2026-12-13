@@ -1,0 +1,45 @@
+[
+ {
+  "id_before": 150,
+  "member": 152,
+  "quote": 142,
+  "in_range": 105,
+  "later_split": 20,
+  "quote_screen": 105,
+  "review": 45,
+  "explicit_review": 0,
+  "before_cut": 152,
+  "formation_possible": 152,
+  "year": 2018,
+  "rows": 152,
+  "issuer_count": 69,
+  "owner_count": 111,
+  "quote_sources": {
+   "yahoo": 125,
+   "tiingo": 17
+  },
+  "earliest": "2018-10-03 00:00:00",
+  "latest": "2018-12-31 00:00:00"
+ },
+ {
+  "id_before": 274,
+  "member": 275,
+  "quote": 275,
+  "in_range": 270,
+  "later_split": 0,
+  "quote_screen": 270,
+  "review": 245,
+  "explicit_review": 0,
+  "before_cut": 275,
+  "formation_possible": 275,
+  "year": 2024,
+  "rows": 275,
+  "issuer_count": 38,
+  "owner_count": 58,
+  "quote_sources": {
+   "yahoo": 275
+  },
+  "earliest": "2024-10-02 00:00:00",
+  "latest": "2024-12-24 00:00:00"
+ }
+]

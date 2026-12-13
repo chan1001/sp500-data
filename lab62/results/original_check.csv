@@ -1,0 +1,3 @@
+acc,table_match,fn_id_match,exact_note_digest_96bit,same_note_price_rows,same_note_owners,status
+0001127602-18-031208,True,True,False,0,0,table_purchase_note_sale_language_manual_hold
+0001415889-24-024169,True,True,True,11,11,restricted_stock_dividend_reinvestment_exclude

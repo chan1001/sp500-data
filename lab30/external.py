@@ -23,7 +23,9 @@ def load(stem):
             continue
         if not re.fullmatch(r"\d{4}",cols[0].strip()):
             if a:break
-            if len(cols)==26:header=[c.strip() for c in cols[1:]]
+            if len(cols)==26 and not cols[0].strip():header=[c.strip() for c in cols[1:]]
+            elif len(cols)==25:header=[c.strip() for c in cols]
+            elif len(cols)>1:print("HEADER_CANDIDATE",stem,len(cols),repr(line[:400]),flush=True)
             continue
         assert header and len(header)==25 and len(cols)==26,(stem,line)
         y=int(cols[0])

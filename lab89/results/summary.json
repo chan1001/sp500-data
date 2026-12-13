@@ -1,0 +1,25 @@
+{
+  "stage": "SLX89",
+  "base_commit": "c2d7bbc35c274bdc58eed1d4114b1040deb8b78e",
+  "input_queue": 299,
+  "input_blob": "6578314c6b6cb7fc2c857cb4eaefdd932693d3f6",
+  "resolved": 123,
+  "remaining": 176,
+  "resolved_references": 155,
+  "remaining_references": 1137,
+  "by_source": {
+    "34": 19,
+    "42": 57,
+    "46": 18,
+    "55": 29
+  },
+  "source_code_blobs": [
+    "lab34/risk.py 2903dc9c41eac8a7741ab072ea302b7d2e6e38cf",
+    "lab42/study.py d748f7afdb817eb66ef2eb2b8dbb998fd0f0f9e3",
+    "lab46/study.py 7cb5e1d26b6dcc905ac8d2b47da0dee30f0f7f89",
+    "lab55/test.py 7eb0dbdcefde96acd2924456820101d235e97a4f"
+  ],
+  "registry_ids": 97,
+  "structural_queue": 73,
+  "limits": "Source-specific label mapping, NAV labels checked against corresponding metric and source-path blob metadata; not independently decompressed or replayed. All original rows retained."
+}

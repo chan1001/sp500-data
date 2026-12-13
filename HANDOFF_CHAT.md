@@ -1,3 +1,4 @@
+Through SLX148. Read lab148/REPORT.md and PLAN.md. Five historical switches only, no optimization. Next isolate OCF vs same-pool momentum and SPY under identical timing. No formal changes.
 Through SLX145. Read lab145/REPORT.md. A return benchmark B optional. No parameter search. Remaining evidence gap underlying execution and unobserved data.
 Read lab141/REPORT.md first. LOCK transfer weak, only three issuer-years. No threshold search. Preserve A/B and frozen system.
 Through SLX138. Read lab138/REPORT.md. Filter holdings recovered and annual proxy done. Exact daily replay not confirmed. No new thresholds. Keep A/B. Preserve frozen protocol.

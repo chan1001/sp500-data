@@ -1,0 +1,2574 @@
+{
+ "data": {
+  "1000228": [
+   "2018-04-02T20:58:25Z",
+   "Henry Schein",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1000697": [
+   "2018-04-02T20:58:25Z",
+   "Waters Corporation",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1001082": [
+   "2018-04-02T20:58:25Z",
+   "Dish Network",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1001250": [
+   "2018-04-02T20:58:25Z",
+   "Estee Lauder Cos.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1002047": [
+   "2018-04-02T20:58:25Z",
+   "NetApp",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1002910": [
+   "2018-04-02T20:58:25Z",
+   "Ameren Corp",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1004434": [
+   "2018-04-02T20:58:25Z",
+   "Affiliated Managers Group Inc",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "100493": [
+   "2018-04-02T20:58:25Z",
+   "Tyson Foods",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1004980": [
+   "2018-04-02T20:58:25Z",
+   "PG&E Corp.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "100517": [
+   "2018-04-02T20:58:25Z",
+   "United Continental Holdings",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "100885": [
+   "2018-04-02T20:58:25Z",
+   "Union Pacific",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1012100": [
+   "2018-04-02T20:58:25Z",
+   "Sealed Air",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1013462": [
+   "2018-04-02T20:58:25Z",
+   "ANSYS",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1013871": [
+   "2018-04-02T20:58:25Z",
+   "NRG Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1014473": [
+   "2018-04-02T20:58:25Z",
+   "Verisign Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1015780": [
+   "2018-04-02T20:58:25Z",
+   "E*Trade",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "101778": [
+   "2018-04-02T20:58:25Z",
+   "Marathon Oil Corp.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1018724": [
+   "2018-04-02T20:58:25Z",
+   "Amazon.com Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1020569": [
+   "2018-04-02T20:58:25Z",
+   "Iron Mountain Incorporated",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1021860": [
+   "2018-04-02T20:58:25Z",
+   "National Oilwell Varco Inc.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1022079": [
+   "2018-04-02T20:58:25Z",
+   "Quest Diagnostics",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1024305": [
+   "2018-04-02T20:58:25Z",
+   "Coty, Inc",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1024478": [
+   "2018-04-02T20:58:25Z",
+   "Rockwell Automation Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1031296": [
+   "2018-04-02T20:58:25Z",
+   "FirstEnergy Corp",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1032208": [
+   "2018-04-02T20:58:25Z",
+   "Sempra Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "103379": [
+   "2018-04-02T20:58:25Z",
+   "V.F. Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1034054": [
+   "2018-04-02T20:58:25Z",
+   "SBA Communications",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1035002": [
+   "2018-04-02T20:58:25Z",
+   "Valero Energy",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1035267": [
+   "2018-04-02T20:58:25Z",
+   "Intuitive Surgical Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1035443": [
+   "2018-04-02T20:58:25Z",
+   "Alexandria Real Estate Equities Inc",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1037038": [
+   "2018-04-02T20:58:25Z",
+   "Polo Ralph Lauren Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1037540": [
+   "2018-04-02T20:58:25Z",
+   "Boston Properties",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1037646": [
+   "2018-04-02T20:58:25Z",
+   "Mettler Toledo",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1037868": [
+   "2018-04-02T20:58:25Z",
+   "AMETEK Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1038357": [
+   "2018-04-02T20:58:25Z",
+   "Pioneer Natural Resources",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1039101": [
+   "2018-04-02T20:58:25Z",
+   "L-3 Communications Holdings",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1039684": [
+   "2018-04-02T20:58:25Z",
+   "ONEOK",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1040971": [
+   "2018-04-02T20:58:25Z",
+   "SL Green Realty",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1041061": [
+   "2018-04-02T20:58:25Z",
+   "Yum! Brands Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "104169": [
+   "2018-04-02T20:58:25Z",
+   "Wal-Mart Stores",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1043277": [
+   "2018-04-02T20:58:25Z",
+   "C. H. Robinson Worldwide",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1043604": [
+   "2018-04-02T20:58:25Z",
+   "Juniper Networks",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "10456": [
+   "2018-04-02T20:58:25Z",
+   "Baxter International Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1045609": [
+   "2018-04-02T20:58:25Z",
+   "Prologis",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1045810": [
+   "2018-04-02T20:58:25Z",
+   "Nvidia Corporation",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1047122": [
+   "2018-04-02T20:58:25Z",
+   "Raytheon Co.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1047862": [
+   "2018-04-02T20:58:25Z",
+   "Consolidated Edison",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1048286": [
+   "2018-04-02T20:58:25Z",
+   "Marriott Int'l.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1048695": [
+   "2018-04-02T20:58:25Z",
+   "F5 Networks",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1048911": [
+   "2018-04-02T20:58:25Z",
+   "FedEx Corporation",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1050915": [
+   "2018-04-02T20:58:25Z",
+   "Quanta Services Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1051470": [
+   "2018-04-02T20:58:25Z",
+   "Crown Castle International Corp.",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1053507": [
+   "2018-04-02T20:58:25Z",
+   "American Tower Corp A",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1058090": [
+   "2018-04-02T20:58:25Z",
+   "Chipotle Mexican Grill",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1058290": [
+   "2018-04-02T20:58:25Z",
+   "Cognizant Technology Solutions",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1059556": [
+   "2018-04-02T20:58:25Z",
+   "Moody's Corp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1060391": [
+   "2018-04-02T20:58:25Z",
+   "Republic Services Inc",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "106040": [
+   "2018-04-02T20:58:25Z",
+   "Western Digital",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1063761": [
+   "2018-04-02T20:58:25Z",
+   "Simon Property Group Inc",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1065088": [
+   "2018-04-02T20:58:25Z",
+   "eBay Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1065280": [
+   "2018-04-02T20:58:25Z",
+   "Netflix Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "106535": [
+   "2018-04-02T20:58:25Z",
+   "Weyerhaeuser Corp.",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1065696": [
+   "2018-04-02T20:58:25Z",
+   "LKQ Corporation",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "106640": [
+   "2018-04-02T20:58:25Z",
+   "Whirlpool Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1067701": [
+   "2018-04-02T20:58:25Z",
+   "United Rentals, Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1070750": [
+   "2018-04-02T20:58:25Z",
+   "Host Hotels & Resorts",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1071739": [
+   "2018-04-02T20:58:25Z",
+   "Centene Corporation",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "107263": [
+   "2018-04-02T20:58:25Z",
+   "Williams Cos.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1075531": [
+   "2018-04-02T20:58:25Z",
+   "Booking Holdings Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "10795": [
+   "2018-04-02T20:58:25Z",
+   "Becton Dickinson",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1086222": [
+   "2018-04-02T20:58:25Z",
+   "Akamai Technologies Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1087423": [
+   "2018-04-02T20:58:25Z",
+   "Red Hat Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1090012": [
+   "2018-04-02T20:58:25Z",
+   "Devon Energy Corp.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1090727": [
+   "2018-04-02T20:58:25Z",
+   "United Parcel Service",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1090872": [
+   "2018-04-02T20:58:25Z",
+   "Agilent Technologies Inc",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1091667": [
+   "2018-04-02T20:58:25Z",
+   "Charter Communications",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "109198": [
+   "2018-04-02T20:58:25Z",
+   "TJX Companies Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "109380": [
+   "2018-04-02T20:58:25Z",
+   "Zions Bancorp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1097149": [
+   "2018-04-02T20:58:25Z",
+   "Align Technology",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1099219": [
+   "2018-04-02T20:58:25Z",
+   "MetLife Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1099800": [
+   "2018-04-02T20:58:25Z",
+   "Edwards Lifesciences",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1101239": [
+   "2018-04-02T20:58:25Z",
+   "Equinix",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1103982": [
+   "2018-04-02T20:58:25Z",
+   "Mondelez International",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1108524": [
+   "2018-04-02T20:58:25Z",
+   "Salesforce.com",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1109357": [
+   "2018-04-02T20:58:25Z",
+   "Exelon Corp.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1110803": [
+   "2018-04-02T20:58:25Z",
+   "Illumina Inc",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1111711": [
+   "2018-04-02T20:58:25Z",
+   "NiSource Inc.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1111928": [
+   "2018-04-02T20:58:25Z",
+   "IPG Photonics Corp.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1113169": [
+   "2018-04-02T20:58:25Z",
+   "T. Rowe Price Group",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1116132": [
+   "2018-04-02T20:58:25Z",
+   "Tapestry, Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1120193": [
+   "2018-04-02T20:58:25Z",
+   "Nasdaq, Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1121788": [
+   "2018-04-02T20:58:25Z",
+   "Garmin Ltd.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1123360": [
+   "2018-04-02T20:58:25Z",
+   "Global Payments Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1124198": [
+   "2018-04-02T20:58:25Z",
+   "Fluor Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1126328": [
+   "2018-04-02T20:58:25Z",
+   "Principal Financial Group",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1130310": [
+   "2018-04-02T20:58:25Z",
+   "CenterPoint Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1133421": [
+   "2018-04-02T20:58:25Z",
+   "Northrop Grumman Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1136869": [
+   "2018-04-02T20:58:25Z",
+   "Zimmer Biomet Holdings",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1136893": [
+   "2018-04-02T20:58:25Z",
+   "Fidelity National Information Services",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1137774": [
+   "2018-04-02T20:58:25Z",
+   "Prudential Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1138118": [
+   "2018-04-02T20:58:25Z",
+   "CBRE Group",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1141391": [
+   "2018-04-02T20:58:25Z",
+   "Mastercard Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1156375": [
+   "2018-04-02T20:58:25Z",
+   "CME Group Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1158449": [
+   "2018-04-02T20:58:25Z",
+   "Advance Auto Parts",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1163165": [
+   "2018-04-02T20:58:25Z",
+   "ConocoPhillips",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1164727": [
+   "2018-04-02T20:58:25Z",
+   "Newmont Mining Corporation",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1166691": [
+   "2018-04-02T20:58:25Z",
+   "Comcast Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1168054": [
+   "2018-04-02T20:58:25Z",
+   "Cimarex Energy",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1170010": [
+   "2018-04-02T20:58:25Z",
+   "Carmax Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1174922": [
+   "2018-04-02T20:58:25Z",
+   "Wynn Resorts Ltd",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1260221": [
+   "2018-04-02T20:58:25Z",
+   "TransDigm Group",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "12659": [
+   "2018-04-02T20:58:25Z",
+   "Block H&R",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1267238": [
+   "2018-04-02T20:58:25Z",
+   "Assurant Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1281761": [
+   "2018-04-02T20:58:25Z",
+   "Regions Financial Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1285785": [
+   "2018-04-02T20:58:25Z",
+   "The Mosaic Company",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1289490": [
+   "2018-04-02T20:58:25Z",
+   "Extra Space Storage",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "12927": [
+   "2018-04-02T20:58:25Z",
+   "Boeing Company",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1297996": [
+   "2018-04-02T20:58:25Z",
+   "Digital Realty Trust Inc",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1324404": [
+   "2018-04-02T20:58:25Z",
+   "CF Industries Holdings Inc",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1324424": [
+   "2018-04-02T20:58:25Z",
+   "Expedia Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1326160": [
+   "2018-04-02T20:58:25Z",
+   "Duke Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1339947": [
+   "2018-04-02T20:58:25Z",
+   "Viacom Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1341439": [
+   "2018-04-02T20:58:25Z",
+   "Oracle Corp.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1358071": [
+   "2018-04-02T20:58:25Z",
+   "Concho Resources",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1359841": [
+   "2018-04-02T20:58:25Z",
+   "Hanesbrands Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1365135": [
+   "2018-04-02T20:58:25Z",
+   "Western Union Co",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1374310": [
+   "2018-04-02T20:58:25Z",
+   "Cboe Global Markets",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1378946": [
+   "2018-04-02T20:58:25Z",
+   "People's United Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1393311": [
+   "2018-04-02T20:58:25Z",
+   "Public Storage",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1393612": [
+   "2018-04-02T20:58:25Z",
+   "Discover Financial Services",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1396009": [
+   "2018-04-02T20:58:25Z",
+   "Vulcan Materials",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1403161": [
+   "2018-04-02T20:58:25Z",
+   "Visa Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1403568": [
+   "2018-04-02T20:58:25Z",
+   "Ulta Beauty",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1410636": [
+   "2018-04-02T20:58:25Z",
+   "American Water Works Company Inc",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1413329": [
+   "2018-04-02T20:58:25Z",
+   "Philip Morris International",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "14272": [
+   "2018-04-02T20:58:25Z",
+   "Bristol-Myers Squibb",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1437107": [
+   "2018-04-02T20:58:25Z",
+   "Discovery Inc. Class C",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1442145": [
+   "2018-04-02T20:58:25Z",
+   "Verisk Analytics",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1467373": [
+   "2018-04-02T20:58:25Z",
+   "Accenture plc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1467858": [
+   "2018-04-02T20:58:25Z",
+   "General Motors",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1478242": [
+   "2018-04-02T20:58:25Z",
+   "IQVIA Holdings Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1489393": [
+   "2018-04-02T20:58:25Z",
+   "LyondellBasell",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1492633": [
+   "2018-04-02T20:58:25Z",
+   "Nielsen Holdings",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1501585": [
+   "2018-04-02T20:58:25Z",
+   "Huntington Ingalls Industries",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1506307": [
+   "2018-04-02T20:58:25Z",
+   "Kinder Morgan",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1510295": [
+   "2018-04-02T20:58:25Z",
+   "Marathon Petroleum",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1513761": [
+   "2018-04-02T20:58:25Z",
+   "Norwegian Cruise Line",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1521332": [
+   "2018-04-02T20:58:25Z",
+   "Aptiv Plc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1524472": [
+   "2018-04-02T20:58:25Z",
+   "Xylem Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1526520": [
+   "2018-04-02T20:58:25Z",
+   "TripAdvisor",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1534701": [
+   "2018-04-02T20:58:25Z",
+   "Phillips 66",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1551152": [
+   "2018-04-02T20:58:25Z",
+   "AbbVie Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1551182": [
+   "2018-04-02T20:58:25Z",
+   "Eaton Corporation",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1555280": [
+   "2018-04-02T20:58:25Z",
+   "Zoetis",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1571949": [
+   "2018-04-02T20:58:25Z",
+   "Intercontinental Exchange",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1578845": [
+   "2018-04-02T20:58:25Z",
+   "Allergan, Plc",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1579241": [
+   "2018-04-02T20:58:25Z",
+   "Allegion",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1585364": [
+   "2018-04-02T20:58:25Z",
+   "Perrigo",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1585689": [
+   "2018-04-02T20:58:25Z",
+   "Hilton Worldwide Holdings Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1601712": [
+   "2018-04-02T20:58:25Z",
+   "Synchrony Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1604778": [
+   "2018-04-02T20:58:25Z",
+   "Qorvo",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1613103": [
+   "2018-04-02T20:58:25Z",
+   "Medtronic plc",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1618921": [
+   "2018-04-02T20:58:25Z",
+   "Walgreens Boots Alliance",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1633917": [
+   "2018-04-02T20:58:25Z",
+   "PayPal",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1637459": [
+   "2018-04-02T20:58:25Z",
+   "Kraft Heinz Co",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1645590": [
+   "2018-04-02T20:58:25Z",
+   "Hewlett Packard Enterprise",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1659166": [
+   "2018-04-02T20:58:25Z",
+   "Fortive Corp",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "16732": [
+   "2018-04-02T20:58:25Z",
+   "Campbell Soup",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1685040": [
+   "2018-04-02T20:58:25Z",
+   "Brighthouse Financial Inc",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1688568": [
+   "2018-04-02T20:58:25Z",
+   "DXC Technology",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "16918": [
+   "2018-04-02T20:58:25Z",
+   "Constellation Brands",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "1800": [
+   "2018-04-02T20:58:25Z",
+   "Abbott Laboratories",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "18230": [
+   "2018-04-02T20:58:25Z",
+   "Caterpillar Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "19617": [
+   "2018-04-02T20:58:25Z",
+   "JPMorgan Chase & Co.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "200406": [
+   "2018-04-02T20:58:25Z",
+   "Johnson & Johnson",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "20286": [
+   "2018-04-02T20:58:25Z",
+   "Cincinnati Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "203527": [
+   "2018-04-02T20:58:25Z",
+   "Varian Medical Systems",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "21076": [
+   "2018-04-02T20:58:25Z",
+   "The Clorox Company",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "21344": [
+   "2018-04-02T20:58:25Z",
+   "Coca-Cola Company (The)",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "21665": [
+   "2018-04-02T20:58:25Z",
+   "Colgate-Palmolive",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "217346": [
+   "2018-04-02T20:58:25Z",
+   "Textron Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "23217": [
+   "2018-04-02T20:58:25Z",
+   "Conagra Brands",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "24545": [
+   "2018-04-02T20:58:25Z",
+   "Molson Coors Brewing Company",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "24741": [
+   "2018-04-02T20:58:25Z",
+   "Corning Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "2488": [
+   "2018-04-02T20:58:25Z",
+   "Advanced Micro Devices Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "26172": [
+   "2018-04-02T20:58:25Z",
+   "Cummins Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "27419": [
+   "2018-04-02T20:58:25Z",
+   "Target Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "277135": [
+   "2018-04-02T20:58:25Z",
+   "Grainger (W.W.) Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "277948": [
+   "2018-04-02T20:58:25Z",
+   "CSX Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "27904": [
+   "2018-04-02T20:58:25Z",
+   "Delta Air Lines Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "28412": [
+   "2018-04-02T20:58:25Z",
+   "Comerica Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "29534": [
+   "2018-04-02T20:58:25Z",
+   "Dollar General",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "2969": [
+   "2018-04-02T20:58:25Z",
+   "Air Products & Chemicals Inc",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "29905": [
+   "2018-04-02T20:58:25Z",
+   "Dover Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "29989": [
+   "2018-04-02T20:58:25Z",
+   "Omnicom Group",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "30625": [
+   "2018-04-02T20:58:25Z",
+   "Flowserve Corporation",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "310158": [
+   "2018-04-02T20:58:25Z",
+   "Merck & Co.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "310764": [
+   "2018-04-02T20:58:25Z",
+   "Stryker Corp.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "313616": [
+   "2018-04-02T20:58:25Z",
+   "Danaher Corp.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "313927": [
+   "2018-04-02T20:58:25Z",
+   "Church & Dwight",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "31462": [
+   "2018-04-02T20:58:25Z",
+   "Ecolab Inc.",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "315189": [
+   "2018-04-02T20:58:25Z",
+   "Deere & Co.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "315213": [
+   "2018-04-02T20:58:25Z",
+   "Robert Half International",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "315293": [
+   "2018-04-02T20:58:25Z",
+   "Aon plc",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "316709": [
+   "2018-04-02T20:58:25Z",
+   "Charles Schwab Corporation",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "318154": [
+   "2018-04-02T20:58:25Z",
+   "Amgen Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "319201": [
+   "2018-04-02T20:58:25Z",
+   "KLA-Tencor Corp.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "320187": [
+   "2018-04-02T20:58:25Z",
+   "Nike",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "320193": [
+   "2018-04-02T20:58:25Z",
+   "Apple Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "32604": [
+   "2018-04-02T20:58:25Z",
+   "Emerson Electric Company",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "33185": [
+   "2018-04-02T20:58:25Z",
+   "Equifax Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "34903": [
+   "2018-04-02T20:58:25Z",
+   "Federal Realty Investment Trust",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "352541": [
+   "2018-04-02T20:58:25Z",
+   "Alliant Energy Corp",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "352915": [
+   "2018-04-02T20:58:25Z",
+   "Universal Health Services, Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "354190": [
+   "2018-04-02T20:58:25Z",
+   "Arthur J. Gallagher & Co.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "354908": [
+   "2018-04-02T20:58:25Z",
+   "FLIR Systems",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "354950": [
+   "2018-04-02T20:58:25Z",
+   "Home Depot",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "35527": [
+   "2018-04-02T20:58:25Z",
+   "Fifth Third Bancorp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "36104": [
+   "2018-04-02T20:58:25Z",
+   "U.S. Bancorp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "36270": [
+   "2018-04-02T20:58:25Z",
+   "M&T Bank Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "37785": [
+   "2018-04-02T20:58:25Z",
+   "FMC Corporation",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "37996": [
+   "2018-04-02T20:58:25Z",
+   "Ford Motor",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "38777": [
+   "2018-04-02T20:58:25Z",
+   "Franklin Resources",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "40533": [
+   "2018-04-02T20:58:25Z",
+   "General Dynamics",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "40545": [
+   "2018-04-02T20:58:25Z",
+   "General Electric",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "40704": [
+   "2018-04-02T20:58:25Z",
+   "General Mills",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "40987": [
+   "2018-04-02T20:58:25Z",
+   "Genuine Parts",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "4127": [
+   "2018-04-02T20:58:25Z",
+   "Skyworks Solutions",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "42582": [
+   "2018-04-02T20:58:25Z",
+   "Goodyear Tire & Rubber",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "4447": [
+   "2018-04-02T20:58:25Z",
+   "Hess Corporation",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "45012": [
+   "2018-04-02T20:58:25Z",
+   "Halliburton Co.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "46080": [
+   "2018-04-02T20:58:25Z",
+   "Hasbro Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "46765": [
+   "2018-04-02T20:58:25Z",
+   "Helmerich & Payne",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "47111": [
+   "2018-04-02T20:58:25Z",
+   "The Hershey Company",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "47217": [
+   "2018-04-02T20:58:25Z",
+   "HP Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "48465": [
+   "2018-04-02T20:58:25Z",
+   "Hormel Foods Corp.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "4904": [
+   "2018-04-02T20:58:25Z",
+   "American Electric Power",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "49071": [
+   "2018-04-02T20:58:25Z",
+   "Humana Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "49196": [
+   "2018-04-02T20:58:25Z",
+   "Huntington Bancshares",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "4962": [
+   "2018-04-02T20:58:25Z",
+   "American Express Co",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "4977": [
+   "2018-04-02T20:58:25Z",
+   "AFLAC Inc",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "49826": [
+   "2018-04-02T20:58:25Z",
+   "Illinois Tool Works",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "50863": [
+   "2018-04-02T20:58:25Z",
+   "Intel Corp.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "51143": [
+   "2018-04-02T20:58:25Z",
+   "International Business Machines",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "51253": [
+   "2018-04-02T20:58:25Z",
+   "Intl Flavors & Fragrances",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "51434": [
+   "2018-04-02T20:58:25Z",
+   "International Paper",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "51644": [
+   "2018-04-02T20:58:25Z",
+   "Interpublic Group",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "5272": [
+   "2018-04-02T20:58:25Z",
+   "American International Group, Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "54480": [
+   "2018-04-02T20:58:25Z",
+   "Kansas City Southern",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "55067": [
+   "2018-04-02T20:58:25Z",
+   "Kellogg Co.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "5513": [
+   "2018-04-02T20:58:25Z",
+   "Unum Group",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "55785": [
+   "2018-04-02T20:58:25Z",
+   "Kimberly-Clark",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "56873": [
+   "2018-04-02T20:58:25Z",
+   "Kroger Co.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "58492": [
+   "2018-04-02T20:58:25Z",
+   "Leggett & Platt",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "59478": [
+   "2018-04-02T20:58:25Z",
+   "Lilly (Eli) & Co.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "59558": [
+   "2018-04-02T20:58:25Z",
+   "Lincoln National",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "60086": [
+   "2018-04-02T20:58:25Z",
+   "Loews Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "60667": [
+   "2018-04-02T20:58:25Z",
+   "Lowe's Cos.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "6201": [
+   "2018-04-02T20:58:25Z",
+   "American Airlines Group",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "6281": [
+   "2018-04-02T20:58:25Z",
+   "Analog Devices, Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "62996": [
+   "2018-04-02T20:58:25Z",
+   "Masco Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "63276": [
+   "2018-04-02T20:58:25Z",
+   "Mattel Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "63754": [
+   "2018-04-02T20:58:25Z",
+   "McCormick & Co.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "63908": [
+   "2018-04-02T20:58:25Z",
+   "McDonald's Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "64040": [
+   "2018-04-02T20:58:25Z",
+   "S&P Global, Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "64803": [
+   "2018-04-02T20:58:25Z",
+   "CVS Health",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "65984": [
+   "2018-04-02T20:58:25Z",
+   "Entergy Corp.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "66740": [
+   "2018-04-02T20:58:25Z",
+   "3M Company",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "68505": [
+   "2018-04-02T20:58:25Z",
+   "Motorola Solutions Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "6951": [
+   "2018-04-02T20:58:25Z",
+   "Applied Materials Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "702165": [
+   "2018-04-02T20:58:25Z",
+   "Norfolk Southern Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "707549": [
+   "2018-04-02T20:58:25Z",
+   "Lam Research",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "7084": [
+   "2018-04-02T20:58:25Z",
+   "Archer-Daniels-Midland Co",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "70858": [
+   "2018-04-02T20:58:25Z",
+   "Bank of America Corp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "711404": [
+   "2018-04-02T20:58:25Z",
+   "The Cooper Companies",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "712515": [
+   "2018-04-02T20:58:25Z",
+   "Electronic Arts",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "713676": [
+   "2018-04-02T20:58:25Z",
+   "PNC Financial Services",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "715957": [
+   "2018-04-02T20:58:25Z",
+   "Dominion Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "718877": [
+   "2018-04-02T20:58:25Z",
+   "Activision Blizzard",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "719739": [
+   "2018-04-02T20:58:25Z",
+   "SVB Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "720005": [
+   "2018-04-02T20:58:25Z",
+   "Raymond James Financial Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "721371": [
+   "2018-04-02T20:58:25Z",
+   "Cardinal Health Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "721683": [
+   "2018-04-02T20:58:25Z",
+   "Total System Services",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "72207": [
+   "2018-04-02T20:58:25Z",
+   "Noble Energy Inc",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "723125": [
+   "2018-04-02T20:58:25Z",
+   "Micron Technology",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "723254": [
+   "2018-04-02T20:58:25Z",
+   "Cintas Corporation",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "72333": [
+   "2018-04-02T20:58:25Z",
+   "Nordstrom",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "723531": [
+   "2018-04-02T20:58:25Z",
+   "Paychex Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "726728": [
+   "2018-04-02T20:58:25Z",
+   "Realty Income Corporation",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "72741": [
+   "2018-04-02T20:58:25Z",
+   "Eversource Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "728535": [
+   "2018-04-02T20:58:25Z",
+   "J. B. Hunt Transport Services",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "72903": [
+   "2018-04-02T20:58:25Z",
+   "Xcel Energy Inc",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "72971": [
+   "2018-04-02T20:58:25Z",
+   "Wells Fargo",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "73124": [
+   "2018-04-02T20:58:25Z",
+   "Northern Trust Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "731766": [
+   "2018-04-02T20:58:25Z",
+   "United Health Group Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "732712": [
+   "2018-04-02T20:58:25Z",
+   "Verizon Communications",
+   "Telecommunication Services",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "732717": [
+   "2018-04-02T20:58:25Z",
+   "AT&T Inc.",
+   "Telecommunication Services",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "73309": [
+   "2018-04-02T20:58:25Z",
+   "Nucor Corp.",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "740260": [
+   "2018-04-02T20:58:25Z",
+   "Ventas Inc",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "74208": [
+   "2018-04-02T20:58:25Z",
+   "UDR Inc",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "743988": [
+   "2018-04-02T20:58:25Z",
+   "Xilinx Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "745732": [
+   "2018-04-02T20:58:25Z",
+   "Ross Stores",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "746515": [
+   "2018-04-02T20:58:25Z",
+   "Expeditors International",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "749251": [
+   "2018-04-02T20:58:25Z",
+   "Gartner Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "753308": [
+   "2018-04-02T20:58:25Z",
+   "NextEra Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "75362": [
+   "2018-04-02T20:58:25Z",
+   "PACCAR Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "75677": [
+   "2018-04-02T20:58:25Z",
+   "Packaging Corporation of America",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "759944": [
+   "2018-04-02T20:58:25Z",
+   "Citizens Financial Group",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "76334": [
+   "2018-04-02T20:58:25Z",
+   "Parker-Hannifin",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "764180": [
+   "2018-04-02T20:58:25Z",
+   "Altria Group Inc",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "764478": [
+   "2018-04-02T20:58:25Z",
+   "Best Buy Co. Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "764622": [
+   "2018-04-02T20:58:25Z",
+   "Pinnacle West Capital",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "766421": [
+   "2018-04-02T20:58:25Z",
+   "Alaska Air Group Inc",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "766704": [
+   "2018-04-02T20:58:25Z",
+   "Welltower Inc.",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "769397": [
+   "2018-04-02T20:58:25Z",
+   "Autodesk Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "77360": [
+   "2018-04-02T20:58:25Z",
+   "Pentair Ltd.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "773840": [
+   "2018-04-02T20:58:25Z",
+   "Honeywell Int'l Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "77476": [
+   "2018-04-02T20:58:25Z",
+   "PepsiCo Inc.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "78003": [
+   "2018-04-02T20:58:25Z",
+   "Pfizer Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "78239": [
+   "2018-04-02T20:58:25Z",
+   "PVH Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "783280": [
+   "2018-04-02T20:58:25Z",
+   "Duke Realty Corp",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "783325": [
+   "2018-04-02T20:58:25Z",
+   "Wec Energy Group Inc",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "788784": [
+   "2018-04-02T20:58:25Z",
+   "Public Serv. Enterprise Inc.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "789019": [
+   "2018-04-02T20:58:25Z",
+   "Microsoft Corp.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "789570": [
+   "2018-04-02T20:58:25Z",
+   "MGM Resorts International",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "793952": [
+   "2018-04-02T20:58:25Z",
+   "Harley-Davidson",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "794367": [
+   "2018-04-02T20:58:25Z",
+   "Macy's Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "796343": [
+   "2018-04-02T20:58:25Z",
+   "Adobe Systems Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "797468": [
+   "2018-04-02T20:58:25Z",
+   "Occidental Petroleum",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "798354": [
+   "2018-04-02T20:58:25Z",
+   "Fiserv Inc",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "79879": [
+   "2018-04-02T20:58:25Z",
+   "PPG Industries",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "80424": [
+   "2018-04-02T20:58:25Z",
+   "Procter & Gamble",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "804328": [
+   "2018-04-02T20:58:25Z",
+   "QUALCOMM Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "804753": [
+   "2018-04-02T20:58:25Z",
+   "Cerner",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "80661": [
+   "2018-04-02T20:58:25Z",
+   "Progressive Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "811156": [
+   "2018-04-02T20:58:25Z",
+   "CMS Energy",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "813672": [
+   "2018-04-02T20:58:25Z",
+   "Cadence Design Systems",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "814453": [
+   "2018-04-02T20:58:25Z",
+   "Newell Brands",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "815097": [
+   "2018-04-02T20:58:25Z",
+   "Carnival Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "815556": [
+   "2018-04-02T20:58:25Z",
+   "Fastenal Co",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "816284": [
+   "2018-04-02T20:58:25Z",
+   "Celgene Corp.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "818479": [
+   "2018-04-02T20:58:25Z",
+   "Dentsply Sirona",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "820027": [
+   "2018-04-02T20:58:25Z",
+   "Ameriprise Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "820313": [
+   "2018-04-02T20:58:25Z",
+   "Amphenol Corp",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "821189": [
+   "2018-04-02T20:58:25Z",
+   "EOG Resources",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "822416": [
+   "2018-04-02T20:58:25Z",
+   "Pulte Homes Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "823768": [
+   "2018-04-02T20:58:25Z",
+   "Waste Management Inc.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "827052": [
+   "2018-04-02T20:58:25Z",
+   "Edison Int'l",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "827054": [
+   "2018-04-02T20:58:25Z",
+   "Microchip Technology",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "829224": [
+   "2018-04-02T20:58:25Z",
+   "Starbucks Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "831001": [
+   "2018-04-02T20:58:25Z",
+   "Citigroup Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "831259": [
+   "2018-04-02T20:58:25Z",
+   "Freeport-McMoRan Inc.",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "833444": [
+   "2018-04-02T20:58:25Z",
+   "Johnson Controls International",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "850209": [
+   "2018-04-02T20:58:25Z",
+   "Foot Locker Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "851968": [
+   "2018-04-02T20:58:25Z",
+   "Mohawk Industries",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "858877": [
+   "2018-04-02T20:58:25Z",
+   "Cisco Systems",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "859737": [
+   "2018-04-02T20:58:25Z",
+   "Hologic",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "860730": [
+   "2018-04-02T20:58:25Z",
+   "HCA Holdings",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "86312": [
+   "2018-04-02T20:58:25Z",
+   "The Travelers Companies Inc.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "865752": [
+   "2018-04-02T20:58:25Z",
+   "Monster Beverage",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "866787": [
+   "2018-04-02T20:58:25Z",
+   "AutoZone Inc",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "8670": [
+   "2018-04-02T20:58:25Z",
+   "Automatic Data Processing",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "872589": [
+   "2018-04-02T20:58:25Z",
+   "Regeneron",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "87347": [
+   "2018-04-02T20:58:25Z",
+   "Schlumberger Ltd.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "874716": [
+   "2018-04-02T20:58:25Z",
+   "IDEXX Laboratories",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "874761": [
+   "2018-04-02T20:58:25Z",
+   "AES Corp",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "874766": [
+   "2018-04-02T20:58:25Z",
+   "Hartford Financial Svc.Gp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "875045": [
+   "2018-04-02T20:58:25Z",
+   "Biogen Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "875320": [
+   "2018-04-02T20:58:25Z",
+   "Vertex Pharmaceuticals Inc",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "877890": [
+   "2018-04-02T20:58:25Z",
+   "Citrix Systems",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "879101": [
+   "2018-04-02T20:58:25Z",
+   "Kimco Realty",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "879169": [
+   "2018-04-02T20:58:25Z",
+   "Incyte",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "8818": [
+   "2018-04-02T20:58:25Z",
+   "Avery Dennison Corp",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "882095": [
+   "2018-04-02T20:58:25Z",
+   "Gilead Sciences",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "882184": [
+   "2018-04-02T20:58:25Z",
+   "D. R. Horton",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "882835": [
+   "2018-04-02T20:58:25Z",
+   "Roper Technologies",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "883241": [
+   "2018-04-02T20:58:25Z",
+   "Synopsys Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "884887": [
+   "2018-04-02T20:58:25Z",
+   "Royal Caribbean Cruises Ltd",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "885639": [
+   "2018-04-02T20:58:25Z",
+   "Kohl's Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "885725": [
+   "2018-04-02T20:58:25Z",
+   "Boston Scientific",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "886982": [
+   "2018-04-02T20:58:25Z",
+   "Goldman Sachs Group",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "895421": [
+   "2018-04-02T20:58:25Z",
+   "Morgan Stanley",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "896159": [
+   "2018-04-02T20:58:25Z",
+   "Chubb Limited",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "896878": [
+   "2018-04-02T20:58:25Z",
+   "Intuit Inc.",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "89800": [
+   "2018-04-02T20:58:25Z",
+   "Sherwin-Williams",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "898173": [
+   "2018-04-02T20:58:25Z",
+   "O'Reilly Automotive",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "899051": [
+   "2018-04-02T20:58:25Z",
+   "Allstate Corp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "899689": [
+   "2018-04-02T20:58:25Z",
+   "Vornado Realty Trust",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "899866": [
+   "2018-04-02T20:58:25Z",
+   "Alexion Pharmaceuticals",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "906709": [
+   "2018-04-02T20:58:25Z",
+   "Nektar Therapeutics",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "908255": [
+   "2018-04-02T20:58:25Z",
+   "BorgWarner",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "909832": [
+   "2018-04-02T20:58:25Z",
+   "Costco Wholesale Corp.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "910606": [
+   "2018-04-02T20:58:25Z",
+   "Regency Centers Corporation",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "91142": [
+   "2018-04-02T20:58:25Z",
+   "A.O. Smith Corp",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "912242": [
+   "2018-04-02T20:58:25Z",
+   "Macerich",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "912595": [
+   "2018-04-02T20:58:25Z",
+   "Mid-America Apartments",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "91419": [
+   "2018-04-02T20:58:25Z",
+   "JM Smucker",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "914208": [
+   "2018-04-02T20:58:25Z",
+   "Invesco Ltd.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "91440": [
+   "2018-04-02T20:58:25Z",
+   "Snap-On Inc.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "915389": [
+   "2018-04-02T20:58:25Z",
+   "Eastman Chemical",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "91576": [
+   "2018-04-02T20:58:25Z",
+   "KeyCorp",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "915912": [
+   "2018-04-02T20:58:25Z",
+   "AvalonBay Communities, Inc.",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "915913": [
+   "2018-04-02T20:58:25Z",
+   "Albemarle Corp",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "916076": [
+   "2018-04-02T20:58:25Z",
+   "Martin Marietta Materials",
+   "Materials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "916365": [
+   "2018-04-02T20:58:25Z",
+   "Tractor Supply Company",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "920148": [
+   "2018-04-02T20:58:25Z",
+   "Laboratory Corp. of America Holding",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "920522": [
+   "2018-04-02T20:58:25Z",
+   "Essex Property Trust, Inc.",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "920760": [
+   "2018-04-02T20:58:25Z",
+   "Lennar Corp.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "92122": [
+   "2018-04-02T20:58:25Z",
+   "Southern Co.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "922224": [
+   "2018-04-02T20:58:25Z",
+   "PPL Corp.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "922864": [
+   "2018-04-02T20:58:25Z",
+   "Apartment Investment & Management",
+   "Real Estate",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "92380": [
+   "2018-04-02T20:58:25Z",
+   "Southwest Airlines",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "927066": [
+   "2018-04-02T20:58:25Z",
+   "DaVita Inc.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "927628": [
+   "2018-04-02T20:58:25Z",
+   "Capital One Financial",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "927653": [
+   "2018-04-02T20:58:25Z",
+   "McKesson Corp.",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "93410": [
+   "2018-04-02T20:58:25Z",
+   "Chevron Corp.",
+   "Energy",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "93556": [
+   "2018-04-02T20:58:25Z",
+   "Stanley Black & Decker",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "935703": [
+   "2018-04-02T20:58:25Z",
+   "Dollar Tree",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "936340": [
+   "2018-04-02T20:58:25Z",
+   "DTE Energy Co.",
+   "Utilities",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "936468": [
+   "2018-04-02T20:58:25Z",
+   "Lockheed Martin Corp.",
+   "Industrials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "93751": [
+   "2018-04-02T20:58:25Z",
+   "State Street Corp.",
+   "Financials",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "940944": [
+   "2018-04-02T20:58:25Z",
+   "Darden Restaurants",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "943819": [
+   "2018-04-02T20:58:25Z",
+   "ResMed",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "946581": [
+   "2018-04-02T20:58:25Z",
+   "Take-Two Interactive",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "96021": [
+   "2018-04-02T20:58:25Z",
+   "Sysco Corp.",
+   "Consumer Staples",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "97476": [
+   "2018-04-02T20:58:25Z",
+   "Texas Instruments",
+   "Information Technology",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "97745": [
+   "2018-04-02T20:58:25Z",
+   "Thermo Fisher Scientific",
+   "Health Care",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ],
+  "98246": [
+   "2018-04-02T20:58:25Z",
+   "Tiffany & Co.",
+   "Consumer Discretionary",
+   "5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6"
+  ]
+ },
+ "sha256": "188659fc8b5d8bed325ee906dab17e53df357789707baa97e89f612172f2269d",
+ "url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6/data/constituents.csv"
+}

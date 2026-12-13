@@ -7,25 +7,28 @@ D=Path('lab104/out')
 def save(name,x):
  (out/name).write_text(json.dumps(x,indent=1,sort_keys=True))
 import requests
-for y in ['2018','2024']:
- url='https://api.github.com/repos/datasets/s-and-p-500-companies/commits'
- r=requests.get(url,params=dict(path='data/constituents.csv',until=y+'-09-30T23:59:59Z',per_page=1),timeout=45)
- print(r.status_code)
- if not r.ok or not r.json():continue
- t=r.json()[0]
- link='https://raw.githubusercontent.com/datasets/s-and-p-500-companies/'+t['sha']+'/data/constituents.csv'
- raw=requests.get(link,timeout=45)
- raw.raise_for_status()
- dt=t['commit']['committer']['date']
- rows=list(csv.DictReader(raw.content.decode('utf-8-sig').splitlines()))
- print(dt,rows[:1])
- ids=[r for r in csv.DictReader(open('lab62/results/identity.csv')) if r['proxy']=='True' and r['year']==y]
- a={}
- for r in ids:
-  c=str(int(r['cik']))
-  pool=[v for v in rows if v['Symbol']==r['ticker'] and (not v.get('CIK') or str(int(v['CIK']))==c)]
-  if len(pool)!=1:continue
-  v=pool[0]
-  a[c]=[dt,v.get('Security') or v.get('Name'),v.get('GICS Sector') or v.get('Sector'),t['sha']]
- print(len(a))
- save(y+'.json',dict(url=link,sha256=hashlib.sha256(raw.content).hexdigest(),data=a))
+def read(k):return json.load(open(D/(k+'.json')))
+def get(url):
+ r=requests.get(url,timeout=90)
+ print(url,r.status_code)
+ r.raise_for_status()
+ return r
+def fda():
+ for y in ['2018','2024']:
+  for typ in ['drug','device','food']:
+   k=typ+y
+   try:
+    n=read(k)['meta']['results']['total']
+    a=[]
+    for start in range(0,n,500):
+     d=get(f'https://api.fda.gov/{typ}/enforcement.json?search=report_date:[{y}1001+TO+{y}1231]&limit=500&skip={start}&sort=recall_number:asc').json()
+     assert d['meta']['results']['total']==n
+     a.extend(d['results'])
+    assert len(a)==n==len(set(r['recall_number'] for r in a))
+    with gzip.open(out/(k+'.csv.gz'),'wt') as b:
+     w=csv.DictWriter(b,fieldnames='event_id recall_number report_date recall_initiation_date classification recalling_firm reason_for_recall'.split(),extrasaction='ignore')
+     w.writeheader()
+     w.writerows(a)
+    save(k+'_summary',dict(records=n,events=len(set(r['event_id'] for r in a)),firms=len(set(r['recalling_firm'] for r in a))))
+   except Exception as e: print(k,repr(e)[:150])
+fda()

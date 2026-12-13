@@ -1,0 +1,29 @@
+name: SLX33 research diagnostics (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx33-20261212']
+    paths: ['.github/workflows/slx33-diagnostics.yml']
+permissions:
+  contents: write
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab32/results.sha
+          python lab33/pilot.py
+          python lab33/regional.py
+          sha256sum -c lab32/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab33/pilot_diagnostics.json lab33/regional.json
+          git commit -m 'Seal SLX33 source and regional research diagnostics'
+          git fetch origin refs/heads/research/pqm-signal-lab-slx33-20261212
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx33-20261212

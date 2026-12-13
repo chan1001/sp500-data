@@ -1,2 +1,1 @@
-SLX151 addendum: off.py/off.json completed. Month-end LOCK requested next target zero and SPY below MA200 produced identical switches and results all three scenarios. No independent signal. Preserve A, test exposure restoration only. No official changes.
-Through SLX148 plus same timing controls in lab148/controls.py and controls.json. Read REPORT.md. OCF beats SPY 5/5 but matched momentum only 2/5, both 2023. No promotion, no parameter search. Keep A and observe fixed challenger.
+SLX154. Read lab154/REPORT.md. Early bear stress reverses stock floor case. Keep baseline; avoid more tuning. Frozen rules and tasks unchanged.

@@ -1,0 +1,29 @@
+name: SLX35 insider data pilot (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx35-20261212']
+    paths: ['.github/workflows/slx35-pilot.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install pandas==2.2.3 numpy==2.3.5
+          sha256sum -c lab28/frozen.sha
+          python lab35/pilot.py
+          sha256sum -c lab28/frozen.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab35/results
+          git commit -m 'Seal two-quarter SEC Form345 pilot'
+          git fetch origin refs/heads/research/pqm-signal-lab-slx35-20261212
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx35-20261212

@@ -1,0 +1,327 @@
+{
+  "status": "ALIAS_RECONCILIATION_NOT_FORMULA_CERTIFICATION",
+  "config_records": 11500,
+  "nav_columns": 3931,
+  "total": 15431,
+  "record_status": {
+    "UNRESOLVED": 874,
+    "ALIAS_ONLY": 13006,
+    "PARTIAL_ALIAS": 1548,
+    "CONTEXT_ONLY": 3
+  },
+  "unique_source_field_tokens": 6306,
+  "unresolved_source_field_tokens": 463,
+  "structural_queue": 73,
+  "registry_count": 94,
+  "registry_with_alias_leads": 68,
+  "registry_without_alias_leads": [
+    "A10",
+    "A11",
+    "C11",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "P18",
+    "P19",
+    "P21",
+    "R02",
+    "R04",
+    "R10",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
+  ],
+  "links": {
+    "P08": 64,
+    "P09": 64,
+    "P05": 2342,
+    "P11": 14,
+    "C01": 2818,
+    "P15": 146,
+    "C07": 1864,
+    "P01": 2328,
+    "C09": 48,
+    "C06": 722,
+    "A01": 1147,
+    "P14": 25,
+    "R01": 1700,
+    "C10": 2075,
+    "P07": 117,
+    "P22": 20,
+    "R03": 51,
+    "C13": 336,
+    "P02": 1476,
+    "A07": 171,
+    "A03": 314,
+    "A08": 135,
+    "A05": 478,
+    "A02": 724,
+    "A04": 1138,
+    "R06": 415,
+    "R05": 152,
+    "C04": 162,
+    "C12": 4,
+    "F10": 210,
+    "F22": 2,
+    "R09": 146,
+    "A09": 931,
+    "C03": 4586,
+    "F07": 73,
+    "F04": 1274,
+    "F23": 359,
+    "F03": 45,
+    "F01": 45,
+    "F06": 197,
+    "F08": 8,
+    "F09": 8,
+    "F02": 8,
+    "F05": 509,
+    "F11": 20,
+    "F12": 92,
+    "F15": 72,
+    "P03": 159,
+    "F13": 72,
+    "F14": 72,
+    "F16": 32,
+    "F17": 564,
+    "A06": 240,
+    "P16": 592,
+    "C08": 382,
+    "C05": 735,
+    "P06": 152,
+    "C02": 353,
+    "P13": 60,
+    "P04": 962,
+    "P10": 56,
+    "P12": 56,
+    "R07": 27,
+    "R08": 27,
+    "P17": 21,
+    "P20": 25,
+    "R11": 6,
+    "R12": 10
+  },
+  "largest_unresolved": [
+    {
+      "path": "lab21/results/result.json",
+      "field": "equity",
+      "label": "price",
+      "records": 166
+    },
+    {
+      "path": "evidence/slx15e_cash_sensitivity_20261212.json",
+      "field": "mode",
+      "label": "quarter",
+      "records": 144
+    },
+    {
+      "path": "evidence/slx15c_quarterly_full_universe_20261212.json",
+      "field": "method",
+      "label": "veto",
+      "records": 96
+    },
+    {
+      "path": "evidence/slx08_reserve_competition_20261212.json",
+      "field": "equity",
+      "label": "raw6m25",
+      "records": 90
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G0",
+      "records": 69
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "equity",
+      "label": "broad30_25",
+      "records": 60
+    },
+    {
+      "path": "evidence/slx07_portfolio_gold_stress_20261212.json",
+      "field": "equity",
+      "label": "raw6m25",
+      "records": 58
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G0",
+      "records": 56
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G1",
+      "records": 56
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G2",
+      "records": 56
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G3",
+      "records": 56
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G4",
+      "records": 56
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "gold",
+      "label": "G5",
+      "records": 56
+    },
+    {
+      "path": "lab22/results/result.json",
+      "field": "model",
+      "label": "invvol",
+      "records": 42
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "equity",
+      "label": "cash75",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "equity",
+      "label": "raw25",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx05a_diversification_stress_20261212.json",
+      "field": "equity",
+      "label": "raw6m25",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx14a_annual_changes_20261212.json",
+      "field": "method",
+      "label": "veto20",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx14a_annual_changes_20261212.json",
+      "field": "method",
+      "label": "veto_full",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx15b_annual_full_universe_20261212.json",
+      "field": "method",
+      "label": "veto",
+      "records": 24
+    },
+    {
+      "path": "evidence/slx08_reserve_competition_20261212.json",
+      "field": "model",
+      "label": "bond50",
+      "records": 22
+    },
+    {
+      "path": "evidence/slx02_common_gate_20261211.json",
+      "field": "arm",
+      "label": "original",
+      "records": 21
+    },
+    {
+      "path": "evidence/slx07_long_gold_signals_20261212.json",
+      "field": "model",
+      "label": "fixed",
+      "records": 20
+    },
+    {
+      "path": "evidence/slx07_long_gold_signals_20261212.json",
+      "field": "model",
+      "label": "ma10",
+      "records": 20
+    },
+    {
+      "path": "evidence/slx07_long_gold_signals_20261212.json",
+      "field": "model",
+      "label": "ma_dd",
+      "records": 20
+    },
+    {
+      "path": "evidence/slx02_common_gate_20261211.json",
+      "field": "arm",
+      "label": "gate",
+      "records": 18
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G1",
+      "records": 18
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G2",
+      "records": 18
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G3",
+      "records": 18
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G4",
+      "records": 18
+    },
+    {
+      "path": "evidence/slx04_multilayer_factorial_20261212.json",
+      "field": "gold",
+      "label": "G5",
+      "records": 18
+    },
+    {
+      "path": "evidence/sl04b3b4_paired_daily_20261211.json",
+      "field": "model",
+      "label": "low_beta",
+      "records": 16
+    },
+    {
+      "path": "evidence/slx07_portfolio_gold_stress_20261212.json",
+      "field": "gold",
+      "label": "G4",
+      "records": 16
+    },
+    {
+      "path": "evidence/slx07_portfolio_gold_stress_20261212.json",
+      "field": "gold",
+      "label": "G4_ma200",
+      "records": 16
+    },
+    {
+      "path": "evidence/slx07_portfolio_gold_stress_20261212.json",
+      "field": "gold",
+      "label": "G4_weekly_ma200",
+      "records": 16
+    }
+  ]
+}

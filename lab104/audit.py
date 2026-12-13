@@ -5,7 +5,7 @@ out.mkdir(exist_ok=True)
 def save(name,x):
  (out/name).write_text(json.dumps(x,indent=1,sort_keys=True))
 def get(url,**kw):
- r=requests.get(url,timeout=90,**kw)
+ r=requests.get(url,timeout=200,**kw)
  print(url,r.status_code)
  r.raise_for_status()
  return r
@@ -41,15 +41,64 @@ for row in read('uva')['data']['latestVersion']['files']:
  if not row['restricted']:
   files[f['filename'].split('.')[0]]=dict(key=f['filename'],size=f['filesize'],checksum='md5:'+f['md5'],links=dict(self='https://dataverse.lib.virginia.edu/api/access/datafile/'+str(f['id'])))
 names='g_application g_patent pg_published_application g_assignee_not_disambiguated pg_assignee_not_disambiguated pg_applicant_not_disambiguated g_us_rel_doc pg_us_rel_doc application patent'.split()
-def probe(k):
- try:
-  with get(files[k]['links']['self'],stream=True) as r:
-   b=next(r.iter_content(32768))
-   assert b[:4]==b'PK\x03\x04'
-   off=30+sum(struct.unpack('<HH',b[26:30]))
-   line=zlib.decompressobj(-15).decompress(b[off:]).splitlines()[0]
-   return line.decode('utf8')[:700]
- except Exception as e:return str(e)[:150]
-with cf.ThreadPoolExecutor(3) as pool:
- save('headers',dict(zip(names,pool.map(probe,names))))
-verify(files['g_application'])
+def download(k):
+ for delay in [0,15]:
+  time.sleep(delay)
+  try:
+   return verify(files[k])
+  except Exception as e:
+   print(k,str(e)[:180])
+   err=str(e)[:160]
+ save(k+'_error',err)
+def rows(p):
+ with zipfile.ZipFile(p) as z,z.open(next(x for x in z.namelist() if x.endswith('.tsv'))) as raw:
+  for line in raw:
+   yield line.rstrip(b'\r\n').replace(b'"',b'').split(b'\t')
+def inventory():
+ import subprocess
+ inv={}
+ for fn in subprocess.check_output(['git','ls-files'],text=True).splitlines():
+  if fn.endswith(('.csv','.csv.gz','.tsv','.tsv.gz')):
+   try:
+    h=(gzip.open if fn.endswith('.gz') else open)(fn,'rt').readline()[:550]
+    if any(t in h.lower() for t in ['name','sector','industry','issuer','sic,','company']):inv[fn]=h
+   except Exception:pass
+ save('inventory',inv)
+inventory()
+def extract(k):
+ p=futures[k].result()
+ if not p:return
+ it=rows(p)
+ head=next(it)
+ print(k,head)
+ idx,cols={'patent':(4,[0,1,4]),'g_patent':(2,[0,1,2,4,6]),'pg_published_application':(5,[0,1,2,3,5,6]),'application':(-1,[0,1,2,3,5]),'g_application':(-1,[0,1,3,4])}.get(k,(0,[0,4 if 'applicant' in k else 5] if 'disambiguated' in k else list(range(min(7,len(head))))))
+ dest=out/(k+'.tsv.gz')
+ bad=n=0
+ with gzip.open(dest,'wb',compresslevel=3) as b:
+  def emit(row):b.write(b'\t'.join(row[i] for i in cols)+b'\n')
+  emit(head)
+  for row in it:
+   if len(row)!=len(head) and k!='patent':bad+=1;continue
+   if len(row)<5 and k=='patent':bad+=1;continue
+   if idx>0:
+    dt=row[idx]
+    if not (b'2018-10-01'<=dt<=b'2018-12-31' or k!='patent' and b'2024-10-01'<=dt<=b'2024-12-31'):
+     if k=='pg_published_application' and row[1] in apps:
+      prior.write(b'\t'.join([row[0],row[1],dt])+b'\n')
+     continue
+    ids[k].add(row[0])
+   elif idx==-1:
+    if row[1] not in ids['g_patent'] and row[1] not in ids['patent']:continue
+    if k=='g_application':apps.add(row[0])
+   elif row[0] not in ids['pg_published_application' if k.startswith('pg') else 'g_patent']:continue
+   emit(row)
+   n+=1
+ print(k,n,bad)
+ save(k+'_parse.json',dict(kept=n,malformed=bad))
+ids=collections.defaultdict(set)
+apps=set()
+with cf.ThreadPoolExecutor(4) as pool,gzip.open(out/'outside.tsv.gz','wb') as prior:
+ futures={k:pool.submit(download,k) for k in ['g_patent','g_application','pg_published_application','application','patent']+names[3:8]}
+ for k in ['g_patent','g_application','pg_published_application','patent','application']+names[3:8]:
+  try:extract(k)
+  except Exception as e:print(k,repr(e))

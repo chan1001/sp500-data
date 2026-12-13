@@ -1,1 +1,2 @@
+Through SLX151 read lab151/REPORT.md. Compare LOCK off vs MA200 fixed SPY restoration. Do not promote or alter official tasks.
 Through SLX148 plus same timing controls in lab148/controls.py and controls.json. Read REPORT.md. OCF beats SPY 5/5 but matched momentum only 2/5, both 2023. No promotion, no parameter search. Keep A and observe fixed challenger.

@@ -1,3 +1,4 @@
+Through SLX187. Read lab187/REPORT.md. Recommend close in-sample screen. F frozen A challenger. Next independent audit of A execution and missing data, no parameter search.
 Through SLX184. Read lab184/REPORT.md. Reject volatility switch. F frozen, A competitor. Next assess static margin drawdown contribution. No tuning.
 Through SLX181. Read lab181/REPORT.md. Monthly proxy only. No weight promotion. F frozen A competitor. Next seek daily matched execution data, avoid parameter tuning.
 Through SLX178. Read lab178/REPORT.md. No cap promotion. Need aligned stock returns for same-budget inverse vol. No threshold search. F frozen A competitor.

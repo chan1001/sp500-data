@@ -1,0 +1,654 @@
+{
+  "sources": {
+    "lab62/results/identity.csv": "0d94f867de0fcbb41cb2af537c25d74b6353d362",
+    "lab104/results/2018.json": "1bc2b4bd7d9747a5428e5742468260556df413a0",
+    "lab104/results/2024.json": "a3cd79f6bacbe83f82de5960fe5cf76d74f0535e"
+  },
+  "scope": "retrospective direct name matching using report date proxy; not PIT parent or exposure certification",
+  "by": {
+    "2018": {
+      "proxy_security_rows": 450,
+      "directory_security_rows": 428,
+      "directory_unique_issuers": 428,
+      "sector": {
+        "Health Care": {
+          "security_rows": 53,
+          "unique_cik": 53
+        },
+        "Industrials": {
+          "security_rows": 58,
+          "unique_cik": 58
+        },
+        "Consumer Discretionary": {
+          "security_rows": 68,
+          "unique_cik": 68
+        },
+        "Information Technology": {
+          "security_rows": 60,
+          "unique_cik": 60
+        },
+        "Consumer Staples": {
+          "security_rows": 32,
+          "unique_cik": 32
+        },
+        "Utilities": {
+          "security_rows": 27,
+          "unique_cik": 27
+        },
+        "Financials": {
+          "security_rows": 57,
+          "unique_cik": 57
+        },
+        "Real Estate": {
+          "security_rows": 30,
+          "unique_cik": 30
+        },
+        "Materials": {
+          "security_rows": 20,
+          "unique_cik": 20
+        },
+        "Energy": {
+          "security_rows": 21,
+          "unique_cik": 21
+        },
+        "Telecommunication Services": {
+          "security_rows": 2,
+          "unique_cik": 2
+        }
+      },
+      "matched": [
+        {
+          "event": "drug:81050",
+          "endpoint": "drug",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-10-10",
+          "n": 1
+        },
+        {
+          "event": "drug:81311",
+          "endpoint": "drug",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-10-31",
+          "n": 1
+        },
+        {
+          "event": "drug:81535",
+          "endpoint": "drug",
+          "firm": "ALLERGAN",
+          "cik": "0001578845",
+          "ticker": "AGN",
+          "sector": "Health Care",
+          "name": "Allergan, Plc",
+          "report_date": "2018-12-05",
+          "n": 1
+        },
+        {
+          "event": "drug:81731",
+          "endpoint": "drug",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-12-26",
+          "n": 1
+        },
+        {
+          "event": "drug:81510",
+          "endpoint": "drug",
+          "firm": "Ecolab Inc",
+          "cik": "0000031462",
+          "ticker": "ECL",
+          "sector": "Materials",
+          "name": "Ecolab Inc.",
+          "report_date": "2018-11-28",
+          "n": 2
+        },
+        {
+          "event": "drug:81028",
+          "endpoint": "drug",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-10-17",
+          "n": 1
+        },
+        {
+          "event": "drug:81126",
+          "endpoint": "drug",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-10-17",
+          "n": 1
+        },
+        {
+          "event": "device:81001",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2018-10-03",
+          "n": 5
+        },
+        {
+          "event": "device:81010",
+          "endpoint": "device",
+          "firm": "Varian Medical Systems",
+          "cik": "0000203527",
+          "ticker": "VAR",
+          "sector": "Health Care",
+          "name": "Varian Medical Systems",
+          "report_date": "2018-10-10",
+          "n": 2
+        },
+        {
+          "event": "device:80501",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2018-10-31",
+          "n": 1
+        },
+        {
+          "event": "device:81178",
+          "endpoint": "device",
+          "firm": "Pfizer Inc.",
+          "cik": "0000078003",
+          "ticker": "PFE",
+          "sector": "Health Care",
+          "name": "Pfizer Inc.",
+          "report_date": "2018-12-12",
+          "n": 3
+        },
+        {
+          "event": "device:80947",
+          "endpoint": "device",
+          "firm": "Intuitive Surgical, Inc.",
+          "cik": "0001035267",
+          "ticker": "ISRG",
+          "sector": "Health Care",
+          "name": "Intuitive Surgical Inc.",
+          "report_date": "2018-10-03",
+          "n": 1
+        },
+        {
+          "event": "device:81244",
+          "endpoint": "device",
+          "firm": "Ecolab Inc",
+          "cik": "0000031462",
+          "ticker": "ECL",
+          "sector": "Materials",
+          "name": "Ecolab Inc.",
+          "report_date": "2018-10-31",
+          "n": 4
+        },
+        {
+          "event": "device:81471",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2018-11-28",
+          "n": 1
+        },
+        {
+          "event": "device:81006",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2018-10-03",
+          "n": 1
+        },
+        {
+          "event": "food:80967",
+          "endpoint": "food",
+          "firm": "Church & Dwight Co",
+          "cik": "0000313927",
+          "ticker": "CHD",
+          "sector": "Consumer Staples",
+          "name": "Church & Dwight",
+          "report_date": "2018-10-10",
+          "n": 1
+        }
+      ],
+      "matched_unique_issuers": 7,
+      "matched_events": 16,
+      "matched_rows": 27,
+      "matched_by_sector": {
+        "Health Care": {
+          "events": 13,
+          "unique_issuer": 5,
+          "rows": 20
+        },
+        "Materials": {
+          "events": 2,
+          "unique_issuer": 1,
+          "rows": 6
+        },
+        "Consumer Staples": {
+          "events": 1,
+          "unique_issuer": 1,
+          "rows": 1
+        }
+      },
+      "ambiguous": [],
+      "blocked": [],
+      "supplier_candidates": [
+        {
+          "event": "food:81325",
+          "n": 31,
+          "firm": "Request Foods Incorporated",
+          "report": "20181114",
+          "init": "20181015",
+          "reason": [
+            "The firm was notified by their supplier that ingredients used in their products were possibly contaminated with Listeria monocytogenes and Salmonella."
+          ]
+        },
+        {
+          "event": "food:81281",
+          "n": 63,
+          "firm": "McCain Foods USA",
+          "report": "20181031",
+          "init": "20181013",
+          "reason": [
+            "During an internal audit at the manufacturing location, it was discovered that finished product had been released on numerous occasions after receiving presumptive positive test results for Listeria monocytogenes and Salmonella; confirmation was not conducted."
+          ]
+        },
+        {
+          "event": "food:81438",
+          "n": 4,
+          "firm": "Cadence Gourmet LLC",
+          "report": "20181128",
+          "init": "20181018",
+          "reason": [
+            "Recall of products manufactured with vegetables from McCain Foods USA and currently under recall for potential Salmonella and/or Listeria Monocytogenes contamination"
+          ]
+        },
+        {
+          "event": "food:81125",
+          "n": 1,
+          "firm": "Albertsons Inc",
+          "report": "20181017",
+          "init": "20180926",
+          "reason": [
+            "Undeclared allergen; tree nuts."
+          ]
+        },
+        {
+          "event": "food:81313",
+          "n": 6,
+          "firm": "Buddy's Kitchen Inc",
+          "report": "20181107",
+          "init": "20181016",
+          "reason": [
+            "Buddy's Kitchen is recalling several products in response to the McCain Foods recall due to potential Listeria or Salmonella contamination."
+          ]
+        },
+        {
+          "event": "food:81312",
+          "n": 1,
+          "firm": "Kwik Trip, Inc.",
+          "report": "20181107",
+          "init": "20181015",
+          "reason": [
+            "Kwik Trip is recalling 4 Cheese Margherita Pizza in response to the McCain Foods Recall due to potential contamination with Listeria or Salmonella."
+          ]
+        },
+        {
+          "event": "food:81392",
+          "n": 1,
+          "firm": "Simply Fresh Foods, Inc",
+          "report": "20181121",
+          "init": "20181019",
+          "reason": [
+            "Firm was notified by McCain Foods that the corn used in their layer dip is being recalled due to potential Salmonella/Listeria monocytogenes contamination."
+          ]
+        }
+      ]
+    },
+    "2024": {
+      "proxy_security_rows": 480,
+      "directory_security_rows": 476,
+      "directory_unique_issuers": 476,
+      "sector": {
+        "Health Care": {
+          "security_rows": 60,
+          "unique_cik": 60
+        },
+        "Information Technology": {
+          "security_rows": 65,
+          "unique_cik": 65
+        },
+        "Consumer Discretionary": {
+          "security_rows": 50,
+          "unique_cik": 50
+        },
+        "Financials": {
+          "security_rows": 66,
+          "unique_cik": 66
+        },
+        "Consumer Staples": {
+          "security_rows": 37,
+          "unique_cik": 37
+        },
+        "Industrials": {
+          "security_rows": 76,
+          "unique_cik": 76
+        },
+        "Utilities": {
+          "security_rows": 31,
+          "unique_cik": 31
+        },
+        "Materials": {
+          "security_rows": 27,
+          "unique_cik": 27
+        },
+        "Real Estate": {
+          "security_rows": 30,
+          "unique_cik": 30
+        },
+        "Energy": {
+          "security_rows": 20,
+          "unique_cik": 20
+        },
+        "Communication Services": {
+          "security_rows": 14,
+          "unique_cik": 14
+        }
+      },
+      "matched": [
+        {
+          "event": "drug:95768",
+          "endpoint": "drug",
+          "firm": "Viatris Inc",
+          "cik": "0001792044",
+          "ticker": "VTRS",
+          "sector": "Health Care",
+          "name": "Viatris",
+          "report_date": "2024-12-18",
+          "n": 11
+        },
+        {
+          "event": "drug:95399",
+          "endpoint": "drug",
+          "firm": "Gilead Sciences, Inc.",
+          "cik": "0000882095",
+          "ticker": "GILD",
+          "sector": "Health Care",
+          "name": "Gilead Sciences",
+          "report_date": "2024-10-09",
+          "n": 1
+        },
+        {
+          "event": "drug:95332",
+          "endpoint": "drug",
+          "firm": "AbbVie Inc.",
+          "cik": "0001551152",
+          "ticker": "ABBV",
+          "sector": "Health Care",
+          "name": "AbbVie",
+          "report_date": "2024-10-02",
+          "n": 2
+        },
+        {
+          "event": "device:95502",
+          "endpoint": "device",
+          "firm": "Stryker Corporation",
+          "cik": "0000310764",
+          "ticker": "SYK",
+          "sector": "Health Care",
+          "name": "Stryker Corporation",
+          "report_date": "2024-11-20",
+          "n": 6
+        },
+        {
+          "event": "device:95608",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2024-12-04",
+          "n": 2
+        },
+        {
+          "event": "device:95781",
+          "endpoint": "device",
+          "firm": "Hologic, Inc",
+          "cik": "0000859737",
+          "ticker": "HOLX",
+          "sector": "Health Care",
+          "name": "Hologic",
+          "report_date": "2024-12-18",
+          "n": 1
+        },
+        {
+          "event": "device:95514",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2024-11-20",
+          "n": 7
+        },
+        {
+          "event": "device:95124",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2024-10-02",
+          "n": 31
+        },
+        {
+          "event": "device:95639",
+          "endpoint": "device",
+          "firm": "Hologic, Inc",
+          "cik": "0000859737",
+          "ticker": "HOLX",
+          "sector": "Health Care",
+          "name": "Hologic",
+          "report_date": "2024-12-04",
+          "n": 1
+        },
+        {
+          "event": "device:95307",
+          "endpoint": "device",
+          "firm": "GE Healthcare",
+          "cik": "0001932393",
+          "ticker": "GEHC",
+          "sector": "Health Care",
+          "name": "GE HealthCare",
+          "report_date": "2024-10-16",
+          "n": 1
+        },
+        {
+          "event": "device:95331",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2024-10-23",
+          "n": 22
+        },
+        {
+          "event": "device:95243",
+          "endpoint": "device",
+          "firm": "GE Healthcare",
+          "cik": "0001932393",
+          "ticker": "GEHC",
+          "sector": "Health Care",
+          "name": "GE HealthCare",
+          "report_date": "2024-10-02",
+          "n": 1
+        },
+        {
+          "event": "device:95512",
+          "endpoint": "device",
+          "firm": "GE Healthcare",
+          "cik": "0001932393",
+          "ticker": "GEHC",
+          "sector": "Health Care",
+          "name": "GE HealthCare",
+          "report_date": "2024-11-13",
+          "n": 1
+        },
+        {
+          "event": "device:95441",
+          "endpoint": "device",
+          "firm": "Boston Scientific Corporation",
+          "cik": "0000885725",
+          "ticker": "BSX",
+          "sector": "Health Care",
+          "name": "Boston Scientific",
+          "report_date": "2024-10-30",
+          "n": 1
+        },
+        {
+          "event": "device:95286",
+          "endpoint": "device",
+          "firm": "Hologic Inc",
+          "cik": "0000859737",
+          "ticker": "HOLX",
+          "sector": "Health Care",
+          "name": "Hologic",
+          "report_date": "2024-10-02",
+          "n": 1
+        },
+        {
+          "event": "device:95342",
+          "endpoint": "device",
+          "firm": "Stryker Corporation",
+          "cik": "0000310764",
+          "ticker": "SYK",
+          "sector": "Health Care",
+          "name": "Stryker Corporation",
+          "report_date": "2024-10-23",
+          "n": 1
+        },
+        {
+          "event": "food:95893",
+          "endpoint": "food",
+          "firm": "Walmart Inc",
+          "cik": "0000104169",
+          "ticker": "WMT",
+          "sector": "Consumer Staples",
+          "name": "Walmart",
+          "report_date": "2024-12-18",
+          "n": 1
+        },
+        {
+          "event": "food:95457",
+          "endpoint": "food",
+          "firm": "Walmart Inc",
+          "cik": "0000104169",
+          "ticker": "WMT",
+          "sector": "Consumer Staples",
+          "name": "Walmart",
+          "report_date": "2024-10-23",
+          "n": 2
+        },
+        {
+          "event": "food:95883",
+          "endpoint": "food",
+          "firm": "Sysco Corporation",
+          "cik": "0000096021",
+          "ticker": "SYY",
+          "sector": "Consumer Staples",
+          "name": "Sysco",
+          "report_date": "2024-12-18",
+          "n": 2
+        }
+      ],
+      "matched_unique_issuers": 9,
+      "matched_events": 19,
+      "matched_rows": 95,
+      "matched_by_sector": {
+        "Health Care": {
+          "events": 16,
+          "unique_issuer": 7,
+          "rows": 90
+        },
+        "Consumer Staples": {
+          "events": 3,
+          "unique_issuer": 2,
+          "rows": 5
+        }
+      },
+      "ambiguous": [],
+      "blocked": [],
+      "supplier_candidates": [
+        {
+          "event": "device:95515",
+          "n": 73,
+          "firm": "AVID Medical, Inc.",
+          "report": "20241120",
+          "init": "20240920",
+          "reason": [
+            "Sponge forceps and towel clamps associated with small loose metal flakes potentially could detach from the components. Metal flakes on components may enter a patients  surgical site undetected causing local reactions or possible foreign body reactions"
+          ]
+        },
+        {
+          "event": "food:95578",
+          "n": 65,
+          "firm": "Treehouse Foods",
+          "report": "20241204",
+          "init": "20241017",
+          "reason": [
+            "potential to be contaminated with Listeria monocytogenes"
+          ]
+        },
+        {
+          "event": "food:95554",
+          "n": 18,
+          "firm": "Reser's Fine Foods, Inc.",
+          "report": "20241106",
+          "init": "20241010",
+          "reason": [
+            "Meal kits contain cooked chicken which was recalled due to contamination with Listeria monocytogenes"
+          ]
+        },
+        {
+          "event": "food:95592",
+          "n": 3,
+          "firm": "Albertsons Companies LLC",
+          "report": "20241211",
+          "init": "20241010",
+          "reason": [
+            "Meal kits contain cooked chicken which was recalled due to contamination with Listeria monocytogenes"
+          ]
+        }
+      ]
+    }
+  }
+}

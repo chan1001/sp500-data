@@ -16,6 +16,7 @@ jobs:
           python-version: '3.12'
       - run: |
           set -euo pipefail
+          # Rerun parser-only fix; same registered comparison
           python lab30/external.py
           git config user.name pqm-lab
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com

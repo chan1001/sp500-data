@@ -1,0 +1,4287 @@
+{
+  "source_blobs": {
+    "evidence/sl03b2_frozen_target_bridge.json": "6d599c2ebdbce9fb867e474b85b02521e845684d",
+    "lab18/results/ledger.json.gz": "b23433ce865c4c25745b6091260ae642f00a3fe1",
+    "lab24/results/path_6/result.json": "e21ed64c89e0139aed1281d07cc3bf4abb015f08"
+  },
+  "source_refs": [
+    "research/pqm-signal-lab-slx83-20261213",
+    "research/pqm-signal-lab-slx18-20261212",
+    "research/pqm-signal-lab-slx24-20261212"
+  ],
+  "checks": {
+    "gzip_crc_size": true,
+    "bridge_rows": 6539,
+    "ledger_rows": 8503,
+    "common_sessions": 4024,
+    "active_target_days": 3308
+  },
+  "aggregate": {
+    "dual_res": {
+      "known_sic": 89,
+      "known_cik": 95,
+      "duplicate_cik_slots": 0,
+      "mean_hhi_complete_years": 0.24074074074074078,
+      "complete_sic_years": 12,
+      "max_group": 3,
+      "mean_count_all": 1.9659542743538767,
+      "mean_count_active": 2.3914752116082223,
+      "mean_core_weight_all": 0.4436298873426106,
+      "mean_core_weight_active_normalized": 0.6143425968093438,
+      "shared_days": 2864,
+      "total": 4024,
+      "active": 3308,
+      "mean_first_target_overlap": 1.9375
+    },
+    "raw": {
+      "known_sic": 89,
+      "known_cik": 95,
+      "duplicate_cik_slots": 0,
+      "mean_hhi_complete_years": 0.23611111111111113,
+      "complete_sic_years": 12,
+      "max_group": 4,
+      "mean_count_all": 3.0569085487077534,
+      "mean_count_active": 3.7185610640870617,
+      "mean_core_weight_all": 0.6999875745526841,
+      "mean_core_weight_active_normalized": 0.966777290961088,
+      "shared_days": 3308,
+      "total": 4024,
+      "active": 3308,
+      "mean_first_target_overlap": 3.0625
+    },
+    "path_quality": {
+      "known_sic": 89,
+      "known_cik": 91,
+      "duplicate_cik_slots": 0,
+      "mean_hhi_complete_years": 0.40404040404040403,
+      "complete_sic_years": 11,
+      "max_group": 6,
+      "mean_count_all": 0.16550695825049702,
+      "mean_count_active": 0.20133010882708585,
+      "mean_core_weight_all": 0.040258449304174895,
+      "mean_core_weight_active_normalized": 0.05637559739736272,
+      "shared_days": 666,
+      "total": 4024,
+      "active": 3308,
+      "mean_first_target_overlap": 0.125
+    }
+  },
+  "byyear": [
+    {
+      "year": 2010,
+      "formation": "2009-12-31",
+      "active_days": 166,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "AMD",
+              "cik": "0000002488",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "MU",
+              "cik": "0000723125",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "THC",
+              "cik": "0000070318",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "BKNG",
+              "cik": "0001075531",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "PXD",
+              "cik": "0001038357",
+              "level": "single",
+              "sic": [
+                "20091106",
+                "1311",
+                "0001193125-09-227713"
+              ]
+            },
+            {
+              "ticker": "JWN",
+              "cik": "0000072333",
+              "level": "single",
+              "sic": [
+                "20091208",
+                "5651",
+                "0000950123-09-069177"
+              ]
+            }
+          ],
+          "known_sic": 2,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "13": 1,
+            "56": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.5,
+          "first_target_overlap": 2,
+          "mean_count": 1.3531746031746033,
+          "mean_count_active": 2.0542168674698793,
+          "mean_core_weight": 0.3515211640211627,
+          "mean_core_weight_active_normalized": 0.6146012621916231,
+          "shared_days": 166,
+          "all_days": 252,
+          "active_days": 166
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "XL-201809",
+              "cik": "0000875159",
+              "level": "two_source",
+              "sic": null
+            },
+            {
+              "ticker": "THC",
+              "cik": "0000070318",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "AMD",
+              "cik": "0000002488",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "F",
+              "cik": "0000037996",
+              "level": "single",
+              "sic": [
+                "20091106",
+                "3711",
+                "0001140361-09-025042"
+              ]
+            },
+            {
+              "ticker": "GNW",
+              "cik": "0001276520",
+              "level": "single",
+              "sic": [
+                "20091102",
+                "6311",
+                "0001193125-09-220398"
+              ]
+            },
+            {
+              "ticker": "MU",
+              "cik": "0000723125",
+              "level": "single",
+              "sic": null
+            }
+          ],
+          "known_sic": 2,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "37": 1,
+            "63": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.5,
+          "first_target_overlap": 3,
+          "mean_count": 2.0833333333333335,
+          "mean_count_active": 3.1626506024096384,
+          "mean_core_weight": 0.5578703703703698,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 166,
+          "all_days": 252,
+          "active_days": 166
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "CTSH",
+              "cik": "0001058290",
+              "level": "single",
+              "sic": [
+                "20091106",
+                "7371",
+                "0001193125-09-227443"
+              ]
+            },
+            {
+              "ticker": "AAPL",
+              "cik": "0000320193",
+              "level": "single",
+              "sic": [
+                "20091027",
+                "3571",
+                "0001193125-09-214859"
+              ]
+            },
+            {
+              "ticker": "CMS",
+              "cik": "0000811156",
+              "level": "single",
+              "sic": null
+            },
+            {
+              "ticker": "MCHP",
+              "cik": "0000827054",
+              "level": "single",
+              "sic": [
+                "20091106",
+                "3674",
+                "0000827054-09-000214"
+              ]
+            },
+            {
+              "ticker": "APD",
+              "cik": "0000002969",
+              "level": "single",
+              "sic": [
+                "20091125",
+                "2810",
+                "0000950123-09-066095"
+              ]
+            },
+            {
+              "ticker": "FCX",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            }
+          ],
+          "known_sic": 4,
+          "unique_cik": 5,
+          "known_cik": 5,
+          "sic_counts": {
+            "28": 1,
+            "35": 1,
+            "36": 1,
+            "73": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.25,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 166
+        }
+      }
+    },
+    {
+      "year": 2011,
+      "formation": "2010-12-31",
+      "active_days": 151,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "FFIV",
+              "cik": "0001048695",
+              "level": "single",
+              "sic": [
+                "20101123",
+                "3576",
+                "0000950123-10-108100"
+              ]
+            },
+            {
+              "ticker": "CMI",
+              "cik": "0000026172",
+              "level": "single",
+              "sic": [
+                "20101029",
+                "3510",
+                "0001104659-10-054571"
+              ]
+            },
+            {
+              "ticker": "NFLX",
+              "cik": "0001065280",
+              "level": "single",
+              "sic": [
+                "20101026",
+                "7841",
+                "0001193125-10-235785"
+              ]
+            },
+            {
+              "ticker": "BKNG",
+              "cik": "0001075531",
+              "level": "single",
+              "sic": [
+                "20101109",
+                "7389",
+                "0001104659-10-057295"
+              ]
+            },
+            {
+              "ticker": "CAT",
+              "cik": "0000018230",
+              "level": "single",
+              "sic": [
+                "20101104",
+                "3531",
+                "0001104659-10-055930"
+              ]
+            },
+            {
+              "ticker": "ETN",
+              "cik": "0001551182",
+              "level": "single",
+              "sic": null
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 3,
+            "73": 1,
+            "78": 1
+          },
+          "max_group": 3,
+          "hhi_known": 0.44000000000000006,
+          "first_target_overlap": 3,
+          "mean_count": 1.7976190476190477,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.5231481481481471,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 151,
+          "all_days": 252,
+          "active_days": 151
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NFLX",
+              "cik": "0001065280",
+              "level": "single",
+              "sic": [
+                "20101026",
+                "7841",
+                "0001193125-10-235785"
+              ]
+            },
+            {
+              "ticker": "FFIV",
+              "cik": "0001048695",
+              "level": "single",
+              "sic": [
+                "20101123",
+                "3576",
+                "0000950123-10-108100"
+              ]
+            },
+            {
+              "ticker": "CMI",
+              "cik": "0000026172",
+              "level": "single",
+              "sic": [
+                "20101029",
+                "3510",
+                "0001104659-10-054571"
+              ]
+            },
+            {
+              "ticker": "WYNN",
+              "cik": "0001174922",
+              "level": "single",
+              "sic": [
+                "20101108",
+                "7990",
+                "0001193125-10-250627"
+              ]
+            },
+            {
+              "ticker": "AIG",
+              "cik": "0000005272",
+              "level": "single",
+              "sic": [
+                "20101105",
+                "6331",
+                "0001047469-10-009269"
+              ]
+            },
+            {
+              "ticker": "Q-201103",
+              "cik": "0001037949",
+              "level": "two_source",
+              "sic": [
+                "20101103",
+                "4813",
+                "0001193125-10-245829"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 2,
+            "48": 1,
+            "63": 1,
+            "78": 1,
+            "79": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 3,
+          "mean_count": 1.7976190476190477,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.5231481481481471,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 151,
+          "all_days": 252,
+          "active_days": 151
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "MO",
+              "cik": "0000764180",
+              "level": "single",
+              "sic": [
+                "20101028",
+                "2111",
+                "0001193125-10-239023"
+              ]
+            },
+            {
+              "ticker": "LUMN",
+              "cik": "0000018926",
+              "level": "single",
+              "sic": [
+                "20101108",
+                "4813",
+                "0000018926-10-000037"
+              ]
+            },
+            {
+              "ticker": "SRCL",
+              "cik": "0000861878",
+              "level": "single",
+              "sic": [
+                "20101105",
+                "4955",
+                "0001193125-10-250047"
+              ]
+            },
+            {
+              "ticker": "ES",
+              "cik": "0000072741",
+              "level": "single",
+              "sic": [
+                "20101108",
+                "4911",
+                "0000072741-10-000178"
+              ]
+            },
+            {
+              "ticker": "MKC",
+              "cik": "0000063754",
+              "level": "single",
+              "sic": [
+                "20101001",
+                "2090",
+                "0001193125-10-221435"
+              ]
+            },
+            {
+              "ticker": "Q-201103",
+              "cik": "0001037949",
+              "level": "two_source",
+              "sic": [
+                "20101103",
+                "4813",
+                "0001193125-10-245829"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 1,
+            "21": 1,
+            "48": 2,
+            "49": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2777777777777778,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 151
+        }
+      }
+    },
+    {
+      "year": 2012,
+      "formation": "2011-12-30",
+      "active_days": 250,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "ISRG",
+              "cik": "0001035267",
+              "level": "single",
+              "sic": [
+                "20111019",
+                "3842",
+                "0001193125-11-274983"
+              ]
+            },
+            {
+              "ticker": "EP-201205",
+              "cik": "0001066107",
+              "level": "two_source",
+              "sic": [
+                "20111107",
+                "4922",
+                "0000950123-11-095507"
+              ]
+            },
+            {
+              "ticker": "FAST",
+              "cik": "0000815556",
+              "level": "single",
+              "sic": [
+                "20111026",
+                "5200",
+                "0001193125-11-281246"
+              ]
+            },
+            {
+              "ticker": "TJX",
+              "cik": "0000109198",
+              "level": "single",
+              "sic": [
+                "20111201",
+                "5651",
+                "0000950123-11-101489"
+              ]
+            },
+            {
+              "ticker": "MA",
+              "cik": "0001141391",
+              "level": "single",
+              "sic": [
+                "20111102",
+                "7389",
+                "0001141391-11-000005"
+              ]
+            },
+            {
+              "ticker": "OKE",
+              "cik": "0001039684",
+              "level": "single",
+              "sic": [
+                "20111102",
+                "4923",
+                "0001039684-11-000125"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "38": 1,
+            "49": 2,
+            "52": 1,
+            "56": 1,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 3,
+          "mean_count": 3,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.6153333333333325,
+          "mean_core_weight_active_normalized": 0.69653333333333,
+          "shared_days": 250,
+          "all_days": 250,
+          "active_days": 250
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "CTRA",
+              "cik": "0000858470",
+              "level": "single",
+              "sic": [
+                "20111028",
+                "1311",
+                "0001104659-11-058807"
+              ]
+            },
+            {
+              "ticker": "EP-201205",
+              "cik": "0001066107",
+              "level": "two_source",
+              "sic": [
+                "20111107",
+                "4922",
+                "0000950123-11-095507"
+              ]
+            },
+            {
+              "ticker": "ISRG",
+              "cik": "0001035267",
+              "level": "single",
+              "sic": [
+                "20111019",
+                "3842",
+                "0001193125-11-274983"
+              ]
+            },
+            {
+              "ticker": "MA",
+              "cik": "0001141391",
+              "level": "single",
+              "sic": [
+                "20111102",
+                "7389",
+                "0001141391-11-000005"
+              ]
+            },
+            {
+              "ticker": "BIIB",
+              "cik": "0000875045",
+              "level": "single",
+              "sic": [
+                "20111028",
+                "2836",
+                "0000950123-11-092986"
+              ]
+            },
+            {
+              "ticker": "HUM",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 5,
+          "known_cik": 5,
+          "sic_counts": {
+            "13": 1,
+            "28": 1,
+            "38": 1,
+            "49": 1,
+            "73": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.20000000000000004,
+          "first_target_overlap": 6,
+          "mean_count": 4.112,
+          "mean_count_active": 4.112,
+          "mean_core_weight": 0.8880000000000016,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 250,
+          "all_days": 250,
+          "active_days": 250
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "MO",
+              "cik": "0000764180",
+              "level": "single",
+              "sic": [
+                "20111027",
+                "2111",
+                "0001193125-11-283665"
+              ]
+            },
+            {
+              "ticker": "PM",
+              "cik": "0001413329",
+              "level": "single",
+              "sic": [
+                "20111103",
+                "2111",
+                "0001193125-11-294230"
+              ]
+            },
+            {
+              "ticker": "NI",
+              "cik": "0001111711",
+              "level": "single",
+              "sic": [
+                "20111028",
+                "4931",
+                "0001193125-11-285590"
+              ]
+            },
+            {
+              "ticker": "KMB",
+              "cik": "0000055785",
+              "level": "single",
+              "sic": [
+                "20111107",
+                "2670",
+                "0000055785-11-000045"
+              ]
+            },
+            {
+              "ticker": "GIS",
+              "cik": "0000040704",
+              "level": "single",
+              "sic": [
+                "20111220",
+                "2040",
+                "0001193125-11-347162"
+              ]
+            },
+            {
+              "ticker": "RAI-201707",
+              "cik": "0001275283",
+              "level": "two_source",
+              "sic": [
+                "20111028",
+                "2111",
+                "0000950123-11-092856"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 1,
+            "21": 3,
+            "26": 1,
+            "49": 1
+          },
+          "max_group": 3,
+          "hhi_known": 0.33333333333333337,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 250,
+          "active_days": 250
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "formation": "2012-12-31",
+      "active_days": 252,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "PHM",
+              "cik": "0000822416",
+              "level": "two_source",
+              "sic": [
+                "20121025",
+                "1531",
+                "0000822416-12-000048"
+              ]
+            },
+            {
+              "ticker": "WHR",
+              "cik": "0000106640",
+              "level": "two_source",
+              "sic": [
+                "20121023",
+                "3630",
+                "0000106640-12-000035"
+              ]
+            },
+            {
+              "ticker": "S-202004",
+              "cik": "0000101830",
+              "level": "single",
+              "sic": [
+                "20121107",
+                "4813",
+                "0000101830-12-000107"
+              ]
+            },
+            {
+              "ticker": "BAC",
+              "cik": "0000070858",
+              "level": "single",
+              "sic": [
+                "20121102",
+                "6021",
+                "0000070858-12-000362"
+              ]
+            },
+            {
+              "ticker": "LYB",
+              "cik": "0001489393",
+              "level": "two_source",
+              "sic": [
+                "20121026",
+                "2860",
+                "0001193125-12-437071"
+              ]
+            },
+            {
+              "ticker": "GILD",
+              "cik": "0000882095",
+              "level": "two_source",
+              "sic": [
+                "20121106",
+                "2836",
+                "0000882095-12-000029"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "15": 1,
+            "28": 2,
+            "36": 1,
+            "48": 1,
+            "60": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 4,
+          "mean_count": 4,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.8862433862433851,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "PHM",
+              "cik": "0000822416",
+              "level": "two_source",
+              "sic": [
+                "20121025",
+                "1531",
+                "0000822416-12-000048"
+              ]
+            },
+            {
+              "ticker": "S-202004",
+              "cik": "0000101830",
+              "level": "single",
+              "sic": [
+                "20121107",
+                "4813",
+                "0000101830-12-000107"
+              ]
+            },
+            {
+              "ticker": "WHR",
+              "cik": "0000106640",
+              "level": "two_source",
+              "sic": [
+                "20121023",
+                "3630",
+                "0000106640-12-000035"
+              ]
+            },
+            {
+              "ticker": "BAC",
+              "cik": "0000070858",
+              "level": "single",
+              "sic": [
+                "20121102",
+                "6021",
+                "0000070858-12-000362"
+              ]
+            },
+            {
+              "ticker": "EXPE",
+              "cik": "0001324424",
+              "level": "two_source",
+              "sic": [
+                "20121026",
+                "4700",
+                "0001193125-12-435807"
+              ]
+            },
+            {
+              "ticker": "STX",
+              "cik": "0001137789",
+              "level": "single",
+              "sic": [
+                "20121031",
+                "3572",
+                "0001104659-12-072744"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "15": 1,
+            "35": 1,
+            "36": 1,
+            "47": 1,
+            "48": 1,
+            "60": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 4,
+          "mean_count": 4,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.8862433862433851,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "CLX",
+              "cik": "0000021076",
+              "level": "two_source",
+              "sic": [
+                "20121102",
+                "2842",
+                "0001206774-12-004439"
+              ]
+            },
+            {
+              "ticker": "AMT",
+              "cik": "0001053507",
+              "level": "two_source",
+              "sic": [
+                "20121031",
+                "6798",
+                "0001193125-12-443907"
+              ]
+            },
+            {
+              "ticker": "WBD",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            },
+            {
+              "ticker": "HD",
+              "cik": "0000354950",
+              "level": "two_source",
+              "sic": [
+                "20121121",
+                "5211",
+                "0000354950-12-000035"
+              ]
+            },
+            {
+              "ticker": "VTR",
+              "cik": "0000740260",
+              "level": "two_source",
+              "sic": [
+                "20121026",
+                "6798",
+                "0001047469-12-009801"
+              ]
+            },
+            {
+              "ticker": "V",
+              "cik": "0001403161",
+              "level": "single",
+              "sic": [
+                "20121116",
+                "7389",
+                "0001384108-12-000011"
+              ]
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 5,
+          "known_cik": 5,
+          "sic_counts": {
+            "28": 1,
+            "52": 1,
+            "67": 2,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 252
+        }
+      }
+    },
+    {
+      "year": 2014,
+      "formation": "2013-12-31",
+      "active_days": 252,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "NFLX",
+              "cik": "0001065280",
+              "level": "two_source",
+              "sic": [
+                "20131025",
+                "7841",
+                "0001065280-13-000036"
+              ]
+            },
+            {
+              "ticker": "AABA",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            },
+            {
+              "ticker": "MU",
+              "cik": "0000723125",
+              "level": "two_source",
+              "sic": [
+                "20131028",
+                "3674",
+                "0000723125-13-000228"
+              ]
+            },
+            {
+              "ticker": "DAL",
+              "cik": "0000027904",
+              "level": "two_source",
+              "sic": [
+                "20131023",
+                "4512",
+                "0000027904-13-000008"
+              ]
+            },
+            {
+              "ticker": "GILD",
+              "cik": "0000882095",
+              "level": "two_source",
+              "sic": [
+                "20131031",
+                "2836",
+                "0000882095-13-000046"
+              ]
+            },
+            {
+              "ticker": "LUV",
+              "cik": "0000092380",
+              "level": "two_source",
+              "sic": [
+                "20131030",
+                "4512",
+                "0000092380-13-000111"
+              ]
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 5,
+          "known_cik": 5,
+          "sic_counts": {
+            "28": 1,
+            "36": 1,
+            "45": 2,
+            "78": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 3,
+          "mean_count": 3,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.7708333333333319,
+          "mean_core_weight_active_normalized": 0.8541245791245808,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NFLX",
+              "cik": "0001065280",
+              "level": "two_source",
+              "sic": [
+                "20131025",
+                "7841",
+                "0001065280-13-000036"
+              ]
+            },
+            {
+              "ticker": "BBY",
+              "cik": "0000764478",
+              "level": "two_source",
+              "sic": [
+                "20131209",
+                "5731",
+                "0000764478-13-000079"
+              ]
+            },
+            {
+              "ticker": "MU",
+              "cik": "0000723125",
+              "level": "two_source",
+              "sic": [
+                "20131028",
+                "3674",
+                "0000723125-13-000228"
+              ]
+            },
+            {
+              "ticker": "DAL",
+              "cik": "0000027904",
+              "level": "two_source",
+              "sic": [
+                "20131023",
+                "4512",
+                "0000027904-13-000008"
+              ]
+            },
+            {
+              "ticker": "PBI",
+              "cik": "0000078814",
+              "level": "two_source",
+              "sic": [
+                "20131108",
+                "3579",
+                "0000078814-13-000032"
+              ]
+            },
+            {
+              "ticker": "ETFC",
+              "cik": "0001015780",
+              "level": "two_source",
+              "sic": [
+                "20131107",
+                "6035",
+                "0001193125-13-432790"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 1,
+            "36": 1,
+            "45": 1,
+            "57": 1,
+            "60": 1,
+            "78": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 4,
+          "mean_count": 4,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.9034391534391542,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "LLL",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            },
+            {
+              "ticker": "AMP",
+              "cik": "0000820027",
+              "level": "two_source",
+              "sic": [
+                "20131105",
+                "6282",
+                "0000820027-13-000143"
+              ]
+            },
+            {
+              "ticker": "BFH",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            },
+            {
+              "ticker": "COR",
+              "cik": "0001140859",
+              "level": "single",
+              "sic": [
+                "20131126",
+                "5122",
+                "0001047469-13-010867"
+              ]
+            },
+            {
+              "ticker": "GL",
+              "cik": "0000320335",
+              "level": "single",
+              "sic": [
+                "20131108",
+                "6311",
+                "0001193125-13-434167"
+              ]
+            },
+            {
+              "ticker": "AIZ",
+              "cik": "0001267238",
+              "level": "two_source",
+              "sic": [
+                "20131030",
+                "6321",
+                "0001193125-13-418558"
+              ]
+            }
+          ],
+          "known_sic": 4,
+          "unique_cik": 4,
+          "known_cik": 4,
+          "sic_counts": {
+            "51": 1,
+            "62": 1,
+            "63": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.375,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 252
+        }
+      }
+    },
+    {
+      "year": 2015,
+      "formation": "2014-12-31",
+      "active_days": 205,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "LUV",
+              "cik": "0000092380",
+              "level": "two_source",
+              "sic": [
+                "20141029",
+                "4512",
+                "0000092380-14-000151"
+              ]
+            },
+            {
+              "ticker": "EW",
+              "cik": "0001099800",
+              "level": "two_source",
+              "sic": [
+                "20141031",
+                "3842",
+                "0001047469-14-008719"
+              ]
+            },
+            {
+              "ticker": "RCL",
+              "cik": "0000884887",
+              "level": "two_source",
+              "sic": [
+                "20141023",
+                "4400",
+                "0000884887-14-000097"
+              ]
+            },
+            {
+              "ticker": "AVGO",
+              "cik": "0001441634",
+              "level": "primary",
+              "sic": [
+                "20141229",
+                "3674",
+                "0001441634-14-000049"
+              ]
+            },
+            {
+              "ticker": "KR",
+              "cik": "0000056873",
+              "level": "two_source",
+              "sic": [
+                "20141216",
+                "5411",
+                "0001104659-14-086951"
+              ]
+            },
+            {
+              "ticker": "EA",
+              "cik": "0000712515",
+              "level": "two_source",
+              "sic": [
+                "20141104",
+                "7372",
+                "0000712515-14-000063"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "36": 1,
+            "38": 1,
+            "44": 1,
+            "45": 1,
+            "54": 1,
+            "73": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 3,
+          "mean_count": 2.5476190476190474,
+          "mean_count_active": 3.131707317073171,
+          "mean_core_weight": 0.6908068783068804,
+          "mean_core_weight_active_normalized": 0.9604878048780473,
+          "shared_days": 205,
+          "all_days": 252,
+          "active_days": 205
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "LUV",
+              "cik": "0000092380",
+              "level": "two_source",
+              "sic": [
+                "20141029",
+                "4512",
+                "0000092380-14-000151"
+              ]
+            },
+            {
+              "ticker": "EA",
+              "cik": "0000712515",
+              "level": "two_source",
+              "sic": [
+                "20141104",
+                "7372",
+                "0000712515-14-000063"
+              ]
+            },
+            {
+              "ticker": "EW",
+              "cik": "0001099800",
+              "level": "two_source",
+              "sic": [
+                "20141031",
+                "3842",
+                "0001047469-14-008719"
+              ]
+            },
+            {
+              "ticker": "AVGO",
+              "cik": "0001441634",
+              "level": "primary",
+              "sic": [
+                "20141229",
+                "3674",
+                "0001441634-14-000049"
+              ]
+            },
+            {
+              "ticker": "AGN-201503",
+              "cik": "0000850693",
+              "level": "two_source",
+              "sic": [
+                "20141105",
+                "2834",
+                "0000850693-14-000008"
+              ]
+            },
+            {
+              "ticker": "DAL",
+              "cik": "0000027904",
+              "level": "two_source",
+              "sic": [
+                "20141024",
+                "4512",
+                "0000027904-14-000014"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "28": 1,
+            "36": 1,
+            "38": 1,
+            "45": 2,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 3,
+          "mean_count": 2.6547619047619047,
+          "mean_count_active": 3.2634146341463413,
+          "mean_core_weight": 0.7086640211640222,
+          "mean_core_weight_active_normalized": 0.9868292682926837,
+          "shared_days": 205,
+          "all_days": 252,
+          "active_days": 205
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "VMRK",
+              "cik": "0000906107",
+              "level": "single",
+              "sic": [
+                "20141106",
+                "6798",
+                "0000906107-14-000023"
+              ]
+            },
+            {
+              "ticker": "MAR",
+              "cik": "0001048286",
+              "level": "two_source",
+              "sic": [
+                "20141029",
+                "7011",
+                "0001445305-14-004562"
+              ]
+            },
+            {
+              "ticker": "WELL",
+              "cik": "0000766704",
+              "level": "single",
+              "sic": [
+                "20141104",
+                "6798",
+                "0000766704-14-000030"
+              ]
+            },
+            {
+              "ticker": "ESS",
+              "cik": "0000920522",
+              "level": "two_source",
+              "sic": [
+                "20141106",
+                "6798",
+                "0001140361-14-040470"
+              ]
+            },
+            {
+              "ticker": "LUV",
+              "cik": "0000092380",
+              "level": "two_source",
+              "sic": [
+                "20141029",
+                "4512",
+                "0000092380-14-000151"
+              ]
+            },
+            {
+              "ticker": "CVS",
+              "cik": "0000064803",
+              "level": "two_source",
+              "sic": [
+                "20141104",
+                "5912",
+                "0000064803-14-000036"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "45": 1,
+            "59": 1,
+            "67": 3,
+            "70": 1
+          },
+          "max_group": 3,
+          "hhi_known": 0.33333333333333337,
+          "first_target_overlap": 1,
+          "mean_count": 0.8134920634920635,
+          "mean_count_active": 1,
+          "mean_core_weight": 0.21296296296296213,
+          "mean_core_weight_active_normalized": 0.2928455284552851,
+          "shared_days": 205,
+          "all_days": 252,
+          "active_days": 205
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "formation": "2015-12-31",
+      "active_days": 191,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "ATVI",
+              "cik": "0000718877",
+              "level": "two_source",
+              "sic": [
+                "20151106",
+                "7372",
+                "0001104659-15-076727"
+              ]
+            },
+            {
+              "ticker": "AMZN",
+              "cik": "0001018724",
+              "level": "two_source",
+              "sic": [
+                "20151023",
+                "5961",
+                "0001018724-15-000126"
+              ]
+            },
+            {
+              "ticker": "HRL",
+              "cik": "0000048465",
+              "level": "two_source",
+              "sic": [
+                "20151216",
+                "2011",
+                "0001104659-15-085151"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20151118",
+                "3674",
+                "0001045810-15-000173"
+              ]
+            },
+            {
+              "ticker": "VRSN",
+              "cik": "0001014473",
+              "level": "two_source",
+              "sic": [
+                "20151022",
+                "7371",
+                "0001014473-15-000073"
+              ]
+            },
+            {
+              "ticker": "GOOGL",
+              "cik": "0001652044",
+              "level": "two_source",
+              "sic": [
+                "20151029",
+                "7370",
+                "0001652044-15-000005"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 1,
+            "36": 1,
+            "59": 1,
+            "73": 3
+          },
+          "max_group": 3,
+          "hhi_known": 0.3333333333333333,
+          "first_target_overlap": 0,
+          "mean_count": 2.3293650793650795,
+          "mean_count_active": 3.073298429319372,
+          "mean_core_weight": 0.4421296296296293,
+          "mean_core_weight_active_normalized": 0.7034798244222337,
+          "shared_days": 191,
+          "all_days": 252,
+          "active_days": 191
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NFLX",
+              "cik": "0001065280",
+              "level": "two_source",
+              "sic": [
+                "20151016",
+                "7841",
+                "0001065280-15-000038"
+              ]
+            },
+            {
+              "ticker": "AMZN",
+              "cik": "0001018724",
+              "level": "two_source",
+              "sic": [
+                "20151023",
+                "5961",
+                "0001018724-15-000126"
+              ]
+            },
+            {
+              "ticker": "ATVI",
+              "cik": "0000718877",
+              "level": "two_source",
+              "sic": [
+                "20151106",
+                "7372",
+                "0001104659-15-076727"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20151118",
+                "3674",
+                "0001045810-15-000173"
+              ]
+            },
+            {
+              "ticker": "CVC-201606",
+              "cik": "0001053112",
+              "level": "two_source",
+              "sic": [
+                "20151103",
+                "4841",
+                "0001628280-15-008184"
+              ]
+            },
+            {
+              "ticker": "HRL",
+              "cik": "0000048465",
+              "level": "two_source",
+              "sic": [
+                "20151216",
+                "2011",
+                "0001104659-15-085151"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 1,
+            "36": 1,
+            "48": 1,
+            "59": 1,
+            "73": 1,
+            "78": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 0,
+          "mean_count": 3.142857142857143,
+          "mean_count_active": 4.146596858638744,
+          "mean_core_weight": 0.6286375661375659,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 191,
+          "all_days": 252,
+          "active_days": 191
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "ADBE",
+              "cik": "0000796343",
+              "level": "two_source",
+              "sic": null
+            },
+            {
+              "ticker": "PSA",
+              "cik": "0001393311",
+              "level": "two_source",
+              "sic": [
+                "20151105",
+                "6798",
+                "0001393311-15-000030"
+              ]
+            },
+            {
+              "ticker": "STZ",
+              "cik": "0000016918",
+              "level": "two_source",
+              "sic": [
+                "20151007",
+                "2080",
+                "0000016918-15-000044"
+              ]
+            },
+            {
+              "ticker": "FISV",
+              "cik": "0000798354",
+              "level": "two_source",
+              "sic": [
+                "20151028",
+                "7374",
+                "0001628280-15-007937"
+              ]
+            },
+            {
+              "ticker": "MKC",
+              "cik": "0000063754",
+              "level": "two_source",
+              "sic": [
+                "20151005",
+                "2090",
+                "0000063754-15-000050"
+              ]
+            },
+            {
+              "ticker": "CTAS",
+              "cik": "0000723254",
+              "level": "two_source",
+              "sic": [
+                "20151009",
+                "2320",
+                "0000723254-15-000031"
+              ]
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 2,
+            "23": 1,
+            "67": 1,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 191
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "formation": "2016-12-30",
+      "active_days": 251,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20161122",
+                "3674",
+                "0001045810-16-000353"
+              ]
+            },
+            {
+              "ticker": "CMA",
+              "cik": "0000028412",
+              "level": "two_source",
+              "sic": [
+                "20161101",
+                "6021",
+                "0000028412-16-000290"
+              ]
+            },
+            {
+              "ticker": "PWR",
+              "cik": "0001050915",
+              "level": "two_source",
+              "sic": [
+                "20161108",
+                "1731",
+                "0001193125-16-762970"
+              ]
+            },
+            {
+              "ticker": "ZION",
+              "cik": "0000109380",
+              "level": "two_source",
+              "sic": [
+                "20161107",
+                "6021",
+                "0000109380-16-000521"
+              ]
+            },
+            {
+              "ticker": "RF",
+              "cik": "0001281761",
+              "level": "two_source",
+              "sic": [
+                "20161104",
+                "6021",
+                "0001281761-16-000198"
+              ]
+            },
+            {
+              "ticker": "AMAT",
+              "cik": "0000006951",
+              "level": "two_source",
+              "sic": [
+                "20161215",
+                "3674",
+                "0000006951-16-000068"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "17": 1,
+            "36": 2,
+            "60": 3
+          },
+          "max_group": 3,
+          "hhi_known": 0.3888888888888889,
+          "first_target_overlap": 1,
+          "mean_count": 1,
+          "mean_count_active": 1,
+          "mean_core_weight": 0.3333333333333329,
+          "mean_core_weight_active_normalized": 0.3811420982735715,
+          "shared_days": 251,
+          "all_days": 251,
+          "active_days": 251
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20161122",
+                "3674",
+                "0001045810-16-000353"
+              ]
+            },
+            {
+              "ticker": "OKE",
+              "cik": "0001039684",
+              "level": "two_source",
+              "sic": [
+                "20161102",
+                "4923",
+                "0001039684-16-000159"
+              ]
+            },
+            {
+              "ticker": "FCX",
+              "cik": "0000831259",
+              "level": "two_source",
+              "sic": [
+                "20161109",
+                "1000",
+                "0000831259-16-000105"
+              ]
+            },
+            {
+              "ticker": "NEM",
+              "cik": "0001164727",
+              "level": "two_source",
+              "sic": [
+                "20161026",
+                "1040",
+                "0001558370-16-008756"
+              ]
+            },
+            {
+              "ticker": "SE-201702",
+              "cik": "0001373835",
+              "level": "two_source",
+              "sic": [
+                "20161103",
+                "4923",
+                "0001373835-16-000021"
+              ]
+            },
+            {
+              "ticker": "AMAT",
+              "cik": "0000006951",
+              "level": "two_source",
+              "sic": [
+                "20161215",
+                "3674",
+                "0000006951-16-000068"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "10": 2,
+            "36": 2,
+            "49": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.3333333333333333,
+          "first_target_overlap": 3,
+          "mean_count": 3,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.9017264276228439,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 251,
+          "all_days": 251,
+          "active_days": 251
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "RSG",
+              "cik": "0001060391",
+              "level": "two_source",
+              "sic": [
+                "20161028",
+                "4953",
+                "0001060391-16-000114"
+              ]
+            },
+            {
+              "ticker": "APH",
+              "cik": "0000820313",
+              "level": "two_source",
+              "sic": [
+                "20161103",
+                "3678",
+                "0001558370-16-009170"
+              ]
+            },
+            {
+              "ticker": "LRCX",
+              "cik": "0000707549",
+              "level": "two_source",
+              "sic": [
+                "20161025",
+                "3559",
+                "0000707549-16-000085"
+              ]
+            },
+            {
+              "ticker": "WM",
+              "cik": "0000823768",
+              "level": "two_source",
+              "sic": [
+                "20161026",
+                "4953",
+                "0001193125-16-747491"
+              ]
+            },
+            {
+              "ticker": "ITW",
+              "cik": "0000049826",
+              "level": "two_source",
+              "sic": [
+                "20161028",
+                "3560",
+                "0000049826-16-000259"
+              ]
+            },
+            {
+              "ticker": "IP",
+              "cik": "0000051434",
+              "level": "two_source",
+              "sic": [
+                "20161103",
+                "2621",
+                "0000051434-16-000069"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "26": 1,
+            "35": 2,
+            "36": 1,
+            "49": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2777777777777778,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 251,
+          "active_days": 251
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "formation": "2017-12-29",
+      "active_days": 217,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "BA",
+              "cik": "0000012927",
+              "level": "two_source",
+              "sic": [
+                "20171025",
+                "3721",
+                "0000012927-17-000073"
+              ]
+            },
+            {
+              "ticker": "DHI",
+              "cik": "0000882184",
+              "level": "two_source",
+              "sic": [
+                "20171115",
+                "1531",
+                "0000882184-17-000103"
+              ]
+            },
+            {
+              "ticker": "ALGN",
+              "cik": "0001097149",
+              "level": "two_source",
+              "sic": [
+                "20171102",
+                "3842",
+                "0001097149-17-000035"
+              ]
+            },
+            {
+              "ticker": "CAT",
+              "cik": "0000018230",
+              "level": "two_source",
+              "sic": [
+                "20171101",
+                "3531",
+                "0000018230-17-000305"
+              ]
+            },
+            {
+              "ticker": "PYPL",
+              "cik": "0001633917",
+              "level": "two_source",
+              "sic": [
+                "20171024",
+                "7389",
+                "0001633917-17-000171"
+              ]
+            },
+            {
+              "ticker": "PHM",
+              "cik": "0000822416",
+              "level": "two_source",
+              "sic": [
+                "20171024",
+                "1531",
+                "0000822416-17-000049"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "15": 2,
+            "35": 1,
+            "37": 1,
+            "38": 1,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 1,
+          "mean_count": 0.8645418326693227,
+          "mean_count_active": 1,
+          "mean_core_weight": 0.28419654714475473,
+          "mean_core_weight_active_normalized": 0.3547269934366715,
+          "shared_days": 217,
+          "all_days": 251,
+          "active_days": 217
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NRG",
+              "cik": "0001013871",
+              "level": "two_source",
+              "sic": [
+                "20171102",
+                "4911",
+                "0001013871-17-000027"
+              ]
+            },
+            {
+              "ticker": "ALGN",
+              "cik": "0001097149",
+              "level": "two_source",
+              "sic": [
+                "20171102",
+                "3842",
+                "0001097149-17-000035"
+              ]
+            },
+            {
+              "ticker": "VRTX",
+              "cik": "0000875320",
+              "level": "two_source",
+              "sic": [
+                "20171030",
+                "2834",
+                "0000875320-17-000060"
+              ]
+            },
+            {
+              "ticker": "WYNN",
+              "cik": "0001174922",
+              "level": "two_source",
+              "sic": [
+                "20171108",
+                "7011",
+                "0001174922-17-000177"
+              ]
+            },
+            {
+              "ticker": "BA",
+              "cik": "0000012927",
+              "level": "two_source",
+              "sic": [
+                "20171025",
+                "3721",
+                "0000012927-17-000073"
+              ]
+            },
+            {
+              "ticker": "DHI",
+              "cik": "0000882184",
+              "level": "two_source",
+              "sic": [
+                "20171115",
+                "1531",
+                "0000882184-17-000103"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "15": 1,
+            "28": 1,
+            "37": 1,
+            "38": 1,
+            "49": 1,
+            "70": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 4,
+          "mean_count": 3.458167330677291,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.8017928286852573,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 217,
+          "all_days": 251,
+          "active_days": 217
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "VRSN",
+              "cik": "0001014473",
+              "level": "two_source",
+              "sic": [
+                "20171026",
+                "7371",
+                "0001014473-17-000048"
+              ]
+            },
+            {
+              "ticker": "LMT",
+              "cik": "0000936468",
+              "level": "two_source",
+              "sic": [
+                "20171026",
+                "3760",
+                "0000936468-17-000014"
+              ]
+            },
+            {
+              "ticker": "MA",
+              "cik": "0001141391",
+              "level": "two_source",
+              "sic": [
+                "20171031",
+                "7389",
+                "0001141391-17-000152"
+              ]
+            },
+            {
+              "ticker": "CI",
+              "cik": null,
+              "level": "unresolved",
+              "sic": null
+            },
+            {
+              "ticker": "SPGI",
+              "cik": "0000064040",
+              "level": "two_source",
+              "sic": [
+                "20171026",
+                "7320",
+                "0000064040-17-000069"
+              ]
+            },
+            {
+              "ticker": "CBOE",
+              "cik": "0001374310",
+              "level": "two_source",
+              "sic": [
+                "20171107",
+                "6200",
+                "0001374310-17-000033"
+              ]
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 5,
+          "known_cik": 5,
+          "sic_counts": {
+            "37": 1,
+            "62": 1,
+            "73": 3
+          },
+          "max_group": 3,
+          "hhi_known": 0.44,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 251,
+          "active_days": 217
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "formation": "2018-12-31",
+      "active_days": 192,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "LLY",
+              "cik": "0000059478",
+              "level": "two_source",
+              "sic": [
+                "20181106",
+                "2834",
+                "0000059478-18-000256"
+              ]
+            },
+            {
+              "ticker": "MRK",
+              "cik": "0000310158",
+              "level": "two_source",
+              "sic": [
+                "20181106",
+                "2834",
+                "0000310158-18-000039"
+              ]
+            },
+            {
+              "ticker": "HCA",
+              "cik": "0000860730",
+              "level": "two_source",
+              "sic": [
+                "20181106",
+                "8062",
+                "0001193125-18-319640"
+              ]
+            },
+            {
+              "ticker": "NRG",
+              "cik": "0001013871",
+              "level": "two_source",
+              "sic": [
+                "20181108",
+                "4911",
+                "0001013871-18-000039"
+              ]
+            },
+            {
+              "ticker": "ORLY",
+              "cik": "0000898173",
+              "level": "two_source",
+              "sic": [
+                "20181107",
+                "5531",
+                "0000898173-18-000198"
+              ]
+            },
+            {
+              "ticker": "MKC",
+              "cik": "0000063754",
+              "level": "two_source",
+              "sic": null
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "28": 2,
+            "49": 1,
+            "55": 1,
+            "80": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 192
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "AMD",
+              "cik": "0000002488",
+              "level": "two_source",
+              "sic": [
+                "20181031",
+                "3674",
+                "0000002488-18-000189"
+              ]
+            },
+            {
+              "ticker": "ABMD",
+              "cik": "0000815094",
+              "level": "two_source",
+              "sic": [
+                "20181106",
+                "3841",
+                "0001564590-18-027381"
+              ]
+            },
+            {
+              "ticker": "FTNT",
+              "cik": "0001262039",
+              "level": "two_source",
+              "sic": [
+                "20181107",
+                "3577",
+                "0001262039-18-000040"
+              ]
+            },
+            {
+              "ticker": "AAP",
+              "cik": "0001158449",
+              "level": "two_source",
+              "sic": [
+                "20181113",
+                "5531",
+                "0001158449-18-000204"
+              ]
+            },
+            {
+              "ticker": "TRIP",
+              "cik": "0001526520",
+              "level": "two_source",
+              "sic": [
+                "20181107",
+                "7370",
+                "0001564590-18-028010"
+              ]
+            },
+            {
+              "ticker": "KEYS",
+              "cik": "0001601046",
+              "level": "two_source",
+              "sic": [
+                "20181218",
+                "3823",
+                "0001601046-18-000030"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 1,
+            "36": 1,
+            "38": 2,
+            "55": 1,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 0,
+          "mean_count": 3.119047619047619,
+          "mean_count_active": 4.09375,
+          "mean_core_weight": 0.550925925925926,
+          "mean_core_weight_active_normalized": 0.9791666666666666,
+          "shared_days": 192,
+          "all_days": 252,
+          "active_days": 192
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "EXC",
+              "cik": "0001109357",
+              "level": "two_source",
+              "sic": [
+                "20181101",
+                "4931",
+                "0001628280-18-013257"
+              ]
+            },
+            {
+              "ticker": "CME",
+              "cik": "0001156375",
+              "level": "two_source",
+              "sic": [
+                "20181102",
+                "6200",
+                "0001156375-18-000128"
+              ]
+            },
+            {
+              "ticker": "AON",
+              "cik": "0000315293",
+              "level": "two_source",
+              "sic": [
+                "20181026",
+                "6411",
+                "0001628280-18-012970"
+              ]
+            },
+            {
+              "ticker": "MSI",
+              "cik": "0000068505",
+              "level": "two_source",
+              "sic": [
+                "20181102",
+                "3663",
+                "0000068505-18-000029"
+              ]
+            },
+            {
+              "ticker": "AEE",
+              "cik": "0001002910",
+              "level": "two_source",
+              "sic": [
+                "20181102",
+                "4931",
+                "0001002910-18-000140"
+              ]
+            },
+            {
+              "ticker": "NEE",
+              "cik": "0000753308",
+              "level": "two_source",
+              "sic": [
+                "20181023",
+                "4911",
+                "0000753308-18-000159"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "36": 1,
+            "49": 3,
+            "62": 1,
+            "64": 1
+          },
+          "max_group": 3,
+          "hhi_known": 0.33333333333333337,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 192
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "formation": "2019-12-31",
+      "active_days": 190,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "TGT",
+              "cik": "0000027419",
+              "level": "two_source",
+              "sic": [
+                "20191127",
+                "5331",
+                "0000027419-19-000026"
+              ]
+            },
+            {
+              "ticker": "AAPL",
+              "cik": "0000320193",
+              "level": "two_source",
+              "sic": [
+                "20191031",
+                "3571",
+                "0000320193-19-000119"
+              ]
+            },
+            {
+              "ticker": "KLAC",
+              "cik": "0000319201",
+              "level": "two_source",
+              "sic": [
+                "20191031",
+                "3827",
+                "0000319201-19-000039"
+              ]
+            },
+            {
+              "ticker": "LRCX",
+              "cik": "0000707549",
+              "level": "two_source",
+              "sic": [
+                "20191029",
+                "3559",
+                "0000707549-19-000163"
+              ]
+            },
+            {
+              "ticker": "TDG",
+              "cik": "0001260221",
+              "level": "two_source",
+              "sic": [
+                "20191119",
+                "3728",
+                "0001260221-19-000043"
+              ]
+            },
+            {
+              "ticker": "AMD",
+              "cik": "0000002488",
+              "level": "two_source",
+              "sic": [
+                "20191030",
+                "3674",
+                "0000002488-19-000159"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 2,
+            "36": 1,
+            "37": 1,
+            "38": 1,
+            "53": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 4,
+          "mean_count": 3.0039525691699605,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.6027667984189723,
+          "mean_core_weight_active_normalized": 0.8247527910685805,
+          "shared_days": 190,
+          "all_days": 253,
+          "active_days": 190
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "AMD",
+              "cik": "0000002488",
+              "level": "two_source",
+              "sic": [
+                "20191030",
+                "3674",
+                "0000002488-19-000159"
+              ]
+            },
+            {
+              "ticker": "LRCX",
+              "cik": "0000707549",
+              "level": "two_source",
+              "sic": [
+                "20191029",
+                "3559",
+                "0000707549-19-000163"
+              ]
+            },
+            {
+              "ticker": "KLAC",
+              "cik": "0000319201",
+              "level": "two_source",
+              "sic": [
+                "20191031",
+                "3827",
+                "0000319201-19-000039"
+              ]
+            },
+            {
+              "ticker": "TGT",
+              "cik": "0000027419",
+              "level": "two_source",
+              "sic": [
+                "20191127",
+                "5331",
+                "0000027419-19-000026"
+              ]
+            },
+            {
+              "ticker": "CMG",
+              "cik": "0001058090",
+              "level": "two_source",
+              "sic": [
+                "20191023",
+                "5812",
+                "0001058090-19-000038"
+              ]
+            },
+            {
+              "ticker": "XRX",
+              "cik": "0001770450",
+              "level": "two_source",
+              "sic": [
+                "20191106",
+                "3577",
+                "0001770450-19-000014"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "35": 2,
+            "36": 1,
+            "38": 1,
+            "53": 1,
+            "58": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 4,
+          "mean_count": 3.1936758893280635,
+          "mean_count_active": 4.252631578947368,
+          "mean_core_weight": 0.6264822134387354,
+          "mean_core_weight_active_normalized": 0.8623604465709732,
+          "shared_days": 190,
+          "all_days": 253,
+          "active_days": 190
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "MAA",
+              "cik": "0000912595",
+              "level": "two_source",
+              "sic": [
+                "20191031",
+                "6798",
+                "0001564590-19-039130"
+              ]
+            },
+            {
+              "ticker": "SO",
+              "cik": "0000092122",
+              "level": "two_source",
+              "sic": [
+                "20191030",
+                "4911",
+                "0000092122-19-000053"
+              ]
+            },
+            {
+              "ticker": "SRE",
+              "cik": "0001032208",
+              "level": "two_source",
+              "sic": [
+                "20191101",
+                "4932",
+                "0001032208-19-000035"
+              ]
+            },
+            {
+              "ticker": "NEE",
+              "cik": "0000753308",
+              "level": "two_source",
+              "sic": [
+                "20191023",
+                "4911",
+                "0000753308-19-000207"
+              ]
+            },
+            {
+              "ticker": "PLD",
+              "cik": "0001045609",
+              "level": "two_source",
+              "sic": [
+                "20191021",
+                "6798",
+                "0001564590-19-037228"
+              ]
+            },
+            {
+              "ticker": "ARE",
+              "cik": "0001035443",
+              "level": "two_source",
+              "sic": [
+                "20191029",
+                "6798",
+                "0001035443-19-000268"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "49": 3,
+            "67": 3
+          },
+          "max_group": 3,
+          "hhi_known": 0.5,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 253,
+          "active_days": 190
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "formation": "2020-12-31",
+      "active_days": 252,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "TSLA",
+              "cik": "0001318605",
+              "level": "two_source",
+              "sic": [
+                "20201026",
+                "3711",
+                "0001564590-20-047486"
+              ]
+            },
+            {
+              "ticker": "ALB",
+              "cik": "0000915913",
+              "level": "two_source",
+              "sic": [
+                "20201104",
+                "2821",
+                "0000915913-20-000165"
+              ]
+            },
+            {
+              "ticker": "FCX",
+              "cik": "0000831259",
+              "level": "two_source",
+              "sic": [
+                "20201106",
+                "1000",
+                "0000831259-20-000040"
+              ]
+            },
+            {
+              "ticker": "ETSY",
+              "cik": "0001370637",
+              "level": "two_source",
+              "sic": [
+                "20201029",
+                "7389",
+                "0001370637-20-000219"
+              ]
+            },
+            {
+              "ticker": "BBWI",
+              "cik": "0000701985",
+              "level": "single",
+              "sic": [
+                "20201204",
+                "5621",
+                "0000701985-20-000050"
+              ]
+            },
+            {
+              "ticker": "PWR",
+              "cik": "0001050915",
+              "level": "two_source",
+              "sic": [
+                "20201102",
+                "1731",
+                "0001050915-20-000107"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "10": 1,
+            "17": 1,
+            "28": 1,
+            "37": 1,
+            "56": 1,
+            "73": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 3,
+          "mean_count": 3,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.581349206349207,
+          "mean_core_weight_active_normalized": 0.6417107583774233,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "TSLA",
+              "cik": "0001318605",
+              "level": "two_source",
+              "sic": [
+                "20201026",
+                "3711",
+                "0001564590-20-047486"
+              ]
+            },
+            {
+              "ticker": "ETSY",
+              "cik": "0001370637",
+              "level": "two_source",
+              "sic": [
+                "20201029",
+                "7389",
+                "0001370637-20-000219"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20201118",
+                "3674",
+                "0001045810-20-000189"
+              ]
+            },
+            {
+              "ticker": "BBWI",
+              "cik": "0000701985",
+              "level": "single",
+              "sic": [
+                "20201204",
+                "5621",
+                "0000701985-20-000050"
+              ]
+            },
+            {
+              "ticker": "PYPL",
+              "cik": "0001633917",
+              "level": "two_source",
+              "sic": [
+                "20201103",
+                "7389",
+                "0001633917-20-000169"
+              ]
+            },
+            {
+              "ticker": "ALB",
+              "cik": "0000915913",
+              "level": "two_source",
+              "sic": [
+                "20201104",
+                "2821",
+                "0000915913-20-000165"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "28": 1,
+            "36": 1,
+            "37": 1,
+            "56": 1,
+            "73": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 4,
+          "mean_count": 4,
+          "mean_count_active": 4,
+          "mean_core_weight": 0.9007936507936504,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "IDXX",
+              "cik": "0000874716",
+              "level": "two_source",
+              "sic": [
+                "20201029",
+                "2835",
+                "0000874716-20-000041"
+              ]
+            },
+            {
+              "ticker": "ROL",
+              "cik": "0000084839",
+              "level": "two_source",
+              "sic": [
+                "20201028",
+                "7340",
+                "0001171200-20-000617"
+              ]
+            },
+            {
+              "ticker": "TTWO",
+              "cik": "0000946581",
+              "level": "two_source",
+              "sic": [
+                "20201106",
+                "7372",
+                "0001628280-20-015824"
+              ]
+            },
+            {
+              "ticker": "BIO",
+              "cik": "0000012208",
+              "level": "two_source",
+              "sic": [
+                "20201030",
+                "3826",
+                "0000012208-20-000055"
+              ]
+            },
+            {
+              "ticker": "POOL",
+              "cik": "0000945841",
+              "level": "two_source",
+              "sic": [
+                "20201030",
+                "5090",
+                "0000945841-20-000210"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20201118",
+                "3674",
+                "0001045810-20-000189"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "28": 1,
+            "36": 1,
+            "38": 1,
+            "50": 1,
+            "73": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 1,
+          "mean_count": 1,
+          "mean_count_active": 1,
+          "mean_core_weight": 0.31944444444444436,
+          "mean_core_weight_active_normalized": 0.358289241622573,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "formation": "2021-12-31",
+      "active_days": 70,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "FTNT",
+              "cik": "0001262039",
+              "level": "two_source",
+              "sic": [
+                "20211108",
+                "3577",
+                "0001262039-21-000030"
+              ]
+            },
+            {
+              "ticker": "DVN",
+              "cik": "0001090012",
+              "level": "two_source",
+              "sic": [
+                "20211103",
+                "1311",
+                "0001564590-21-053780"
+              ]
+            },
+            {
+              "ticker": "ANET",
+              "cik": "0001596532",
+              "level": "two_source",
+              "sic": [
+                "20211102",
+                "3576",
+                "0001596532-21-000354"
+              ]
+            },
+            {
+              "ticker": "F",
+              "cik": "0000037996",
+              "level": "two_source",
+              "sic": [
+                "20211028",
+                "3711",
+                "0000037996-21-000086"
+              ]
+            },
+            {
+              "ticker": "EXR",
+              "cik": "0001289490",
+              "level": "two_source",
+              "sic": [
+                "20211103",
+                "6798",
+                "0001628280-21-021482"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20211122",
+                "3674",
+                "0001045810-21-000163"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "13": 1,
+            "35": 2,
+            "36": 1,
+            "37": 1,
+            "67": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 1,
+          "mean_count": 0.40239043824701193,
+          "mean_count_active": 1.4428571428571428,
+          "mean_core_weight": 0.08134130146082338,
+          "mean_core_weight_active_normalized": 0.39246753246753224,
+          "shared_days": 70,
+          "all_days": 251,
+          "active_days": 70
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "DVN",
+              "cik": "0001090012",
+              "level": "two_source",
+              "sic": [
+                "20211103",
+                "1311",
+                "0001564590-21-053780"
+              ]
+            },
+            {
+              "ticker": "MRO",
+              "cik": "0000101778",
+              "level": "two_source",
+              "sic": [
+                "20211104",
+                "1311",
+                "0000101778-21-000109"
+              ]
+            },
+            {
+              "ticker": "BBWI",
+              "cik": "0000701985",
+              "level": "two_source",
+              "sic": [
+                "20211203",
+                "5621",
+                "0000701985-21-000038"
+              ]
+            },
+            {
+              "ticker": "MRNA",
+              "cik": "0001682852",
+              "level": "two_source",
+              "sic": [
+                "20211104",
+                "2836",
+                "0001682852-21-000027"
+              ]
+            },
+            {
+              "ticker": "FTNT",
+              "cik": "0001262039",
+              "level": "two_source",
+              "sic": [
+                "20211108",
+                "3577",
+                "0001262039-21-000030"
+              ]
+            },
+            {
+              "ticker": "SBNY",
+              "cik": "0001288784",
+              "level": "two_source",
+              "sic": null
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "13": 2,
+            "28": 1,
+            "35": 1,
+            "56": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 4,
+          "mean_count": 1.3625498007968126,
+          "mean_count_active": 4.885714285714286,
+          "mean_core_weight": 0.20385126162018577,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 70,
+          "all_days": 251,
+          "active_days": 70
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "PSA",
+              "cik": "0001393311",
+              "level": "two_source",
+              "sic": [
+                "20211101",
+                "6798",
+                "0001393311-21-000016"
+              ]
+            },
+            {
+              "ticker": "PLD",
+              "cik": "0001045609",
+              "level": "two_source",
+              "sic": [
+                "20211026",
+                "6798",
+                "0001564590-21-052041"
+              ]
+            },
+            {
+              "ticker": "MAA",
+              "cik": "0000912595",
+              "level": "two_source",
+              "sic": [
+                "20211028",
+                "6798",
+                "0000950170-21-002470"
+              ]
+            },
+            {
+              "ticker": "AVB",
+              "cik": "0000915912",
+              "level": "two_source",
+              "sic": [
+                "20211104",
+                "6798",
+                "0000915912-21-000023"
+              ]
+            },
+            {
+              "ticker": "WM",
+              "cik": "0000823768",
+              "level": "two_source",
+              "sic": [
+                "20211026",
+                "4953",
+                "0001558370-21-013486"
+              ]
+            },
+            {
+              "ticker": "DRE",
+              "cik": "0000783280",
+              "level": "two_source",
+              "sic": [
+                "20211029",
+                "6798",
+                "0000783280-21-000059"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "49": 1,
+            "67": 5
+          },
+          "max_group": 5,
+          "hhi_known": 0.7222222222222223,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 251,
+          "active_days": 70
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "formation": "2022-12-30",
+      "active_days": 209,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "MPC",
+              "cik": "0001510295",
+              "level": "two_source",
+              "sic": [
+                "20221101",
+                "2911",
+                "0001510295-22-000077"
+              ]
+            },
+            {
+              "ticker": "SLB",
+              "cik": "0000087347",
+              "level": "two_source",
+              "sic": [
+                "20221026",
+                "1389",
+                "0001564590-22-035199"
+              ]
+            },
+            {
+              "ticker": "CAH",
+              "cik": "0000721371",
+              "level": "two_source",
+              "sic": [
+                "20221104",
+                "5122",
+                "0000721371-22-000133"
+              ]
+            },
+            {
+              "ticker": "STLD",
+              "cik": "0001022671",
+              "level": "two_source",
+              "sic": [
+                "20221026",
+                "3312",
+                "0001558370-22-015423"
+              ]
+            },
+            {
+              "ticker": "FSLR",
+              "cik": "0001274494",
+              "level": "two_source",
+              "sic": [
+                "20221028",
+                "3674",
+                "0001274494-22-000040"
+              ]
+            },
+            {
+              "ticker": "HES",
+              "cik": "0000004447",
+              "level": "two_source",
+              "sic": [
+                "20221103",
+                "2911",
+                "0001628280-22-028196"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "13": 1,
+            "29": 2,
+            "33": 1,
+            "36": 1,
+            "51": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 0,
+          "mean_count": 2.508,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.3419999999999995,
+          "mean_core_weight_active_normalized": 0.5426141110351641,
+          "shared_days": 209,
+          "all_days": 250,
+          "active_days": 209
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "OXY",
+              "cik": "0000797468",
+              "level": "two_source",
+              "sic": [
+                "20221108",
+                "1311",
+                "0000797468-22-000036"
+              ]
+            },
+            {
+              "ticker": "HES",
+              "cik": "0000004447",
+              "level": "two_source",
+              "sic": [
+                "20221103",
+                "2911",
+                "0001628280-22-028196"
+              ]
+            },
+            {
+              "ticker": "XOM",
+              "cik": "0000034088",
+              "level": "primary",
+              "sic": [
+                "20221102",
+                "2911",
+                "0000034088-22-000064"
+              ]
+            },
+            {
+              "ticker": "MPC",
+              "cik": "0001510295",
+              "level": "two_source",
+              "sic": [
+                "20221101",
+                "2911",
+                "0001510295-22-000077"
+              ]
+            },
+            {
+              "ticker": "SLB",
+              "cik": "0000087347",
+              "level": "two_source",
+              "sic": [
+                "20221026",
+                "1389",
+                "0001564590-22-035199"
+              ]
+            },
+            {
+              "ticker": "VLO",
+              "cik": "0001035002",
+              "level": "two_source",
+              "sic": [
+                "20221026",
+                "2911",
+                "0001035002-22-000049"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "13": 2,
+            "29": 4
+          },
+          "max_group": 4,
+          "hhi_known": 0.5555555555555556,
+          "first_target_overlap": 0,
+          "mean_count": 2.508,
+          "mean_count_active": 3,
+          "mean_core_weight": 0.4066666666666676,
+          "mean_core_weight_active_normalized": 0.6313435102908794,
+          "shared_days": 209,
+          "all_days": 250,
+          "active_days": 209
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "XOM",
+              "cik": "0000034088",
+              "level": "primary",
+              "sic": [
+                "20221102",
+                "2911",
+                "0000034088-22-000064"
+              ]
+            },
+            {
+              "ticker": "GPC",
+              "cik": "0000040987",
+              "level": "two_source",
+              "sic": [
+                "20221020",
+                "5013",
+                "0000040987-22-000040"
+              ]
+            },
+            {
+              "ticker": "CI",
+              "cik": "0001739940",
+              "level": "two_source",
+              "sic": [
+                "20221103",
+                "6324",
+                "0001739940-22-000025"
+              ]
+            },
+            {
+              "ticker": "MCK",
+              "cik": "0000927653",
+              "level": "two_source",
+              "sic": [
+                "20221102",
+                "5122",
+                "0000927653-22-000097"
+              ]
+            },
+            {
+              "ticker": "K",
+              "cik": "0000055067",
+              "level": "two_source",
+              "sic": [
+                "20221103",
+                "2040",
+                "0001628280-22-028218"
+              ]
+            },
+            {
+              "ticker": "MPC",
+              "cik": "0001510295",
+              "level": "two_source",
+              "sic": [
+                "20221101",
+                "2911",
+                "0001510295-22-000077"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "20": 1,
+            "29": 2,
+            "50": 1,
+            "51": 1,
+            "63": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.22222222222222227,
+          "first_target_overlap": 0,
+          "mean_count": 0.836,
+          "mean_count_active": 1,
+          "mean_core_weight": 0.11133333333333326,
+          "mean_core_weight_active_normalized": 0.1730538467380575,
+          "shared_days": 209,
+          "all_days": 250,
+          "active_days": 209
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "formation": "2023-12-29",
+      "active_days": 252,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "UBER",
+              "cik": "0001543151",
+              "level": "two_source",
+              "sic": [
+                "20231107",
+                "7389",
+                "0001543151-23-000039"
+              ]
+            },
+            {
+              "ticker": "FICO",
+              "cik": "0000814547",
+              "level": "two_source",
+              "sic": [
+                "20231108",
+                "7389",
+                "0000814547-23-000022"
+              ]
+            },
+            {
+              "ticker": "INTC",
+              "cik": "0000050863",
+              "level": "two_source",
+              "sic": [
+                "20231027",
+                "3674",
+                "0000050863-23-000103"
+              ]
+            },
+            {
+              "ticker": "PHM",
+              "cik": "0000822416",
+              "level": "two_source",
+              "sic": [
+                "20231024",
+                "1531",
+                "0000822416-23-000042"
+              ]
+            },
+            {
+              "ticker": "AVGO",
+              "cik": "0001730168",
+              "level": "two_source",
+              "sic": [
+                "20231214",
+                "3674",
+                "0001730168-23-000096"
+              ]
+            },
+            {
+              "ticker": "ANET",
+              "cik": "0001596532",
+              "level": "two_source",
+              "sic": [
+                "20231031",
+                "3576",
+                "0001596532-23-000274"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "15": 1,
+            "35": 1,
+            "36": 2,
+            "73": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2777777777777778,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20231121",
+                "3674",
+                "0001045810-23-000227"
+              ]
+            },
+            {
+              "ticker": "META",
+              "cik": "0001326801",
+              "level": "two_source",
+              "sic": [
+                "20231026",
+                "7370",
+                "0001326801-23-000103"
+              ]
+            },
+            {
+              "ticker": "RCL",
+              "cik": "0000884887",
+              "level": "two_source",
+              "sic": [
+                "20231026",
+                "4400",
+                "0000884887-23-000056"
+              ]
+            },
+            {
+              "ticker": "BLDR",
+              "cik": "0001316835",
+              "level": "two_source",
+              "sic": [
+                "20231101",
+                "5211",
+                "0000950170-23-057261"
+              ]
+            },
+            {
+              "ticker": "UBER",
+              "cik": "0001543151",
+              "level": "two_source",
+              "sic": [
+                "20231107",
+                "7389",
+                "0001543151-23-000039"
+              ]
+            },
+            {
+              "ticker": "CCL",
+              "cik": "0000815097",
+              "level": "two_source",
+              "sic": null
+            }
+          ],
+          "known_sic": 5,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "36": 1,
+            "44": 1,
+            "52": 1,
+            "73": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.28,
+          "first_target_overlap": 3,
+          "mean_count": 3,
+          "mean_count_active": 3,
+          "mean_core_weight": 1,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 252,
+          "all_days": 252,
+          "active_days": 252
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "FICO",
+              "cik": "0000814547",
+              "level": "two_source",
+              "sic": [
+                "20231108",
+                "7389",
+                "0000814547-23-000022"
+              ]
+            },
+            {
+              "ticker": "NRG",
+              "cik": "0001013871",
+              "level": "two_source",
+              "sic": [
+                "20231102",
+                "4911",
+                "0001013871-23-000022"
+              ]
+            },
+            {
+              "ticker": "AJG",
+              "cik": "0000354190",
+              "level": "two_source",
+              "sic": [
+                "20231027",
+                "6411",
+                "0000950170-23-056014"
+              ]
+            },
+            {
+              "ticker": "CBOE",
+              "cik": "0001374310",
+              "level": "two_source",
+              "sic": [
+                "20231103",
+                "6200",
+                "0001558370-23-017503"
+              ]
+            },
+            {
+              "ticker": "HLT",
+              "cik": "0001585689",
+              "level": "two_source",
+              "sic": [
+                "20231025",
+                "7011",
+                "0001585689-23-000193"
+              ]
+            },
+            {
+              "ticker": "NOW",
+              "cik": "0001373715",
+              "level": "two_source",
+              "sic": [
+                "20231026",
+                "7372",
+                "0001373715-23-000419"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "49": 1,
+            "62": 1,
+            "64": 1,
+            "70": 1,
+            "73": 2
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 252,
+          "active_days": 252
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "formation": "2024-12-31",
+      "active_days": 208,
+      "models": {
+        "dual_res": {
+          "rows": [
+            {
+              "ticker": "PLTR",
+              "cik": "0001321655",
+              "level": "two_source",
+              "sic": [
+                "20241105",
+                "7372",
+                "0001321655-24-000209"
+              ]
+            },
+            {
+              "ticker": "VST",
+              "cik": "0001692819",
+              "level": "two_source",
+              "sic": [
+                "20241108",
+                "4911",
+                "0001692819-24-000069"
+              ]
+            },
+            {
+              "ticker": "AXON",
+              "cik": "0001069183",
+              "level": "two_source",
+              "sic": [
+                "20241108",
+                "3480",
+                "0001069183-24-000061"
+              ]
+            },
+            {
+              "ticker": "UAL",
+              "cik": "0000100517",
+              "level": "two_source",
+              "sic": [
+                "20241016",
+                "4512",
+                "0000100517-24-000136"
+              ]
+            },
+            {
+              "ticker": "TPL",
+              "cik": "0001811074",
+              "level": "two_source",
+              "sic": [
+                "20241106",
+                "6792",
+                "0001811074-24-000061"
+              ]
+            },
+            {
+              "ticker": "TRGP",
+              "cik": "0001389170",
+              "level": "two_source",
+              "sic": [
+                "20241105",
+                "4922",
+                "0000950170-24-121370"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "34": 1,
+            "45": 1,
+            "49": 2,
+            "67": 1,
+            "73": 1
+          },
+          "max_group": 2,
+          "hhi_known": 0.2222222222222222,
+          "first_target_overlap": 3,
+          "mean_count": 2.648,
+          "mean_count_active": 3.1826923076923075,
+          "mean_core_weight": 0.5916666666666646,
+          "mean_core_weight_active_normalized": 0.8396561771561779,
+          "shared_days": 208,
+          "all_days": 250,
+          "active_days": 208
+        },
+        "raw": {
+          "rows": [
+            {
+              "ticker": "PLTR",
+              "cik": "0001321655",
+              "level": "two_source",
+              "sic": [
+                "20241105",
+                "7372",
+                "0001321655-24-000209"
+              ]
+            },
+            {
+              "ticker": "VST",
+              "cik": "0001692819",
+              "level": "two_source",
+              "sic": [
+                "20241108",
+                "4911",
+                "0001692819-24-000069"
+              ]
+            },
+            {
+              "ticker": "NVDA",
+              "cik": "0001045810",
+              "level": "two_source",
+              "sic": [
+                "20241120",
+                "3674",
+                "0001045810-24-000316"
+              ]
+            },
+            {
+              "ticker": "UAL",
+              "cik": "0000100517",
+              "level": "two_source",
+              "sic": [
+                "20241016",
+                "4512",
+                "0000100517-24-000136"
+              ]
+            },
+            {
+              "ticker": "AXON",
+              "cik": "0001069183",
+              "level": "two_source",
+              "sic": [
+                "20241108",
+                "3480",
+                "0001069183-24-000061"
+              ]
+            },
+            {
+              "ticker": "TPL",
+              "cik": "0001811074",
+              "level": "two_source",
+              "sic": [
+                "20241106",
+                "6792",
+                "0001811074-24-000061"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "34": 1,
+            "36": 1,
+            "45": 1,
+            "49": 1,
+            "67": 1,
+            "73": 1
+          },
+          "max_group": 1,
+          "hhi_known": 0.16666666666666669,
+          "first_target_overlap": 4,
+          "mean_count": 3.48,
+          "mean_count_active": 4.1826923076923075,
+          "mean_core_weight": 0.7103333333333344,
+          "mean_core_weight_active_normalized": 1,
+          "shared_days": 208,
+          "all_days": 250,
+          "active_days": 208
+        },
+        "path_quality": {
+          "rows": [
+            {
+              "ticker": "TRGP",
+              "cik": "0001389170",
+              "level": "two_source",
+              "sic": [
+                "20241105",
+                "4922",
+                "0000950170-24-121370"
+              ]
+            },
+            {
+              "ticker": "NI",
+              "cik": "0001111711",
+              "level": "two_source",
+              "sic": [
+                "20241030",
+                "4931",
+                "0001111711-24-000042"
+              ]
+            },
+            {
+              "ticker": "PEG",
+              "cik": "0000788784",
+              "level": "two_source",
+              "sic": [
+                "20241104",
+                "4931",
+                "0000950170-24-120749"
+              ]
+            },
+            {
+              "ticker": "OKE",
+              "cik": "0001039684",
+              "level": "two_source",
+              "sic": [
+                "20241030",
+                "4923",
+                "0001039684-24-000342"
+              ]
+            },
+            {
+              "ticker": "RSG",
+              "cik": "0001060391",
+              "level": "two_source",
+              "sic": [
+                "20241030",
+                "4953",
+                "0001060391-24-000324"
+              ]
+            },
+            {
+              "ticker": "WMB",
+              "cik": "0000107263",
+              "level": "two_source",
+              "sic": [
+                "20241106",
+                "4922",
+                "0000107263-24-000095"
+              ]
+            }
+          ],
+          "known_sic": 6,
+          "unique_cik": 6,
+          "known_cik": 6,
+          "sic_counts": {
+            "49": 6
+          },
+          "max_group": 6,
+          "hhi_known": 1,
+          "first_target_overlap": 0,
+          "mean_count": 0,
+          "mean_count_active": 0,
+          "mean_core_weight": 0,
+          "mean_core_weight_active_normalized": 0,
+          "shared_days": 0,
+          "all_days": 250,
+          "active_days": 208
+        }
+      }
+    }
+  ],
+  "ep": [
+    {
+      "decision": "2012-05-18",
+      "execution": "2012-05-21",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-21",
+      "execution": "2012-05-22",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-22",
+      "execution": "2012-05-23",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-23",
+      "execution": "2012-05-24",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-24",
+      "execution": "2012-05-25",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-25",
+      "execution": "2012-05-29",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-29",
+      "execution": "2012-05-30",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    },
+    {
+      "decision": "2012-05-30",
+      "execution": "2012-05-31",
+      "items": [
+        [
+          "CTRA",
+          0.16666666666666666
+        ],
+        [
+          "EP-201205",
+          0.1666666666666666
+        ],
+        [
+          "ISRG",
+          0.3333333333333333
+        ],
+        [
+          "MA",
+          0.1666666666666666
+        ]
+      ],
+      "ep_weight": 0.1666666666666666
+    }
+  ],
+  "limitations": [
+    "Frozen LOCK requested targets at execution date; not actual holdings or RSI-admitted targets; no historical price replay.",
+    "Annual target labels, not actual satellite holding weights after drift or missing exit.",
+    "SIC is retrospective mapping to filing before formation, not independently PIT issuer identity; two-digit SIC group is not GICS sector.",
+    "CIK duplicate check only within annual satellite; core issuer-level overlap not established."
+  ]
+}

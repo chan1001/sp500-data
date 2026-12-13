@@ -1,0 +1,34 @@
+{
+ "lbh_blockholders": {
+  "rows": 150814,
+  "unique_rows": 75813,
+  "accessions": 75813,
+  "no_time": 13497,
+  "last_file": "2024-12-16",
+  "bounded_after_filed": 190
+ },
+ "lbh_proxies": {
+  "rows": 11035,
+  "unique_rows": 5615,
+  "accessions": 5615,
+  "no_time": 392,
+  "last_file": "2025-11-12",
+  "bounded_after_filed": 43
+ },
+ "lcf_annual": {
+  "rows": 19291,
+  "unique_rows": 19291,
+  "accessions": 19247,
+  "no_time": 3283,
+  "last_file": "2025-11-12",
+  "bounded_after_filed": 201
+ },
+ "lcf_quarterly": {
+  "rows": 57593,
+  "unique_rows": 57593,
+  "accessions": 57455,
+  "no_time": 11705,
+  "last_file": "2025-11-12",
+  "bounded_after_filed": 162
+ }
+}

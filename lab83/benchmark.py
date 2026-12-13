@@ -45,7 +45,7 @@ def admit(base,signals,missing_defers):
         new=desired&~state;s=signals[i-1]
         known=np.isfinite(s);veto=known&(s>70)
         counts['new_candidate_days']+=int(new.sum());counts['veto_days']+=int((new&veto).sum());counts['unknown_days']+=int((new&~known).sum())
-        allow=new&~veto&(~missing_defers|known) if False else new&~veto&(known if missing_defers else np.ones(len(state),bool))
+        allow=new&~veto&(known if missing_defers else np.ones(len(state),bool))
         counts['release_days']+=int(allow.sum());state|=allow;out[i]=base[i]*state
     assert np.all(out<=base+1e-12)
     return out,counts

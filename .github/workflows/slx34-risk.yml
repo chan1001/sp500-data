@@ -1,0 +1,34 @@
+name: SLX34 risk pricing diagnostics (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx34-20261212']
+    paths: ['.github/workflows/slx34-risk.yml']
+permissions:
+  contents: write
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 pandas==2.2.3 numpy==2.3.5
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab18/v1/price.sha
+          mkdir -p "$RUNNER_TEMP/slx34/input" "$RUNNER_TEMP/slx34/reports"
+          cat lab18/v1/price/part* > "$RUNNER_TEMP/slx34/input/sp500-pqm-research.zip"
+          (cd "$RUNNER_TEMP/slx34/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          python tools/pqm_mirror_unpack.py "$RUNNER_TEMP/slx34/input/sp500-pqm-research.zip" "$RUNNER_TEMP/slx34/input" "$RUNNER_TEMP/slx34/reports"
+          PYTHONPATH=tools:lab18:lab26 python lab34/risk.py "$RUNNER_TEMP/slx34/input"
+          sha256sum -c lab28/frozen.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab34/results
+          git commit -m 'Seal SLX34 risk pricing evidence'
+          git fetch origin refs/heads/research/pqm-signal-lab-slx34-20261212
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx34-20261212

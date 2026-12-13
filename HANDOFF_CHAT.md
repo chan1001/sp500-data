@@ -1,3 +1,4 @@
+Through SLX178. Read lab178/REPORT.md. No cap promotion. Need aligned stock returns for same-budget inverse vol. No threshold search. F frozen A competitor.
 Through SLX175. Read lab175/REPORT.md. No switch to unfiltered raw20. Agreement descriptive only. F frozen, A competitor. No threshold tuning.
 Through SLX172 read lab172/REPORT.md. Agreement candidate only, not validated. No threshold search. F frozen A competitor.
 Through 169. Read lab169/REPORT.md. No correlation overlay promotion; preserve A, frozen F. Avoid threshold search.

@@ -1,0 +1,1250 @@
+[
+  {
+    "year": 2010,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2010,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2010,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 10
+  },
+  {
+    "year": 2010,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2010,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2010,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2010,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2010,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2010,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 11
+  },
+  {
+    "year": 2010,
+    "arm": "res",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2010,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2010,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2010,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2011,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "res",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2011,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "res",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2012,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 0
+  },
+  {
+    "year": 2013,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 7
+  },
+  {
+    "year": 2013,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2013,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 10
+  },
+  {
+    "year": 2013,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 5
+  },
+  {
+    "year": 2013,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 7
+  },
+  {
+    "year": 2013,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 9
+  },
+  {
+    "year": 2013,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2013,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2013,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 11
+  },
+  {
+    "year": 2013,
+    "arm": "res",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2013,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 8
+  },
+  {
+    "year": 2013,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2013,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2014,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2014,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2014,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2014,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 7
+  },
+  {
+    "year": 2014,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2014,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 10
+  },
+  {
+    "year": 2014,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2014,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2014,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2014,
+    "arm": "res",
+    "slots": 12,
+    "linked": 5
+  },
+  {
+    "year": 2014,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2014,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2014,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2015,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2015,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2015,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2015,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2015,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2015,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2015,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2015,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2015,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2015,
+    "arm": "res",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2015,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2015,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2015,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2016,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2016,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2016,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2016,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2016,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2016,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2016,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2016,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2016,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2016,
+    "arm": "res",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2016,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2016,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2016,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2017,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2017,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2017,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2017,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2017,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2017,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2017,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2017,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2017,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2017,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2017,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2017,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2017,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2018,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2018,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2018,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2018,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2018,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2018,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2018,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2018,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2018,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2018,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2018,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2018,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 7
+  },
+  {
+    "year": 2018,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2019,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2019,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2019,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2019,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2019,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2019,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2019,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2019,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 9
+  },
+  {
+    "year": 2019,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 11
+  },
+  {
+    "year": 2019,
+    "arm": "res",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2019,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2019,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2019,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2020,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2020,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2020,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2020,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2020,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2020,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2020,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2020,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2021,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2021,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2021,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2021,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2021,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2021,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2021,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2021,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2021,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2021,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2021,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2021,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2021,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2022,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2022,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 8
+  },
+  {
+    "year": 2022,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2022,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2022,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2022,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2022,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2023,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2023,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2023,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2023,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2023,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2023,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2023,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2023,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2023,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2023,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2023,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2023,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2023,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2024,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2024,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2024,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2024,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2024,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2024,
+    "arm": "res",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2024,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2024,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2025,
+    "arm": "mom10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2025,
+    "arm": "mom",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2025,
+    "arm": "mom14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2025,
+    "arm": "fusionV10",
+    "slots": 10,
+    "linked": 9
+  },
+  {
+    "year": 2025,
+    "arm": "fusionV",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2025,
+    "arm": "fusionV14",
+    "slots": 14,
+    "linked": 13
+  },
+  {
+    "year": 2025,
+    "arm": "fusionL10",
+    "slots": 10,
+    "linked": 10
+  },
+  {
+    "year": 2025,
+    "arm": "fusionL",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2025,
+    "arm": "fusionL14",
+    "slots": 14,
+    "linked": 14
+  },
+  {
+    "year": 2025,
+    "arm": "res",
+    "slots": 12,
+    "linked": 11
+  },
+  {
+    "year": 2025,
+    "arm": "dual",
+    "slots": 12,
+    "linked": 10
+  },
+  {
+    "year": 2025,
+    "arm": "confirm",
+    "slots": 12,
+    "linked": 12
+  },
+  {
+    "year": 2025,
+    "arm": "lowmax",
+    "slots": 12,
+    "linked": 12
+  }
+]

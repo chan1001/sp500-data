@@ -1,0 +1,103 @@
+{
+  "status": "STOP_COVERAGE",
+  "coverage": [
+    {
+      "year": 2010,
+      "eligible": 440,
+      "prior_unique": 355,
+      "rate": 0.8068181818181818
+    },
+    {
+      "year": 2011,
+      "eligible": 467,
+      "prior_unique": 0,
+      "rate": 0.0
+    },
+    {
+      "year": 2012,
+      "eligible": 430,
+      "prior_unique": 0,
+      "rate": 0.0
+    },
+    {
+      "year": 2013,
+      "eligible": 483,
+      "prior_unique": 365,
+      "rate": 0.7556935817805382
+    },
+    {
+      "year": 2014,
+      "eligible": 483,
+      "prior_unique": 365,
+      "rate": 0.7556935817805382
+    },
+    {
+      "year": 2015,
+      "eligible": 472,
+      "prior_unique": 400,
+      "rate": 0.847457627118644
+    },
+    {
+      "year": 2016,
+      "eligible": 489,
+      "prior_unique": 427,
+      "rate": 0.8732106339468303
+    },
+    {
+      "year": 2017,
+      "eligible": 488,
+      "prior_unique": 428,
+      "rate": 0.8770491803278688
+    },
+    {
+      "year": 2018,
+      "eligible": 496,
+      "prior_unique": 434,
+      "rate": 0.875
+    },
+    {
+      "year": 2019,
+      "eligible": 500,
+      "prior_unique": 445,
+      "rate": 0.89
+    },
+    {
+      "year": 2020,
+      "eligible": 496,
+      "prior_unique": 451,
+      "rate": 0.9092741935483871
+    },
+    {
+      "year": 2021,
+      "eligible": 492,
+      "prior_unique": 454,
+      "rate": 0.9227642276422764
+    },
+    {
+      "year": 2022,
+      "eligible": 497,
+      "prior_unique": 460,
+      "rate": 0.9255533199195171
+    },
+    {
+      "year": 2023,
+      "eligible": 499,
+      "prior_unique": 474,
+      "rate": 0.9498997995991983
+    },
+    {
+      "year": 2024,
+      "eligible": 497,
+      "prior_unique": 471,
+      "rate": 0.9476861167002012
+    },
+    {
+      "year": 2025,
+      "eligible": 493,
+      "prior_unique": 473,
+      "rate": 0.9594320486815415
+    }
+  ],
+  "pick_parity": true,
+  "performance_tests": 0
+}

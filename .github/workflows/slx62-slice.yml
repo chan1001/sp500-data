@@ -1,0 +1,27 @@
+name: SLX58 bounded projection of academic filing quarters
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx62-20261213']
+    paths: ['.github/workflows/slx62-slice.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/lay430/lit_*.zip
+          key: slx57-v430-26e0ce70
+          fail-on-cache-miss: true
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab28/frozen.sha
+          python3 lab62/slice.py "$RUNNER_TEMP/lay430"
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab62/slices
+          git commit -m 'SLX58 preserve redacted fixed quarter projections, CRC, counts and errors'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx62-20261213

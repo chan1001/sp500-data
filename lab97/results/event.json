@@ -1,0 +1,140 @@
+{
+  "source_refs": [
+    "research/pqm-signal-lab-slx83-20261213",
+    "research/pqm-signal-lab-slx24-20261212"
+  ],
+  "source_blobs": {
+    "lab83/results/benchmark_nav.csv.gz": "0ef0c78dbd93e514c9baf39a0617cbbd1b1a99c8",
+    "lab24/results/path_6/nav.csv.gz": "4483d2836d07a5022d8a7090014bd408e76f4842"
+  },
+  "sessions": 4024,
+  "event": "2012-05-25",
+  "previous": "2012-05-24",
+  "arms": {
+    "core_vote": {
+      "max_prior_relative_gap": 0,
+      "event_return_primary": -0.007134604418881141,
+      "event_return_zero": -0.1691686237738388,
+      "event_recovery_delta": 0.16203401935495765,
+      "primary": {
+        "mdd": -0.23443712760376934,
+        "peak": "2021-02-08",
+        "trough": "2021-03-08"
+      },
+      "zero": {
+        "mdd": -0.27705096332871804,
+        "peak": "2011-07-13",
+        "trough": "2012-06-01"
+      },
+      "terminal_relative_zero_vs_primary": -0.1539580277311854
+    },
+    "core_cash": {
+      "max_prior_relative_gap": 0,
+      "event_return_primary": -0.007107660190910248,
+      "event_return_zero": -0.16852974911493823,
+      "event_recovery_delta": 0.16142208892402798,
+      "primary": {
+        "mdd": -0.2575604458575239,
+        "peak": "2018-10-01",
+        "trough": "2019-10-08"
+      },
+      "zero": {
+        "mdd": -0.26435048103001346,
+        "peak": "2011-02-14",
+        "trough": "2012-06-01"
+      },
+      "terminal_relative_zero_vs_primary": -0.15340547201886423
+    },
+    "dual": {
+      "max_prior_relative_gap": 0,
+      "event_return_primary": -0.004094262354963574,
+      "event_return_zero": -0.16764173979905173,
+      "event_recovery_delta": 0.16354747744408815,
+      "primary": {
+        "mdd": -0.3756263203227933,
+        "peak": "2011-07-07",
+        "trough": "2011-10-03"
+      },
+      "zero": {
+        "mdd": -0.3756263203227933,
+        "peak": "2011-07-07",
+        "trough": "2011-10-03"
+      },
+      "terminal_relative_zero_vs_primary": -0.1538147189641581
+    },
+    "raw": {
+      "max_prior_relative_gap": 0.27081542068701614,
+      "event_return_primary": -0.005614902089674634,
+      "event_return_zero": -0.1777473794004104,
+      "event_recovery_delta": 0.17213247731073578,
+      "primary": {
+        "mdd": -0.37228694842637744,
+        "peak": "2020-02-19",
+        "trough": "2020-03-20"
+      },
+      "zero": {
+        "mdd": -0.5333863947425579,
+        "peak": "2011-02-14",
+        "trough": "2012-06-01"
+      },
+      "terminal_relative_zero_vs_primary": -0.5002471525429131
+    }
+  },
+  "mixes": {
+    "vote": {
+      "prior_weights": {
+        "core": 0.7982705689166383,
+        "sat": 0.2017294310833618
+      },
+      "prior_weight_difference": 0,
+      "primary_event_return": -0.0065212779440283475,
+      "zero_event_return": -0.1688606063382747,
+      "event_gap": 0.16233932839424636,
+      "core_contribution": 0.12934698881433163,
+      "dual_contribution": 0.03299233957991485,
+      "residual": -1.1102230246251565e-16,
+      "primary": {
+        "mdd": -0.20923698780241973,
+        "peak": "2018-10-01",
+        "trough": "2019-10-08",
+        "cagr": 0.24507052681044916
+      },
+      "zero": {
+        "mdd": -0.29204742151688134,
+        "peak": "2011-07-07",
+        "trough": "2012-06-01",
+        "cagr": 0.23210533940761913
+      }
+    },
+    "cash": {
+      "prior_weights": {
+        "core": 0.798748548848882,
+        "sat": 0.2012514511511179
+      },
+      "prior_weight_difference": 0,
+      "primary_event_return": -0.006501209503530392,
+      "zero_event_return": -0.16835103595148038,
+      "event_gap": 0.16184982644794998,
+      "core_contribution": 0.12893565928022255,
+      "dual_contribution": 0.032914167167727465,
+      "residual": -2.7755575615628914e-17,
+      "primary": {
+        "mdd": -0.2316339819025106,
+        "peak": "2018-10-01",
+        "trough": "2019-10-08",
+        "cagr": 0.2333173077275137
+      },
+      "zero": {
+        "mdd": -0.28294115633221517,
+        "peak": "2011-07-07",
+        "trough": "2012-06-01",
+        "cagr": 0.2205145663536907
+      }
+    }
+  },
+  "limitations": [
+    "NAV-level attribution only; no security-level replay or actual execution prices.",
+    "Differences between archived scenarios may include more than one event and fees; event-day effect is exact scenario difference, not independently verified security holdings.",
+    "Annual reset follows SLX92, 10bp gross capital transfer. No new weights or strategy selection."
+  ]
+}

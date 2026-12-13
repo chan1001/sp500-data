@@ -1,0 +1,34 @@
+name: SLX83 benchmark and source adjudication
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx83-20261213']
+    paths: ['.github/workflows/slx83-benchmark.yml']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install numpy==2.3.5 pandas==2.2.3 duckdb==1.4.3
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=tools:lab18
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab81/results.sha
+          sha256sum -c lab82/results.sha
+          sha256sum -c lab19/results.sha
+          sha256sum -c lab20/results.sha
+          python -u lab83/adjudicate.py
+          bash lab18/run.sh "$RUNNER_TEMP/w83" prepare
+          python -u lab83/benchmark.py --root "$RUNNER_TEMP/w83/input"
+          sha256sum lab83/results/* > lab83/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab83/results lab83/results.sha
+          git commit -m 'Seal SLX83 harmonized benchmark and source adjudication'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx83-20261213

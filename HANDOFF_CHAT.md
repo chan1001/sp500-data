@@ -1,3 +1,4 @@
+Through SLX175. Read lab175/REPORT.md. No switch to unfiltered raw20. Agreement descriptive only. F frozen, A competitor. No threshold tuning.
 Through SLX172 read lab172/REPORT.md. Agreement candidate only, not validated. No threshold search. F frozen A competitor.
 Through 169. Read lab169/REPORT.md. No correlation overlay promotion; preserve A, frozen F. Avoid threshold search.
 Through 166. Read lab166/REPORT.md. F frozen A competitor. Next test SPY correlation vs matched when LOCK off prohibited and on 2000–25 fixture. No tuning.

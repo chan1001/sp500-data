@@ -1,0 +1,26 @@
+name: SLX68 dated identity inputs
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx72-20261213']
+    paths: ['.github/workflows/slx72-links.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab28/frozen.sha
+          pip -q install duckdb==1.4.3 pandas==2.2.3 numpy==2.3.5
+          PYTHONPATH=tools python3 lab72/links.py
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab72/source
+          git commit -m 'SLX68 rehydrate pinned SLX19 dated observations'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx72-20261213

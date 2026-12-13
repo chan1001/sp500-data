@@ -94,7 +94,7 @@
     "identity_parity_with_slx43": true,
     "arms": 13,
     "slots": 2496,
-    "overstatement_slots": 114,
+    "overstatement_slots": 6,
     "coverage": [
       {
         "year": 2010,
@@ -192,7 +192,9 @@
         "prior_unique": 473,
         "rate": 0.9594320486815415
       }
-    ]
+    ],
+    "first_gap_slots": 114,
+    "audit_note": "SLX43 already corrected the bound-method serialization; SLX77 independently reproduces the same 13-arm tallies, not a novel finding. SLX80 fixed a transient inventory column-index error before final report."
   },
   "forward": {
     "lock": {

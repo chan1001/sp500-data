@@ -1,0 +1,1650 @@
+{
+  "receipts": [
+    {
+      "path": "lab104/results/drug2018.csv.gz",
+      "sha": "808bce6a5deca7c427626da486727f10267ec01d",
+      "crc32": "76d08abd",
+      "bytes": 59125,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 355,
+      "recall_numbers": 355
+    },
+    {
+      "path": "lab104/results/device2018.csv.gz",
+      "sha": "6f230d0f4acf24c9fb70acca600442af0d45b4f4",
+      "crc32": "c7161277",
+      "bytes": 238539,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 851,
+      "recall_numbers": 851
+    },
+    {
+      "path": "lab104/results/food2018.csv.gz",
+      "sha": "50196f736e1c1d9903b067dd96e84935084fe55b",
+      "crc32": "95d5de68",
+      "bytes": 103318,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 566,
+      "recall_numbers": 566
+    },
+    {
+      "path": "lab104/results/drug2024.csv.gz",
+      "sha": "b247645857d0a461b00111dfc3bfa005022dacae",
+      "crc32": "75df4d35",
+      "bytes": 25734,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 163,
+      "recall_numbers": 163
+    },
+    {
+      "path": "lab104/results/device2024.csv.gz",
+      "sha": "1fe30e1d778e02bc233ccf0580c975c9212e1c71",
+      "crc32": "6adf49bf",
+      "bytes": 272479,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 839,
+      "recall_numbers": 839
+    },
+    {
+      "path": "lab104/results/food2024.csv.gz",
+      "sha": "3a3fbc191e71d4f457467f4964a1948c61153a09",
+      "crc32": "b2cb4d60",
+      "bytes": 45301,
+      "header": [
+        "event_id",
+        "recall_number",
+        "report_date",
+        "recall_initiation_date",
+        "classification",
+        "recalling_firm",
+        "reason_for_recall"
+      ],
+      "n": 323,
+      "recall_numbers": 323
+    }
+  ],
+  "by": {
+    "2018": {
+      "n": 1772,
+      "bare_event_ids": 546,
+      "event_keys": 546,
+      "recall_numbers": 1772,
+      "firm_names": 404,
+      "firm_event_pairs": 546,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 54,
+      "median_event_first_report_minus_first_init": 45.5,
+      "negative": [
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0378-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        },
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0377-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        },
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0379-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        }
+      ],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 7,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 48.16665132689063,
+      "row_weighted_firm_effective": 42.53568138715795,
+      "firm_event_weighted_firm_effective": 217.6029197080292,
+      "largest_event": {
+        "id": "food:81156",
+        "n": 172,
+        "firm_names": [
+          "Working Cow Homemade Inc."
+        ],
+        "norm_firms": [
+          "workingcowhomemade"
+        ],
+        "report_dates": [
+          "20181121"
+        ],
+        "init_dates": [
+          "20180928"
+        ],
+        "classification": [
+          "Class I"
+        ],
+        "reasons": [
+          "Products may be contaminated with  Listeria monocytogenes."
+        ],
+        "recall_numbers": [
+          "F-0441-2019",
+          "F-0583-2019",
+          "F-0492-2019",
+          "F-0597-2019",
+          "F-0434-2019",
+          "F-0448-2019",
+          "F-0557-2019",
+          "F-0483-2019",
+          "F-0521-2019",
+          "F-0570-2019",
+          "F-0573-2019",
+          "F-0505-2019",
+          "F-0576-2019",
+          "F-0595-2019",
+          "F-0591-2019",
+          "F-0475-2019",
+          "F-0484-2019",
+          "F-0435-2019",
+          "F-0463-2019",
+          "F-0562-2019",
+          "F-0512-2019",
+          "F-0474-2019",
+          "F-0550-2019",
+          "F-0569-2019",
+          "F-0482-2019",
+          "F-0503-2019",
+          "F-0525-2019",
+          "F-0559-2019",
+          "F-0481-2019",
+          "F-0496-2019",
+          "F-0522-2019",
+          "F-0536-2019",
+          "F-0514-2019",
+          "F-0603-2019",
+          "F-0462-2019",
+          "F-0433-2019",
+          "F-0561-2019",
+          "F-0537-2019",
+          "F-0456-2019",
+          "F-0473-2019",
+          "F-0560-2019",
+          "F-0517-2019",
+          "F-0488-2019",
+          "F-0530-2019",
+          "F-0532-2019",
+          "F-0528-2019",
+          "F-0575-2019",
+          "F-0446-2019",
+          "F-0580-2019",
+          "F-0593-2019",
+          "F-0598-2019",
+          "F-0477-2019",
+          "F-0439-2019",
+          "F-0444-2019",
+          "F-0551-2019",
+          "F-0585-2019",
+          "F-0602-2019",
+          "F-0555-2019",
+          "F-0577-2019",
+          "F-0452-2019",
+          "F-0594-2019",
+          "F-0451-2019",
+          "F-0558-2019",
+          "F-0567-2019",
+          "F-0493-2019",
+          "F-0490-2019",
+          "F-0531-2019",
+          "F-0468-2019",
+          "F-0566-2019",
+          "F-0455-2019",
+          "F-0586-2019",
+          "F-0553-2019",
+          "F-0581-2019",
+          "F-0540-2019",
+          "F-0486-2019",
+          "F-0544-2019",
+          "F-0527-2019",
+          "F-0466-2019",
+          "F-0471-2019",
+          "F-0554-2019",
+          "F-0508-2019",
+          "F-0487-2019",
+          "F-0523-2019",
+          "F-0542-2019",
+          "F-0539-2019",
+          "F-0584-2019",
+          "F-0572-2019",
+          "F-0565-2019",
+          "F-0479-2019",
+          "F-0549-2019",
+          "F-0449-2019",
+          "F-0578-2019",
+          "F-0437-2019",
+          "F-0500-2019",
+          "F-0589-2019",
+          "F-0535-2019",
+          "F-0494-2019",
+          "F-0499-2019",
+          "F-0442-2019",
+          "F-0552-2019",
+          "F-0467-2019",
+          "F-0476-2019",
+          "F-0590-2019",
+          "F-0465-2019",
+          "F-0524-2019",
+          "F-0588-2019",
+          "F-0453-2019",
+          "F-0596-2019",
+          "F-0459-2019",
+          "F-0534-2019",
+          "F-0509-2019",
+          "F-0501-2019",
+          "F-0478-2019",
+          "F-0533-2019",
+          "F-0457-2019",
+          "F-0450-2019",
+          "F-0541-2019",
+          "F-0472-2019",
+          "F-0489-2019",
+          "F-0443-2019",
+          "F-0547-2019",
+          "F-0464-2019",
+          "F-0571-2019",
+          "F-0485-2019",
+          "F-0491-2019",
+          "F-0447-2019",
+          "F-0438-2019",
+          "F-0526-2019",
+          "F-0529-2019",
+          "F-0574-2019",
+          "F-0506-2019",
+          "F-0495-2019",
+          "F-0520-2019",
+          "F-0563-2019",
+          "F-0600-2019",
+          "F-0507-2019",
+          "F-0454-2019",
+          "F-0504-2019",
+          "F-0543-2019",
+          "F-0461-2019",
+          "F-0568-2019",
+          "F-0497-2019",
+          "F-0519-2019",
+          "F-0538-2019",
+          "F-0445-2019",
+          "F-0498-2019",
+          "F-0599-2019",
+          "F-0579-2019",
+          "F-0582-2019",
+          "F-0587-2019",
+          "F-0511-2019",
+          "F-0556-2019",
+          "F-0592-2019",
+          "F-0460-2019",
+          "F-0564-2019",
+          "F-0513-2019",
+          "F-0548-2019",
+          "F-0440-2019",
+          "F-0545-2019",
+          "F-0502-2019",
+          "F-0604-2019",
+          "F-0546-2019",
+          "F-0518-2019",
+          "F-0458-2019",
+          "F-0515-2019",
+          "F-0469-2019",
+          "F-0516-2019",
+          "F-0480-2019",
+          "F-0510-2019",
+          "F-0436-2019",
+          "F-0601-2019",
+          "F-0470-2019"
+        ]
+      },
+      "top10_row_share": 0.36455981941309257,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "workingcowhomemade",
+          "n": 172,
+          "display": [
+            "Working Cow Homemade Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "bbraunmedical",
+          "n": 93,
+          "display": [
+            "B. Braun Medical, Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "zimmerbiomet",
+          "n": 89,
+          "display": [
+            "Zimmer Biomet, Inc."
+          ],
+          "events": 14
+        },
+        {
+          "name": "pharmdsolutionsllc",
+          "n": 80,
+          "display": [
+            "Pharm D Solutions, LLC"
+          ],
+          "events": 2
+        },
+        {
+          "name": "mccainfoodsusa",
+          "n": 63,
+          "display": [
+            "McCain Foods USA"
+          ],
+          "events": 1
+        }
+      ]
+    },
+    "2024": {
+      "n": 1325,
+      "bare_event_ids": 460,
+      "event_keys": 460,
+      "recall_numbers": 1325,
+      "firm_names": 329,
+      "firm_event_pairs": 460,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 47,
+      "median_event_first_report_minus_first_init": 43,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 5,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 87.40975852626337,
+      "row_weighted_firm_effective": 50.569605668692574,
+      "firm_event_weighted_firm_effective": 176.62771285475793,
+      "largest_event": {
+        "id": "device:95515",
+        "n": 73,
+        "firm_names": [
+          "AVID Medical, Inc."
+        ],
+        "norm_firms": [
+          "avidmedical"
+        ],
+        "report_dates": [
+          "20241120"
+        ],
+        "init_dates": [
+          "20240920"
+        ],
+        "classification": [
+          "Class II"
+        ],
+        "reasons": [
+          "Sponge forceps and towel clamps associated with small loose metal flakes potentially could detach from the components. Metal flakes on components may enter a patients  surgical site undetected causing local reactions or possible foreign body reactions"
+        ],
+        "recall_numbers": [
+          "Z-0391-2025",
+          "Z-0413-2025",
+          "Z-0392-2025",
+          "Z-0385-2025",
+          "Z-0390-2025",
+          "Z-0454-2025",
+          "Z-0394-2025",
+          "Z-0433-2025",
+          "Z-0427-2025",
+          "Z-0387-2025",
+          "Z-0448-2025",
+          "Z-0420-2025",
+          "Z-0402-2025",
+          "Z-0401-2025",
+          "Z-0438-2025",
+          "Z-0383-2025",
+          "Z-0431-2025",
+          "Z-0407-2025",
+          "Z-0444-2025",
+          "Z-0384-2025",
+          "Z-0422-2025",
+          "Z-0428-2025",
+          "Z-0408-2025",
+          "Z-0421-2025",
+          "Z-0449-2025",
+          "Z-0393-2025",
+          "Z-0412-2025",
+          "Z-0443-2025",
+          "Z-0426-2025",
+          "Z-0455-2025",
+          "Z-0409-2025",
+          "Z-0414-2025",
+          "Z-0395-2025",
+          "Z-0419-2025",
+          "Z-0400-2025",
+          "Z-0452-2025",
+          "Z-0416-2025",
+          "Z-0453-2025",
+          "Z-0430-2025",
+          "Z-0410-2025",
+          "Z-0388-2025",
+          "Z-0386-2025",
+          "Z-0450-2025",
+          "Z-0441-2025",
+          "Z-0440-2025",
+          "Z-0397-2025",
+          "Z-0405-2025",
+          "Z-0435-2025",
+          "Z-0451-2025",
+          "Z-0434-2025",
+          "Z-0424-2025",
+          "Z-0398-2025",
+          "Z-0423-2025",
+          "Z-0415-2025",
+          "Z-0396-2025",
+          "Z-0447-2025",
+          "Z-0425-2025",
+          "Z-0399-2025",
+          "Z-0437-2025",
+          "Z-0417-2025",
+          "Z-0389-2025",
+          "Z-0442-2025",
+          "Z-0446-2025",
+          "Z-0445-2025",
+          "Z-0432-2025",
+          "Z-0411-2025",
+          "Z-0403-2025",
+          "Z-0429-2025",
+          "Z-0406-2025",
+          "Z-0418-2025",
+          "Z-0436-2025",
+          "Z-0404-2025",
+          "Z-0439-2025"
+        ]
+      },
+      "top10_row_share": 0.2550943396226415,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "medlineindustrieslpnorthfield",
+          "n": 99,
+          "display": [
+            "MEDLINE INDUSTRIES, LP - Northfield"
+          ],
+          "events": 13
+        },
+        {
+          "name": "avidmedical",
+          "n": 73,
+          "display": [
+            "AVID Medical, Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "treehousefoods",
+          "n": 65,
+          "display": [
+            "Treehouse Foods"
+          ],
+          "events": 1
+        },
+        {
+          "name": "bostonscientific",
+          "n": 63,
+          "display": [
+            "Boston Scientific Corporation"
+          ],
+          "events": 5
+        },
+        {
+          "name": "smithsmedicalasd",
+          "n": 45,
+          "display": [
+            "Smiths Medical ASD, Inc.",
+            "Smiths Medical ASD Inc."
+          ],
+          "events": 7
+        }
+      ]
+    },
+    "drug2018": {
+      "n": 355,
+      "bare_event_ids": 104,
+      "event_keys": 104,
+      "recall_numbers": 355,
+      "firm_names": 82,
+      "firm_event_pairs": 104,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 42,
+      "median_event_first_report_minus_first_init": 26,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 4,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 11.951161688003793,
+      "row_weighted_firm_effective": 11.418410800036241,
+      "firm_event_weighted_firm_effective": 57.53191489361702,
+      "largest_event": {
+        "id": "drug:81002",
+        "n": 79,
+        "firm_names": [
+          "Pharm D Solutions, LLC"
+        ],
+        "norm_firms": [
+          "pharmdsolutionsllc"
+        ],
+        "report_dates": [
+          "20181107"
+        ],
+        "init_dates": [
+          "20180910"
+        ],
+        "classification": [
+          "Class II",
+          "Class III"
+        ],
+        "reasons": [
+          "Lack of Assurance of Sterility"
+        ],
+        "recall_numbers": [
+          "D-0194-2019",
+          "D-0160-2019",
+          "D-0200-2019",
+          "D-0191-2019",
+          "D-0181-2019",
+          "D-0142-2019",
+          "D-0186-2019",
+          "D-0183-2019",
+          "D-0193-2019",
+          "D-0195-2019",
+          "D-0150-2019",
+          "D-0196-2019",
+          "D-0214-2019",
+          "D-0156-2019",
+          "D-0139-2019",
+          "D-0189-2019",
+          "D-0174-2019",
+          "D-0190-2019",
+          "D-0151-2019",
+          "D-0158-2019",
+          "D-0211-2019",
+          "D-0173-2019",
+          "D-0185-2019",
+          "D-0172-2019",
+          "D-0168-2019",
+          "D-0152-2019",
+          "D-0154-2019",
+          "D-0136-2019",
+          "D-0138-2019",
+          "D-0208-2019",
+          "D-0202-2019",
+          "D-0206-2019",
+          "D-0213-2019",
+          "D-0182-2019",
+          "D-0178-2019",
+          "D-0180-2019",
+          "D-0164-2019",
+          "D-0169-2019",
+          "D-0145-2019",
+          "D-0165-2019",
+          "D-0205-2019",
+          "D-0204-2019",
+          "D-0140-2019",
+          "D-0159-2019",
+          "D-0198-2019",
+          "D-0197-2019",
+          "D-0192-2019",
+          "D-0162-2019",
+          "D-0153-2019",
+          "D-0149-2019",
+          "D-0207-2019",
+          "D-0199-2019",
+          "D-0170-2019",
+          "D-0184-2019",
+          "D-0163-2019",
+          "D-0176-2019",
+          "D-0175-2019",
+          "D-0143-2019",
+          "D-0144-2019",
+          "D-0187-2019",
+          "D-0188-2019",
+          "D-0155-2019",
+          "D-0179-2019",
+          "D-0157-2019",
+          "D-0167-2019",
+          "D-0209-2019",
+          "D-0210-2019",
+          "D-0212-2019",
+          "D-0148-2019",
+          "D-0137-2019",
+          "D-0177-2019",
+          "D-0161-2019",
+          "D-0201-2019",
+          "D-0146-2019",
+          "D-0147-2019",
+          "D-0141-2019",
+          "D-0166-2019",
+          "D-0171-2019",
+          "D-0203-2019"
+        ]
+      },
+      "top10_row_share": 0.6112676056338028,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "pharmdsolutionsllc",
+          "n": 80,
+          "display": [
+            "Pharm D Solutions, LLC"
+          ],
+          "events": 2
+        },
+        {
+          "name": "productquestmanufacturingllc",
+          "n": 54,
+          "display": [
+            "Product Quest Manufacturing LLC"
+          ],
+          "events": 1
+        },
+        {
+          "name": "sprayology",
+          "n": 22,
+          "display": [
+            "Sprayology"
+          ],
+          "events": 1
+        },
+        {
+          "name": "tevapharmaceuticalsusa",
+          "n": 19,
+          "display": [
+            "Teva Pharmaceuticals USA"
+          ],
+          "events": 6
+        },
+        {
+          "name": "qualgenllc",
+          "n": 14,
+          "display": [
+            "Qualgen, LLC"
+          ],
+          "events": 1
+        }
+      ]
+    },
+    "device2018": {
+      "n": 851,
+      "bare_event_ids": 283,
+      "event_keys": 283,
+      "recall_numbers": 851,
+      "firm_names": 175,
+      "firm_event_pairs": 283,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 71,
+      "median_event_first_report_minus_first_init": 63,
+      "negative": [
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0378-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        },
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0377-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        },
+        {
+          "event_id": "81161",
+          "recall_number": "Z-0379-2019",
+          "report_date": "20181114",
+          "recall_initiation_date": "20181127",
+          "classification": "Class II",
+          "recalling_firm": "AROA BIOSURGERY",
+          "reason_for_recall": "Potential for pouch seal failure",
+          "year": "2018",
+          "endpoint": "device",
+          "firm": "aroabiosurgery",
+          "lag": -13
+        }
+      ],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 0,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 38.226497756664024,
+      "row_weighted_firm_effective": 26.847117701575534,
+      "firm_event_weighted_firm_effective": 81.6401630988787,
+      "largest_event": {
+        "id": "device:80811",
+        "n": 93,
+        "firm_names": [
+          "B. Braun Medical, Inc."
+        ],
+        "norm_firms": [
+          "bbraunmedical"
+        ],
+        "report_dates": [
+          "20181010"
+        ],
+        "init_dates": [
+          "20180720"
+        ],
+        "classification": [
+          "Class II"
+        ],
+        "reasons": [
+          "The catheter connectors may not stay closed during in and in some cases, leakage or disconnection of the catheters from the catheter connectors has been observed."
+        ],
+        "recall_numbers": [
+          "Z-3341-2018",
+          "Z-3345-2018",
+          "Z-3314-2018",
+          "Z-3331-2018",
+          "Z-3370-2018",
+          "Z-3367-2018",
+          "Z-3383-2018",
+          "Z-3316-2018",
+          "Z-3343-2018",
+          "Z-3356-2018",
+          "Z-3361-2018",
+          "Z-3320-2018",
+          "Z-3359-2018",
+          "Z-3402-2018",
+          "Z-3325-2018",
+          "Z-3392-2018",
+          "Z-3336-2018",
+          "Z-3332-2018",
+          "Z-3377-2018",
+          "Z-3340-2018",
+          "Z-3330-2018",
+          "Z-3390-2018",
+          "Z-3358-2018",
+          "Z-3357-2018",
+          "Z-3382-2018",
+          "Z-3378-2018",
+          "Z-3326-2018",
+          "Z-3323-2018",
+          "Z-3399-2018",
+          "Z-3338-2018",
+          "Z-3318-2018",
+          "Z-3329-2018",
+          "Z-3347-2018",
+          "Z-3401-2018",
+          "Z-3360-2018",
+          "Z-3350-2018",
+          "Z-3328-2018",
+          "Z-3366-2018",
+          "Z-3348-2018",
+          "Z-3313-2018",
+          "Z-3397-2018",
+          "Z-3354-2018",
+          "Z-3404-2018",
+          "Z-3398-2018",
+          "Z-3376-2018",
+          "Z-3369-2018",
+          "Z-3387-2018",
+          "Z-3352-2018",
+          "Z-3394-2018",
+          "Z-3403-2018",
+          "Z-3364-2018",
+          "Z-3371-2018",
+          "Z-3405-2018",
+          "Z-3374-2018",
+          "Z-3362-2018",
+          "Z-3355-2018",
+          "Z-3389-2018",
+          "Z-3386-2018",
+          "Z-3365-2018",
+          "Z-3400-2018",
+          "Z-3395-2018",
+          "Z-3319-2018",
+          "Z-3335-2018",
+          "Z-3346-2018",
+          "Z-3380-2018",
+          "Z-3396-2018",
+          "Z-3353-2018",
+          "Z-3384-2018",
+          "Z-3322-2018",
+          "Z-3351-2018",
+          "Z-3388-2018",
+          "Z-3368-2018",
+          "Z-3315-2018",
+          "Z-3344-2018",
+          "Z-3333-2018",
+          "Z-3324-2018",
+          "Z-3321-2018",
+          "Z-3327-2018",
+          "Z-3317-2018",
+          "Z-3337-2018",
+          "Z-3391-2018",
+          "Z-3393-2018",
+          "Z-3379-2018",
+          "Z-3363-2018",
+          "Z-3349-2018",
+          "Z-3334-2018",
+          "Z-3373-2018",
+          "Z-3381-2018",
+          "Z-3372-2018",
+          "Z-3339-2018",
+          "Z-3385-2018",
+          "Z-3342-2018",
+          "Z-3375-2018"
+        ]
+      },
+      "top10_row_share": 0.4136310223266745,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "bbraunmedical",
+          "n": 93,
+          "display": [
+            "B. Braun Medical, Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "zimmerbiomet",
+          "n": 89,
+          "display": [
+            "Zimmer Biomet, Inc."
+          ],
+          "events": 14
+        },
+        {
+          "name": "cookmedical",
+          "n": 39,
+          "display": [
+            "Cook Medical Incorporated"
+          ],
+          "events": 1
+        },
+        {
+          "name": "oridionmedical1987",
+          "n": 37,
+          "display": [
+            "Oridion Medical 1987 Ltd."
+          ],
+          "events": 1
+        },
+        {
+          "name": "gehealthcarellc",
+          "n": 32,
+          "display": [
+            "GE Healthcare, LLC"
+          ],
+          "events": 11
+        }
+      ]
+    },
+    "food2018": {
+      "n": 566,
+      "bare_event_ids": 159,
+      "event_keys": 159,
+      "recall_numbers": 566,
+      "firm_names": 152,
+      "firm_event_pairs": 159,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 36,
+      "median_event_first_report_minus_first_init": 28,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 3,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 8.973557422969188,
+      "row_weighted_firm_effective": 8.966524854455889,
+      "firm_event_weighted_firm_effective": 144.46285714285713,
+      "largest_event": {
+        "id": "food:81156",
+        "n": 172,
+        "firm_names": [
+          "Working Cow Homemade Inc."
+        ],
+        "norm_firms": [
+          "workingcowhomemade"
+        ],
+        "report_dates": [
+          "20181121"
+        ],
+        "init_dates": [
+          "20180928"
+        ],
+        "classification": [
+          "Class I"
+        ],
+        "reasons": [
+          "Products may be contaminated with  Listeria monocytogenes."
+        ],
+        "recall_numbers": [
+          "F-0441-2019",
+          "F-0583-2019",
+          "F-0492-2019",
+          "F-0597-2019",
+          "F-0434-2019",
+          "F-0448-2019",
+          "F-0557-2019",
+          "F-0483-2019",
+          "F-0521-2019",
+          "F-0570-2019",
+          "F-0573-2019",
+          "F-0505-2019",
+          "F-0576-2019",
+          "F-0595-2019",
+          "F-0591-2019",
+          "F-0475-2019",
+          "F-0484-2019",
+          "F-0435-2019",
+          "F-0463-2019",
+          "F-0562-2019",
+          "F-0512-2019",
+          "F-0474-2019",
+          "F-0550-2019",
+          "F-0569-2019",
+          "F-0482-2019",
+          "F-0503-2019",
+          "F-0525-2019",
+          "F-0559-2019",
+          "F-0481-2019",
+          "F-0496-2019",
+          "F-0522-2019",
+          "F-0536-2019",
+          "F-0514-2019",
+          "F-0603-2019",
+          "F-0462-2019",
+          "F-0433-2019",
+          "F-0561-2019",
+          "F-0537-2019",
+          "F-0456-2019",
+          "F-0473-2019",
+          "F-0560-2019",
+          "F-0517-2019",
+          "F-0488-2019",
+          "F-0530-2019",
+          "F-0532-2019",
+          "F-0528-2019",
+          "F-0575-2019",
+          "F-0446-2019",
+          "F-0580-2019",
+          "F-0593-2019",
+          "F-0598-2019",
+          "F-0477-2019",
+          "F-0439-2019",
+          "F-0444-2019",
+          "F-0551-2019",
+          "F-0585-2019",
+          "F-0602-2019",
+          "F-0555-2019",
+          "F-0577-2019",
+          "F-0452-2019",
+          "F-0594-2019",
+          "F-0451-2019",
+          "F-0558-2019",
+          "F-0567-2019",
+          "F-0493-2019",
+          "F-0490-2019",
+          "F-0531-2019",
+          "F-0468-2019",
+          "F-0566-2019",
+          "F-0455-2019",
+          "F-0586-2019",
+          "F-0553-2019",
+          "F-0581-2019",
+          "F-0540-2019",
+          "F-0486-2019",
+          "F-0544-2019",
+          "F-0527-2019",
+          "F-0466-2019",
+          "F-0471-2019",
+          "F-0554-2019",
+          "F-0508-2019",
+          "F-0487-2019",
+          "F-0523-2019",
+          "F-0542-2019",
+          "F-0539-2019",
+          "F-0584-2019",
+          "F-0572-2019",
+          "F-0565-2019",
+          "F-0479-2019",
+          "F-0549-2019",
+          "F-0449-2019",
+          "F-0578-2019",
+          "F-0437-2019",
+          "F-0500-2019",
+          "F-0589-2019",
+          "F-0535-2019",
+          "F-0494-2019",
+          "F-0499-2019",
+          "F-0442-2019",
+          "F-0552-2019",
+          "F-0467-2019",
+          "F-0476-2019",
+          "F-0590-2019",
+          "F-0465-2019",
+          "F-0524-2019",
+          "F-0588-2019",
+          "F-0453-2019",
+          "F-0596-2019",
+          "F-0459-2019",
+          "F-0534-2019",
+          "F-0509-2019",
+          "F-0501-2019",
+          "F-0478-2019",
+          "F-0533-2019",
+          "F-0457-2019",
+          "F-0450-2019",
+          "F-0541-2019",
+          "F-0472-2019",
+          "F-0489-2019",
+          "F-0443-2019",
+          "F-0547-2019",
+          "F-0464-2019",
+          "F-0571-2019",
+          "F-0485-2019",
+          "F-0491-2019",
+          "F-0447-2019",
+          "F-0438-2019",
+          "F-0526-2019",
+          "F-0529-2019",
+          "F-0574-2019",
+          "F-0506-2019",
+          "F-0495-2019",
+          "F-0520-2019",
+          "F-0563-2019",
+          "F-0600-2019",
+          "F-0507-2019",
+          "F-0454-2019",
+          "F-0504-2019",
+          "F-0543-2019",
+          "F-0461-2019",
+          "F-0568-2019",
+          "F-0497-2019",
+          "F-0519-2019",
+          "F-0538-2019",
+          "F-0445-2019",
+          "F-0498-2019",
+          "F-0599-2019",
+          "F-0579-2019",
+          "F-0582-2019",
+          "F-0587-2019",
+          "F-0511-2019",
+          "F-0556-2019",
+          "F-0592-2019",
+          "F-0460-2019",
+          "F-0564-2019",
+          "F-0513-2019",
+          "F-0548-2019",
+          "F-0440-2019",
+          "F-0545-2019",
+          "F-0502-2019",
+          "F-0604-2019",
+          "F-0546-2019",
+          "F-0518-2019",
+          "F-0458-2019",
+          "F-0515-2019",
+          "F-0469-2019",
+          "F-0516-2019",
+          "F-0480-2019",
+          "F-0510-2019",
+          "F-0436-2019",
+          "F-0601-2019",
+          "F-0470-2019"
+        ]
+      },
+      "top10_row_share": 0.5812720848056537,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "workingcowhomemade",
+          "n": 172,
+          "display": [
+            "Working Cow Homemade Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "mccainfoodsusa",
+          "n": 63,
+          "display": [
+            "McCain Foods USA"
+          ],
+          "events": 1
+        },
+        {
+          "name": "requestfoods",
+          "n": 31,
+          "display": [
+            "Request Foods Incorporated"
+          ],
+          "events": 1
+        },
+        {
+          "name": "ukropshomestylefoodsllc",
+          "n": 12,
+          "display": [
+            "Ukrop's Homestyle Foods, LLC"
+          ],
+          "events": 1
+        },
+        {
+          "name": "bakersserviceofsouthflorida",
+          "n": 9,
+          "display": [
+            "Baker's Service of South Florida, Inc."
+          ],
+          "events": 1
+        }
+      ]
+    },
+    "drug2024": {
+      "n": 163,
+      "bare_event_ids": 75,
+      "event_keys": 75,
+      "recall_numbers": 163,
+      "firm_names": 59,
+      "firm_event_pairs": 75,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 30,
+      "median_event_first_report_minus_first_init": 28,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 0,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 33.420125786163524,
+      "row_weighted_firm_effective": 28.234856535600425,
+      "firm_event_weighted_firm_effective": 46.48760330578512,
+      "largest_event": {
+        "id": "drug:95854",
+        "n": 12,
+        "firm_names": [
+          "Keystone Industries"
+        ],
+        "norm_firms": [
+          "keystoneindustries"
+        ],
+        "report_dates": [
+          "20241225"
+        ],
+        "init_dates": [
+          "20241114"
+        ],
+        "classification": [
+          "Class II"
+        ],
+        "reasons": [
+          "CGMP deviations: the bulk product was rejected by the Quality Unit after routine inspection of the mixing vessel showed scratches on the sides and bottom of the mixing vessel. Product was to be rejected but was inadvertently released and shipped to customers."
+        ],
+        "recall_numbers": [
+          "D-0137-2025",
+          "D-0148-2025",
+          "D-0146-2025",
+          "D-0145-2025",
+          "D-0140-2025",
+          "D-0142-2025",
+          "D-0139-2025",
+          "D-0144-2025",
+          "D-0138-2025",
+          "D-0147-2025",
+          "D-0143-2025",
+          "D-0141-2025"
+        ]
+      },
+      "top10_row_share": 0.4539877300613497,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "keystoneindustries",
+          "n": 13,
+          "display": [
+            "Keystone Industries"
+          ],
+          "events": 2
+        },
+        {
+          "name": "viatris",
+          "n": 11,
+          "display": [
+            "Viatris Inc"
+          ],
+          "events": 1
+        },
+        {
+          "name": "unexolifesciencesprivate",
+          "n": 11,
+          "display": [
+            "Unexo Life Sciences Private Limited"
+          ],
+          "events": 1
+        },
+        {
+          "name": "freseniuskabicompoundingllc",
+          "n": 10,
+          "display": [
+            "Fresenius Kabi Compounding, LLC"
+          ],
+          "events": 1
+        },
+        {
+          "name": "glenmarkpharmaceuticalsincusa",
+          "n": 9,
+          "display": [
+            "Glenmark Pharmaceuticals Inc., USA"
+          ],
+          "events": 4
+        }
+      ]
+    },
+    "device2024": {
+      "n": 839,
+      "bare_event_ids": 272,
+      "event_keys": 272,
+      "recall_numbers": 839,
+      "firm_names": 160,
+      "firm_event_pairs": 272,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 51,
+      "median_event_first_report_minus_first_init": 50,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 0,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 52.930370704564254,
+      "row_weighted_firm_effective": 25.415063003213344,
+      "firm_event_weighted_firm_effective": 78.53927813163482,
+      "largest_event": {
+        "id": "device:95515",
+        "n": 73,
+        "firm_names": [
+          "AVID Medical, Inc."
+        ],
+        "norm_firms": [
+          "avidmedical"
+        ],
+        "report_dates": [
+          "20241120"
+        ],
+        "init_dates": [
+          "20240920"
+        ],
+        "classification": [
+          "Class II"
+        ],
+        "reasons": [
+          "Sponge forceps and towel clamps associated with small loose metal flakes potentially could detach from the components. Metal flakes on components may enter a patients  surgical site undetected causing local reactions or possible foreign body reactions"
+        ],
+        "recall_numbers": [
+          "Z-0391-2025",
+          "Z-0413-2025",
+          "Z-0392-2025",
+          "Z-0385-2025",
+          "Z-0390-2025",
+          "Z-0454-2025",
+          "Z-0394-2025",
+          "Z-0433-2025",
+          "Z-0427-2025",
+          "Z-0387-2025",
+          "Z-0448-2025",
+          "Z-0420-2025",
+          "Z-0402-2025",
+          "Z-0401-2025",
+          "Z-0438-2025",
+          "Z-0383-2025",
+          "Z-0431-2025",
+          "Z-0407-2025",
+          "Z-0444-2025",
+          "Z-0384-2025",
+          "Z-0422-2025",
+          "Z-0428-2025",
+          "Z-0408-2025",
+          "Z-0421-2025",
+          "Z-0449-2025",
+          "Z-0393-2025",
+          "Z-0412-2025",
+          "Z-0443-2025",
+          "Z-0426-2025",
+          "Z-0455-2025",
+          "Z-0409-2025",
+          "Z-0414-2025",
+          "Z-0395-2025",
+          "Z-0419-2025",
+          "Z-0400-2025",
+          "Z-0452-2025",
+          "Z-0416-2025",
+          "Z-0453-2025",
+          "Z-0430-2025",
+          "Z-0410-2025",
+          "Z-0388-2025",
+          "Z-0386-2025",
+          "Z-0450-2025",
+          "Z-0441-2025",
+          "Z-0440-2025",
+          "Z-0397-2025",
+          "Z-0405-2025",
+          "Z-0435-2025",
+          "Z-0451-2025",
+          "Z-0434-2025",
+          "Z-0424-2025",
+          "Z-0398-2025",
+          "Z-0423-2025",
+          "Z-0415-2025",
+          "Z-0396-2025",
+          "Z-0447-2025",
+          "Z-0425-2025",
+          "Z-0399-2025",
+          "Z-0437-2025",
+          "Z-0417-2025",
+          "Z-0389-2025",
+          "Z-0442-2025",
+          "Z-0446-2025",
+          "Z-0445-2025",
+          "Z-0432-2025",
+          "Z-0411-2025",
+          "Z-0403-2025",
+          "Z-0429-2025",
+          "Z-0406-2025",
+          "Z-0418-2025",
+          "Z-0436-2025",
+          "Z-0404-2025",
+          "Z-0439-2025"
+        ]
+      },
+      "top10_row_share": 0.3396901072705602,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "medlineindustrieslpnorthfield",
+          "n": 99,
+          "display": [
+            "MEDLINE INDUSTRIES, LP - Northfield"
+          ],
+          "events": 13
+        },
+        {
+          "name": "avidmedical",
+          "n": 73,
+          "display": [
+            "AVID Medical, Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "bostonscientific",
+          "n": 63,
+          "display": [
+            "Boston Scientific Corporation"
+          ],
+          "events": 5
+        },
+        {
+          "name": "smithsmedicalasd",
+          "n": 45,
+          "display": [
+            "Smiths Medical ASD, Inc.",
+            "Smiths Medical ASD Inc."
+          ],
+          "events": 7
+        },
+        {
+          "name": "baxterhealthcare",
+          "n": 40,
+          "display": [
+            "Baxter Healthcare Corporation"
+          ],
+          "events": 8
+        }
+      ]
+    },
+    "food2024": {
+      "n": 323,
+      "bare_event_ids": 113,
+      "event_keys": 113,
+      "recall_numbers": 323,
+      "firm_names": 112,
+      "firm_event_pairs": 113,
+      "missing_event": 0,
+      "missing_firm": 0,
+      "invalid_lag": 0,
+      "median_row_lag": 43,
+      "median_event_first_report_minus_first_init": 37,
+      "negative": [],
+      "report_date_multi_event": 0,
+      "init_date_multi_event": 0,
+      "multi_firm_event": 0,
+      "multi_class_event": 5,
+      "cross_endpoint_bare_id": [],
+      "row_weighted_event_effective": 17.41428809881489,
+      "row_weighted_firm_effective": 17.402668890742284,
+      "firm_event_weighted_firm_effective": 111.03478260869565,
+      "largest_event": {
+        "id": "food:95578",
+        "n": 65,
+        "firm_names": [
+          "Treehouse Foods"
+        ],
+        "norm_firms": [
+          "treehousefoods"
+        ],
+        "report_dates": [
+          "20241204"
+        ],
+        "init_dates": [
+          "20241017"
+        ],
+        "classification": [
+          "Class II"
+        ],
+        "reasons": [
+          "potential to be contaminated with Listeria monocytogenes"
+        ],
+        "recall_numbers": [
+          "F-0206-2025",
+          "F-0154-2025",
+          "F-0157-2025",
+          "F-0173-2025",
+          "F-0190-2025",
+          "F-0203-2025",
+          "F-0165-2025",
+          "F-0153-2025",
+          "F-0191-2025",
+          "F-0200-2025",
+          "F-0171-2025",
+          "F-0169-2025",
+          "F-0212-2025",
+          "F-0202-2025",
+          "F-0179-2025",
+          "F-0172-2025",
+          "F-0162-2025",
+          "F-0151-2025",
+          "F-0187-2025",
+          "F-0214-2025",
+          "F-0176-2025",
+          "F-0180-2025",
+          "F-0178-2025",
+          "F-0186-2025",
+          "F-0199-2025",
+          "F-0175-2025",
+          "F-0211-2025",
+          "F-0177-2025",
+          "F-0174-2025",
+          "F-0208-2025",
+          "F-0207-2025",
+          "F-0198-2025",
+          "F-0168-2025",
+          "F-0195-2025",
+          "F-0161-2025",
+          "F-0163-2025",
+          "F-0155-2025",
+          "F-0158-2025",
+          "F-0196-2025",
+          "F-0193-2025",
+          "F-0150-2025",
+          "F-0159-2025",
+          "F-0189-2025",
+          "F-0213-2025",
+          "F-0182-2025",
+          "F-0181-2025",
+          "F-0205-2025",
+          "F-0167-2025",
+          "F-0160-2025",
+          "F-0204-2025",
+          "F-0166-2025",
+          "F-0209-2025",
+          "F-0197-2025",
+          "F-0194-2025",
+          "F-0170-2025",
+          "F-0188-2025",
+          "F-0183-2025",
+          "F-0152-2025",
+          "F-0164-2025",
+          "F-0156-2025",
+          "F-0192-2025",
+          "F-0184-2025",
+          "F-0210-2025",
+          "F-0185-2025",
+          "F-0201-2025"
+        ]
+      },
+      "top10_row_share": 0.5263157894736842,
+      "multi_firm_examples": [],
+      "top_firms": [
+        {
+          "name": "treehousefoods",
+          "n": 65,
+          "display": [
+            "Treehouse Foods"
+          ],
+          "events": 1
+        },
+        {
+          "name": "dymabrands",
+          "n": 21,
+          "display": [
+            "DYMA BRANDS"
+          ],
+          "events": 1
+        },
+        {
+          "name": "resersfinefoods",
+          "n": 18,
+          "display": [
+            "Reser's Fine Foods, Inc."
+          ],
+          "events": 1
+        },
+        {
+          "name": "mychai",
+          "n": 14,
+          "display": [
+            "My Chai Inc"
+          ],
+          "events": 1
+        },
+        {
+          "name": "lemonlandfood",
+          "n": 13,
+          "display": [
+            "Lemonland Food Corp"
+          ],
+          "events": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,3 +1,4 @@
+Through SLX193. Independent challenge complete. Read lab193/REPORT.md and FORWARD.md. Close in-sample selection. F frozen, A challenger, B archived. SLX20 matched timing evidence is non-RSI. No automation or live changes.
 Through SLX190. Read lab190/REPORT.md. Corrected zero recovery label. Close factor search. F frozen, A challenger, B archived. No changes to live, virtual or scheduled tasks.
 Through SLX187. Read lab187/REPORT.md. Recommend close in-sample screen. F frozen A challenger. Next independent audit of A execution and missing data, no parameter search.
 Through SLX184. Read lab184/REPORT.md. Reject volatility switch. F frozen, A competitor. Next assess static margin drawdown contribution. No tuning.

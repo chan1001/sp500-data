@@ -1,0 +1,357 @@
+{
+ "data": {
+  "authority": "10.18130",
+  "datasetType": "dataset",
+  "id": 58770,
+  "identifier": "V3/YOTFLM",
+  "latestVersion": {
+   "citationDate": "2022-12-14",
+   "createTime": "2022-12-13T18:30:04Z",
+   "datasetId": 58770,
+   "datasetPersistentId": "doi:10.18130/V3/YOTFLM",
+   "datasetType": "dataset",
+   "deaccessionLink": "",
+   "fileAccessRequest": true,
+   "files": [
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "51e49fcc3eacdc633ff6c3cb19a89d84"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "application.tsv.zip",
+      "filesize": 82168867,
+      "friendlyType": "ZIP Archive",
+      "id": 58781,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "51e49fcc3eacdc633ff6c3cb19a89d84",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850edc7419-6ec4396d4faf",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "application.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "0c305af633065770770255a9fee07dc2"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "inventor.tsv.zip",
+      "filesize": 55447027,
+      "friendlyType": "ZIP Archive",
+      "id": 58779,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "0c305af633065770770255a9fee07dc2",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850ed6a943-ac119e8c5192",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "inventor.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "1f7897acc330c78bdcdc35875d56297b"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "location.tsv.zip",
+      "filesize": 5440740,
+      "friendlyType": "ZIP Archive",
+      "id": 58782,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "1f7897acc330c78bdcdc35875d56297b",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850ede5eec-85d298ec5760",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "location.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "8469defff1171cd2e9d6c56fc549f375"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "patent_inventor.tsv.zip",
+      "filesize": 281237896,
+      "friendlyType": "ZIP Archive",
+      "id": 58780,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "8469defff1171cd2e9d6c56fc549f375",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850eda1626-76aeb9dc84a4",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "patent_inventor.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "11eecc831fb198138a7f031a6fa9101b"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-14",
+      "fileAccessRequest": true,
+      "filename": "patent.tsv.zip",
+      "filesize": 1652995365,
+      "friendlyType": "ZIP Archive",
+      "id": 58783,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "11eecc831fb198138a7f031a6fa9101b",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1851135eee7-bf8145fc0263",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "patent.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "e4510b5d94fc59ce47547b1dba8be21f"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "wipo_field.tsv.zip",
+      "filesize": 1502,
+      "friendlyType": "ZIP Archive",
+      "id": 58777,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "e4510b5d94fc59ce47547b1dba8be21f",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850e3fd3d8-245714afc858",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "wipo_field.tsv.zip",
+     "restricted": false,
+     "version": 1
+    },
+    {
+     "dataFile": {
+      "checksum": {
+       "type": "MD5",
+       "value": "bee44bccc8752481fd277533f257721b"
+      },
+      "contentType": "application/zip",
+      "creationDate": "2022-12-13",
+      "fileAccessRequest": true,
+      "filename": "wipo.tsv.zip",
+      "filesize": 31305926,
+      "friendlyType": "ZIP Archive",
+      "id": 58778,
+      "lastUpdateTime": "2022-12-14T12:21:14Z",
+      "md5": "bee44bccc8752481fd277533f257721b",
+      "persistentId": "",
+      "publicationDate": "2022-12-14",
+      "rootDataFileId": -1,
+      "storageIdentifier": "s3://dataverse-storage-production:1850ed47344-6697cc767db5",
+      "tabularData": false
+     },
+     "datasetVersionId": 1121,
+     "label": "wipo.tsv.zip",
+     "restricted": false,
+     "version": 1
+    }
+   ],
+   "id": 1121,
+   "internalVersionNumber": 30,
+   "lastUpdateTime": "2022-12-14T12:21:14Z",
+   "latestVersionPublishingState": "RELEASED",
+   "license": {
+    "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+    "languageCode": "en",
+    "name": "CC0 1.0",
+    "rightsIdentifier": "CC0-1.0",
+    "rightsIdentifierScheme": "SPDX",
+    "schemeUri": "https://spdx.org/licenses/",
+    "uri": "http://creativecommons.org/publicdomain/zero/1.0"
+   },
+   "metadataBlocks": {
+    "citation": {
+     "displayName": "Citation Metadata",
+     "fields": [
+      {
+       "multiple": false,
+       "typeClass": "primitive",
+       "typeName": "title",
+       "value": "USPTO PatentsView Data"
+      },
+      {
+       "multiple": false,
+       "typeClass": "primitive",
+       "typeName": "alternativeURL",
+       "value": "https://patentsview.org/"
+      },
+      {
+       "multiple": true,
+       "typeClass": "compound",
+       "typeName": "author",
+       "value": [
+        {
+         "authorAffiliation": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "authorAffiliation",
+          "value": "University of Virginia"
+         },
+         "authorName": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "authorName",
+          "value": "Linehan, Kathryn"
+         }
+        }
+       ]
+      },
+      {
+       "multiple": true,
+       "typeClass": "compound",
+       "typeName": "datasetContact",
+       "value": [
+        {
+         "datasetContactAffiliation": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "datasetContactAffiliation",
+          "value": "University of Virginia"
+         },
+         "datasetContactName": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "datasetContactName",
+          "value": "Linehan, Kathryn"
+         }
+        }
+       ]
+      },
+      {
+       "multiple": true,
+       "typeClass": "compound",
+       "typeName": "dsDescription",
+       "value": [
+        {
+         "dsDescriptionValue": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "dsDescriptionValue",
+          "value": "This is raw data downloaded from USPTO (US Patent and Trademark Office) PatentsView (https://patentsview.org/download/data-download-tables) on 8/17/22.\n<br> <br>\nLast updated date from PatentsView: \n<br>\n - all datasets except inventor: 3/29/22\n<br> \n- inventor data set: 5/22/22"
+         }
+        }
+       ]
+      },
+      {
+       "multiple": true,
+       "typeClass": "controlledVocabulary",
+       "typeName": "subject",
+       "value": [
+        "Social Sciences"
+       ]
+      },
+      {
+       "multiple": false,
+       "typeClass": "primitive",
+       "typeName": "productionDate",
+       "value": "2022"
+      },
+      {
+       "multiple": false,
+       "typeClass": "primitive",
+       "typeName": "depositor",
+       "value": "Linehan, Kathryn"
+      },
+      {
+       "multiple": false,
+       "typeClass": "primitive",
+       "typeName": "dateOfDeposit",
+       "value": "2022-12-13"
+      },
+      {
+       "multiple": true,
+       "typeClass": "compound",
+       "typeName": "timePeriodCovered",
+       "value": [
+        {
+         "timePeriodCoveredEnd": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "timePeriodCoveredEnd",
+          "value": "2021"
+         },
+         "timePeriodCoveredStart": {
+          "multiple": false,
+          "typeClass": "primitive",
+          "typeName": "timePeriodCoveredStart",
+          "value": "1976"
+         }
+        }
+       ]
+      }
+     ],
+     "name": "citation"
+    },
+    "geospatial": {
+     "displayName": "Geospatial Metadata",
+     "fields": [],
+     "name": "geospatial"
+    }
+   },
+   "productionDate": "2022",
+   "publicationDate": "2022-12-14",
+   "releaseTime": "2022-12-14T12:21:14Z",
+   "storageIdentifier": "s3://10.18130/V3/YOTFLM",
+   "versionMinorNumber": 0,
+   "versionNumber": 1,
+   "versionState": "RELEASED"
+  },
+  "persistentUrl": "https://doi.org/10.18130/V3/YOTFLM",
+  "protocol": "doi",
+  "publicationDate": "2022-12-14",
+  "publisher": "University of Virginia Dataverse",
+  "separator": "/",
+  "storageIdentifier": "s3://10.18130/V3/YOTFLM"
+ },
+ "status": "OK"
+}

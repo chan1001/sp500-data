@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-12-02",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 1,
+   "skip": 0,
+   "total": 355
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "address_1": "1304 S Loop W",
+   "address_2": "N/A",
+   "center_classification_date": "20181101",
+   "city": "Houston",
+   "classification": "Class II",
+   "code_info": "Lot: 04262018:09 Discard by: 10/22/2018; 07022018:48 Discard by: 12/29/2018",
+   "country": "United States",
+   "distribution_pattern": "Nationwide",
+   "event_id": "81002",
+   "initial_firm_notification": "Press Release",
+   "openfda": {},
+   "postal_code": "77054-4010",
+   "product_description": "Trimix QM10 Papaverine 30 mg/Phentolamine 4 mg/Atropine 1 mg/PGE 150 mcg/mL Injectable, Pharm D Solutions, Houston, Texas --- NDC 69699-1352-05",
+   "product_quantity": "9 vials",
+   "product_type": "Drugs",
+   "reason_for_recall": "Lack of Assurance of Sterility",
+   "recall_initiation_date": "20180910",
+   "recall_number": "D-0194-2019",
+   "recalling_firm": "Pharm D Solutions, LLC",
+   "report_date": "20181107",
+   "state": "TX",
+   "status": "Terminated",
+   "termination_date": "20210205",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

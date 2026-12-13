@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-12-02",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 1,
+   "skip": 0,
+   "total": 163
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "address_1": "20 Commerce Dr Ste 340",
+   "address_2": "N/A",
+   "center_classification_date": "20241105",
+   "city": "Cranford",
+   "classification": "Class II",
+   "code_info": "Lots T401151, Exp, 06/30/2026; T400806, Exp 03/31/2026",
+   "country": "United States",
+   "distribution_pattern": "USA Nationwide",
+   "event_id": "95650",
+   "initial_firm_notification": "Letter",
+   "more_code_info": "",
+   "openfda": {
+    "application_number": [
+     "ANDA214019"
+    ],
+    "brand_name": [
+     "DAPSONE"
+    ],
+    "generic_name": [
+     "DAPSONE"
+    ],
+    "is_original_packager": [
+     true
+    ],
+    "manufacturer_name": [
+     "Viona Pharmaceuticals Inc"
+    ],
+    "nui": [
+     "N0000175881",
+     "M0020791"
+    ],
+    "package_ndc": [
+     "72578-094-01",
+     "72578-094-02",
+     "72578-094-03"
+    ],
+    "pharm_class_cs": [
+     "Sulfones [CS]"
+    ],
+    "pharm_class_epc": [
+     "Sulfone [EPC]"
+    ],
+    "product_ndc": [
+     "72578-094"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "TOPICAL"
+    ],
+    "rxcui": [
+     "1741905"
+    ],
+    "spl_id": [
+     "fbed711e-945e-46aa-8883-fee0b7604485"
+    ],
+    "spl_set_id": [
+     "30867c69-cf3c-4360-8e56-db96e0b0c3ab"
+    ],
+    "substance_name": [
+     "DAPSONE"
+    ],
+    "unii": [
+     "8W5C518302"
+    ]
+   },
+   "postal_code": "07016-3617",
+   "product_description": "Dapsone Gel 7.5%, 60 gram pump, Rx Only, Manufactured by: Zydus Lifesciences Ltd., Ahmedabad, India, Distributed by: Viona Pharmaceuticals Inc., Cranford, NJ 07016, NDC 72578-094-02.",
+   "product_quantity": "6048 pumps",
+   "product_type": "Drugs",
+   "reason_for_recall": "Crystallization",
+   "recall_initiation_date": "20241029",
+   "recall_number": "D-0038-2025",
+   "recalling_firm": "VIONA PHARMACEUTICALS INC",
+   "report_date": "20241113",
+   "state": "NJ",
+   "status": "Ongoing",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

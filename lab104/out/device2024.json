@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-12-02",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 1,
+   "skip": 0,
+   "total": 839
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "address_1": "2001 Addison St # 335",
+   "address_2": "N/A",
+   "center_classification_date": "20241119",
+   "city": "Berkeley",
+   "classification": "Class II",
+   "code_info": "Order Numbers: #S166556, #S165570, #S166008, #S166145, #S166935, #S167024, #S168061, #S168409, #S168462, #S169061, #S169266, #S170297, #S170428, #S170496, #S171343, #S172249, #S172993, #S173215, #S173512, #S173548, #S173619, #S173729, #S173920, #S174701, #S174818, #S175254, #S175453, #S175681, #S175744, #S176183, #S176257, #S176715, s175356, s163884, #S163421, #s164055, s164308, s164426, s165796, s164324, s162314, s160669, s160666, s159817, s161084, #s160752, ecp11546,#ECP11807, #ECP11063, ecp11867, ecp10693, s166343, s174985",
+   "country": "United States",
+   "distribution_pattern": "Worldwide distribution: US (nationwide): IL, OH, NC, IA, AL, SC, NJ, TX, CO, PA, FL, MI, NY, DU, NM, CA, NH, MT, WV, KY, OR, MA, WI, VA, AZ and OUS (foreign): United Arab Emirates, Japan, and Canada.",
+   "event_id": "95461",
+   "initial_firm_notification": "Letter",
+   "openfda": {},
+   "postal_code": "94704-1192",
+   "product_description": "EnChroma Safety Glasses with Rx Indoor Universal Lenses:  Martinez Cx1 Indoor Rx, SKU: Cx.PC.IN.MTZ.BK.Rx;  Summit Indoor Rx, Cx.PC.IN.SUM.BK.Rx;  Martinez Black Cx Rx, Cx-3.PC.PT.MTZ.BK.Rx",
+   "product_quantity": "53",
+   "product_type": "Devices",
+   "reason_for_recall": "Safety glasses with Rx indoor universal lenses fail to meet high impact safety specifications, which may not provide adequate protection against impact, posing a risk of eye injury.",
+   "recall_initiation_date": "20240906",
+   "recall_number": "Z-0488-2025",
+   "recalling_firm": "Enchroma Inc",
+   "report_date": "20241127",
+   "state": "CA",
+   "status": "Ongoing",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

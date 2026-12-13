@@ -1,0 +1,754 @@
+{
+ "conceptdoi": "10.5281/zenodo.15058361",
+ "conceptrecid": "15058361",
+ "created": "2025-07-01T12:33:09.733893+00:00",
+ "doi": "10.5281/zenodo.15783125",
+ "doi_url": "https://doi.org/10.5281/zenodo.15783125",
+ "files": [
+  {
+   "checksum": "md5:c6e9cfc90eb08e76a069e1622e8bb2af",
+   "id": "52663341-2d96-4c81-b406-2c69c1b4a614",
+   "key": "g_pct_data.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_pct_data.tsv.zip/content"
+   },
+   "size": 36848799
+  },
+  {
+   "checksum": "md5:f63d8efce106a3ded3f4bd2e5426ca4d",
+   "id": "6d828ccb-498d-4fe8-ba32-df4713dfa479",
+   "key": "pg_cpc_title.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_cpc_title.tsv.zip/content"
+   },
+   "size": 6427463
+  },
+  {
+   "checksum": "md5:077f02217b4927b8245bc9ad9e309292",
+   "id": "e26b8546-f44f-4a7d-a787-5273ed758b4f",
+   "key": "_README.pdf",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/_README.pdf/content"
+   },
+   "size": 374677
+  },
+  {
+   "checksum": "md5:a967ac916595e73c9adb8fff532ed362",
+   "id": "29c604c7-7b4d-4525-af3b-125a117e4300",
+   "key": "pg_gov_interest_contracts.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_gov_interest_contracts.tsv.zip/content"
+   },
+   "size": 1891984
+  },
+  {
+   "checksum": "md5:6154c6d989206de65b1367b886f744d3",
+   "id": "3a01e16d-d063-4dec-b80c-3750671553f1",
+   "key": "g_assignee_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_assignee_not_disambiguated.tsv.zip/content"
+   },
+   "size": 476589877
+  },
+  {
+   "checksum": "md5:a2e86ad326a19da2bc06bc73aea1f520",
+   "id": "59ba1758-6191-43c9-b9f2-a79fdd6e5e8f",
+   "key": "g_rel_app_text.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_rel_app_text.tsv.zip/content"
+   },
+   "size": 229982712
+  },
+  {
+   "checksum": "md5:b807853202928f61f7b7f23b48f281a7",
+   "id": "9e3333c4-e8e3-4e0c-8600-ff785f9ca4e0",
+   "key": "pg_granted_pgpubs_crosswalk.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_granted_pgpubs_crosswalk.tsv.zip/content"
+   },
+   "size": 107998017
+  },
+  {
+   "checksum": "md5:106269848c70f8481fdb551f49c19ffc",
+   "id": "cb3e4922-b869-459f-95bf-5b72223e4451",
+   "key": "pg_cpc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_cpc_at_issue.tsv.zip/content"
+   },
+   "size": 186195676
+  },
+  {
+   "checksum": "md5:49da4313985fc17d73094b96e32a6eff",
+   "id": "d4d0ad62-77f1-4acf-a916-d16a1f7530c7",
+   "key": "pg_gov_interest.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_gov_interest.tsv.zip/content"
+   },
+   "size": 6034121
+  },
+  {
+   "checksum": "md5:26001068098f4240e0762c63ffbb331e",
+   "id": "678eb4db-0946-4a90-aef5-8223d2342061",
+   "key": "g_application.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_application.tsv.zip/content"
+   },
+   "size": 68669855
+  },
+  {
+   "checksum": "md5:e75b9cbc8a9c30e916610e0ee2d7534e",
+   "id": "ae93ed66-051c-4b0d-b4e3-9053dede26a4",
+   "key": "pg_location_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_location_disambiguated.tsv.zip/content"
+   },
+   "size": 3037584
+  },
+  {
+   "checksum": "md5:ea55c1db6a56e59f54baf34818502a7e",
+   "id": "f94bfb2c-8514-4789-b71b-8cf75f0c99c4",
+   "key": "g_inventor_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_inventor_disambiguated.tsv.zip/content"
+   },
+   "size": 673282738
+  },
+  {
+   "checksum": "md5:19add204bdae5ab7cac40562cddcf6f4",
+   "id": "9c65640e-d334-4696-b337-0c0d317805dd",
+   "key": "pg_assignee_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_assignee_disambiguated.tsv.zip/content"
+   },
+   "size": 117634888
+  },
+  {
+   "checksum": "md5:756048d324fd881a80b16cc814c910bf",
+   "id": "890c05fa-76d9-4ca2-9823-9b23c28335fb",
+   "key": "pg_assignee_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_assignee_not_disambiguated.tsv.zip/content"
+   },
+   "size": 123710035
+  },
+  {
+   "checksum": "md5:7f7b3faad0951fa39a66992bfa1195aa",
+   "id": "6927a021-8b83-45c9-9518-fed284b7df92",
+   "key": "pg_cpc_current.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_cpc_current.tsv.zip/content"
+   },
+   "size": 968567787
+  },
+  {
+   "checksum": "md5:68312d263444e6cf566f34c221d7120b",
+   "id": "3fceab2e-1b50-48fb-8126-ea31fcad3432",
+   "key": "g_figures.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_figures.tsv.zip/content"
+   },
+   "size": 51488267
+  },
+  {
+   "checksum": "md5:453645f668e7382e9f0f9b8e4ea5bf01",
+   "id": "fe5a4a5e-4dc9-4bc1-b7fe-cadfbe6b5a6c",
+   "key": "g_applicant_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_applicant_not_disambiguated.tsv.zip/content"
+   },
+   "size": 227686404
+  },
+  {
+   "checksum": "md5:67d630bd378b98b478c8bfa244f26fe0",
+   "id": "a76949c2-708a-4306-bb28-42b8a84e774d",
+   "key": "g_gov_interest_org.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_gov_interest_org.tsv.zip/content"
+   },
+   "size": 1284401
+  },
+  {
+   "checksum": "md5:8211b681c392b2810b5a848e1fcfa308",
+   "id": "eec51331-589c-4a70-8ab5-c92a48b92fa5",
+   "key": "g_cpc_current.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_cpc_current.tsv.zip/content"
+   },
+   "size": 485195636
+  },
+  {
+   "checksum": "md5:7e48ed7d99de8db64c3e2bc0bb1513f4",
+   "id": "f8383a0b-14f3-486e-8117-166a5b6c9e3e",
+   "key": "g_location_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_location_disambiguated.tsv.zip/content"
+   },
+   "size": 2602985
+  },
+  {
+   "checksum": "md5:ec0af900cadeb01e8a090c03ae09ed6b",
+   "id": "b6661a66-a90b-47a9-ab0e-23ddb5376092",
+   "key": "pg_rel_app_text.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_rel_app_text.tsv.zip/content"
+   },
+   "size": 226576639
+  },
+  {
+   "checksum": "md5:08798cc3bc8aff67fc2b3d3311c11c75",
+   "id": "e57dc9c9-e8fa-4184-aee0-d10ad68f1a3b",
+   "key": "pg_published_application_abstract.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_published_application_abstract.tsv.zip/content"
+   },
+   "size": 1525310384
+  },
+  {
+   "checksum": "md5:d0a5fb8f318ef7b08fc26b2e43bc4592",
+   "id": "45ccb34a-5e2d-4c8d-81d2-34c0d37813c6",
+   "key": "g_sorted_individual_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_sorted_individual_not_disambiguated.tsv.zip/content"
+   },
+   "size": 937280944
+  },
+  {
+   "checksum": "md5:0e18cd98dc0ff45db9b572c441a73222",
+   "id": "77e24075-77fc-4f7d-8ee7-236329237d03",
+   "key": "pg_sorted_individual_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_sorted_individual_not_disambiguated.tsv.zip/content"
+   },
+   "size": 583514304
+  },
+  {
+   "checksum": "md5:6af6731df763c06596d67e157a6673be",
+   "id": "bdb34161-3c64-45c6-8aff-2f5571a99aaa",
+   "key": "g_inventor_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_inventor_not_disambiguated.tsv.zip/content"
+   },
+   "size": 985140133
+  },
+  {
+   "checksum": "md5:70c835cd4c4be1a61655667c01b6eb05",
+   "id": "fa6de918-b6df-4712-9bc5-cdefaf12b0d0",
+   "key": "g_botanic.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_botanic.tsv.zip/content"
+   },
+   "size": 331895
+  },
+  {
+   "checksum": "md5:7b5e80346ecee3eb4cb911b1a8733241",
+   "id": "415cdd64-9bef-4082-a48f-1189e198f0f3",
+   "key": "g_attorney_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_attorney_not_disambiguated.tsv.zip/content"
+   },
+   "size": 343263295
+  },
+  {
+   "checksum": "md5:7860960746d9bf58b44612171b59d116",
+   "id": "6b2e402e-8372-4167-beb5-9f4584d6aef7",
+   "key": "g_location_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_location_not_disambiguated.tsv.zip/content"
+   },
+   "size": 1056776493
+  },
+  {
+   "checksum": "md5:6541c50b236d711f4b8f379a854a0c8a",
+   "id": "0185b898-9930-4b13-b40a-af5f61bfce4d",
+   "key": "g_cpc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_cpc_at_issue.tsv.zip/content"
+   },
+   "size": 321099326
+  },
+  {
+   "checksum": "md5:7952f81576d6fb529836c6886e21e0af",
+   "id": "ff65ebaa-564f-43cb-98e1-e97b84ec62a8",
+   "key": "pg_ipc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_ipc_at_issue.tsv.zip/content"
+   },
+   "size": 160229005
+  },
+  {
+   "checksum": "md5:7fa0f23627570ce599d81d6fbb97fb98",
+   "id": "0719d783-66d6-4b0a-9e18-18648d464321",
+   "key": "g_assignee_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_assignee_disambiguated.tsv.zip/content"
+   },
+   "size": 346950350
+  },
+  {
+   "checksum": "md5:e896404dbfbc1cfbeaa74a516dbf6727",
+   "id": "0fa2a230-6ec1-49a7-96a3-9b58a7245ba9",
+   "key": "g_attorney_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_attorney_disambiguated.tsv.zip/content"
+   },
+   "size": 63378933
+  },
+  {
+   "checksum": "md5:8adcdfebadad98169faea57c29c9a51f",
+   "id": "1a0c2b6e-633e-4cfb-ab31-7828c1cf53e2",
+   "key": "g_us_patent_citation.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_us_patent_citation.tsv.zip/content"
+   },
+   "size": 2156504596
+  },
+  {
+   "checksum": "md5:e04cf60bc0f170be29cfb045e1fe8ac3",
+   "id": "7d005bae-1f75-4a6b-908a-bccb1bee4085",
+   "key": "g_examiner_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_examiner_not_disambiguated.tsv.zip/content"
+   },
+   "size": 190461699
+  },
+  {
+   "checksum": "md5:64e5f5e5decd1a1cac171ec550f5352c",
+   "id": "6aa7f82a-0e01-4ee3-acc3-eda2c22563e8",
+   "key": "g_cpc_title.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_cpc_title.tsv.zip/content"
+   },
+   "size": 6427461
+  },
+  {
+   "checksum": "md5:28b157558420b04d3dd6d0368419dbb9",
+   "id": "d69cafcf-ac3b-44f8-a580-ec7d7391b7cf",
+   "key": "g_foreign_priority.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_foreign_priority.tsv.zip/content"
+   },
+   "size": 68001638
+  },
+  {
+   "checksum": "md5:aa39eab0b28904ea2a78d2536339a330",
+   "id": "ad344ac0-ca22-437b-b5b1-c88da4fffbec",
+   "key": "g_foreign_citation.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_foreign_citation.tsv.zip/content"
+   },
+   "size": 688996811
+  },
+  {
+   "checksum": "md5:a0bc931df3ef0140c870ba0f98b62ace",
+   "id": "f3cad7fb-7187-4d52-a2f9-370ba1c05dc0",
+   "key": "g_gov_interest.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_gov_interest.tsv.zip/content"
+   },
+   "size": 5997869
+  },
+  {
+   "checksum": "md5:2a77c85845a1795759d58fe7190cda2b",
+   "id": "ae5d1d49-b81b-457f-9069-9445cb5d1d6a",
+   "key": "g_gov_interest_contracts.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_gov_interest_contracts.tsv.zip/content"
+   },
+   "size": 1767479
+  },
+  {
+   "checksum": "md5:94e0f0a584595795c9ec28b51064799e",
+   "id": "ab63f54f-63ca-42b8-9fab-fbc3af86a74c",
+   "key": "g_ipc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_ipc_at_issue.tsv.zip/content"
+   },
+   "size": 372052927
+  },
+  {
+   "checksum": "md5:337a1d7cedf90e338e9139127fd3b5e0",
+   "id": "f996ad1d-8579-4e5b-95da-c7409e7057ac",
+   "key": "pg_persistent_assignee.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_persistent_assignee.tsv.zip/content"
+   },
+   "size": 768718552
+  },
+  {
+   "checksum": "md5:2e4edd5a7606b32bffc7748fb10c38b5",
+   "id": "31ad9600-c72a-45ef-8c3c-385ceecb0bda",
+   "key": "Pre-Grant Data Download Dictionary _ PatentsView.pdf",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/Pre-Grant%20Data%20Download%20Dictionary%20_%20PatentsView.pdf/content"
+   },
+   "size": 544590
+  },
+  {
+   "checksum": "md5:a98cda5d86da449fca4b2efc5a655caf",
+   "id": "f86ad440-34b1-4354-9f2f-23d9121aa6f7",
+   "key": "g_other_reference.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_other_reference.tsv.zip/content"
+   },
+   "size": 4090800815
+  },
+  {
+   "checksum": "md5:35b1f89dbc09a09bc20a1d88141b0a72",
+   "id": "5837e3a5-ac59-459c-9b9c-1ed424dd252b",
+   "key": "Granted Data Dictionary _ PatentsView.pdf",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/Granted%20Data%20Dictionary%20_%20PatentsView.pdf/content"
+   },
+   "size": 633147
+  },
+  {
+   "checksum": "md5:3a66359fd81ea03ad82e9e1cc23767c5",
+   "id": "b7532b3c-8b82-4685-a823-98bbb617fc37",
+   "key": "g_persistent_inventor.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_persistent_inventor.tsv.zip/content"
+   },
+   "size": 890264800
+  },
+  {
+   "checksum": "md5:6ac8f6c02af40b06b47dc6a949ab398a",
+   "id": "21a0d671-7b7b-455d-bf5d-930375e00c47",
+   "key": "pg_applicant_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_applicant_not_disambiguated.tsv.zip/content"
+   },
+   "size": 232016761
+  },
+  {
+   "checksum": "md5:31069b7391061a515212b2eb2e4a7038",
+   "id": "57f5dc43-8fcb-4795-abf5-09f6e0d00292",
+   "key": "pg_inventor_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_inventor_disambiguated.tsv.zip/content"
+   },
+   "size": 555434895
+  },
+  {
+   "checksum": "md5:37973b84b95e96f71de77a806e03ac5b",
+   "id": "94d8cf82-a4a5-4530-be57-1811fd8d4748",
+   "key": "g_sorted_applicant_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_sorted_applicant_not_disambiguated.tsv.zip/content"
+   },
+   "size": 102850038
+  },
+  {
+   "checksum": "md5:6a0a6a1b2d767b45a8344a86b54e00c6",
+   "id": "cf1bbea9-5a00-4cea-ad50-25f97dd86c75",
+   "key": "g_us_term_of_grant.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_us_term_of_grant.tsv.zip/content"
+   },
+   "size": 33489764
+  },
+  {
+   "checksum": "md5:5580fb2b6c6bce6292fc8dee5aacf049",
+   "id": "4f655ee0-b43c-4ce0-9e18-a1ccb36e054b",
+   "key": "g_us_application_citation.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_us_application_citation.tsv.zip/content"
+   },
+   "size": 1500250374
+  },
+  {
+   "checksum": "md5:cf3a96f076f691968d5c6d16d0e54022",
+   "id": "b25b4d86-4969-4a1c-88f1-b07d949b94a6",
+   "key": "pg_foreign_priority.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_foreign_priority.tsv.zip/content"
+   },
+   "size": 46090172
+  },
+  {
+   "checksum": "md5:c5da16d32540d4f05046f6652576fa4c",
+   "id": "5b3372d9-dc23-44b5-9ed8-ba18125b4efc",
+   "key": "pg_sorted_org_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_sorted_org_not_disambiguated.tsv.zip/content"
+   },
+   "size": 141847747
+  },
+  {
+   "checksum": "md5:da12e3e6e58de3f2a058821f1d06aa09",
+   "id": "8abb1417-cf69-4933-b9a8-5867aae56eea",
+   "key": "pg_us_rel_doc.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_us_rel_doc.tsv.zip/content"
+   },
+   "size": 99050526
+  },
+  {
+   "checksum": "md5:18e43008d5124122d2f4068a5dcb4673",
+   "id": "2df8d5ed-9b73-43ae-adc2-2b07f445e1d1",
+   "key": "g_uspc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_uspc_at_issue.tsv.zip/content"
+   },
+   "size": 612062937
+  },
+  {
+   "checksum": "md5:543749c53c89849c0a6af6cda5a4a7ff",
+   "id": "006f0f52-8be8-4db1-9244-f0007f32706d",
+   "key": "pg_pct_data.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_pct_data.tsv.zip/content"
+   },
+   "size": 21078670
+  },
+  {
+   "checksum": "md5:65aa5c26465f930a660bdf6ffdb9dec4",
+   "id": "809be710-ad0b-4413-8eb8-e56befd2a2b4",
+   "key": "g_sorted_assignee_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_sorted_assignee_not_disambiguated.tsv.zip/content"
+   },
+   "size": 601530984
+  },
+  {
+   "checksum": "md5:f1e8d4b9edb32fdf922262b9c3ac4e43",
+   "id": "377903dc-3d8b-456b-b08c-519ca53deddb",
+   "key": "pg_persistent_inventor.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_persistent_inventor.tsv.zip/content"
+   },
+   "size": 497222621
+  },
+  {
+   "checksum": "md5:e53455737050822d3f18c7797e557a15",
+   "id": "5dbeeb5e-75c0-427a-b1c6-6655ffe33c9f",
+   "key": "g_sorted_inventor_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_sorted_inventor_not_disambiguated.tsv.zip/content"
+   },
+   "size": 1001729522
+  },
+  {
+   "checksum": "md5:6e3910be8a3d89139d366faab83a62e2",
+   "id": "268f2248-d5cd-492d-a23e-1d52099828fa",
+   "key": "pg_gov_interest_org.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_gov_interest_org.tsv.zip/content"
+   },
+   "size": 1267299
+  },
+  {
+   "checksum": "md5:9788063e70e3ac86e9d193834651f260",
+   "id": "2a67bd73-abc3-4bba-a7f8-096720adab2d",
+   "key": "g_wipo_technology.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_wipo_technology.tsv.zip/content"
+   },
+   "size": 52100958
+  },
+  {
+   "checksum": "md5:8877f51ca40a909ad1ff9b5e24096dab",
+   "id": "cc2dbfd9-4c5e-46b1-a16e-a64092813fa4",
+   "key": "pg_published_application.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_published_application.tsv.zip/content"
+   },
+   "size": 287637648
+  },
+  {
+   "checksum": "md5:fbd12be52e306ff307be4e65daa45035",
+   "id": "44faff80-a546-4e55-be12-045e2460cdb0",
+   "key": "pg_sorted_applicant_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_sorted_applicant_not_disambiguated.tsv.zip/content"
+   },
+   "size": 34189817
+  },
+  {
+   "checksum": "md5:e5d10e7b6def5aa212c7248485a42124",
+   "id": "11b19fa0-e81c-444a-9433-72742198f357",
+   "key": "pg_wipo_technology.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_wipo_technology.tsv.zip/content"
+   },
+   "size": 53824786
+  },
+  {
+   "checksum": "md5:d4fad6c1573a11caf9364d85ded9437d",
+   "id": "4dd21686-95c8-43dd-9efc-d9dd461349b6",
+   "key": "pg_inventor_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_inventor_not_disambiguated.tsv.zip/content"
+   },
+   "size": 568820802
+  },
+  {
+   "checksum": "md5:9aa6125ca25da8b961b95bca7cad5b92",
+   "id": "6c8dcd01-51a2-42cc-ade6-e26f8e531621",
+   "key": "pg_uspc_at_issue.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_uspc_at_issue.tsv.zip/content"
+   },
+   "size": 122953166
+  },
+  {
+   "checksum": "md5:0e54e5d6911743852248699357068a19",
+   "id": "0efe04f9-7233-4143-b349-ef07c9c118de",
+   "key": "pg_location_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_location_not_disambiguated.tsv.zip/content"
+   },
+   "size": 435555431
+  },
+  {
+   "checksum": "md5:1a3410b4ce6e129f5ec75a8bbf775f12",
+   "id": "8a93b44f-3b3c-4e01-ada5-14682dec1f07",
+   "key": "pg_sorted_assignee_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_sorted_assignee_not_disambiguated.tsv.zip/content"
+   },
+   "size": 202343528
+  },
+  {
+   "checksum": "md5:5054afa8a048909e54c66a632a358903",
+   "id": "fac11186-7b76-4b86-801a-5b60b4108833",
+   "key": "pg_sorted_inventor_not_disambiguated.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/pg_sorted_inventor_not_disambiguated.tsv.zip/content"
+   },
+   "size": 709061765
+  },
+  {
+   "checksum": "md5:bb7ff59781633edb61032429a7d8f6f1",
+   "id": "0a876c4c-b3b5-4332-9137-11b441fb22a4",
+   "key": "g_patent_abstract.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_patent_abstract.tsv.zip/content"
+   },
+   "size": 1647990737
+  },
+  {
+   "checksum": "md5:c97a071c1f9ae05273b93399afe18096",
+   "id": "260a0d38-a22f-4979-bc19-80b9bb212173",
+   "key": "g_persistent_assignee.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_persistent_assignee.tsv.zip/content"
+   },
+   "size": 3517864178
+  },
+  {
+   "checksum": "md5:f74fbde4b2adbf980b8e4ed5394f16d2",
+   "id": "99331f01-bda7-4cd2-9d74-ceb75ce28eda",
+   "key": "g_patent.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_patent.tsv.zip/content"
+   },
+   "size": 223192856
+  },
+  {
+   "checksum": "md5:36cfdaade0b47148896af30d88f52ec0",
+   "id": "6e761afa-088a-41f5-a068-d349108fe7e8",
+   "key": "g_us_rel_doc.tsv.zip",
+   "links": {
+    "self": "https://zenodo.org/api/records/15783125/files/g_us_rel_doc.tsv.zip/content"
+   },
+   "size": 257571352
+  }
+ ],
+ "id": 15783125,
+ "links": {
+  "access": "https://zenodo.org/api/records/15783125/access",
+  "access_grants": "https://zenodo.org/api/records/15783125/access/grants",
+  "access_links": "https://zenodo.org/api/records/15783125/access/links",
+  "access_request": "https://zenodo.org/api/records/15783125/access/request",
+  "access_users": "https://zenodo.org/api/records/15783125/access/users",
+  "communities": "https://zenodo.org/api/records/15783125/communities",
+  "communities-suggestions": "https://zenodo.org/api/records/15783125/communities-suggestions",
+  "doi": "https://doi.org/10.5281/zenodo.15783125",
+  "draft": "https://zenodo.org/api/records/15783125/draft",
+  "file_modification": "https://zenodo.org/api/records/15783125/file-modification",
+  "files": "https://zenodo.org/api/records/15783125/files",
+  "latest": "https://zenodo.org/api/records/15783125/versions/latest",
+  "latest_html": "https://zenodo.org/records/15783125/latest",
+  "media_files": "https://zenodo.org/api/records/15783125/media-files",
+  "parent": "https://zenodo.org/api/records/15058361",
+  "parent_doi": "https://doi.org/10.5281/zenodo.15058361",
+  "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15058361",
+  "parent_html": "https://zenodo.org/records/15058361",
+  "preview_html": "https://zenodo.org/records/15783125?preview=1",
+  "quota_increase": "https://zenodo.org/api/records/15783125/quota-increase",
+  "request_deletion": "https://zenodo.org/api/records/15783125/request-deletion",
+  "requests": "https://zenodo.org/api/records/15783125/requests",
+  "reserve_doi": "https://zenodo.org/api/records/15783125/draft/pids/doi",
+  "self": "https://zenodo.org/api/records/15783125",
+  "self_doi": "https://doi.org/10.5281/zenodo.15783125",
+  "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15783125",
+  "self_html": "https://zenodo.org/records/15783125",
+  "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15783125/manifest",
+  "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15783125/sequence/default",
+  "thumbnails": {
+   "10": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E10,/0/default.jpg",
+   "100": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E100,/0/default.jpg",
+   "1200": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E1200,/0/default.jpg",
+   "250": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E250,/0/default.jpg",
+   "50": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E50,/0/default.jpg",
+   "750": "https://zenodo.org/api/iiif/record:15783125:_README.pdf/full/%5E750,/0/default.jpg"
+  },
+  "versions": "https://zenodo.org/api/records/15783125/versions"
+ },
+ "metadata": {
+  "access_right": "open",
+  "creators": [
+   {
+    "affiliation": null,
+    "name": "United States Patent and Trademark Office"
+   }
+  ],
+  "description": "<p>These are the metadata files (not full-text) of the final release of PatentsView, dated 12/31/2024.&nbsp;</p>\n<p>Files appear in alphabetical order, including data dictionaries. The granted and pre-grant dictionaries are combined as _README.pdf for convenience.&nbsp;</p>",
+  "doi": "10.5281/zenodo.15783125",
+  "license": {
+   "id": "cc-by-4.0"
+  },
+  "publication_date": "2025-07-01",
+  "relations": {
+   "version": [
+    {
+     "index": 1,
+     "is_last": true,
+     "parent": {
+      "pid_type": "recid",
+      "pid_value": "15058361"
+     }
+    }
+   ]
+  },
+  "resource_type": {
+   "title": "Dataset",
+   "type": "dataset"
+  },
+  "title": "Final release of PatentsView metadata, pre-grant and granted (12/31/2024)"
+ },
+ "modified": "2025-07-01T12:33:13.221552+00:00",
+ "owners": [
+  {
+   "id": "68428"
+  }
+ ],
+ "recid": "15783125",
+ "revision": 4,
+ "state": "done",
+ "stats": {
+  "downloads": 334333,
+  "unique_downloads": 297483,
+  "unique_views": 5209,
+  "version_downloads": 313706,
+  "version_unique_downloads": 282042,
+  "version_unique_views": 3958,
+  "version_views": 4275,
+  "views": 5646
+ },
+ "status": "published",
+ "submitted": true,
+ "swh": {},
+ "title": "Final release of PatentsView metadata, pre-grant and granted (12/31/2024)",
+ "updated": "2025-07-01T12:33:13.221552+00:00"
+}

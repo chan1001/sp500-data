@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-12-02",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 1,
+   "skip": 0,
+   "total": 851
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "address_1": "511 Benedict Ave",
+   "address_2": "N/A",
+   "center_classification_date": "20181018",
+   "city": "Tarrytown",
+   "classification": "Class II",
+   "code_info": "Software (SW) version 1.13 and lower",
+   "country": "United States",
+   "distribution_pattern": "Nationwide  Foreign:  Australia  Austria  Belgium  Brazil  Canada  Croatia  Czech Republic  Denmark  France  Germany  Greece  Italy  Japan  Malaysia  Mexico  Netherlands  Norway  Poland  Republic Korea  Singapore  Spain  Sweden  Switzerland  U.A.E.  United Kingdom",
+   "event_id": "80774",
+   "initial_firm_notification": "Letter",
+   "openfda": {},
+   "postal_code": "10591-5005",
+   "product_description": "Atellica Sample Handler Prime (SMN 11069001).    The Atellica\" Solution is a multi-component system for in vitro diagnostic testing of clinical specimens.",
+   "product_quantity": "107",
+   "product_type": "Devices",
+   "reason_for_recall": "Atellica Solution system software (SW) version 1.13 and lower, five (5) behavioral issues were identified:  1.\tReagent Lock may not work as intended with Primary Reagent ReadyPacks\u00c2\u00bf and Ancillary Packs when more than one (1) lot of specific Reagent kits are loaded on the analyzer at the same time.  2.\tSample barcodes may be incorrectly read  3.\tThe Atellica IM 1300 Analyzer and Atellica IM 1600 Analyzer may not run CEA dilutions at 50x and 100x. The Analyzer may post a \u001cSample Integrity Error\u001d when 50x or 100x dilutions are ordered for Carcinoembryonic Antigen (CEA). Dilution factors lower than 50x and neat samples are not affected by this behavior.      4.\tThe Atellica CH 930 Analyzer may continue to display the default reporting units after the reporting units have been changed.  5.\tThe Atellica CH 930 Analyzer may not display results for sample if certain assays are configured to auto-dilute results above or below the assay measuring interval.",
+   "recall_initiation_date": "20180629",
+   "recall_number": "Z-0189-2019",
+   "recalling_firm": "Siemens Healthcare Diagnostics, Inc.",
+   "report_date": "20181024",
+   "state": "NY",
+   "status": "Terminated",
+   "termination_date": "20210812",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

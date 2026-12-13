@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "last_updated": "2026-12-02",
+  "license": "https://open.fda.gov/license/",
+  "results": {
+   "limit": 1,
+   "skip": 0,
+   "total": 566
+  },
+  "terms": "https://open.fda.gov/terms/"
+ },
+ "results": [
+  {
+   "address_1": "4711 34th St N Unit F",
+   "address_2": "",
+   "center_classification_date": "20181113",
+   "city": "Saint Petersburg",
+   "classification": "Class I",
+   "code_info": "\"8/29/2017 - 10/11/2018\"",
+   "country": "United States",
+   "distribution_pattern": "US Consignees only. No foreign nor government consignees.",
+   "event_id": "81156",
+   "initial_firm_notification": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit",
+   "more_code_info": "",
+   "openfda": {},
+   "postal_code": "33714-3060",
+   "product_description": "Vanilla Bean Ice Cream, 3 gallons",
+   "product_quantity": "8286 tubs",
+   "product_type": "Food",
+   "reason_for_recall": "Products may be contaminated with  Listeria monocytogenes.",
+   "recall_initiation_date": "20180928",
+   "recall_number": "F-0441-2019",
+   "recalling_firm": "Working Cow Homemade Inc.",
+   "report_date": "20181121",
+   "state": "FL",
+   "status": "Terminated",
+   "termination_date": "20190426",
+   "voluntary_mandated": "Voluntary: Firm initiated"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+  "status": "SEEN_HISTORY_LEGACY_PRICE_LABELS",
+  "dates": 4025,
+  "avg_target": 0.9245775347912525,
+  "half_days": 607,
+  "parity": {
+    "mom_annual__primary": 2.9103830456733704e-11,
+    "mom_monthly__primary": 2.9103830456733704e-11,
+    "mom_constant__primary": 1.4551915228366852e-11,
+    "mom_panic__primary": 1.4551915228366852e-11,
+    "dual_annual__primary": 2.9103830456733704e-11,
+    "mom_annual__cost30": 2.9103830456733704e-11,
+    "mom_monthly__cost30": 1.4551915228366852e-11,
+    "mom_constant__cost30": 1.4551915228366852e-11,
+    "mom_panic__cost30": 1.4551915228366852e-11,
+    "dual_annual__cost30": 2.9103830456733704e-11,
+    "mom_annual__zero": 1.4551915228366852e-11,
+    "mom_monthly__zero": 1.4551915228366852e-11,
+    "mom_constant__zero": 1.4551915228366852e-11,
+    "mom_panic__zero": 7.275957614183426e-12,
+    "dual_annual__zero": 2.9103830456733704e-11
+  },
+  "metrics": {
+    "mom_annual__primary": {
+      "cagr": 0.1807012879171992,
+      "mdd": -0.38775394055404966,
+      "vol": 0.26310149211430905,
+      "return2022": -0.09336058568887853
+    },
+    "mom_monthly__primary": {
+      "cagr": 0.17698115797096015,
+      "mdd": -0.38504259958901377,
+      "vol": 0.2632722332403831,
+      "return2022": -0.1148501115034077
+    },
+    "mom_constant__primary": {
+      "cagr": 0.16586930755734586,
+      "mdd": -0.35864795479867584,
+      "vol": 0.24287004490419994,
+      "return2022": -0.10292654347778275
+    },
+    "mom_panic__primary": {
+      "cagr": 0.15267822090793026,
+      "mdd": -0.27981817593713276,
+      "vol": 0.22456986911951923,
+      "return2022": -0.12344529393944217
+    },
+    "dual_annual__primary": {
+      "cagr": 0.19640965633265828,
+      "mdd": -0.355147627083506,
+      "vol": 0.23798251590721123,
+      "return2022": -0.18922278980126067
+    },
+    "dual_monthly__primary": {
+      "cagr": 0.1949802360658719,
+      "mdd": -0.35246887469600585,
+      "vol": 0.23786514566999042,
+      "return2022": -0.20638523308632029
+    },
+    "dual_constant__primary": {
+      "cagr": 0.18191490668938215,
+      "mdd": -0.3281584159208446,
+      "vol": 0.21944536411136795,
+      "return2022": -0.19015366793394894
+    },
+    "dual_panic__primary": {
+      "cagr": 0.1749320394812761,
+      "mdd": -0.29355051723323355,
+      "vol": 0.20307754127723318,
+      "return2022": -0.19834908031001391
+    },
+    "mom_annual__cost30": {
+      "cagr": 0.17653485491022014,
+      "mdd": -0.38775394055404977,
+      "vol": 0.2631258552774175,
+      "return2022": -0.09637970398985259
+    },
+    "mom_monthly__cost30": {
+      "cagr": 0.1711751636396177,
+      "mdd": -0.38510492806938934,
+      "vol": 0.26327768762686976,
+      "return2022": -0.11970517022191242
+    },
+    "mom_constant__cost30": {
+      "cagr": 0.1605490924554156,
+      "mdd": -0.35870781544756636,
+      "vol": 0.2428747507612922,
+      "return2022": -0.10748193950544677
+    },
+    "mom_panic__cost30": {
+      "cagr": 0.14624844267994108,
+      "mdd": -0.28705572224490705,
+      "vol": 0.22456273864345022,
+      "return2022": -0.12915486202249937
+    },
+    "dual_annual__cost30": {
+      "cagr": 0.19199299459666963,
+      "mdd": -0.3551476270835061,
+      "vol": 0.23800161643994114,
+      "return2022": -0.19245943506147126
+    },
+    "dual_monthly__cost30": {
+      "cagr": 0.18904082465057837,
+      "mdd": -0.3525336351673678,
+      "vol": 0.2378757546250413,
+      "return2022": -0.21078876412198216
+    },
+    "dual_constant__cost30": {
+      "cagr": 0.17648253644064082,
+      "mdd": -0.3282212505306026,
+      "vol": 0.21945504702500074,
+      "return2022": -0.19430852109780425
+    },
+    "dual_panic__cost30": {
+      "cagr": 0.1683124592436429,
+      "mdd": -0.3013099919420138,
+      "vol": 0.20307573193185585,
+      "return2022": -0.20379447919108165
+    },
+    "mom_annual__zero": {
+      "cagr": 0.17045038164966342,
+      "mdd": -0.3945349238577599,
+      "vol": 0.26521360724815024,
+      "return2022": -0.09336058568887906
+    },
+    "mom_monthly__zero": {
+      "cagr": 0.16440967685555075,
+      "mdd": -0.4212395046006291,
+      "vol": 0.2648984675396826,
+      "return2022": -0.11485011150340932
+    },
+    "mom_constant__zero": {
+      "cagr": 0.15438402358176373,
+      "mdd": -0.39082426676373383,
+      "vol": 0.24437210520221866,
+      "return2022": -0.10292654347778186
+    },
+    "mom_panic__zero": {
+      "cagr": 0.14036632246490943,
+      "mdd": -0.3362901303801742,
+      "vol": 0.22646870862420243,
+      "return2022": -0.12344529393944284
+    },
+    "dual_annual__zero": {
+      "cagr": 0.191288778134024,
+      "mdd": -0.3551476270835061,
+      "vol": 0.23912850874720062,
+      "return2022": -0.18922278980126028
+    },
+    "dual_monthly__zero": {
+      "cagr": 0.18842235970566557,
+      "mdd": -0.35246887469600585,
+      "vol": 0.2387374047070031,
+      "return2022": -0.2063852330863201
+    },
+    "dual_constant__zero": {
+      "cagr": 0.1759422807196389,
+      "mdd": -0.3281584159208444,
+      "vol": 0.2202487666913219,
+      "return2022": -0.19015366793394875
+    },
+    "dual_panic__zero": {
+      "cagr": 0.1684841846850076,
+      "mdd": -0.2935505172332341,
+      "vol": 0.20409599522679198,
+      "return2022": -0.19834908031001272
+    }
+  },
+  "pairs": [
+    {
+      "test": "dual_timing",
+      "mean": -0.005913861072774117,
+      "early": -0.0026178986793869152,
+      "late": -0.00920982346616132,
+      "drop2": -0.010763528749754793,
+      "wins": 7,
+      "p": 0.80078125,
+      "cost30": -0.006954893489121011,
+      "zero": -0.006349803198250328,
+      "annual": [
+        -0.047654892286580625,
+        0.025008525552653302,
+        -0.00301962771544477,
+        0.03105909977952792,
+        0.017321727557200767,
+        -0.0498139594998277,
+        -0.013130764420364788,
+        0.01928670159774057,
+        -0.0283752877242417,
+        -0.029662648845939665,
+        0.024897425207461688,
+        0.024348490040195292,
+        -0.010171265289424497,
+        -0.03798552643367083,
+        0.02111573211335388,
+        -0.037845506797024725
+      ],
+      "holm": 0.80078125,
+      "numeric_gate": false
+    },
+    {
+      "test": "interaction",
+      "mean": 0.005442434836245848,
+      "early": 0.004719192714622723,
+      "late": 0.006165676957868974,
+      "drop2": 0.0006413290953248012,
+      "wins": 9,
+      "p": 0.09765625,
+      "cost30": 0.005419368312696,
+      "zero": 0.005843298553673659,
+      "annual": [
+        0.0102311754151925,
+        0.02399776016440873,
+        -0.0009185192690501498,
+        0.0054432042382892565,
+        0.008069837946178882,
+        -0.006604637461737964,
+        -0.006242600350603561,
+        0.0037773210343040875,
+        -0.023374240949491136,
+        0.02450787425794712,
+        -0.01412860490953416,
+        -0.0014433673529410385,
+        0.012967368115706202,
+        0.002170266656518524,
+        -0.004966355942692957,
+        0.05359247578743924
+      ],
+      "holm": 0.1953125,
+      "numeric_gate": false
+    }
+  ],
+  "attribution": {
+    "mom__primary": {
+      "rebalance": -0.0031494926924600045,
+      "exposure": -0.009467003046285746,
+      "timing": -0.011356295909019966,
+      "total": -0.023972791647765716
+    },
+    "mom__cost30": {
+      "rebalance": -0.004556837269586968,
+      "exposure": -0.009096325259736809,
+      "timing": -0.012374261801817011,
+      "total": -0.02602742433114079
+    },
+    "mom__zero": {
+      "rebalance": -0.005164106258022327,
+      "exposure": -0.008630197203381998,
+      "timing": -0.012193101751923986,
+      "total": -0.02598740521332831
+    },
+    "dual__primary": {
+      "rebalance": -0.001193100539480141,
+      "exposure": -0.01097190801539085,
+      "timing": -0.005913861072774117,
+      "total": -0.018078869627645107
+    },
+    "dual__cost30": {
+      "rebalance": -0.002474819090756447,
+      "exposure": -0.010596799784299827,
+      "timing": -0.006954893489121011,
+      "total": -0.02002651236417729
+    },
+    "dual__zero": {
+      "rebalance": -0.002404268676347381,
+      "exposure": -0.010535965889914338,
+      "timing": -0.006349803198250328,
+      "total": -0.019290037764512047
+    }
+  },
+  "accounting": {
+    "mom_annual__primary": {
+      "turnover": 28.194428986841523,
+      "fee_usd": 1111.5961199532485,
+      "stock_orders": 353,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_monthly__primary": {
+      "turnover": 39.458823936125604,
+      "fee_usd": 1577.6354058406341,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_constant__primary": {
+      "turnover": 36.49658809684267,
+      "fee_usd": 1324.0157902169249,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_panic__primary": {
+      "turnover": 44.63773174686767,
+      "fee_usd": 1539.4909908543177,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_annual__primary": {
+      "turnover": 29.499288220935462,
+      "fee_usd": 1482.3426570991596,
+      "stock_orders": 362,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_monthly__primary": {
+      "turnover": 39.755388123746535,
+      "fee_usd": 2094.5817664293245,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_constant__primary": {
+      "turnover": 36.758309191458544,
+      "fee_usd": 1711.8790394458574,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_panic__primary": {
+      "turnover": 45.084298899312046,
+      "fee_usd": 2062.950859400513,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_annual__cost30": {
+      "turnover": 28.146630243581477,
+      "fee_usd": 3207.6817137023263,
+      "stock_orders": 353,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_monthly__cost30": {
+      "turnover": 39.40602211527201,
+      "fee_usd": 4481.767113168524,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_constant__cost30": {
+      "turnover": 36.451601911364286,
+      "fee_usd": 3779.34021031285,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_panic__cost30": {
+      "turnover": 44.58724432292861,
+      "fee_usd": 4348.351728858765,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_annual__cost30": {
+      "turnover": 29.445080291363062,
+      "fee_usd": 4267.069826223684,
+      "stock_orders": 362,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_monthly__cost30": {
+      "turnover": 39.69868152157106,
+      "fee_usd": 5942.082797307754,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_constant__cost30": {
+      "turnover": 36.7099093135864,
+      "fee_usd": 4880.308227606887,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_panic__cost30": {
+      "turnover": 45.02976031037364,
+      "fee_usd": 5816.816595663533,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_annual__zero": {
+      "turnover": 28.323613655044905,
+      "fee_usd": 1009.3850115175974,
+      "stock_orders": 353,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_monthly__zero": {
+      "turnover": 39.545796652623835,
+      "fee_usd": 1393.2961765788223,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_constant__zero": {
+      "turnover": 36.56823703142815,
+      "fee_usd": 1183.1735164004258,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "mom_panic__zero": {
+      "turnover": 44.72470446336591,
+      "fee_usd": 1360.0601677601608,
+      "stock_orders": 2435,
+      "gold_orders": 0,
+      "missing_events": 4,
+      "verified_events": 2,
+      "rejected": 30,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_annual__zero": {
+      "turnover": 29.56536134117001,
+      "fee_usd": 1403.914950857974,
+      "stock_orders": 362,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_monthly__zero": {
+      "turnover": 39.78363398382579,
+      "fee_usd": 1947.7198379079564,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_constant__zero": {
+      "turnover": 36.77855929445253,
+      "fee_usd": 1602.67721733721,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    "dual_panic__zero": {
+      "turnover": 45.1125447593913,
+      "fee_usd": 1919.0480739283048,
+      "stock_orders": 2459,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 1,
+      "rejected": 15,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    }
+  }
+}

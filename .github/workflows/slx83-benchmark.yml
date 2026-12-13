@@ -32,3 +32,5 @@ jobs:
           git add -f lab83/results lab83/results.sha
           git commit -m 'Seal SLX83 harmonized benchmark and source adjudication'
           git push origin HEAD:refs/heads/research/pqm-signal-lab-slx83-20261213
+
+# Retry 1: compare identical timestamp values with explicit nanosecond dtype.

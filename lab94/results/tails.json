@@ -1,0 +1,3513 @@
+{
+  "meta": {
+    "base_commit": "12dabf702ac7c310b1aa44f3acfe509c68ad53b5",
+    "source_blobs": {
+      "lab83/results/benchmark_nav.csv.gz": "0ef0c78dbd93e514c9baf39a0617cbbd1b1a99c8",
+      "lab24/results/path_6/nav.csv.gz": "4483d2836d07a5022d8a7090014bd408e76f4842"
+    },
+    "integrity": [
+      {
+        "bytes": 2047503,
+        "crc": 214273669
+      },
+      {
+        "bytes": 6947096,
+        "crc": 235900932
+      }
+    ],
+    "sessions": 4024,
+    "dates": [
+      "2009-12-31",
+      "2025-12-31"
+    ],
+    "annual_resets": 16,
+    "spy_parity": [
+      {
+        "scenario": "primary",
+        "max_norm_error": 8.881784197001252e-16
+      },
+      {
+        "scenario": "cost30",
+        "max_norm_error": 8.881784197001252e-16
+      },
+      {
+        "scenario": "unresolved_zero",
+        "max_norm_error": 8.881784197001252e-16
+      }
+    ],
+    "limits": "Seen history, sealed net NAV capital simulation, no stock-level replay. Fixed 20% budget, no optimized parameter. Related price factors, not independent alpha. Inverse-vol prior calendar year only, initial equal. Conditional tail sample is retrospective, not predictive. Gross transfer fees retained."
+  },
+  "tails": [
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "SPY20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.01007911387042074,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.030894208344421314,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.20664117879929966,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "raw20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011327379573719447,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.03437294307936088,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.23856088163422606,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 11,
+      "drop2": 0.008495378780842415,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.002095267823188963
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.055240546896282335
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0006346015291193718
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.019529347244487072
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.01999295753317104
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.038023563769420676
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.050881992139654886
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.012449234031684242
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006835721601491679
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.002818752901596111
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.04021701506573111
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.039058405447448985
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.025474884825378526
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03977113332003202
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.04035065750415723
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.017914475883199277
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "dual20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011008590657906306,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.033662076966790855,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.23163398190250983,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 11,
+      "drop2": 0.011285612888087231,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.020914816496710124
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.03548494015463003
+        },
+        {
+          "year": 2012,
+          "log_relative": 0.0037600368655826277
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.03270924415056714
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.05917348144587212
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.05066575164132647
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.04242962500165984
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.02216040483632442
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.005626607438244932
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.018768007204525664
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.046658715647463045
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.04273737438121378
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.004379190816713339
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.014492490807633231
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.017340169073212897
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.008039430402234565
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "path20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010039244209202254,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.030766323387020983,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.1858340715966349,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 8,
+      "drop2": -0.005226245630320561,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.0425551180818652
+        },
+        {
+          "year": 2011,
+          "log_relative": 0.007383376433530278
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011066069966574943
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.008819201564555845
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.001160881183211393
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.0025830398903011753
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.000839522954423591
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.018701235040505526
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.015376398240309327
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.004027373175036736
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.014576023051498854
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.006092259576461534
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.012315221618744742
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04596873447300853
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.02831293032577875
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.02685248238496385
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "equal3",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010794668177871712,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.032942785485709586,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.21880381855477737,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 11,
+      "drop2": 0.007086649207080945,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02062436762704183
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.027419795972560446
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0027096044182778334
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.014633394467985561
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.027074810732473142
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.030639583213995944
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.03108460351997132
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.017735875826488612
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.005570481576761391
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.00850971119677646
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.024460572972053896
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.02945402050365531
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0030561626308067864
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.033329567887444074
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.02869832575431941
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.0001262437173938924
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "primary",
+      "arm": "invvol3",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010686793442312334,
+      "core_mean_negative": -0.0115077014301165,
+      "mean_worst5_return": -0.03264842907922388,
+      "core_mean_worst5": -0.03492559543779542,
+      "spy20_mean_worst5": -0.030894208344421314,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.21518533197420786,
+      "core_drawdown": -0.2575604458575237,
+      "spy20_in_core_drawdown": -0.20664117879929966,
+      "wins": 11,
+      "drop2": 0.005923665982965757,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02062436762704183
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.021322219789652916
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0045269580722268055
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.01151501001237426
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.02377859173949254
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.026208258642742358
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.029416605108041893
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.017588118865730584
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.007362535894355926
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.007992744707101346
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.021148574062990033
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.028330585671726527
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0012703099581440093
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03545076025832549
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028278851735666133
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.0055506119497105155
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "SPY20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.009480521669611615,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.030843602242442536,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.1951206263558154,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "raw20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010601611105124618,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.0343159082723144,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.21876419161825733,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 11,
+      "drop2": 0.008400720511593577,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.0020050962020682628
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.05611024178392268
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0000779333414656358
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.01950522373435254
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.019992957533171735
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.038023563769421106
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.05072225745567925
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.012453075271504077
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006822838603515138
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0027929567076262762
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.03863065005519334
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.03925794625054374
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.025899068809555004
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03911518791301708
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.04030901033584866
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.017126179083153337
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "dual20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.0103329642139218,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.03359954144232392,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.2005061744972899,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 11,
+      "drop2": 0.011090248556371212,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02002457356881733
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.036120332124309595
+        },
+        {
+          "year": 2012,
+          "log_relative": 0.004157245751811339
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.032699329710185354
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.05917348144587156
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.05066575164132535
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.04229380236041068
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.022158495087745866
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.005647201998414508
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.018229942648082448
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.04475886507563631
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.042967735805837515
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.004444181517964434
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.014325040887133999
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.017285373012884464
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.007684758591773089
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "path20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.009479148664597621,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.03072806046871374,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.21615592752827517,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 8,
+      "drop2": -0.005009768638650783,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.04076233421062056
+        },
+        {
+          "year": 2011,
+          "log_relative": 0.00751934690697869
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011201849005432363
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.008817400111175544
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.001160881183212309
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.0025830398903011753
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.0008384697897799026
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.018692128391388618
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.015374403682467869
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.003937156762157279
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.014006086307858101
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.006304865739562737
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.012491365696356609
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04499575593551159
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028190593278425324
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.025483343126750962
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "equal3",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010140191188539023,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.0328896593621548,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.2117705448214634,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 11,
+      "drop2": 0.007014536808404473,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.019746366023235817
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.02786432769765959
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0024442502003061972
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.014622625028398006
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.027074810732473475
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.03063958321399597
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.030984795623544767
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.017733320779676542
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.005558538235374846
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.008293436913449387
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.02346023730944935
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.029666368549679134
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0031204310473789063
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03273598049090567
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028626212018876496
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.00006739910455910714
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "arm": "invvol3",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010045536652855834,
+      "core_mean_negative": -0.010865255527614545,
+      "mean_worst5_return": -0.032596309230807564,
+      "core_mean_worst5": -0.03491372965338732,
+      "spy20_mean_worst5": -0.030843602242442536,
+      "core_drawdown_window": [
+        "2021-02-08",
+        "2021-03-08"
+      ],
+      "return_in_core_drawdown": -0.21196200336873483,
+      "core_drawdown": -0.23443712760376956,
+      "spy20_in_core_drawdown": -0.1951206263558154,
+      "wins": 11,
+      "drop2": 0.005864687577007658,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.019746366023235817
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.021694608186056404
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.004332177684035904
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.011505942889928844
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.023778591739493232
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.026208258642741983
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.02932234405110863
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.017585239743383274
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.007352231313098034
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0077919897975142205
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.020274530024637305
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.028554010288415144
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0013037091347573408
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03480056491597587
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028197823741935468
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.005227726591521681
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "SPY20",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010099697886502956,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.03089678068495607,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.2136031308831059,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "raw20",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011349841484521382,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.034380055511339824,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.2458866547282812,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 11,
+      "drop2": 0.00791518548708742,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.002103649019021065
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.056202969349074955
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0013964376428157455
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.018820273741882443
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.01926062519876451
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.03764995016988146
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.050293016297152215
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.011689715043176008
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006245908853061755
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0035475584751214484
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.03963168395406358
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.03864033906196529
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.02520400619104485
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.040679065104612
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.03953637056934445
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.017695087580748337
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "dual20",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011029668690041924,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.03366795196765112,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.23902490101634888,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 11,
+      "drop2": 0.01064579708567433,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02099751772971927
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.03634002092299278
+        },
+        {
+          "year": 2012,
+          "log_relative": 0.0029700879645060962
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.03203537024468717
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.058602903597759604
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.05023395434106455
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.04168595384322543
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.021377622283868303
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.006315575063433651
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.019582667433783327
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.0460492755013413
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.04233769323065345
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.0049329866297787295
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.015263150084291468
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.01641315928592757
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.0076088792497920055
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "path20",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010059275492763389,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.030768166346592525,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.19341550805340024,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 8,
+      "drop2": -0.005978901907999897,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.04272158090632588
+        },
+        {
+          "year": 2011,
+          "log_relative": 0.006366531959950565
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011740889982872177
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.009641214493329164
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.0003667631965950935
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.001857306280770854
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.0015941379136911182
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.01791280920564159
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.014789774250428184
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0047628610345218925
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.015375146067329148
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.00539810810800212
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.013015401195407984
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04685710478554303
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.027541414914453277
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.027409164240692452
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "equal3",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010815840145216388,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.032947778435695595,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.2262365443224722,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 11,
+      "drop2": 0.006448808826842771,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.020705932218661308
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.02836445481848066
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0034405358383330087
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.013899022659103533
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.02639309573403467
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.030142005020993498
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.03039635363685178
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.01695790115780832
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.004950549621955513
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.009269057152213156
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.02379937325377912
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.028952421399591977
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0025499650941435727
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03418450308430067
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.027859848389365505
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.0005262350593172316
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "cost30",
+      "arm": "invvol3",
+      "negative_days": 1529,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010707853504123059,
+      "core_mean_negative": -0.011535004794257082,
+      "mean_worst5_return": -0.03265276982295473,
+      "core_mean_worst5": -0.03493498100949468,
+      "spy20_mean_worst5": -0.03089678068495607,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.22265289314136671,
+      "core_drawdown": -0.26579685246404705,
+      "spy20_in_core_drawdown": -0.2136031308831059,
+      "wins": 11,
+      "drop2": 0.005268219783798019,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.020705932218661308
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.022265521158129648
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0052321371752972745
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.010784038502963
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.023056649015162883
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.025690659758332415
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.028748163477159625
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.016768301570049216
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006742256680607364
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.008769213243500731
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.020430339104859974
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.0277564324181091
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0007196193134194583
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.036314810600310596
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.027449635072502976
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.006010672086148083
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "SPY20",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.009494858499608013,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.030848130883205937,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.19332291578208127,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "raw20",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010618362687716121,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.034326508891034745,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.2258931708564339,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 11,
+      "drop2": 0.007832591931462744,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.0020164688369414194
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.05708243959321072
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.0008715299702875823
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.01878573598425398
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.01926062519876484
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.03764995016988115
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.05022869530537366
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.011696203636335334
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006239166685867659
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0035244680662747663
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.038128050378967104
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.03887837264979743
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.025700577391826285
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04011721725061163
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.03952782627565832
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.016929728662110732
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "dual20",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010350807230087503,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.033608449051674774,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.21899328252122863,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 11,
+      "drop2": 0.010464455098416313,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.020136900992453674
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.03696599296338563
+        },
+        {
+          "year": 2012,
+          "log_relative": 0.0033529339863597185
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.032017545876707576
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.05860290359775924
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.050233954341065465
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.04163125964345145
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.02138406603551951
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.0063344454414567125
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.019087249805834094
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.04423755763358089
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.04264166836385913
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.005010388804774356
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.015152513675551461
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.01638705914534866
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.007263970391550023
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "path20",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.00949493128481466,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.03073159688674099,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.17310456754448966,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 8,
+      "drop2": -0.005770907543150809,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.04098863000431564
+        },
+        {
+          "year": 2011,
+          "log_relative": 0.006557729016270164
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011888904146377
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.009647714009255348
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.00036676319659437184
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.0018573062807718949
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.0015937137293313836
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.017914706302924355
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.014796444341270212
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.004667817213736214
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.014809106787890991
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.005636675193480101
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.01322403192410556
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04601100632921544
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.02745297208940789
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.026080035795510492
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "equal3",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010156974681517172,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.03289740248582876,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.20612458599056627,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 11,
+      "drop2": 0.006381447031935745,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.01985714829117688
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.02878994664319085
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.003192911390943798
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.013879377681915939
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.026393095734035005
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.030142005020995385
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.03035615998250872
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.016962460155365955
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.004944107843248932
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.009066120655396664
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.0228556152728413
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.029209846417382224
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.002620467005264797
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.033683086830680956
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.027819633730636117
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.00046942816455444736
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "arm": "invvol3",
+      "negative_days": 1717,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010062390887023083,
+      "core_mean_negative": -0.010887850027530808,
+      "mean_worst5_return": -0.03260325164130987,
+      "core_mean_worst5": -0.03492762066879821,
+      "spy20_mean_worst5": -0.030848130883205937,
+      "core_drawdown_window": [
+        "2018-10-01",
+        "2019-10-08"
+      ],
+      "return_in_core_drawdown": -0.20250883487269788,
+      "core_drawdown": -0.2405504973659056,
+      "spy20_in_core_drawdown": -0.19332291578208127,
+      "wins": 11,
+      "drop2": 0.005207794917715092,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.01985714829117688
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.022627026116649872
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.005052857756799284
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.010762235730458425
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.023056649015162134
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.025690659758331888
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.02871020056838494
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.01677262951398706
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.006738079299897129
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.008580047962120751
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.019600575026821165
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.028026287295912278
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.0007543279962073171
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03576785008057801
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.0274007874724419
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.00569618134032468
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "SPY20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010172277471051025,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.03149786626383579,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.21856634566127786,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "raw20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011543320054300168,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.03522797261242607,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.3182162768577752,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 10,
+      "drop2": -0.0005995974354312816,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.002095267823188963
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.08875656302805982
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.03616476375408146
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.0194359741078432
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.019992957533172068
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.004129644856399259
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.050300750156356946
+        },
+        {
+          "year": 2017,
+          "log_relative": -0.012498495170946922
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.007487254182694414
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0028187529015963053
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.04021701506573033
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.03905840544745098
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.025474884825378796
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03977113332003285
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.04035065750415756
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.017914475883199305
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "dual20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.011135959644379252,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.034430288643189845,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.27451252870190135,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 10,
+      "drop2": 0.008788030252150554,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.020914816496710124
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.03548494015463003
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.031443914836279466
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.032947038949314666
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.05917348144587051
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.05066575164132685
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.042429625001659727
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.02216040483632309
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.005626607438245543
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.018768007204524678
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.04665871564746199
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.04273737438121428
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.0043791908167125585
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.014492490807632144
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.017340169073213563
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.00803943040223476
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "path20",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010158897281384196,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.03137955720535864,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.22692222739897472,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 7,
+      "drop2": -0.009495761782155191,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.0425551180818652
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.023972047619278486
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011880801094988097
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.008806424199838403
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.0011608811832117538
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.002583039890300773
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.000839522954421329
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.018701235040504693
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.015376398240309314
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.004027373175036153
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.01457602305150052
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.0060922595764617005
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.03987839661998995
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04602140778094445
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.02831293032577875
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.026852482384963516
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "equal3",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010948058498244768,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.03368721746763615,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.2737444568431209,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 10,
+      "drop2": 0.0019172312737825744,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02062436762704183
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.04900670323810336
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.026442003108679547
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.014705209078466341
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.027074810732472226
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.019381190996329303
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.030904580422803155
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.009521531836764852
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.005764296052450366
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.008509711196776265
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.024460572972054617
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.0294540205036552
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.0059334261605773365
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03337097979541266
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028698325754319187
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.00012624371739350382
+        }
+      ]
+    },
+    {
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "arm": "invvol3",
+      "negative_days": 1528,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010827838338462835,
+      "core_mean_negative": -0.01162813519728292,
+      "mean_worst5_return": -0.0333620226863951,
+      "core_mean_worst5": -0.035676356786164466,
+      "spy20_mean_worst5": -0.03149786626383579,
+      "core_drawdown_window": [
+        "2011-02-14",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.2655425665624439,
+      "core_drawdown": -0.2643504810300118,
+      "spy20_in_core_drawdown": -0.21856634566127786,
+      "wins": 10,
+      "drop2": 0.0006449264523688438,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02062436762704183
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.04428663245714643
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.023686969915213317
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.007160875899806074
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.023672887321112335
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.016818587727319215
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.02683367628749575
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.010609895616122966
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.007877654157386407
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.00792171113609852
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.021146083985426056
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.02833058567172575
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.009901386601543135
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03436793426755764
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028139393347542563
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.005550423910987784
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "SPY20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.009563524315182502,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.03144455422508629,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.2289385970139638,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 0,
+      "drop2": 0,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0
+        },
+        {
+          "year": 2011,
+          "log_relative": 0
+        },
+        {
+          "year": 2012,
+          "log_relative": 0
+        },
+        {
+          "year": 2013,
+          "log_relative": 0
+        },
+        {
+          "year": 2014,
+          "log_relative": 0
+        },
+        {
+          "year": 2015,
+          "log_relative": 0
+        },
+        {
+          "year": 2016,
+          "log_relative": 0
+        },
+        {
+          "year": 2017,
+          "log_relative": 0
+        },
+        {
+          "year": 2018,
+          "log_relative": 0
+        },
+        {
+          "year": 2019,
+          "log_relative": 0
+        },
+        {
+          "year": 2020,
+          "log_relative": 0
+        },
+        {
+          "year": 2021,
+          "log_relative": 0
+        },
+        {
+          "year": 2022,
+          "log_relative": 0
+        },
+        {
+          "year": 2023,
+          "log_relative": 0
+        },
+        {
+          "year": 2024,
+          "log_relative": 0
+        },
+        {
+          "year": 2025,
+          "log_relative": 0
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "raw20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010800679431810534,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.035185498677042584,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.310338356490503,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 10,
+      "drop2": -0.0007222446803592866,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": -0.0020050962020682628
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.09008329716967108
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.035593168518052505
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.01943225926880765
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.01999295753317118
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.004129644856399259
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.05014101547237987
+        },
+        {
+          "year": 2017,
+          "log_relative": -0.012479839441143059
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.0074894145697229075
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0027929567076270256
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.038630650055196114
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.039257946250543296
+        },
+        {
+          "year": 2022,
+          "log_relative": 0.025899068809554764
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03911518791301797
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.04030901033584755
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.017126179083154724
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "dual20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010446843475638854,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.03436734245295747,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.2905252595477318,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 10,
+      "drop2": 0.008571615374255269,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.02002457356881733
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.036120332124309595
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.031365526636564195
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.03296123754893815
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.059173481445870535
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.05066575164132707
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.04229380236041033
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.022158495087746033
+        },
+        {
+          "year": 2018,
+          "log_relative": -0.005647201998414703
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.0182299426480817
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.044758865075638365
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.04296773580583624
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.004444181517966387
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.014325040887134429
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.017285373012883687
+        },
+        {
+          "year": 2025,
+          "log_relative": 0.007684758591774643
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "path20",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.00959065703380808,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.03134758519121106,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.22158226744829224,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 7,
+      "drop2": -0.009323509655463464,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.04076233421062056
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.024235733969679735
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.011726840248586935
+        },
+        {
+          "year": 2013,
+          "log_relative": -0.008804288703276819
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.0011608811832124755
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.0025830398903011753
+        },
+        {
+          "year": 2016,
+          "log_relative": -0.0008384697897803189
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.01869212839138884
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.015374403682467841
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.003937156762155752
+        },
+        {
+          "year": 2020,
+          "log_relative": -0.014006086307855381
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.006304865739562626
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.040550825577329655
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.04506170957800752
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028190593278425213
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.025483343126749297
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "equal3",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010280890233261465,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.03364075598078648,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.27484453521183017,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 10,
+      "drop2": 0.0017992801858505683,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.019746366023235817
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.04973548188476583
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.026180941444353834
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.014707242045155888
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.027074810732472393
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.01938119099633051
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.03080477252637491
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.009523794878517178
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.005757295658751896
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.008293436913447277
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.023460237309450294
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.029666368549679134
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.006027457196050533
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.03278251051770955
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028626212018877717
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.00006739910455672016
+        }
+      ]
+    },
+    {
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "arm": "invvol3",
+      "negative_days": 1715,
+      "worst5_days": 202,
+      "mean_negative_day_return": -0.010175033239485643,
+      "core_mean_negative": -0.010973024133255765,
+      "mean_worst5_return": -0.03331675583357821,
+      "core_mean_worst5": -0.035668926805227284,
+      "spy20_mean_worst5": -0.03144455422508629,
+      "core_drawdown_window": [
+        "2011-07-13",
+        "2012-06-01"
+      ],
+      "return_in_core_drawdown": -0.26585055333830687,
+      "core_drawdown": -0.2770509633287196,
+      "spy20_in_core_drawdown": -0.2289385970139638,
+      "wins": 10,
+      "drop2": 0.0005528316105631403,
+      "annual": [
+        {
+          "year": 2010,
+          "log_relative": 0.019746366023235817
+        },
+        {
+          "year": 2011,
+          "log_relative": -0.044959753119834744
+        },
+        {
+          "year": 2012,
+          "log_relative": -0.02344307234051895
+        },
+        {
+          "year": 2013,
+          "log_relative": 0.00716325853808969
+        },
+        {
+          "year": 2014,
+          "log_relative": 0.023672887321113223
+        },
+        {
+          "year": 2015,
+          "log_relative": 0.01681858772731902
+        },
+        {
+          "year": 2016,
+          "log_relative": 0.02674678232656519
+        },
+        {
+          "year": 2017,
+          "log_relative": 0.010610689545466512
+        },
+        {
+          "year": 2018,
+          "log_relative": 0.007871851859929724
+        },
+        {
+          "year": 2019,
+          "log_relative": -0.007720644802657828
+        },
+        {
+          "year": 2020,
+          "log_relative": 0.020272115416264502
+        },
+        {
+          "year": 2021,
+          "log_relative": 0.028554010288413756
+        },
+        {
+          "year": 2022,
+          "log_relative": -0.01006526568899235
+        },
+        {
+          "year": 2023,
+          "log_relative": -0.033746621960840266
+        },
+        {
+          "year": 2024,
+          "log_relative": 0.028058113882754365
+        },
+        {
+          "year": 2025,
+          "log_relative": -0.005227538297255557
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "arm": "raw20",
+      "mode": "cash",
+      "scenario": "primary",
+      "cagr_edge": 0.01606795278811113,
+      "mdd_edge": -0.0319197028349264,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "cash",
+      "scenario": "primary",
+      "cagr_edge": 0.020514084263595578,
+      "mdd_edge": -0.02499280310321017,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "cash",
+      "scenario": "primary",
+      "cagr_edge": -0.00017462819298086352,
+      "mdd_edge": -0.00979763207413853,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "cash",
+      "scenario": "primary",
+      "cagr_edge": 0.01228513490375005,
+      "mdd_edge": -0.012162639755477711,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "cash",
+      "scenario": "primary",
+      "cagr_edge": 0.010731863305498468,
+      "mdd_edge": -0.008544153174908198,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "raw20",
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "cagr_edge": 0.01610523836359401,
+      "mdd_edge": -0.0226167933339948,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "cagr_edge": 0.02049984762257706,
+      "mdd_edge": -0.01308958951815864,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "cagr_edge": -0.00009078224839909055,
+      "mdd_edge": -0.02029141258917566,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "cagr_edge": 0.012318398930332153,
+      "mdd_edge": -0.015623146537200872,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "dynamic_vote",
+      "scenario": "primary",
+      "cagr_edge": 0.010782104088651323,
+      "mdd_edge": -0.0158146050844723,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "raw20",
+      "mode": "cash",
+      "scenario": "cost30",
+      "cagr_edge": 0.015254921274140854,
+      "mdd_edge": -0.0322835238451753,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "cash",
+      "scenario": "cost30",
+      "cagr_edge": 0.019632477987700625,
+      "mdd_edge": -0.025421770133242982,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "cash",
+      "scenario": "cost30",
+      "cagr_edge": -0.0010146551539007564,
+      "mdd_edge": -0.002835679990332185,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "cash",
+      "scenario": "cost30",
+      "cagr_edge": 0.011443678472278673,
+      "mdd_edge": -0.012633413439366303,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "cash",
+      "scenario": "cost30",
+      "cagr_edge": 0.009877153959407359,
+      "mdd_edge": -0.009049762258260818,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "raw20",
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "cagr_edge": 0.015280374058853186,
+      "mdd_edge": -0.027729679813073504,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "cagr_edge": 0.019600213825983648,
+      "mdd_edge": -0.02082979147786823,
+      "pareto_spy": false,
+      "pareto_core": true,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "cagr_edge": -0.0009401652070044619,
+      "mdd_edge": -0.01827531983007724,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "cagr_edge": 0.011463804079235862,
+      "mdd_edge": -0.013607053778102784,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "dynamic_vote",
+      "scenario": "cost30",
+      "cagr_edge": 0.009912618729240652,
+      "mdd_edge": -0.013799912426100347,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "raw20",
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.006212182466362126,
+      "mdd_edge": -0.09276672831818444,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.01767011063748436,
+      "mdd_edge": -0.057491607792624855,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "cagr_edge": -0.004666682554882229,
+      "mdd_edge": -0.001472678859383958,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.006586490413213131,
+      "mdd_edge": -0.048294908303530115,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "cash",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.0049439876488286405,
+      "mdd_edge": -0.040093018022853144,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "raw20",
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.006125711415028157,
+      "mdd_edge": -0.09095442208999616,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "dual20",
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.017607500773846096,
+      "mdd_edge": -0.06015539992363461,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "path20",
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "cagr_edge": -0.004674284767742121,
+      "mdd_edge": 0.000012802676472856156,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "equal3",
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.0065326317349287955,
+      "mdd_edge": -0.046631280398212405,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    },
+    {
+      "arm": "invvol3",
+      "mode": "dynamic_vote",
+      "scenario": "unresolved_zero",
+      "cagr_edge": 0.004904279157522229,
+      "mdd_edge": -0.038460310990893976,
+      "pareto_spy": false,
+      "pareto_core": false,
+      "sharpe_calmar": false
+    }
+  ],
+  "summaries": [
+    {
+      "arm": "raw20",
+      "pareto_spy": 0,
+      "pareto_core": 2,
+      "sharpe_calmar": 0,
+      "positive_drop2": 4
+    },
+    {
+      "arm": "dual20",
+      "pareto_spy": 0,
+      "pareto_core": 4,
+      "sharpe_calmar": 0,
+      "positive_drop2": 6
+    },
+    {
+      "arm": "path20",
+      "pareto_spy": 0,
+      "pareto_core": 0,
+      "sharpe_calmar": 0,
+      "positive_drop2": 0
+    },
+    {
+      "arm": "equal3",
+      "pareto_spy": 0,
+      "pareto_core": 0,
+      "sharpe_calmar": 0,
+      "positive_drop2": 6
+    },
+    {
+      "arm": "invvol3",
+      "pareto_spy": 0,
+      "pareto_core": 0,
+      "sharpe_calmar": 0,
+      "positive_drop2": 6
+    }
+  ]
+}

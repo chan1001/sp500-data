@@ -1,0 +1,249 @@
+{
+  "rows": [
+    {
+      "survey_year": 2009,
+      "release_or_update": "November 9, 2009",
+      "tight": 14,
+      "demand": -31.6,
+      "source_cells": [
+        "14.0",
+        "16.1",
+        "40.4",
+        "42.9",
+        "-31.6",
+        "-35.7"
+      ],
+      "chart_blob": "e6ed86393516c31461ace644c8c4101976d6d7ba",
+      "report_blob": "f487916aeb82f7ee010d54614faf436169e2a724"
+    },
+    {
+      "survey_year": 2010,
+      "release_or_update": "November 8, 2010",
+      "tight": -10.5,
+      "demand": -7,
+      "source_cells": [
+        "-10.5",
+        "-7.1",
+        "-33.3",
+        "-21.4",
+        "-7.0",
+        "-21.4"
+      ],
+      "chart_blob": "7c7bb85b5d8a20804d3944935441ec914f14c242",
+      "report_blob": "11b83e7f7d71e6a4a3800decda590ba2a7500aa4"
+    },
+    {
+      "survey_year": 2011,
+      "release_or_update": "November 7, 2011",
+      "tight": -5.9,
+      "demand": -15.7,
+      "source_cells": [
+        "-5.9",
+        "-6.3",
+        "-41.2",
+        "-47.9",
+        "-15.7",
+        "-18.8"
+      ],
+      "chart_blob": "5284488bd7af6a07add76af0940f05f0ed78254c",
+      "report_blob": "41d009c452a2bb85f37e620e264070780f70bfd6"
+    },
+    {
+      "survey_year": 2012,
+      "release_or_update": "October 31, 2012",
+      "tight": -7.6,
+      "demand": -6.2,
+      "source_cells": [
+        "-7.6",
+        "-7.6",
+        "-53.8",
+        "-50.0",
+        "-6.2",
+        "4.5"
+      ],
+      "chart_blob": "7cba1dfb07e74d1de6a0a770e5ca2231eeb7a71f",
+      "report_blob": "81574b8bc4444ffafc0acda4d231dc67210b7996"
+    },
+    {
+      "survey_year": 2013,
+      "release_or_update": "November 4, 2013",
+      "tight": -8.3,
+      "demand": 1.4,
+      "source_cells": [
+        "-8.3",
+        "-7.1",
+        "-54.2",
+        "-50.0",
+        "1.4",
+        "0.0"
+      ],
+      "chart_blob": "f4e908212c14e26781caee798fae2e88e065099e",
+      "report_blob": "496ab99fa1ae27cc2d1447d9cee092b5472e8791"
+    },
+    {
+      "survey_year": 2014,
+      "release_or_update": "November 3, 2014",
+      "tight": -10.5,
+      "demand": 15.8,
+      "source_cells": [
+        "-10.5",
+        "-8.2",
+        "-47.4",
+        "-41.7",
+        "15.8",
+        "5.5"
+      ],
+      "chart_blob": "87415c4ad6628b34f67a4a8a060e27d355587d4f",
+      "report_blob": "e64b75af8d08b9b1cbbed7c8b4d554a3c17be5d3"
+    },
+    {
+      "survey_year": 2015,
+      "release_or_update": "November 2, 2015",
+      "tight": 7.4,
+      "demand": 2.9,
+      "source_cells": [
+        "7.4",
+        "1.5",
+        "-20.6",
+        "-25.8",
+        "2.9",
+        "3.0"
+      ],
+      "chart_blob": "aa07cf40d83798ff0add8f3f178a75e7d87579f0",
+      "report_blob": "86c6016b51b8778a1bcffc98fff6f75360121832"
+    },
+    {
+      "survey_year": 2016,
+      "release_or_update": "November 7, 2016",
+      "tight": 1.5,
+      "demand": -5.9,
+      "source_cells": [
+        "1.5",
+        "-1.5",
+        "-8.8",
+        "-6.0",
+        "-5.9",
+        "-1.5"
+      ],
+      "chart_blob": "e47797804c78fab4e5d46764295c220c14d08e92",
+      "report_blob": "540eb8be5ebaf4bdaa2da1a4139c533f7f152715"
+    },
+    {
+      "survey_year": 2017,
+      "status": "ok",
+      "release_or_update": "2017-11-06",
+      "tight": -8.5,
+      "demand": -11.3,
+      "source_counts": {
+        "Q1A": [
+          0,
+          0,
+          65,
+          6,
+          0,
+          71
+        ],
+        "Q4A": [
+          0,
+          10,
+          43,
+          18,
+          0,
+          71
+        ]
+      },
+      "source_note": "October Table1, chart link incorrectly July"
+    },
+    {
+      "survey_year": 2018,
+      "status": "ok",
+      "release_or_update": "2018-11-13",
+      "tight": -15.9,
+      "demand": -14.5,
+      "source_cells": [
+        "-15.9",
+        "-3.1",
+        "-26.5",
+        "-20.6",
+        "-14.5",
+        "-10.8"
+      ]
+    },
+    {
+      "survey_year": 2019,
+      "status": "ok",
+      "release_or_update": "2019-11-04",
+      "tight": 5.4,
+      "demand": -21.6,
+      "source_cells": [
+        "5.4",
+        "5.6",
+        "-20.5",
+        "-15.7",
+        "-21.6",
+        "-16.9"
+      ]
+    },
+    {
+      "survey_year": 2020,
+      "status": "ok",
+      "release_or_update": "2020-11-09",
+      "tight": 37.7,
+      "demand": -35.3,
+      "source_cells": [
+        "37.7",
+        "31.3",
+        "13.2",
+        "10.6",
+        "-35.3",
+        "-45.5"
+      ]
+    },
+    {
+      "survey_year": 2021,
+      "status": "ok",
+      "release_or_update": "2021-11-08",
+      "tight": -18.2,
+      "demand": 7.6,
+      "source_cells": [
+        "-18.2",
+        "-11.1",
+        "-36.9",
+        "-25.4",
+        "7.6",
+        "0.0"
+      ]
+    },
+    {
+      "survey_year": 2022,
+      "status": "ok",
+      "release_or_update": "2022-11-07",
+      "tight": 39.1,
+      "demand": -8.8,
+      "source_cells": [
+        "39.1",
+        "31.8",
+        "30.2",
+        "25.4",
+        "-8.8",
+        "-21.9"
+      ]
+    },
+    {
+      "survey_year": 2023,
+      "status": "ok",
+      "release_or_update": "2023-11-06",
+      "tight": 33.9,
+      "demand": -30.5,
+      "source_cells": [
+        "33.9",
+        "30.4",
+        "50.0",
+        "44.6",
+        "-30.5",
+        "-49.1"
+      ]
+    }
+  ],
+  "scope": "Original archived report last update, not independently certified first vintage. Legacy header ids F1P1LGMED and F1P3LGMED, exact Q4 last row; 2017 same report Table1."
+}

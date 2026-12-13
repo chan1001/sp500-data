@@ -1,0 +1,629 @@
+{
+  "mode": "data_feasibility_only",
+  "anchor": "2018-12-31",
+  "results": [
+    {
+      "cik": "0000719739",
+      "ticker": "SIVB",
+      "group": "financial",
+      "eligible": false,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719739.json",
+      "status": "ok",
+      "sha256": "2b1278480cfaa1439509ba399dcff93565427be053b9b9f43e4c27f581a15c31",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-28",
+        "value": 51214467000.0,
+        "accession": "0000719739-18-000011",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-28",
+        "value": 44683660000.0,
+        "accession": "0000719739-18-000011",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": null
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": null
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": null
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-28",
+            "value": 50884000.0,
+            "accession": "0000719739-18-000011",
+            "start": "2017-01-01"
+          }
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-28",
+            "value": 580099000.0,
+            "accession": "0000719739-18-000011",
+            "start": "2017-01-01"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": null
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0000315293",
+      "ticker": "AON",
+      "group": "financial",
+      "eligible": false,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+      "status": "ok",
+      "sha256": "0b8b6dd4df9025ba7445bbc51054e1ab9a5cdb769d5a64b80247c85a8ff9ca23",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-20",
+        "value": 26088000000.0,
+        "accession": "0001628280-18-001923",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-20",
+        "value": 26615000000.0,
+        "accession": "0001628280-18-001923",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-20",
+            "value": 2399000000.0,
+            "accession": "0001628280-18-001923",
+            "start": "2017-01-01"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": null
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-20",
+            "value": 364000000.0,
+            "accession": "0001628280-18-001923",
+            "start": "2017-01-01"
+          }
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-20",
+            "value": 183000000.0,
+            "accession": "0001628280-18-001923",
+            "start": "2017-01-01"
+          }
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-20",
+            "value": 734000000.0,
+            "accession": "0001628280-18-001923",
+            "start": "2017-01-01"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": null
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0000036270",
+      "ticker": "MTB",
+      "group": "financial",
+      "eligible": true,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000036270.json",
+      "status": "ok",
+      "sha256": "6a66e2337559b7bee16e321507854117d17150649ab2604753853aa3283ab483",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-22",
+        "value": 118593487000.0,
+        "accession": "0001564590-18-002855",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-22",
+        "value": 123449206000.0,
+        "accession": "0001564590-18-002855",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-22",
+            "value": 1205905000.0,
+            "accession": "0001564590-18-002855",
+            "start": "2017-01-01"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": null
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-22",
+            "value": 457402000.0,
+            "accession": "0001564590-18-002855",
+            "start": "2017-01-01"
+          }
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": null
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": null
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-22",
+            "value": 1408306000.0,
+            "accession": "0001564590-18-002855",
+            "start": "2017-01-01"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0000086312",
+      "ticker": "TRV",
+      "group": "financial",
+      "eligible": true,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "status": "ok",
+      "sha256": "590033535bac24bbe16b0f90a3e3fb051e6c8d800643ee9cb654acb6a4a69b61",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-15",
+        "value": 103483000000.0,
+        "accession": "0001047469-18-000812",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-15",
+        "value": 100245000000.0,
+        "accession": "0001047469-18-000812",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 1378000000.0,
+            "accession": "0001047469-18-000812",
+            "start": "2017-01-01"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": null
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 785000000.0,
+            "accession": "0001047469-18-000812",
+            "start": "2017-01-01"
+          }
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": null
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 3762000000.0,
+            "accession": "0001047469-18-000812",
+            "start": "2017-01-01"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 2056000000.0,
+            "accession": "0001047469-18-000812",
+            "start": "2017-01-01"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0001539838",
+      "ticker": "FANG",
+      "group": "nonfinancial",
+      "eligible": false,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001539838.json",
+      "status": "ok",
+      "sha256": "c879b269a1a2e3efc3e97bc4b34537ac9fa5bb7656839cd6f32989d3a3e16ab2",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-15",
+        "value": 7770985000.0,
+        "accession": "0001539838-18-000014",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-15",
+        "value": 5349680000.0,
+        "accession": "0001539838-18-000014",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": null
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 370344000.0,
+            "accession": "0001539838-18-000014",
+            "start": "2017-01-01"
+          }
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": null
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": null
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": null
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-15",
+            "value": 482261000.0,
+            "accession": "0001539838-18-000014",
+            "start": "2017-01-01"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0000779152",
+      "ticker": "JKHY",
+      "group": "nonfinancial",
+      "eligible": false,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779152.json",
+      "status": "ok",
+      "sha256": "10a6c2c5bf54fb9de862ed1771fa0e056151dda432712a42627ee90d06867497",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2018-06-30",
+        "filed": "2018-08-24",
+        "value": 2050303000.0,
+        "accession": "0000779152-18-000060",
+        "start": null
+      },
+      "prior": {
+        "end": "2017-06-30",
+        "filed": "2018-08-24",
+        "value": 1908945000.0,
+        "accession": "0000779152-18-000060",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2018-06-30",
+            "filed": "2018-08-24",
+            "value": 48986000.0,
+            "accession": "0000779152-18-000060",
+            "start": "2017-07-01"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": {
+            "end": "2018-06-30",
+            "filed": "2018-08-24",
+            "value": 7523000.0,
+            "accession": "0000779152-18-000060",
+            "start": "2017-07-01"
+          }
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": null
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": {
+            "end": "2018-06-30",
+            "filed": "2018-08-24",
+            "value": 40135000.0,
+            "accession": "0000779152-18-000060",
+            "start": "2017-07-01"
+          }
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2018-06-30",
+            "filed": "2018-08-24",
+            "value": 412142000.0,
+            "accession": "0000779152-18-000060",
+            "start": "2017-07-01"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2018-06-30",
+            "filed": "2018-08-24",
+            "value": 376660000.0,
+            "accession": "0000779152-18-000060",
+            "start": "2017-07-01"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-07-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0001285785",
+      "ticker": "MOS",
+      "group": "nonfinancial",
+      "eligible": true,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001285785.json",
+      "status": "ok",
+      "sha256": "800981760034225703e3f5133acd90caf8aeba1c7a976b71b8c77bc9040ad809",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2017-12-31",
+        "filed": "2018-02-21",
+        "value": 18633400000.0,
+        "accession": "0001618034-18-000003",
+        "start": null
+      },
+      "prior": {
+        "end": "2016-12-31",
+        "filed": "2018-02-21",
+        "value": 16840700000.0,
+        "accession": "0001618034-18-000003",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-21",
+            "value": 0.0,
+            "accession": "0001618034-18-000003",
+            "start": "2017-01-01"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": null
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-21",
+            "value": 210600000.0,
+            "accession": "0001618034-18-000003",
+            "start": "2017-01-01"
+          }
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-21",
+            "value": 820100000.0,
+            "accession": "0001618034-18-000003",
+            "start": "2017-01-01"
+          }
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-21",
+            "value": 935500000.0,
+            "accession": "0001618034-18-000003",
+            "start": "2017-01-01"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2017-12-31",
+            "filed": "2018-02-21",
+            "value": -107200000.0,
+            "accession": "0001618034-18-000003",
+            "start": "2017-01-01"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-01-01"
+      ],
+      "common_stock_cash_fields_complete": false
+    },
+    {
+      "cik": "0000804328",
+      "ticker": "QCOM",
+      "group": "nonfinancial",
+      "eligible": true,
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+      "status": "ok",
+      "sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe",
+      "asset_status": "paired_same_accession",
+      "current": {
+        "end": "2018-09-30",
+        "filed": "2018-11-07",
+        "value": 32686000000.0,
+        "accession": "0001728949-18-000095",
+        "start": null
+      },
+      "prior": {
+        "end": "2017-09-24",
+        "filed": "2018-11-07",
+        "value": 65486000000.0,
+        "accession": "0001728949-18-000095",
+        "start": null
+      },
+      "flows": {
+        "repurchase": {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "fact": {
+            "end": "2018-09-30",
+            "filed": "2018-11-07",
+            "value": 22580000000.0,
+            "accession": "0001728949-18-000095",
+            "start": "2017-09-25"
+          }
+        },
+        "issuance": {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "fact": {
+            "end": "2018-09-30",
+            "filed": "2018-11-07",
+            "value": 603000000.0,
+            "accession": "0001728949-18-000095",
+            "start": "2017-09-25"
+          }
+        },
+        "dividends": {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "fact": null
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "fact": null
+        },
+        "ocf": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "fact": {
+            "end": "2018-09-30",
+            "filed": "2018-11-07",
+            "value": 3895000000.0,
+            "accession": "0001728949-18-000095",
+            "start": "2017-09-25"
+          }
+        },
+        "income": {
+          "tag": "NetIncomeLoss",
+          "fact": {
+            "end": "2018-09-30",
+            "filed": "2018-11-07",
+            "value": -4864000000.0,
+            "accession": "0001728949-18-000095",
+            "start": "2017-09-25"
+          }
+        }
+      },
+      "observed_flow_starts": [
+        "2017-09-25"
+      ],
+      "common_stock_cash_fields_complete": false
+    }
+  ],
+  "access_ok": 8,
+  "paired_assets": 8,
+  "tag_counts": {
+    "repurchase": 6,
+    "issuance": 3,
+    "dividends": 4,
+    "capex": 4,
+    "ocf": 6,
+    "income": 6
+  },
+  "common_stock_cash_fields_complete": 0,
+  "limits": [
+    "Purposive 8 issuer sample, not representative or alpha evidence.",
+    "Current Companyfacts extraction constrained by filing date, not independent vintage snapshot or full identity proof.",
+    "No alternate tags or missing-as-zero; no market cap or actual shareholder yield.",
+    "Annual capex cash tag is not all investment."
+  ]
+}

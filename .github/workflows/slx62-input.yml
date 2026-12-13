@@ -1,0 +1,30 @@
+name: SLX57 verified academic source input
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx62-20261213']
+    paths: ['.github/workflows/slx62-input.yml']
+permissions:
+  contents: write
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab28/frozen.sha
+          python3 lab62/get.py "$RUNNER_TEMP/lay430"
+      - if: always()
+        run: |
+          set -eu
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab62/source/manifest.json
+          git commit -m 'SLX57 seal public checksums, field names and acquisition states'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx62-20261213
+      - if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/lay430/lit_*.zip
+          key: slx57-v430-26e0ce70

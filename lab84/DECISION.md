@@ -1,0 +1,24 @@
+# SLX84 | Exploratory archived sleeve capital grid and source review
+Completed interactive JS computation over two gzip NAV archives, with CRC32 and size verification, positive finite NAVs, identical 4025 dates, 16 annual transfers. Sources: lab83/results/benchmark_nav.csv.gz blob 0ef0c78dbd93e514c9baf39a0617cbbd1b1a99c8; lab19/results/nav.csv.gz blob 7be9f9a7add182d6d933cce3050bf19112962ef5. Python grid.py is a reproducible port, not yet executed independently. No new security-level replay. 4 core arms x 11 independent challengers x 10 capital weights x 3 scenarios = 1320 configurations including duplicate endpoints, 5 periods. Same annual first-session post-return capital reset and gross transfer fees, no tax or netting. Not rank blending. All history seen; no promotion. Full grid not persisted by interactive engine; reproduce with python lab84/grid.py.
+Primary RSI70_candidate_missing_defer__dynamic_vote baseline CAGR24.2296%, MDD-23.4437%, Sharpe zero1.03034, Calmar1.03352. 88 interior configurations on this base: 0 beat base CAGR, 63 beat Sharpe, 27 beat Calmar, 0 dominate CAGR and MDD. 
+| Challenger weight | CAGR% | MDD% | Sharpe | Calmar |
+|---|---:|---:|---:|---:|
+| margin_prior365 10% |23.609| -20.726|1.06035|1.13909|
+| margin_prior365 20% |22.961| -19.615|1.08892|1.17059|
+| margin_prior365 25% |22.626| -20.362|1.10194|1.11121|
+| margin_prior365 30% |22.284| -21.112|1.11360|1.05552|
+| margin_prior365 40% |21.578| -22.622|1.13105|.95385|
+| margin_prior365 50% |20.841| -24.145|1.13723|.86316|
+| margin_prior365 60% |20.072| -25.974|1.12809|.77277|
+| SPY 20% |22.457| -19.615|1.07242|1.14491|
+| cash_assets_prior365 20% |22.723| -20.001|1.06887|1.13612|
+| cash_assets_prior365 25% |22.331| -19.417|1.07638|1.15004|
+| raw_all 25% |22.983| -22.096|1.04242|1.04011|
+| SPY 25% |21.994| -20.362|1.08149|1.08014|
+Margin20 cost30 22.078/-19.816/1.05527/1.11415; zero21.895/-23.189/1.03540/.94420. SPY20 cost30 21.597/-19.816/1.03941/1.08987; zero21.450/-23.189/1.02169/.92499. Margin20 early2010-19 15.556/-18.627/ .88005, identical SPY20; late2020-25 36.386/-19.615/1.37447 vs SPY20 34.900/-19.615/1.33760. Cashflow margin active only 2021-25 and cash/assets only 2020-25; elsewhere SPY fallback. Gain over SPY not certified independent alpha. Most full-period gain from high core return, not a promise of future outcomes. Highest Calmar point 20% margin; highest Sharpe 50% margin; highest CAGR interior raw_all10% (23.745%). No parameter promotion.
+Source review: original 97 ID registry, 434 unresolved labels and 73 structural versions preserved unchanged. Read and CRC verified both queue archives; largest remaining sources stagger 17 labels/153 refs, SLX03e 20/144, SLX15e quarter 1/144, SLX03b 14/114, SLX15c veto 1/96. Overlapping reference counts. New source-verified formula evidence:
+- tools/pqm_signal_lab_slx15_eval.py blob 466de1b94caff3fc1049fabe7c718479fb0a65b8: annual/quarter modes are data construction not selection frequency. Annual Top30 per year, Top6; strict/broad gates 18/24; missing neutral .5; veto removes observed rank <.2 only, raw momentum for rest, fallback raw6. Quarterly features are not quarterly trading. SLX15e source blob 1dcc3cba733115cacb7f9847caa9e323c22ce051 uses this evaluator. Preserve snapshot vs continuous NAV.
+- tools/pqm_signal_lab_slx07.py blob 9309a5540fef3426dd6f6878a8f0a6c87713d8de: fixed=1, ma10=price>10-month MA, ma_dd=ma10 and trailing 12-month DD >-15%; monthly average prices, signal delay 2 or 3 months, proxy not fill. Distinct from daily gold vote.
+- tools/pqm_signal_lab_slx03e.py blob 2e0e1142823ac4561d32a2257fbcdee8dc401681: cash90/95 stock scale .9/.95, no gold; core5_reserve scale .95 floor .05 plus .25 free reserve, trade cap .20; matched_ma/all3/vote_fraction use full-sample mean signal fraction (hindsight, not deployable), reserve half times mean with cap .20. Distinguish matched controls from executable candidates.
+- lab27/stagger.py blob c9647951f8283327cee624cb11ed33c03c906d57: single{n}_{v} means one annual anchor v=3,6,9,12 and n=6,12,20; single24 December; quarterly24 quarterly refresh; stagger2_a June/December, stagger2_b March/September, stagger4 four phases with 6 names each; independent sleeves annual capital reset or drift, duplicates allowed. Exact same-date 24 and quarterly refresh controls distinct. 
+These are source-specific formula notes, not committed alias adjudication; queue counts unchanged. Next: map above notes to exact queue fields with assertions, structural embedded archive parsing, extend grids to all feasible archived price sleeves (including residual, dual, path-quality, quarterly/stagger), independent multi-sleeve and pooled risk, strategic/dynamic gold variants plus bond/cash. Retain failures and data-blocked rows. No SLX28/live/paper/Polaris/automation changes. No Astra required for current work.

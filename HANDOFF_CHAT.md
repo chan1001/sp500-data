@@ -1,30 +1,28 @@
-# PQM Signal Lab 5.0 ｜ SLX62 → Chat
+# PQM Signal Lab 5.0 ｜ SLX72 → Chat
 
-最新分支 `research/pqm-signal-lab-slx62-20261213`，基于 SLX56 的 26e0ce70。[综合报告](lab62/REPORT.md) · [准入决定](lab62/DECISION.md) · [来源和许可](lab62/SOURCES.md) · [试点统计](lab62/results/audit.json)
+最新研究分支 `research/pqm-signal-lab-slx72-20261213`，基于 SLX66 的 5f35347c。[综合报告](lab72/REPORT.md) · [事件核验证据](lab72/CHRONOLOGY.md) · [登记](lab72/PLAN.md) · [年度计数](lab72/results/D_years.csv)
 
-**完成五表数据试点，暂停收益检验。** 2018Q4、2024Q4 合计 79,555 份不同申报，按年末历史身份代理初筛 152、275 条直接普通股购买明细。SPG 11 名报告人共享限制股股息再投资脚注。LUV 同一报告人的 193 条明细占2024Q4 样本初筛总额 86.51%。有一份申报日期写作 2018 年，受理在 2019 年。任何一项都可能扭曲信号。没有合格新 Alpha，未判断内部人士信息是否有收益价值，未修改 SLX28、实盘、虚拟盘、北极星或定时任务。
+**封存现有积极主义转表路线。新合格 Alpha 为零，收益检验零项。** 2010–24 年共有 432 份初始 13D 表型，154 份通过事件日历史身份及下一交易日代理。只有 14 份存在同一报告 CIK 的先 G 后 D 时序，涉及 13 家公司，7 份有共同持有人字段，不能认作 14 次独立积极行动。2018Q4 和 2024Q4 分别只有 Dell、Frontier 的转换线索，均未通过当期指数成员资格。保留明确行动观察库，不再调参。历史不是独立样本外。
 
-## 复用与核验
+## 实际交付和复核
 
-- [SLX57](https://github.com/chan1001/sp500-data/actions/runs/49074068717) 固定 Harvard Dataverse V430.0，lab56/results/metadata.json 及 lab62/source/manifest.json 保存五表 3,412,122,723 字节的文件号、大小、MD5、SHA-256 与字段。原始大包未入 Git，临时缓存可能过期。
-- [SLX58](https://github.com/chan1001/sp500-data/actions/runs/49074282383) 已封存 lab62/slices 下两季五表脱敏数据、计数、错误日志摘要与 CRC 状态。无须重新抓取。lab62/results 下有文件级时间、候选、身份、异常、交易价格与集中度。lab62/originals.csv 记录两份发行人表格的人工复核输入，不包含整份原件。
-- [SLX61](https://github.com/chan1001/sp500-data/actions/runs/49074607999) 的 lab62/source/adjacent.json 记录 13F、大股东申报、代理文件及年度报告抽查。只保留字段、覆盖率和哈希，不是完整持仓库。
-- [SLX62 独立回放](https://github.com/chan1001/sp500-data/actions/runs/49074896605) 成功，68557ccc 封存 13 份结果，逐字节匹配本地。另有本地补做的 lab62/amend.py 和 amend.csv，按原日期、发行人和报告人集合检查修订关联，单独校验。
+- [SLX67 来源](https://github.com/chan1001/sp500-data/actions/runs/49078052212) 已在 54a7430 保存 lab72/source 下的 V405 大股东及代理表和 V407 年报季报四份脱敏投影、来源许可及校验值。原始大包不入 Git，未重下内部人士库。大股东全库 2025 年仅 11 行，勿当成完整年度。
+- [SLX68 身份](https://github.com/chan1001/sp500-data/actions/runs/49078216406) 在 8a6fefc 恢复 SLX12 固定来源的 34,965 条观察。2010Q2–2012Q2 九个季末有身份断档。不要向前借用后来观察。
+- lab72/results/chains.csv.gz、original_D.csv、quarters.csv、campaigns.csv、crosswalk.csv 和 precision.csv 为时序、身份、公开行动核对与理想功效。2018 年全球名单 63 行匹配 4 家，2024 年美国名单 35 行匹配 8 行 7 家，名单只用于事后审计。
+- lab72/results/report_pairs.csv.gz、denominators.csv、filing_control.csv.gz、date_exceptions.csv.gz 和 cadence_stress.csv 为替代方向。年报 5,636 对、季报 16,979 对。2024 年末 503 只中有 469 只取得至少一种配对，仍缺首发、延期和更正口径。
+- [独立回放](https://github.com/chan1001/sp500-data/actions/runs/49078641899) 代码 a6f006d，结果 a38def1。全部 16 份结果与本地逐字节相同，原 21 个合成测试及三个历史截点的前缀核验通过。SLX28 冻结协议未变。未修改正式策略、虚拟盘、北极星和任何定时任务。
 
-仓库根目录使用 Python 3.12，以下命令只读取封存的研究数据。为避免重算，日常直接读取结果即可。
+复用现有结果即可。离线复算从仓库根目录执行，使用 Python 3.12 与 Node.js，避免重跑 get.py、links.py。
 
 ```bash
 python -m pip install duckdb==1.4.3 pandas==2.2.3 numpy==2.3.5
-sha256sum -c lab62/results.sha
-bash lab62/check.sh "$(mktemp -d)"
-python lab62/amend.py
-sha256sum -c lab62/amend.sha
+sha256sum -c lab72/inputs.sha
+sha256sum -c lab72/results.sha
+bash lab72/check.sh "$(mktemp -d)"
 ```
 
-## SLX63 优先安排
+## SLX73 建议
 
-先决定能否获得独立完整的申报索引、公开时间证据和跨季修订链。若具备，沿用两个试点季度，按公开日补齐历史证券身份、股类与同口径报价，逐笔排除员工计划、关联持有人和非自主交易。惯例识别还需要至少三年完整既往交易。未通过前禁止把缺失编码为零，也不运行任何收益测试。
-
-若缺乏新证据，优先研究同一持有人从 13G 到 13D 的公开变化能否可靠识别。先处理共同报告人、意图文字、修订及发布时间。无需恢复年度信贷减仓或调整黄金参数。研究交回 Chat。
+优先从报告时点冲突的原件审计入手。先选 CRM、XOM 极端日期异常和同行正常对照，对照原始 10-K/Q、8-K 业绩公告、NT 与修订链。区分文件日期、首次公开时间、后续元数据更改、预定公告与法定延期。无法恢复时点则停，不能把迟报当经营恶化。通过后另行预登记收益和动量边际检验。保留 SLX62 内部人士资格待核，不扩展信贷或黄金参数。
 
 【WORK阶段完成，可以转回CHAT】

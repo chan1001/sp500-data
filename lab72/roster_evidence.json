@@ -1,0 +1,12 @@
+{
+ "source": "https://www.lazard.com/media/m35ntdue/lazards-2018-review-of-shareholder-activism.pdf",
+ "scope": "Q4 global appendix printed pp16-18, parsed td rows, one based ordinal, manual issuer alias review. No roster redistribution.",
+ "rows": 63,
+ "months": {
+  "10": 31,
+  "11": 18,
+  "12": 14
+ },
+ "field_order": "announce,target,sector,cap,actor,stake,value. Source HTML-extracted td text as displayed, entities unmodified, UTF-8 compact JSON array of string arrays",
+ "projection_sha256": "0c7ade238e413189fdebdb8f40dbb500f3feee91fc82dccd52edad3d701fb630"
+}

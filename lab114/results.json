@@ -25,7 +25,7 @@
       "meanExcessWhileHeld": 0.07727441860465116
     },
     {
-      "asset": "ust10",
+      "asset": "gold",
       "outYears": 20,
       "avoidNegative": 8,
       "beatBill": 13,
@@ -34,7 +34,7 @@
       "meanExcessWhileHeld": 0.11653235294117648
     },
     {
-      "asset": "gold",
+      "asset": "ust10",
       "outYears": 10,
       "avoidNegative": 1,
       "beatBill": 4,
@@ -6398,5 +6398,12 @@
         ]
       }
     }
-  }
+  },
+  "assetOrder": [
+    "sp500",
+    "gold",
+    "ust10",
+    "bill"
+  ],
+  "labelCorrection": "Initial diagnostic swapped gold and Treasury labels; reran exact same arithmetic, all paths and metrics identical."
 }

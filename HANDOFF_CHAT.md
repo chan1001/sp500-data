@@ -1,3 +1,4 @@
+Through 169. Read lab169/REPORT.md. No correlation overlay promotion; preserve A, frozen F. Avoid threshold search.
 Through 166. Read lab166/REPORT.md. F frozen A competitor. Next test SPY correlation vs matched when LOCK off prohibited and on 2000–25 fixture. No tuning.
 Read lab163/REPORT.md. Through 163. No broad threshold search. F frozen A competitor. Dispersion and calendar path tests remain data limited.
 10.0 through SLX160. Read lab160/PLAN.md and REPORT.md. F frozen cash mirror, A competitor. No new lookback tuning. Preserve SLX28 and production.

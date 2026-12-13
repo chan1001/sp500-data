@@ -1,1 +1,1 @@
-SLX154. Read lab154/REPORT.md. Early bear stress reverses stock floor case. Keep baseline; avoid more tuning. Frozen rules and tasks unchanged.
+Through SLX157 read lab157/REPORT.md. Fixed early SPY overlay rejected. Retain full exit, no parameter search. No formal changes.

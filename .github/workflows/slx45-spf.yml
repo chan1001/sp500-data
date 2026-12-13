@@ -1,0 +1,31 @@
+name: SLX45 macro survey diagnostic
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx45-20261212']
+    paths: ['.github/workflows/slx45-spf.yml']
+permissions:
+  contents: write
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install pandas==2.2.3 numpy==2.3.5 openpyxl==3.1.5
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab42/results.sha
+          python lab45/study.py
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab42/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab45/results
+          git commit -m 'Seal SLX45 survey feasibility and fixed allocation diagnostic'
+          git fetch origin refs/heads/research/pqm-signal-lab-slx45-20261212
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx45-20261212

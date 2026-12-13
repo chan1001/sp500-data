@@ -1,0 +1,856 @@
+{
+  "status": "INITIAL_SEMANTIC_MAPPING_NOT_COMPLETE",
+  "rows": [
+    {
+      "id": "P01",
+      "category": "stock_price",
+      "concept": "12-month raw momentum",
+      "status": "ANCHOR",
+      "source": "SLX01,23,24,42",
+      "notes": "Annual top lists, common-pool comparison; not independent of shorter horizons",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P02",
+      "category": "stock_price",
+      "concept": "6-month momentum",
+      "status": "CANDIDATE",
+      "source": "SLX01,04,23,26",
+      "notes": "Dual-horizon and separate arms; evaluate independent marginal contribution",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P03",
+      "category": "stock_price",
+      "concept": "3-month momentum / acceleration",
+      "status": "REVIEW",
+      "source": "SLX01,04,16",
+      "notes": "Separate raw horizon vs change/acceleration; exact formula mapping pending",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P04",
+      "category": "stock_price",
+      "concept": "12-1 / skip recent month",
+      "status": "CANDIDATE",
+      "source": "SLX01,24,26,28",
+      "notes": "Specific frozen family unchanged; historical tests did not qualify; other allocation roles not exhausted",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P05",
+      "category": "stock_price",
+      "concept": "Market residual momentum",
+      "status": "CANDIDATE",
+      "source": "SL04A,SLX22b,23,42",
+      "notes": "Lagged beta fitted in earlier window; compare residual standardization and raw match",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P06",
+      "category": "stock_price",
+      "concept": "Industry residual momentum",
+      "status": "REVIEW",
+      "source": "SLX22b",
+      "notes": "Leave-one-issuer-out SIC peer return proxy; issuer and group gates",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P07",
+      "category": "stock_price",
+      "concept": "52-week high / near-high",
+      "status": "REVIEW",
+      "source": "SLX01,24",
+      "notes": "Raw high and dual residual nearhigh tested; preserve exact failures, low-cost data",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P08",
+      "category": "stock_price",
+      "concept": "Positive-return day frequency / information discreteness",
+      "status": "REVIEW",
+      "source": "SL04A,SLX24",
+      "notes": "id/updays variants; preserve negative results",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P09",
+      "category": "stock_price",
+      "concept": "Jump concentration / diffusion",
+      "status": "REVIEW",
+      "source": "SL04A,SLX24",
+      "notes": "Top five positive-day share proxy; not actual overnight gaps",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P10",
+      "category": "stock_price",
+      "concept": "Trend smoothness / signed regression R²",
+      "status": "REVIEW",
+      "source": "SL04A,SLX24",
+      "notes": "Do not confuse with absolute market trend filter",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P11",
+      "category": "stock_price",
+      "concept": "Risk-adjusted momentum / return over volatility",
+      "status": "REVIEW",
+      "source": "SL04A,SLX04",
+      "notes": "Check exact scaling and risk budget",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P12",
+      "category": "stock_price",
+      "concept": "Stock underwater / path drawdown",
+      "status": "REVIEW",
+      "source": "SLX24",
+      "notes": "Average drawdown score, not actual recovery duration",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P13",
+      "category": "stock_price",
+      "concept": "Short-term reversal",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX24,42",
+      "notes": "Negative specified fusion/delay tests; keep original results; distinct role requires justification",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P14",
+      "category": "stock_price",
+      "concept": "Absolute momentum / trend qualification",
+      "status": "REVIEW",
+      "source": "SLX01,04",
+      "notes": "Positive absolute return threshold and trend/momentum rule",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P15",
+      "category": "stock_price",
+      "concept": "Low stock volatility",
+      "status": "REVIEW",
+      "source": "SLX17b,18",
+      "notes": "Standalone and joint lowvol; separate risk reduction from expected return",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P16",
+      "category": "stock_price",
+      "concept": "Industry relative price momentum / industry rotation",
+      "status": "REVIEW",
+      "source": "SLX21b,22b,27",
+      "notes": "Historical SIC proxy; group diversity separate",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P17",
+      "category": "stock_price",
+      "concept": "Volume confirmation",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX42",
+      "notes": "Specified 75/25 fusion -5.50pp; independent sleeve and risk role studied",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P18",
+      "category": "stock_price",
+      "concept": "Abnormal volume / volume surprise",
+      "status": "REVIEW",
+      "source": "SLX42",
+      "notes": "63-day source/positive volume coverage required; no claims of actual flows",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P19",
+      "category": "stock_price",
+      "concept": "Volume-price divergence",
+      "status": "REVIEW",
+      "source": "SLX42",
+      "notes": "Volume × price direction; distinguish financial-price divergence",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P20",
+      "category": "stock_price",
+      "concept": "Low MAX / lottery proxy",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX42",
+      "notes": "Specified 75/25 fusion -3.75pp; stress worse",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P21",
+      "category": "stock_price",
+      "concept": "Leadership weakening / rank deterioration",
+      "status": "REVIEW",
+      "source": "SL03A,SL03C1,SL05A",
+      "notes": "Selection vs holding exit / reallocation distinct; inspect early evidence",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "P22",
+      "category": "stock_price",
+      "concept": "Rebound selection",
+      "status": "REVIEW",
+      "source": "SLX01",
+      "notes": "Early architecture screen; exact signal details pending",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F01",
+      "category": "stock_financial",
+      "concept": "ROA",
+      "status": "REVIEW",
+      "source": "SLX13,15c",
+      "notes": "Annual snapshot and annual change variants; source and issuer audit",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F02",
+      "category": "stock_financial",
+      "concept": "ROE",
+      "status": "REVIEW",
+      "source": "SLX13",
+      "notes": "Annual snapshot; historical financial coverage, sector accounting differences",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F03",
+      "category": "stock_financial",
+      "concept": "Revenue growth",
+      "status": "REVIEW",
+      "source": "SLX13,15c",
+      "notes": "Annual/TTM/quarterly YoY and acceleration variants separately mapped",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F04",
+      "category": "stock_financial",
+      "concept": "Operating cash flow / assets",
+      "status": "CANDIDATE_LIMITED",
+      "source": "SLX13,14a,19,20",
+      "notes": "Level and cash/assets improvement not identical; SLX19 prior365 change arm active 6/16 investment years",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F05",
+      "category": "stock_financial",
+      "concept": "Operating cash flow margin / improvement",
+      "status": "CANDIDATE_LIMITED",
+      "source": "SLX14a,15b,15c,19,20",
+      "notes": "Annual and TTM margin change distinct; strict SLX19 margin 5/16 active",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F06",
+      "category": "stock_financial",
+      "concept": "Accrual quality / OCF minus income",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX13,14a,15b,15c,29,30",
+      "notes": "SLX29 quality and blend failed on active 2020–25; do not claim all accounting quality failed",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F07",
+      "category": "stock_financial",
+      "concept": "Asset growth / low investment",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX13,30,31",
+      "notes": "SLX31 exact low growth/50:50 tested; external French investment distinct",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F08",
+      "category": "stock_financial",
+      "concept": "Free cash flow / assets",
+      "status": "BLOCKED_DATA",
+      "source": "SLX13,32,33",
+      "notes": "Early proxy snapshot not full certified FCF; PP&E definitions and identity missing",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F09",
+      "category": "stock_financial",
+      "concept": "Gross profitability / assets",
+      "status": "REVIEW",
+      "source": "SLX13,30",
+      "notes": "Gross assets and external operating profitability differ; do not equate",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F10",
+      "category": "stock_financial",
+      "concept": "Net income improvement / TTM profit change",
+      "status": "REVIEW",
+      "source": "SLX14a,15c,16,19",
+      "notes": "Specified profit results weak; levels, change, acceleration not independent",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F11",
+      "category": "stock_financial",
+      "concept": "Profit margin improvement",
+      "status": "REVIEW",
+      "source": "SLX14a",
+      "notes": "Annual margin improvement vs OCF margin change separate",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F12",
+      "category": "stock_financial",
+      "concept": "OCF improvement / TTM cash change",
+      "status": "CANDIDATE_LIMITED",
+      "source": "SLX14a,15b,15c,19",
+      "notes": "Same denominator and fiscal dates required; quarterly variants below",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F13",
+      "category": "stock_financial",
+      "concept": "Quarterly profit YoY / acceleration",
+      "status": "REVIEW",
+      "source": "SLX15c,16",
+      "notes": "Preserve q_yoy and q_accel as distinct formula variants",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F14",
+      "category": "stock_financial",
+      "concept": "Quarterly revenue YoY / acceleration",
+      "status": "REVIEW",
+      "source": "SLX15c",
+      "notes": "Preserve q_yoy and q_accel variants",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F15",
+      "category": "stock_financial",
+      "concept": "Quarterly cash flow YoY / acceleration",
+      "status": "REVIEW",
+      "source": "SLX15c",
+      "notes": "Preserve q_yoy and q_accel variants",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F16",
+      "category": "stock_financial",
+      "concept": "Financial-price divergence",
+      "status": "REVIEW",
+      "source": "SLX17b,18",
+      "notes": "Fundamental rank minus momentum; not valuation",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F17",
+      "category": "stock_financial",
+      "concept": "Industry-relative fundamental ranking",
+      "status": "REVIEW",
+      "source": "SLX17c,18,21b",
+      "notes": "Global vs relative vs quota-matched; group count and coverage",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F18",
+      "category": "stock_financial",
+      "concept": "Net share issuance / dilution",
+      "status": "BLOCKED_DATA",
+      "source": "SLX30,32,33",
+      "notes": "External NI parser fail, original share split/price basis unresolved",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F19",
+      "category": "stock_financial",
+      "concept": "Working capital",
+      "status": "BLOCKED_DATA",
+      "source": "SLX32",
+      "notes": "Bounded feasibility only; no approved full data",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F20",
+      "category": "stock_financial",
+      "concept": "ROIC",
+      "status": "BLOCKED_DATA",
+      "source": "SLX32",
+      "notes": "Input qualification only",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F21",
+      "category": "stock_financial",
+      "concept": "Capital expenditure / executed repurchase / shareholder yield",
+      "status": "BLOCKED_DATA",
+      "source": "SLX32,62",
+      "notes": "Cash paid and authorization distinct; exact measure mapping required",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F22",
+      "category": "stock_financial",
+      "concept": "Value / valuation",
+      "status": "EXTERNAL_CONTROL",
+      "source": "SLX05b,30,33",
+      "notes": "French portfolio evidence not stock-level PIT valuation; no ready certified panel",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "F23",
+      "category": "stock_financial",
+      "concept": "Composite quality and improvement scores",
+      "status": "REVIEW",
+      "source": "SLX13,14a,17b,23",
+      "notes": "quality4/improve3/joint/joint_price distinct constructions; no independent factor count",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E01",
+      "category": "enterprise_event",
+      "concept": "Insider direct common-share purchase",
+      "status": "BLOCKED_DATA",
+      "source": "SLX35,56–62",
+      "notes": "Public timestamp and purchase nature (P may be private) unresolved",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E02",
+      "category": "enterprise_event",
+      "concept": "Clustered insider purchases / opportunistic vs routine",
+      "status": "BLOCKED_DATA",
+      "source": "SLX60,62",
+      "notes": "Splits and dividend reinvestment not independent; three-year routine history absent",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E03",
+      "category": "enterprise_event",
+      "concept": "Insider buying plus executed buyback",
+      "status": "BLOCKED_DATA",
+      "source": "SLX60,62",
+      "notes": "No simultaneous certified observations",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E04",
+      "category": "enterprise_event",
+      "concept": "13F institutional holdings",
+      "status": "BLOCKED_DATA",
+      "source": "SLX35,61",
+      "notes": "CUSIP/time/version and detailed holdings absent",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E05",
+      "category": "enterprise_event",
+      "concept": "13G to 13D conversion / activism",
+      "status": "BLOCKED_DATA",
+      "source": "SLX63–72",
+      "notes": "Sparse and ambiguous event-time identity; not return rejection",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E06",
+      "category": "enterprise_event",
+      "concept": "Explicit activist demands / campaign escalation",
+      "status": "BLOCKED_DATA",
+      "source": "SLX66,72",
+      "notes": "Primary vs follow-on distinguish; sparse event overlay only",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E07",
+      "category": "enterprise_event",
+      "concept": "Annual/quarterly reporting delay and cadence",
+      "status": "BLOCKED_DATA",
+      "source": "SLX72–74",
+      "notes": "Observed dates revised; original publication not certified",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "E08",
+      "category": "enterprise_event",
+      "concept": "NT late filing / corrections / schedule shifts",
+      "status": "BLOCKED_DATA",
+      "source": "SLX73–74",
+      "notes": "No complete stable live source and exact timestamps",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R01",
+      "category": "market_risk",
+      "concept": "R35 LOCK original risk/exit policy",
+      "status": "ANCHOR",
+      "source": "SL02–SL05,SLX04,18",
+      "notes": "Exact official strategy separate; historical requested targets not actual fills",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R02",
+      "category": "market_risk",
+      "concept": "RSI70 entry filter",
+      "status": "ANCHOR",
+      "source": "Official R35 candidate; SLX80 ADDENDUM",
+      "notes": "Requires exact same calendar replay; not proxy NAV",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R03",
+      "category": "market_risk",
+      "concept": "SPY trend / MA150 / MA200",
+      "status": "CONTROL",
+      "source": "SL04B,SLX26,34,42",
+      "notes": "Risk tradeoff not independent alpha",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R04",
+      "category": "market_risk",
+      "concept": "Stock MA150 / individual exits",
+      "status": "CONTROL",
+      "source": "SL03B,SL05A,SLX04",
+      "notes": "Original exit timing, donor reductions and replacements distinct",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R05",
+      "category": "market_risk",
+      "concept": "Market breadth 12m/MA200/divergence/vote",
+      "status": "REVIEW",
+      "source": "SL02,SLX04,26,42",
+      "notes": "Several gates; average exposure and same-cost controls",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R06",
+      "category": "market_risk",
+      "concept": "Realized volatility / portfolio risk budget",
+      "status": "REVIEW",
+      "source": "SLX04,22,34",
+      "notes": "Ex ante estimates, risk75/minvar vs equal/fixed",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R07",
+      "category": "market_risk",
+      "concept": "VIX / VIX3M term inversion",
+      "status": "REVIEW",
+      "source": "SLX34,42,78",
+      "notes": "Sparse, panic reentry vs steady reduction",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R08",
+      "category": "market_risk",
+      "concept": "Variance risk premium proxy",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX34",
+      "notes": "Implied minus past realized variance not option carry",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R09",
+      "category": "market_risk",
+      "concept": "Hysteresis and panic reentry",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX42,78",
+      "notes": "Two primary families fail; retain risk tradeoff not timing alpha",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R10",
+      "category": "market_risk",
+      "concept": "SPF recession probability",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX45",
+      "notes": "Fixed >=30% rule no advantage; quarterly forecast vs annual holding mismatch",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R11",
+      "category": "market_risk",
+      "concept": "Treasury 10y–3m inversion",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX46",
+      "notes": "Fixed rule weak vs matched; no promotion",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R12",
+      "category": "market_risk",
+      "concept": "SLOOS loan tightening / loan demand",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX47–55",
+      "notes": "Quarterly/annual reserve regimes; all four SLX55 primary fail",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R13",
+      "category": "market_risk",
+      "concept": "Credit spread HY/BAA10Y / EBP",
+      "status": "BLOCKED_DATA",
+      "source": "SLX34,42–44,55",
+      "notes": "Vintage/source gaps; no substitute ETF spread",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R14",
+      "category": "market_risk",
+      "concept": "CFTC institutional positioning",
+      "status": "BLOCKED_DATA",
+      "source": "SLX35,43,55",
+      "notes": "Release dates, roll/denominator effects, revisions",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R15",
+      "category": "market_risk",
+      "concept": "Futures carry / term structure",
+      "status": "BLOCKED_DATA",
+      "source": "SLX35,42",
+      "notes": "Actual contracts/roll/financing absent",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R16",
+      "category": "market_risk",
+      "concept": "Corporate financing purpose / demand composition",
+      "status": "REVIEW",
+      "source": "SLX54,55",
+      "notes": "Survey explanation only; differing response denominators",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "R17",
+      "category": "market_risk",
+      "concept": "Volume-conditioned market/stock exposure",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX42",
+      "notes": "Specified volume gate -4.66pp; preserve exact comparison",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A01",
+      "category": "reserve",
+      "concept": "Interest-bearing cash / bills",
+      "status": "ANCHOR",
+      "source": "SLX03c2,08,20,42",
+      "notes": "Lagged TB3MS less fee, proxy not actual money fund",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A02",
+      "category": "reserve",
+      "concept": "GLD strategic core",
+      "status": "CANDIDATE",
+      "source": "SLX03e,07,20,42",
+      "notes": "Fixed target 10% tested; actual weight drifts",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A03",
+      "category": "reserve",
+      "concept": "GLD unconditional free-reserve fraction",
+      "status": "CANDIDATE",
+      "source": "SLX03–08,20,21",
+      "notes": "Reserve50 not 50% of NAV; compare 0/25/50/100% reserve fraction",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A04",
+      "category": "reserve",
+      "concept": "GLD trend vote / absolute momentum",
+      "status": "CANDIDATE",
+      "source": "SLX07,20,21,42,79",
+      "notes": "MA/6m/12m vote and variants; no demonstrated independent alpha",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A05",
+      "category": "reserve",
+      "concept": "GLD core plus dynamic reserve, capped/uncapped",
+      "status": "CANDIDATE",
+      "source": "SLX03e,07,20,42",
+      "notes": "Caps trade-time not hard daily caps; compare same stock budget",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A06",
+      "category": "reserve",
+      "concept": "GLD stop, reentry and graded reserve sizing",
+      "status": "REVIEW",
+      "source": "SLX07,21",
+      "notes": "Old branch must retain all stop/relative/graded outcomes",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A07",
+      "category": "reserve",
+      "concept": "IEF intermediate Treasury",
+      "status": "CANDIDATE",
+      "source": "SLX08,21,42,79",
+      "notes": "Duration risk, same reserve budget comparison",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A08",
+      "category": "reserve",
+      "concept": "SHY short Treasury ETF",
+      "status": "CANDIDATE",
+      "source": "SLX21",
+      "notes": "Distinct from cash yield proxy",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A09",
+      "category": "reserve",
+      "concept": "Cross-reserve winner/eligible equal-weight/relative ranking",
+      "status": "REVIEW",
+      "source": "SLX08,21",
+      "notes": "GLD/IEF/SHY compete, avoid double counting freed stock cash",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A10",
+      "category": "reserve",
+      "concept": "Credit-conditioned gold reserve",
+      "status": "EXACT_FAIL_RETAIN",
+      "source": "SLX48,55",
+      "notes": "Fixed tested timing weak; preserve descriptive regime attribution",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "A11",
+      "category": "reserve",
+      "concept": "GLD flat/bear/historical transplant stress",
+      "status": "CONTROL",
+      "source": "SLX03f,07,08,20,21",
+      "notes": "Synthetic scenarios, not synchronous real history",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C01",
+      "category": "architecture",
+      "concept": "Single rank / linear rank fusion",
+      "status": "CANDIDATE",
+      "source": "SLX04,16,23,24,42",
+      "notes": "Vary rank weights separately from capital weights",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C02",
+      "category": "architecture",
+      "concept": "Multi-signal voting / consensus intersection",
+      "status": "CANDIDATE_LIMITED",
+      "source": "SLX23,26,77",
+      "notes": "SLX77 issuer gate stopped, no return test; not general rejection",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C03",
+      "category": "architecture",
+      "concept": "Independent strategy sleeves and 75/25 R35 mix",
+      "status": "CANDIDATE",
+      "source": "SLX16,19–24,75",
+      "notes": "Annual capital resets, approximate transfer cost",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C04",
+      "category": "architecture",
+      "concept": "Integrated stock-level target pooling / netting",
+      "status": "CANDIDATE",
+      "source": "SLX04,05a,16",
+      "notes": "Shared aggregate risk not independent stops; need exact same cost",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C05",
+      "category": "architecture",
+      "concept": "Risk parity / minimum variance / fixed capital allocation",
+      "status": "REVIEW",
+      "source": "SLX22",
+      "notes": "Diverged branch results, bounded ex ante risk weights",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C06",
+      "category": "architecture",
+      "concept": "Annual, quarterly, monthly and staggered cohorts",
+      "status": "REVIEW",
+      "source": "SLX01,09a,26,27",
+      "notes": "Refresh frequency and calendar month; compare equal concentration",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C07",
+      "category": "architecture",
+      "concept": "Top6/12/20/30 and breadth/concentration",
+      "status": "CONTROL",
+      "source": "SLX01,23,24,26,27,42",
+      "notes": "Effective names vs labels, max issuer/sector, not alpha",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C08",
+      "category": "architecture",
+      "concept": "Industry quota/diversity",
+      "status": "REVIEW",
+      "source": "SLX21b,27",
+      "notes": "Matched industry counts and initial weights, drift thereafter",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C09",
+      "category": "architecture",
+      "concept": "Cash release and intra-stock redistribution / capacity",
+      "status": "REVIEW",
+      "source": "SL05A,SL05B,SL05B2",
+      "notes": "Recipient constraints, equal exposure and turnover comparator",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C10",
+      "category": "architecture",
+      "concept": "SPY/index sleeve and core satellite",
+      "status": "CONTROL",
+      "source": "SLX01,05a,19,42",
+      "notes": "Baseline fallback separate from independent index allocation",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C11",
+      "category": "architecture",
+      "concept": "Multi-asset strategic stock/bond/gold/bills",
+      "status": "CANDIDATE",
+      "source": "SLX03,29,42,55",
+      "notes": "60/40 etc; matched stock exposure",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C12",
+      "category": "architecture",
+      "concept": "External long-only value/profit/investment/momentum sleeves",
+      "status": "EXTERNAL_CONTROL",
+      "source": "SLX05b,30,33",
+      "notes": "French research portfolios, not individual security execution",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    },
+    {
+      "id": "C13",
+      "category": "architecture",
+      "concept": "Holding age and phase/leadership rotation",
+      "status": "REVIEW",
+      "source": "SL03B,SL03C,SLX26,27",
+      "notes": "Diagnostic only until exact signal/eligibility mapped",
+      "semantic_review": "INITIAL_MAPPING_NEEDS_FORMULA_AND_EVIDENCE_RECONCILIATION"
+    }
+  ],
+  "notes": [
+    "Entry count is concepts/components, not independent Alpha count.",
+    "All exact-fail formulations retained with source, never category-wide rejection.",
+    "Initial source references are SLX stages, detailed code/blob/parameter crosswalk still pending; unmapped labels are explicit backlog."
+  ]
+}

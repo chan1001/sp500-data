@@ -1,0 +1,39 @@
+name: SLX82 semantic crosswalk and archived NAV replay
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx82-20261213']
+    paths: ['.github/workflows/slx82-reconcile.yml']
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install pandas==2.2.3 numpy==2.3.5
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab81/results.sha
+          sha256sum -c lab19/results.sha
+          sha256sum -c lab20/results.sha
+          git fetch --depth=1 --no-tags origin refs/heads/research/pqm-signal-lab-slx21-20261212:refs/remotes/origin/old21 refs/heads/research/pqm-signal-lab-slx22-20261212:refs/remotes/origin/old22
+          test "$(git rev-parse refs/remotes/origin/old21)" = 515866d775c65a0d7533815d1a2493d0d7ca7e2b
+          test "$(git rev-parse refs/remotes/origin/old22)" = f6ad8a268156aa67beaf749922042cb8a159676d
+          mkdir -p "$RUNNER_TEMP/old21" "$RUNNER_TEMP/old22"
+          git archive refs/remotes/origin/old21 lab21 | tar -x -C "$RUNNER_TEMP/old21"
+          git archive refs/remotes/origin/old22 lab22 | tar -x -C "$RUNNER_TEMP/old22"
+          (cd "$RUNNER_TEMP/old21"; sha256sum -c lab21/results.sha)
+          (cd "$RUNNER_TEMP/old22"; sha256sum -c lab22/results.sha)
+          python -u lab82/crosswalk.py
+          python -u lab82/replay.py --old21 "$RUNNER_TEMP/old21" --old22 "$RUNNER_TEMP/old22"
+          sha256sum lab82/results/* > lab82/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab82/results lab82/results.sha
+          git commit -m 'Seal SLX82 reconciliation and archived sleeve parity'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx82-20261213

@@ -1,0 +1,31 @@
+{
+  "stage": "SLX88",
+  "base_commit": "87b43eaa94cc63cf7da27389580bdf8c0c9acab9",
+  "source_blobs": {
+    "lab83/results/remaining_labels.jsonl.gz": "6931516345eb19d4e981b8fe17d1029a6e6879e7",
+    "lab55/results/decisions.csv": "256f8e1fbe1e4e89a5479dc5a72915fd499da4f9",
+    "lab55/results/attribution.csv": "0c3a7979b0e1e532d220debdeceeec38f844ccb4",
+    "lab55/test.py": "7eb0dbdcefde96acd2924456820101d235e97a4f",
+    "lab27/results/stagger/result.json": "314d0b15009e3ae491dcfb521a1f6693a7b8efae",
+    "lab27/stagger.py": "c9647951f8283327cee624cb11ed33c03c906d57",
+    "lab82/registry_v1.json": "354144a40b7316e6e0bcfa0194059f43465f7a8d",
+    "lab83/results/adjudication.json": "208efb4221e09f16027af3b871a40c981e52ee83",
+    "lab28/lock.json": "0dad8420a6d26f662ebdf28326341cadb1c39155"
+  },
+  "input_queue": 434,
+  "input_references": 1547,
+  "context_only": 120,
+  "source_components": 15,
+  "resolved": 135,
+  "resolved_references": 255,
+  "remaining": 299,
+  "remaining_references": 1292,
+  "prior_resolved": 29,
+  "total_adjudicated": 164,
+  "registry_ids": 97,
+  "structural_queue": 73,
+  "quarter_source_rows": 60,
+  "quarter_release_order_pass": 60,
+  "quarter_attribution_parity": 60,
+  "limits": "Label-level reconciliation only. All data seen. No new stock replay, no new alpha or new gate. References overlap; not unique experiments."
+}

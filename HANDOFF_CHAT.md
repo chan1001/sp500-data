@@ -1,62 +1,27 @@
-# PQM Signal Lab 4.0 | SLX-32 → Chat | 2026-12-12 ET
-
+# Signal Lab 5.0 | SLX42 → Chat
 【WORK阶段完成，可以转回CHAT】
 
-仓库 chan1001/sp500-data，分支 research/pqm-signal-lab-slx32-20261212。基线 SLX31 83cbc9eb，抽样承诺 626f09dd，原始凭证 4276e4b3，验收数据 332d6b76。旧交接可用 git show 83cbc9eb:HANDOFF_CHAT.md 读取。只读研究，不合入生产，不碰实盘、虚拟盘、定时任务。未做任何收益检验。
+仓库 chan1001/sp500-data，分支 research/pqm-signal-lab-slx42-20261212。SLX35 基线 1f55f250，检验登记 4b35f741，数据 c0f70bda，复算程序 108fa0bf，结果 26653099。请先读 [综合研究报告](lab42/REPORT.md)、[登记](lab42/PLAN.md)、[事后归因说明](lab42/ADDENDUM.md)。前序 lab33–35/DECISION.md 保留。全部属于已见历史。禁止修改实盘策略、虚拟盘、北极星、定时任务及 lab28/lock.json。
 
-**裁决：停止全量扩建。** 分层样本只衡量可行性。全价格池 2018 年 505 条、2024 年 500 条，原有逐年 60% 门槛保持，不能用试点通过率替代。SLX29 盈利质量、SLX31 总资产增长原版本继续淘汰。SLX30 法国数据库 NI 表头冲突仍隔离。现金融资净额不能替代股数变化。
+**结论** 8 项主检验全部未通过，无新增真实未来验证候选。量能确认、低 MAX 融合、条件延迟、量能风控及本版各半架构停止。提前回补只改变 2022 年 2 月一个形成日，不能确认。双周期残差混合后八年落后，现金流旧对照去最佳两年转负，盈利、资产增长、质量与缺少身份凭证的 FCF 不复活。黄金与现金需在相同股票权重下比较。10% 底仓可能提供储备收益，动态黄金与 IEF 接近，不能认定存在独立择时能力。没有复刻正式 RSI70。
 
-## 离线复现
+## 数据与复算
 
-根目录，Python 3.12，duckdb 1.4.3、numpy 2.3.5、pandas 2.2.3，勿用 -O。
+- [源数据作业](https://github.com/chan1001/sp500-data/actions/runs/49059700427) 只取得 CFTC 2024 TFF。lab42/external/status.json 记录利差超时，lab35/results/summary.json 记录 SEC 403，禁止绕过或重复请求。不要再执行 source.py。
+- [离线复算作业](https://github.com/chan1001/sp500-data/actions/runs/49060130251) 成功。独立环境读回 24 个结果文件与本地逐字节一致。4,025 个日期、213 条净值序列的矩阵最大绝对差 0。这是同代码复现。研究依赖用 inputs.sha、results.sha 及原 SLX 哈希清单核对。
+- lab42/results/ 中 metrics.csv 为分段指标，pairs.csv 含单侧检验和压力结果，annual_log.csv、attribution.csv、rolling5.csv、edge_corr.csv、daily_corr.csv 为归因及相关，nav.csv.gz 是每日净值。picks.json、coverage.csv、identity_gaps.csv、link_summary.csv、gate.csv、states.csv、exposure.csv、accounting.csv 为样本及执行记录。ic.csv、overlap.csv、decay.csv、factor_corr.csv 为横截面检验，long_panel.csv、eras.csv 为长期同步比较。cot_not_tradable.csv 仅持仓快照。formula_review.csv 在 lab42 根目录。
+- Python 3.12、duckdb 1.4.3、pandas 2.2.3、numpy 2.3.5。默认直接读取封存结果。必要时在干净临时副本运行下列命令，已有 SLX18 prepare 工作目录可代替 mktemp。浮点或压缩器版本差异需另行做数值核对。
 
 ```bash
-git switch research/pqm-signal-lab-slx32-20261212
-sha256sum -c lab32/inputs.sha
-sha256sum -c lab32/results.sha
-w=$(mktemp -d)
-bash lab32/check.sh "$w"
+git switch research/pqm-signal-lab-slx42-20261212
+sha256sum -c lab42/inputs.sha
+sha256sum -c lab42/results.sha
+bash lab42/check.sh "$(mktemp -d)"
+sha256sum -c lab42/results.sha
 ```
 
-已有 SLX18 prepare 目录可直接传给 check.sh。沿用 lab18/v1 价格、SLX04 文件哈希、lab19/results/identity_proofs.json.gz、lab31/results/panel.csv.gz，保留 lab28 冻结协议。无需网络或再跑回测。只读结果优先 coverage.csv、panel.csv、issues.csv。CIK 应按字符串读取。
+## 下一步 SLX43
 
-- [归档运行 49054345765](https://github.com/chan1001/sp500-data/actions/runs/49054345765) 成功。新增工作流只在新分支指定路径 push 时触发，无定时器。不要重跑 acquire.py。17 个不同 CIK 各获取一次，17 成功，无 HTTP 失败。lab32/raw/manifest.json 记录 URL、UTC、大小、原始及压缩 SHA256，*.json.gz 为未经改写的 [SEC Companyfacts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) 响应。未归档每份原始 HTML 或 inline XBRL。2018 年原 8 份响应 SHA256、accession 和六个现金流及利润字段与 31C 全部相符。
-- lab32/plan.md 和 select_pilot.py 固定样本。2018、2024 年各按金融/非金融 × 旧资产增长可用/不可用四格，每格按 CIK 哈希取两家。16 个公司年度对应 12 家，不含另六个压力案例。eligible 仅是原分层标志。覆盖率按年度、行业、四格分列。压力样本有两个 Alphabet 股类，绝不重复并入主样本。
-- facts.csv 有 880 条逐字段检查，保留标签、单位、时点、期间、申报号、值和状态。missing 表示没有符合合同的事实，可能源于时间、单位、标签、表单或标准化覆盖。conflict 拒收，zero 是明示零。failed_fields.csv 包含压力行，issues.csv 的 183 条原因可能重叠。panel.csv 仅为审计表，禁止将 close 或未审核的算术值接入策略。
-- 检查程序对同日披露、冲突值、零、缺失、正反拆股、后续拆股及多股类做断言。实测完整离线复算六张 CSV 哈希一致。
-
-## 样本结果与口径
-
-|字段或门槛|2018 / 8|2024 / 8|合计 / 16|
-|---|---:|---:|---:|
-|同一 10-K 两期资产|8|8|16|
-|连续年度唯一 CIK + 同一历史证券 ID|5|6|11|
-|两期财年末股数|5|5|10|
-|前份原报股数与拆股重列吻合|4|4|8|
-|再过身份检查的 NI 诊断|2|4|6|
-|普通股回购 / 发行收款 / 分红各自可得|6 / 3 / 4|8 / 4 / 6|14 / 7 / 10|
-|三项齐全 / 再过身份|0 / 0|2 / 0|2 / 0|
-|OCF / 现金购建 PP&E|6 / 4|8 / 3|14 / 7|
-|FCF 可相减 / 非金融且身份连续|4 / 1|3 / 2|7 / 3|
-|已核实历史市值、ROIC、ROIIC、完整 WC 各自|0|0|0|
-
-### 时间和身份
-
-仅原始 10-K，财年末距形成日不超过 550 天，同一 accession 和 filed，比较期末相距 349–379 日。年度流量严格从上期末次日到本期末。申报日在形成日前，封面股数另取此前 10-Q/10-K 最近披露日期对应的事实。无盘中时间，排除同日。现代接口按历史 filed 过滤，不能证明当年的数据库版本。身份沿用 prior365、同日唯一、两年相同 CIK 与证券 ID。历史主表仍有事后识别风险，金融组按旧 SIC 60–67 代理。
-
-### 股本、现金和价格
-
-- NI 仅作 log(本期股数 / 同报重列上期股数) 诊断。用前一份原报 × 两财年末之间的拆股倍数对照重列数，相对容差 1e-9，不再乘第二遍。与 [French NI](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/tw_5_ports_me_NI.html) 的六月组合、市场和取样期不同。拆股记录是价格包事件代理，没有完整公司行动凭证。
-- [AAPL 2020 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm) 明确追溯调整。4,443,236,000 × 4 与 17,772,945,000 相差 1,000 股，可能是舍入，未取得精度凭证，严格拒收。NVDA 2024 财年末之后的 10 比 1 不进入财年股数变化。AMZN 年末之后 20 比 1 同理。TSLA 2020 仅取截止日前 5 比 1，缓存价格仍可能按更晚拆股重标。GOOG/GOOGL 同 CIK 拦截。
-- 16 条主样本均有 DEI 封面股数，落后形成日 53–92 天。不能证明逐类股本、库内 close 当日名义口径及两日期间全部股本变化。禁止用 adj_close、追溯重标 close 或加权平均股数计算市值。未发布任何市值或股东收益率。
-- 普通股现金回报仅算回购 + 普通股现金股利 − 普通股发行收款。MOS 2018 回购、KKR 2024 发行收款是明示零。总分红、股权回购、期权行权、油气资产购置单列，不替换。两项完整行 KKR、LIN 的两年身份证据都未通过。
-
-### 经营指标
-
-- FCF 仅为经营现金流减现金购建 PP&E，未包含全部资本化投入。非金融且身份连续仅 MOS 2018、VTRS 和 MOS 2024。金融机构不混入经营现金流比较。
-- ROIC 仅筛查经营利润、正税前利润、有效税率 0–1 和两期权益、现金、短借、一年内到期长期债、非流动长期债。仅 LIN 2024 资本字段齐备，税率筛查未过。有效税率不等于经营税率，租赁、少数股权、优先股及超额现金仍待核对。ROIIC 另检查上期利润税项，5 行两期利润税项齐备，完整交集为零。没有计算比率或处理负增量资本。
-- 营运资本应计候选为 Δ[(流动资产−现金)−(流动负债−短借−一年内到期长期债−应计所得税)]。不减折旧，不等于总应计。未加税项前仅 1 行字段齐备，指定 AccruedIncomeTaxesPayable 后无完整行。TaxesPayableCurrent 另列。未验证标签合并、重叠、并购与汇率影响，禁止把缺债或税项记零。
-
-## SLX-33 交还 Chat
-
-先依据以上数据判断研究优先级。若继续，建议仅对原样本核验股本原始披露精度、历史股类及价格基准，或预注册非金融 FCF 行业缺失诊断。任何补充标签先做会计同义性核验，保留失败且新开版本。当前没有可直接进行 Alpha 收益测试的新增面板。不得放宽门槛、将已见历史重标为独立样本外、改动既有登记或自动任务。若需要大量归档或计算，再交 Work。
+1. 优先复核 identity_gaps.csv 中低 MAX 与动量的差异、实际持仓缺价及现金结算，并评估历史缺量导致的样本选择。这是审计工作，不能事后删掉失败证券。
+2. 若能合规取得 Form345 两季原包，按 lab35/plan.md 做披露时点和多持有人审计。否则优先补 CFTC 实际发布时间与修订版本。没有新数据则暂停，不再扫描同一时期的量价参数。
+3. 若另立配置问题，预先定义固定股票风险预算下现金、国债与黄金的对照，区分储备收益和尾部保护。当前证据不足以启动新未来家族。SLX28 原计划保持冻结，是否具备实时封存凭证须单独核实，不在本分支部署。

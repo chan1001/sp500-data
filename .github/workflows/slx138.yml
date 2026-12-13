@@ -1,7 +1,7 @@
 name: SLX138 fixed bottom-fifth diagnostic (research only)
 on:
   push:
-    branches: ['research/pqm-signal-lab-slx138-20261212']
+    branches: ['research/pqm-signal-lab-slx138-20261213']
     paths: ['.github/workflows/slx138.yml']
 permissions:
   contents: write

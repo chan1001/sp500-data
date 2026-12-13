@@ -73,7 +73,8 @@ for x in terms:
     e=next(r for r in audit if r['ticker']==x['ticker'] and r['last']==x['last']);j=ix[e['ticker']]
     if j in u:verified.setdefault(dates.get_loc(pd.Timestamp(e['gap']))-start,[]).append((u[j],x['cash']/x['raw_close']))
 old=pd.read_csv('lab20/results/nav.csv.gz',index_col=0,parse_dates=True);sl19=pd.read_csv('lab19/results/nav.csv.gz',index_col=0,parse_dates=True)
-assert d.equals(old.index) and d.equals(sl19.index)
+for a0 in (old.index,sl19.index):
+    np.testing.assert_array_equal(d.to_numpy(dtype='datetime64[ns]'),a0.to_numpy(dtype='datetime64[ns]'))
 scenarios=[('primary',10,1.),('cost30',30,1.),('unresolved_zero',10,0.)]
 curves={};rows=[];parity={}
 for model,z in weights.items():

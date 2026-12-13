@@ -1,0 +1,25 @@
+name: SLX56 published academic metadata
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx56-20261212']
+    paths: ['.github/workflows/slx56-metadata.yml']
+permissions:
+  contents: write
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab28/frozen.sha
+          python3 lab56/metadata.py
+          sha256sum -c lab28/frozen.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab56/results
+          git commit -m 'Archive SLX56 independent data source metadata'
+          git fetch origin refs/heads/research/pqm-signal-lab-slx56-20261212
+          git rebase FETCH_HEAD
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx56-20261212

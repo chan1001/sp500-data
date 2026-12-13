@@ -1,3 +1,4 @@
+Through SLX190. Read lab190/REPORT.md. Corrected zero recovery label. Close factor search. F frozen, A challenger, B archived. No changes to live, virtual or scheduled tasks.
 Through SLX187. Read lab187/REPORT.md. Recommend close in-sample screen. F frozen A challenger. Next independent audit of A execution and missing data, no parameter search.
 Through SLX184. Read lab184/REPORT.md. Reject volatility switch. F frozen, A competitor. Next assess static margin drawdown contribution. No tuning.
 Through SLX181. Read lab181/REPORT.md. Monthly proxy only. No weight promotion. F frozen A competitor. Next seek daily matched execution data, avoid parameter tuning.

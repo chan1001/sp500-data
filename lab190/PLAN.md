@@ -1,0 +1,1 @@
+SLX188–190 audit only. Read SLX83, 07, 16 and 19 implementation. Locate unresolved recovery from net NAV, inspect evidence and test adverse sensitivity. Compare A/F annual contributions with fixed subperiods and all years, no retuning. Extend B vs matched control to all pre-2022 usable years, explicitly check coverage. No strategy or automation changes.

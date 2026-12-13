@@ -1,0 +1,490 @@
+[
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201611/chartdata.htm",
+  "key": "2016Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:24.119872+00:00",
+  "path": "lab55/reasons/2016Q4_chart.gz",
+  "sha256": "ed73c98431995c0a578cd4c1e7ce10d78f8a2221c0c31e8727bc0f60b5579ae0"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201608/chartdata.htm",
+  "key": "2016Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:26.006269+00:00",
+  "path": "lab55/reasons/2016Q3_chart.gz",
+  "sha256": "22045e4e55a8e37a47e7335f74e3cf11fe7b2132a498b7ecd48a05a4b69c6c33"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201605/chartdata.htm",
+  "key": "2016Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:27.852630+00:00",
+  "path": "lab55/reasons/2016Q2_chart.gz",
+  "sha256": "548d932c16c75e13ca19986bef44700f899085b472e5e234d4b76428ff7b4551"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201602/chartdata.htm",
+  "key": "2016Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:29.715170+00:00",
+  "path": "lab55/reasons/2016Q1_chart.gz",
+  "sha256": "806ce3676c01565cef4a28ee7b476ec5bcd2c3ef8c08015323d523fd73143275"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201511/chartdata.htm",
+  "key": "2015Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:31.669745+00:00",
+  "path": "lab55/reasons/2015Q4_chart.gz",
+  "sha256": "f0363ecae8aa495aa63ae390ee3af486e0229065330ebe4fd77f100292d52384"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201508/chartdata.htm",
+  "key": "2015Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:33.516596+00:00",
+  "path": "lab55/reasons/2015Q3_chart.gz",
+  "sha256": "cfefc7810ceedf53943e6b3e2aaee46d0e8121e5c9da73035a19488719f4fe7d"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201505/chartdata.htm",
+  "key": "2015Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:35.376513+00:00",
+  "path": "lab55/reasons/2015Q2_chart.gz",
+  "sha256": "e3df01b9e228e7c903619e2edd00eb2ea023177f3b69d246109777a7b91509c8"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201502/chartdata.htm",
+  "key": "2015Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:37.245793+00:00",
+  "path": "lab55/reasons/2015Q1_chart.gz",
+  "sha256": "afb9a18dd5f1773a8d835f9835ade712a43199368c9d2db2e2def97c596dacd5"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201411/chartdata.htm",
+  "key": "2014Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:40.070534+00:00",
+  "path": "lab55/reasons/2014Q4_chart.gz",
+  "sha256": "2767b0dfc09caeab2d2a30080dac62ea53dd133bf4f203df7eff686cc31165d4"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201408/chartdata.htm",
+  "key": "2014Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:42.828848+00:00",
+  "path": "lab55/reasons/2014Q3_chart.gz",
+  "sha256": "a4a9d853781f791169376216c2831ae4040bd19d60f8249a59f8b3ccc4a495f8"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201405/chartdata.htm",
+  "key": "2014Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:45.599589+00:00",
+  "path": "lab55/reasons/2014Q2_chart.gz",
+  "sha256": "012e5066c39639f53ee8f3cc9975362466b63edeb865d6b5057be891fd1f2ea6"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201402/chartdata.htm",
+  "key": "2014Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:48.359306+00:00",
+  "path": "lab55/reasons/2014Q1_chart.gz",
+  "sha256": "a9ad2792617302f65fef5092ce694c08bf5572b08f825afc0653cdd8388fa215"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201311/chartdata.htm",
+  "key": "2013Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:51.159549+00:00",
+  "path": "lab55/reasons/2013Q4_chart.gz",
+  "sha256": "17ece941e2cd69f581308b533b735d874e3e4e68b04a13eba32e81522a0a810b"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201308/chartdata.htm",
+  "key": "2013Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:52.998223+00:00",
+  "path": "lab55/reasons/2013Q3_chart.gz",
+  "sha256": "52225512d80990f0ccdfb3a68945a3dc8538ad5d2d20425ccdf09aed8b03d928"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201305/chartdata.htm",
+  "key": "2013Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:55.768413+00:00",
+  "path": "lab55/reasons/2013Q2_chart.gz",
+  "sha256": "d45419cc757b2476adbfdfbb41070a0ca0cc21596bb084dddb5c78eec51d4077"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201302/chartdata.htm",
+  "key": "2013Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:57.600039+00:00",
+  "path": "lab55/reasons/2013Q1_chart.gz",
+  "sha256": "7a9f5455ed8db5225b66d936b45d6341a9e57dcf671680fce80e631be04a7c5e"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201210/chartdata.htm",
+  "key": "2012Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:10:59.447255+00:00",
+  "path": "lab55/reasons/2012Q4_chart.gz",
+  "sha256": "9e9cde6d8390a75b221c5763a0d9eb222c15d02e8f3b5bb7f6c906b6548a59dd"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201208/chartdata.htm",
+  "key": "2012Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:01.269069+00:00",
+  "path": "lab55/reasons/2012Q3_chart.gz",
+  "sha256": "e1623f0f63aa88968bdab0178037405580978dcb155482c61d0e0574d64567ab"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201205/chartdata.htm",
+  "key": "2012Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:03.118311+00:00",
+  "path": "lab55/reasons/2012Q2_chart.gz",
+  "sha256": "3b9d4ecf403f9f7352e3a6571bebcef8bf57d06e361c747d30996deb207dc48a"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201201/chartdata.htm",
+  "key": "2012Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:05.902596+00:00",
+  "path": "lab55/reasons/2012Q1_chart.gz",
+  "sha256": "1ab7551d938ce36fe1ff1a596b4d27ba4094fc4e7808646e775caf07f51d7041"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201111/chartdata.htm",
+  "key": "2011Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:07.772153+00:00",
+  "path": "lab55/reasons/2011Q4_chart.gz",
+  "sha256": "02d62d6c48681b51b5a0be9aac53278ce01b0b8900702474829244a4fb6f6f60"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201108/chartdata.htm",
+  "key": "2011Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:10.570029+00:00",
+  "path": "lab55/reasons/2011Q3_chart.gz",
+  "sha256": "546230cf522336cd220bba7a1ab34dc9c7b2f570987bbb40998c53f619f342f7"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201104/chartdata.htm",
+  "key": "2011Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:13.310272+00:00",
+  "path": "lab55/reasons/2011Q2_chart.gz",
+  "sha256": "294e08cf58d2d14c0165ad368aec865dba271d141a4c77339230853b48b27121"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201102/chartdata.htm",
+  "key": "2011Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:15.130022+00:00",
+  "path": "lab55/reasons/2011Q1_chart.gz",
+  "sha256": "e0a09b2750b771ee6e753b234cc26bab61834b0e930d40e1b5084b56f2b5b577"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201011/chartdata.htm",
+  "key": "2010Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:16.975004+00:00",
+  "path": "lab55/reasons/2010Q4_chart.gz",
+  "sha256": "1fa459d8948de68da7b197807c0e1cb60eae654d136c9aa545123427ea608d96"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201008/chartdata.htm",
+  "key": "2010Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:18.790846+00:00",
+  "path": "lab55/reasons/2010Q3_chart.gz",
+  "sha256": "d9e0b6a6bdbf50521aeddec0dea4a0b7b7cd88c3d9f9e3e394dde97bb93fed74"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201005/chartdata.htm",
+  "key": "2010Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:20.610487+00:00",
+  "path": "lab55/reasons/2010Q2_chart.gz",
+  "sha256": "a77bf80bab93a8af6b573991af7c655917f1af2aee6fc593254f30eff19adf39"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201002/chartdata.htm",
+  "key": "2010Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:22.428511+00:00",
+  "path": "lab55/reasons/2010Q1_chart.gz",
+  "sha256": "ac46794ec31197090fbc8cc6e57a7068ef1242cb2b2d5fff32bb3868efe35620"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200911/chartdata.htm",
+  "key": "2009Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:24.693394+00:00",
+  "path": "lab55/reasons/2009Q4_chart.gz",
+  "sha256": "e5d2bf9e9b0d20b648d2a6663b9109827ccfe3e9ea108c3d6010830633cdba17"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200908/chartdata.htm",
+  "key": "2009Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:11:26.527609+00:00",
+  "path": "lab55/reasons/2009Q3_chart.gz",
+  "sha256": "bb2343920f742ee7b597735f7cf4e9be70d9d99b60a9e400b3d5833974e06a1a"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200410/chartdata.txt",
+  "key": "2004Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:01.205208+00:00",
+  "path": "lab55/reasons/2004Q4_chart.gz",
+  "sha256": "987b2a3b6ee5319f31526f2cd4cbb42ab764137b3de92446b6bfea301d336138"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200407/chartdata.txt",
+  "key": "2004Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:03.017070+00:00",
+  "path": "lab55/reasons/2004Q3_chart.gz",
+  "sha256": "6190aad8d1739dcda037e66979a1d899903e99e9586ab02f8fb7709edc97a9c0"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200405/chartdata.txt",
+  "key": "2004Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:04.828595+00:00",
+  "path": "lab55/reasons/2004Q2_chart.gz",
+  "sha256": "53d1a12f2e034d2db025bf93e919a44038dd1f8baed4cb60c46adc62e7725c8a"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200401/chartdata.txt",
+  "key": "2004Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:06.633883+00:00",
+  "path": "lab55/reasons/2004Q1_chart.gz",
+  "sha256": "653093a23667b229c56d26d4948a4276efaebd979bfddaad3c19a609a80fc09c"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200310/chartdata.txt",
+  "key": "2003Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:08.435234+00:00",
+  "path": "lab55/reasons/2003Q4_chart.gz",
+  "sha256": "f5e64a90d6f1694c437e8d94c855a6de1feb6ba5fc83e87ad5d590777e61b252"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200308/chartdata.txt",
+  "key": "2003Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:10.235341+00:00",
+  "path": "lab55/reasons/2003Q3_chart.gz",
+  "sha256": "0c35e9a9ef14b06eb5d6f2e8fedfc22eb32fa240f2f456e6dfae038babc5f0ef"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200305/chartdata.txt",
+  "key": "2003Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:12.028271+00:00",
+  "path": "lab55/reasons/2003Q2_chart.gz",
+  "sha256": "1fe91c3bdac010db84262a678e34660c5101c9c13d7c3b31f6aa0da11cb7a391"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200301/chartdata.txt",
+  "key": "2003Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:13.816727+00:00",
+  "path": "lab55/reasons/2003Q1_chart.gz",
+  "sha256": "c027d8372f231c540cf292a7f6dc385ae955ef3f8319349c46d1788697da20f4"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200211/chartdata.txt",
+  "key": "2002Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:15.616290+00:00",
+  "path": "lab55/reasons/2002Q4_chart.gz",
+  "sha256": "68bd0e5b51bdd360e434f14dec4fcbf6c64ef463b7bc4b840f13d2b40e810229"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200208/chartdata.txt",
+  "key": "2002Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:17.421415+00:00",
+  "path": "lab55/reasons/2002Q3_chart.gz",
+  "sha256": "096dd0a0c07a7e65af3cf1600d9f01496de835163a33ee9874fc00ebb77874e0"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200205/chartdata.txt",
+  "key": "2002Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:20.227865+00:00",
+  "path": "lab55/reasons/2002Q2_chart.gz",
+  "sha256": "c27e0f3419e9fc3d11365f1a90d0a7c48a6b3a56312db5c4b4165fac81d9db88"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200202/chartdata.txt",
+  "key": "2002Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:22.026322+00:00",
+  "path": "lab55/reasons/2002Q1_chart.gz",
+  "sha256": "93cb5816410fe853a253ed55b5c25e30543801c5609a098de7df1b5c90fb1e0b"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200111/chartdata.txt",
+  "key": "2001Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:23.839328+00:00",
+  "path": "lab55/reasons/2001Q4_chart.gz",
+  "sha256": "0e70388ecf82f2193f4737e8a74a889a9f214f46c005d367d95bed86be2aaf4b"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200108/chartdata.txt",
+  "key": "2001Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:25.635301+00:00",
+  "path": "lab55/reasons/2001Q3_chart.gz",
+  "sha256": "0ec7cca9c80353c0e2409bf859d29ef7cc02dac22f5c8f630a51e0bf91b98b33"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200105/chartdata.txt",
+  "key": "2001Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:27.428674+00:00",
+  "path": "lab55/reasons/2001Q2_chart.gz",
+  "sha256": "a6423c98591e46b334fdbe15b8d580b3c6d3a30f1059f58540ac4f313ef24f7a"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200102/chartdata.txt",
+  "key": "2001Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:29.228788+00:00",
+  "path": "lab55/reasons/2001Q1_chart.gz",
+  "sha256": "2c77ce12306818e4db80e1038b21d37461d772e1b956ad444ff5b6afd1c7634c"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200011/chartdata.txt",
+  "key": "2000Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:31.024618+00:00",
+  "path": "lab55/reasons/2000Q4_chart.gz",
+  "sha256": "a0add834fe55c2e54113b3553440cc6adf550f69b8a131c601caabc37d19c56d"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200008/chartdata.txt",
+  "key": "2000Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:32.827576+00:00",
+  "path": "lab55/reasons/2000Q3_chart.gz",
+  "sha256": "7bfe83b084e50d0a25a03ab40b6cf089444400913481602128476616972321ba"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200005/chartdata.txt",
+  "key": "2000Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:34.635369+00:00",
+  "path": "lab55/reasons/2000Q2_chart.gz",
+  "sha256": "2fe845366e55bbb7f148a26c53d0ba1c4684fe3cbcdd37281f8f4a82e86e873b"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200001/data.txt",
+  "key": "2000Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:35.530959+00:00",
+  "path": "lab55/reasons/2000Q1_chart.gz",
+  "sha256": "410bf617200fbf2510d1ba0e3c55ae1353974fc45216973ada97805747d68baf"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199911/data.txt",
+  "key": "1999Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:36.424809+00:00",
+  "path": "lab55/reasons/1999Q4_chart.gz",
+  "sha256": "a988061a31f1d3318f698081e26b092284089b5eb5727a23ad8e5c614d44ccca"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199908/data.txt",
+  "key": "1999Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:37.330998+00:00",
+  "path": "lab55/reasons/1999Q3_chart.gz",
+  "sha256": "e5690aa28d53d7df59b510285ea4aad19af83d4d4179788df571eef714bffbe5"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199905/data.txt",
+  "key": "1999Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:38.226098+00:00",
+  "path": "lab55/reasons/1999Q2_chart.gz",
+  "sha256": "0cfac8b76174d44efda7e1fa81d88848aaca3846fec149eec1b4abb77ea2dbeb"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199902/data.txt",
+  "key": "1999Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:39.120773+00:00",
+  "path": "lab55/reasons/1999Q1_chart.gz",
+  "sha256": "e24dcaabbb594c37d0e69607ef773f7d5911601dcd0bd172a59ae25fbc429d49"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199811/DATA.TXT",
+  "key": "1998Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:40.020697+00:00",
+  "path": "lab55/reasons/1998Q4_chart.gz",
+  "sha256": "26ced74796bd542fc8280fd0d8d8321cfe7f775157b478962ba62543afcce96e"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199808/DATA.txt",
+  "key": "1998Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:40.915942+00:00",
+  "path": "lab55/reasons/1998Q3_chart.gz",
+  "sha256": "16989d72de132e9727decbbdcd783796b0c3a0f114c49a29be9778a676dcdf37"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199805/maydata.txt",
+  "key": "1998Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:41.820098+00:00",
+  "path": "lab55/reasons/1998Q2_chart.gz",
+  "sha256": "a0d09f13fc92e3b76f8fff3ec4c066743131fcded70e825f9edc8fcdc6784b9f"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199802/febdata.txt",
+  "key": "1998Q1",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:42.719050+00:00",
+  "path": "lab55/reasons/1998Q1_chart.gz",
+  "sha256": "d7ea702b7c152f4a70dea37210fced0b3f19822a92aab71bffcd2557ac1bdf04"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199711/chtdata.txt",
+  "key": "1997Q4",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:43.622614+00:00",
+  "path": "lab55/reasons/1997Q4_chart.gz",
+  "sha256": "457c43576cecb9df0d880f5c0b3df05fafc5c663f2068257c6a06eb7175023e3"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199708/augdata.txt",
+  "key": "1997Q3",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:44.526051+00:00",
+  "path": "lab55/reasons/1997Q3_chart.gz",
+  "sha256": "d127535dc5149eeb6f6906461f8905d7f2d9c9f7b3ac0b102f4dd56c3fa1bd47"
+ },
+ {
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199705/maydata.txt",
+  "key": "1997Q2",
+  "role": "legacy",
+  "utc": "2026-12-13T04:12:45.416732+00:00",
+  "path": "lab55/reasons/1997Q2_chart.gz",
+  "sha256": "56b69453a449f0f217626cb20b4b829c04ffa30fbb3c3553ecd23013a56187b2"
+ }
+]

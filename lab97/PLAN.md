@@ -1,0 +1,2 @@
+# SLX97
+Use original pinned SLX83 and SLX24 net daily NAV archives. Compare primary vs zero on 2012-05-25, confirm prior parity, replay fixed 80/20 annual capital reset at 10bp gross transfer (existing SLX92 convention). Compute contemporaneous stress contributions and drawdown timestamps; no new tuning or security-level replay. Only reference valuation illustration where applicable, not cash fill or corrected NAV. No official changes.

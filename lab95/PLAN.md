@@ -1,0 +1,2 @@
+# SLX95 | Targeted evidence repair, no parameter search
+Audit the dual_res Top6 realized missing exit against archived picks and prior audit. Primary corporate source for consideration; distinguish quote-date valuation from executable liquidation. Compute exact ticker overlap against raw and path-quality annual picks, not issuer/sector or realized exposure. No new simulation or changed historical series; pending independent security replay. Preserve SLX28 and formal systems. This plan records scope after initial targeted source discovery, not a preregistered hypothesis test.

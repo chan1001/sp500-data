@@ -16,7 +16,7 @@ g,2018,1090872,2018-04-02T20:58:25Z,Agilent Technologies Inc,Health Care,5dfdfbc
 g,2018,1097149,2018-04-02T20:58:25Z,Align Technology,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,21,0,21,21
 g,2018,1099800,2018-04-02T20:58:25Z,Edwards Lifesciences,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,24,0,24,24
 g,2018,1101239,2018-04-02T20:58:25Z,Equinix,Real Estate,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,5,0,5,4
-g,2018,1108524,2018-04-02T20:58:25Z,Salesforce.com,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,75,0,75,75
+g,2018,1108524,2018-04-02T20:58:25Z,Salesforce.com,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,75,0,75,74
 g,2018,1110803,2018-04-02T20:58:25Z,Illumina Inc,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,8,0,8,8
 g,2018,1111928,2018-04-02T20:58:25Z,IPG Photonics Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
 g,2018,1120193,2018-04-02T20:58:25Z,"Nasdaq, Inc.",Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
@@ -43,10 +43,10 @@ g,2018,26172,2018-04-02T20:58:25Z,Cummins Inc.,Industrials,5dfdfbc3b9f52802f89e7
 g,2018,2969,2018-04-02T20:58:25Z,Air Products & Chemicals Inc,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,0,4,4
 g,2018,310764,2018-04-02T20:58:25Z,Stryker Corp.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,20,0,20,20
 g,2018,315189,2018-04-02T20:58:25Z,Deere & Co.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,58,0,58,58
-g,2018,318154,2018-04-02T20:58:25Z,Amgen Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,0,13,13
+g,2018,318154,2018-04-02T20:58:25Z,Amgen Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,0,13,12
 g,2018,319201,2018-04-02T20:58:25Z,KLA-Tencor Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,42,0,42,42
-g,2018,320187,2018-04-02T20:58:25Z,Nike,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,145,0,145,140
-g,2018,320193,2018-04-02T20:58:25Z,Apple Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,631,0,631,598
+g,2018,320187,2018-04-02T20:58:25Z,Nike,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,145,0,145,138
+g,2018,320193,2018-04-02T20:58:25Z,Apple Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,631,0,631,596
 g,2018,32604,2018-04-02T20:58:25Z,Emerson Electric Company,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,0,13,13
 g,2018,33185,2018-04-02T20:58:25Z,Equifax Inc.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,0,3,3
 g,2018,354908,2018-04-02T20:58:25Z,FLIR Systems,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,10,0,10,8
@@ -59,7 +59,7 @@ g,2018,47111,2018-04-02T20:58:25Z,The Hershey Company,Consumer Staples,5dfdfbc3b
 g,2018,49071,2018-04-02T20:58:25Z,Humana Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,0,4,4
 g,2018,49826,2018-04-02T20:58:25Z,Illinois Tool Works,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,65,0,65,65
 g,2018,50863,2018-04-02T20:58:25Z,Intel Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,722,0,722,685
-g,2018,51143,2018-04-02T20:58:25Z,International Business Machines,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1879,0,1879,1807
+g,2018,51143,2018-04-02T20:58:25Z,International Business Machines,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1879,0,1879,1697
 g,2018,51434,2018-04-02T20:58:25Z,International Paper,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,0,3,3
 g,2018,55067,2018-04-02T20:58:25Z,Kellogg Co.,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,0,1,1
 g,2018,58492,2018-04-02T20:58:25Z,Leggett & Platt,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,0,1,1
@@ -72,7 +72,7 @@ g,2018,7084,2018-04-02T20:58:25Z,Archer-Daniels-Midland Co,Consumer Staples,5dfd
 g,2018,70858,2018-04-02T20:58:25Z,Bank of America Corp,Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,124,0,124,116
 g,2018,712515,2018-04-02T20:58:25Z,Electronic Arts,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,12,0,12,12
 g,2018,715957,2018-04-02T20:58:25Z,Dominion Energy,Utilities,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,0,1,1
-g,2018,723125,2018-04-02T20:58:25Z,Micron Technology,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,332,0,332,329
+g,2018,723125,2018-04-02T20:58:25Z,Micron Technology,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,332,0,332,326
 g,2018,73124,2018-04-02T20:58:25Z,Northern Trust Corp.,Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
 g,2018,73309,2018-04-02T20:58:25Z,Nucor Corp.,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,0,1,1
 g,2018,743988,2018-04-02T20:58:25Z,Xilinx Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,23,0,23,23
@@ -115,7 +115,7 @@ g,2018,916365,2018-04-02T20:58:25Z,Tractor Supply Company,Consumer Discretionary
 g,2018,927628,2018-04-02T20:58:25Z,Capital One Financial,Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,6,0,6,6
 g,2018,927653,2018-04-02T20:58:25Z,McKesson Corp.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
 g,2018,93556,2018-04-02T20:58:25Z,Stanley Black & Decker,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
-g,2018,936468,2018-04-02T20:58:25Z,Lockheed Martin Corp.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,44,0,44,43
+g,2018,936468,2018-04-02T20:58:25Z,Lockheed Martin Corp.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,44,0,44,42
 g,2018,943819,2018-04-02T20:58:25Z,ResMed,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,15,0,15,15
 g,2018,97476,2018-04-02T20:58:25Z,Texas Instruments,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,215,0,215,214
 g,2018,97745,2018-04-02T20:58:25Z,Thermo Fisher Scientific,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,0,2,2
@@ -143,7 +143,7 @@ g,2024,1097149,2024-09-29T00:41:42Z,Align Technology,Health Care,a0018c292ffac40
 g,2024,1099800,2024-09-29T00:41:42Z,Edwards Lifesciences,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,41,0,41,39
 g,2024,1100682,2024-09-29T00:41:42Z,Charles River Laboratories,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,0,2,2
 g,2024,1101239,2024-09-29T00:41:42Z,Equinix,Real Estate,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,4,0,4,4
-g,2024,1108524,2024-09-29T00:41:42Z,Salesforce,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,93,0,93,92
+g,2024,1108524,2024-09-29T00:41:42Z,Salesforce,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,93,0,93,90
 g,2024,1120193,2024-09-29T00:41:42Z,"Nasdaq, Inc.",Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,5,0,5,5
 g,2024,1145197,2024-09-29T00:41:42Z,Insulet Corporation,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,7,0,7,7
 g,2024,1156039,2024-09-29T00:41:42Z,Elevance Health,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,0,3,3
@@ -182,10 +182,10 @@ g,2024,2488,2024-09-29T00:41:42Z,Advanced Micro Devices,Information Technology,a
 g,2024,26172,2024-09-29T00:41:42Z,Cummins,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,28,0,28,28
 g,2024,277135,2024-09-29T00:41:42Z,W. W. Grainger,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,0,2,2
 g,2024,310764,2024-09-29T00:41:42Z,Stryker Corporation,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,66,0,66,65
-g,2024,315189,2024-09-29T00:41:42Z,Deere & Company,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,112,0,112,110
+g,2024,315189,2024-09-29T00:41:42Z,Deere & Company,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,112,0,112,108
 g,2024,318154,2024-09-29T00:41:42Z,Amgen,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,30,0,30,29
 g,2024,320187,2024-09-29T00:41:42Z,"Nike, Inc.",Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,249,0,249,240
-g,2024,320193,2024-09-29T00:41:42Z,Apple Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,916,0,916,897
+g,2024,320193,2024-09-29T00:41:42Z,Apple Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,916,0,916,891
 g,2024,32604,2024-09-29T00:41:42Z,Emerson Electric,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,11,0,11,11
 g,2024,33185,2024-09-29T00:41:42Z,Equifax,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,0,3,3
 g,2024,37996,2024-09-29T00:41:42Z,Ford Motor Company,Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,0,1,1
@@ -219,7 +219,7 @@ g,2024,77476,2024-09-29T00:41:42Z,PepsiCo,Consumer Staples,a0018c292ffac4026b1cf
 g,2024,78003,2024-09-29T00:41:42Z,Pfizer,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,13,0,13,13
 g,2024,789019,2024-09-29T00:41:42Z,Microsoft,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,7,0,7,7
 g,2024,796343,2024-09-29T00:41:42Z,Adobe Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,107,0,107,107
-g,2024,804328,2024-09-29T00:41:42Z,Qualcomm,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,776,0,776,769
+g,2024,804328,2024-09-29T00:41:42Z,Qualcomm,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,776,0,776,768
 g,2024,813672,2024-09-29T00:41:42Z,Cadence Design Systems,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,15,0,15,15
 g,2024,814547,2024-09-29T00:41:42Z,Fair Isaac,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,0,1,1
 g,2024,820313,2024-09-29T00:41:42Z,Amphenol,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,7,0,7,7
@@ -253,26 +253,26 @@ g,2024,943819,2024-09-29T00:41:42Z,ResMed,Health Care,a0018c292ffac4026b1cf4ef59
 g,2024,97476,2024-09-29T00:41:42Z,Texas Instruments,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,242,0,242,233
 g,2024,97745,2024-09-29T00:41:42Z,Thermo Fisher Scientific,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,0,3,1
 pg,2018,1002047,2018-04-02T20:58:25Z,NetApp,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,33,37,37
-pg,2018,1014473,2018-04-02T20:58:25Z,Verisign Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,13,13,11
+pg,2018,1014473,2018-04-02T20:58:25Z,Verisign Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,13,13,10
 pg,2018,1024305,2018-04-02T20:58:25Z,"Coty, Inc",Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,1024478,2018-04-02T20:58:25Z,Rockwell Automation Inc.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,104169,2018-04-02T20:58:25Z,Wal-Mart Stores,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,15,17,17,15
 pg,2018,1043604,2018-04-02T20:58:25Z,Juniper Networks,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,32,32,31
 pg,2018,10456,2018-04-02T20:58:25Z,Baxter International Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,9,9,9
-pg,2018,1045810,2018-04-02T20:58:25Z,Nvidia Corporation,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,29,29,27
+pg,2018,1045810,2018-04-02T20:58:25Z,Nvidia Corporation,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,29,29,26
 pg,2018,1047122,2018-04-02T20:58:25Z,Raytheon Co.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,19,64,64,63
 pg,2018,1048695,2018-04-02T20:58:25Z,F5 Networks,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,2,2,2
 pg,2018,1065088,2018-04-02T20:58:25Z,eBay Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,17,62,62,62
 pg,2018,1065280,2018-04-02T20:58:25Z,Netflix Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,12,12,11
 pg,2018,106640,2018-04-02T20:58:25Z,Whirlpool Corp.,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,20,50,50,50
 pg,2018,1071739,2018-04-02T20:58:25Z,Centene Corporation,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
-pg,2018,1086222,2018-04-02T20:58:25Z,Akamai Technologies Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,6,8,8,8
+pg,2018,1086222,2018-04-02T20:58:25Z,Akamai Technologies Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,6,8,8,7
 pg,2018,1087423,2018-04-02T20:58:25Z,Red Hat Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,6,51,51,51
 pg,2018,1090872,2018-04-02T20:58:25Z,Agilent Technologies Inc,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,3,3,3
 pg,2018,1097149,2018-04-02T20:58:25Z,Align Technology,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,17,17,17
 pg,2018,1099800,2018-04-02T20:58:25Z,Edwards Lifesciences,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,10,56,56,46
 pg,2018,1101239,2018-04-02T20:58:25Z,Equinix,Real Estate,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,2,2,2
-pg,2018,1108524,2018-04-02T20:58:25Z,Salesforce.com,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,39,99,99,98
+pg,2018,1108524,2018-04-02T20:58:25Z,Salesforce.com,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,39,99,99,95
 pg,2018,1110803,2018-04-02T20:58:25Z,Illumina Inc,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,7,14,14,14
 pg,2018,1111928,2018-04-02T20:58:25Z,IPG Photonics Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,3,3,2
 pg,2018,1120193,2018-04-02T20:58:25Z,"Nasdaq, Inc.",Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,3,3,3
@@ -286,47 +286,47 @@ pg,2018,1551152,2018-04-02T20:58:25Z,AbbVie Inc.,Health Care,5dfdfbc3b9f52802f89
 pg,2018,1551182,2018-04-02T20:58:25Z,Eaton Corporation,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,17,35,35,34
 pg,2018,1578845,2018-04-02T20:58:25Z,"Allergan, Plc",Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,15,15,15
 pg,2018,1613103,2018-04-02T20:58:25Z,Medtronic plc,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,55,55,53
-pg,2018,1633917,2018-04-02T20:58:25Z,PayPal,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,41,41,41
+pg,2018,1633917,2018-04-02T20:58:25Z,PayPal,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,41,41,40
 pg,2018,16732,2018-04-02T20:58:25Z,Campbell Soup,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,3,3,3
 pg,2018,1800,2018-04-02T20:58:25Z,Abbott Laboratories,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,14,14,14
 pg,2018,18230,2018-04-02T20:58:25Z,Caterpillar Inc.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,52,58,58,58
 pg,2018,203527,2018-04-02T20:58:25Z,Varian Medical Systems,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,7,7,7
 pg,2018,21076,2018-04-02T20:58:25Z,The Clorox Company,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,8,8,8
 pg,2018,21665,2018-04-02T20:58:25Z,Colgate-Palmolive,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,36,39,39,38
-pg,2018,24741,2018-04-02T20:58:25Z,Corning Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,112,112,107
+pg,2018,24741,2018-04-02T20:58:25Z,Corning Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,13,112,112,106
 pg,2018,2488,2018-04-02T20:58:25Z,Advanced Micro Devices Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,16,48,48,48
 pg,2018,26172,2018-04-02T20:58:25Z,Cummins Inc.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,10,19,19,19
 pg,2018,2969,2018-04-02T20:58:25Z,Air Products & Chemicals Inc,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,7,7,7
 pg,2018,310764,2018-04-02T20:58:25Z,Stryker Corp.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,28,44,44,43
-pg,2018,315189,2018-04-02T20:58:25Z,Deere & Co.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,96,96,86
+pg,2018,315189,2018-04-02T20:58:25Z,Deere & Co.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,96,96,85
 pg,2018,318154,2018-04-02T20:58:25Z,Amgen Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,11,23,23,23
 pg,2018,319201,2018-04-02T20:58:25Z,KLA-Tencor Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,2,34,34,34
 pg,2018,320187,2018-04-02T20:58:25Z,Nike,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,58,142,143,131
-pg,2018,320193,2018-04-02T20:58:25Z,Apple Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,80,636,636,578
+pg,2018,320193,2018-04-02T20:58:25Z,Apple Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,80,636,636,577
 pg,2018,32604,2018-04-02T20:58:25Z,Emerson Electric Company,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,15,15,15
 pg,2018,33185,2018-04-02T20:58:25Z,Equifax Inc.,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,354908,2018-04-02T20:58:25Z,FLIR Systems,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,6,6,6
 pg,2018,37996,2018-04-02T20:58:25Z,Ford Motor,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,13,13,13
-pg,2018,40545,2018-04-02T20:58:25Z,General Electric,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,57,706,706,704
+pg,2018,40545,2018-04-02T20:58:25Z,General Electric,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,57,706,706,697
 pg,2018,40704,2018-04-02T20:58:25Z,General Mills,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,5,5,5
 pg,2018,4127,2018-04-02T20:58:25Z,Skyworks Solutions,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,64,64,62
 pg,2018,47111,2018-04-02T20:58:25Z,The Hershey Company,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,49071,2018-04-02T20:58:25Z,Humana Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,49826,2018-04-02T20:58:25Z,Illinois Tool Works,Industrials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,20,80,80,76
-pg,2018,50863,2018-04-02T20:58:25Z,Intel Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,406,932,938,934
-pg,2018,51143,2018-04-02T20:58:25Z,International Business Machines,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,141,2469,2469,2318
+pg,2018,50863,2018-04-02T20:58:25Z,Intel Corp.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,406,932,938,931
+pg,2018,51143,2018-04-02T20:58:25Z,International Business Machines,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,141,2469,2469,1949
 pg,2018,51434,2018-04-02T20:58:25Z,International Paper,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,4,4,4,3
 pg,2018,5272,2018-04-02T20:58:25Z,"American International Group, Inc.",Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,3,3,3
 pg,2018,55067,2018-04-02T20:58:25Z,Kellogg Co.,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,6281,2018-04-02T20:58:25Z,"Analog Devices, Inc.",Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,9,15,15,15
 pg,2018,63276,2018-04-02T20:58:25Z,Mattel Inc.,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,1,1,1
 pg,2018,68505,2018-04-02T20:58:25Z,Motorola Solutions Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,43,43,43
-pg,2018,6951,2018-04-02T20:58:25Z,Applied Materials Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,22,208,208,195
+pg,2018,6951,2018-04-02T20:58:25Z,Applied Materials Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,22,208,208,193
 pg,2018,707549,2018-04-02T20:58:25Z,Lam Research,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,66,66,63
 pg,2018,7084,2018-04-02T20:58:25Z,Archer-Daniels-Midland Co,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,1,2,2,2
 pg,2018,70858,2018-04-02T20:58:25Z,Bank of America Corp,Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,110,110,110
 pg,2018,712515,2018-04-02T20:58:25Z,Electronic Arts,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,6,6,6
-pg,2018,723125,2018-04-02T20:58:25Z,Micron Technology,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,131,342,343,334
+pg,2018,723125,2018-04-02T20:58:25Z,Micron Technology,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,131,342,343,322
 pg,2018,73124,2018-04-02T20:58:25Z,Northern Trust Corp.,Financials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,731766,2018-04-02T20:58:25Z,United Health Group Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,73309,2018-04-02T20:58:25Z,Nucor Corp.,Materials,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,4,4,3
@@ -338,7 +338,7 @@ pg,2018,773840,2018-04-02T20:58:25Z,Honeywell Int'l Inc.,Industrials,5dfdfbc3b9f
 pg,2018,77476,2018-04-02T20:58:25Z,PepsiCo Inc.,Consumer Staples,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,6,6,6
 pg,2018,78003,2018-04-02T20:58:25Z,Pfizer Inc.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,15,19,19,19
 pg,2018,793952,2018-04-02T20:58:25Z,Harley-Davidson,Consumer Discretionary,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
-pg,2018,796343,2018-04-02T20:58:25Z,Adobe Systems Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,41,87,88,87
+pg,2018,796343,2018-04-02T20:58:25Z,Adobe Systems Inc,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,41,87,88,86
 pg,2018,804328,2018-04-02T20:58:25Z,QUALCOMM Inc.,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,3,677,677,657
 pg,2018,813672,2018-04-02T20:58:25Z,Cadence Design Systems,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,1,1,1
 pg,2018,816284,2018-04-02T20:58:25Z,Celgene Corp.,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,13,13,13
@@ -373,14 +373,14 @@ pg,2018,943819,2018-04-02T20:58:25Z,ResMed,Health Care,5dfdfbc3b9f52802f89e72da6
 pg,2018,97476,2018-04-02T20:58:25Z,Texas Instruments,Information Technology,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,14,193,193,190
 pg,2018,97745,2018-04-02T20:58:25Z,Thermo Fisher Scientific,Health Care,5dfdfbc3b9f52802f89e72da6e050b5cafdec4a6,0,2,2,2
 pg,2024,1000228,2024-09-29T00:41:42Z,Henry Schein,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,1,1,1
-pg,2024,1002047,2024-09-29T00:41:42Z,NetApp,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,18,44,44,43
+pg,2024,1002047,2024-09-29T00:41:42Z,NetApp,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,18,44,44,42
 pg,2024,1013462,2024-09-29T00:41:42Z,Ansys,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
 pg,2024,1014473,2024-09-29T00:41:42Z,Verisign,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,2,2,2
 pg,2024,1020569,2024-09-29T00:41:42Z,Iron Mountain,Real Estate,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,3,3,3
-pg,2024,1037868,2024-09-29T00:41:42Z,Ametek,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,2,2,2
+pg,2024,1037868,2024-09-29T00:41:42Z,Ametek,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,2,2,1
 pg,2024,1043604,2024-09-29T00:41:42Z,Juniper Networks,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,42,42,41
 pg,2024,10456,2024-09-29T00:41:42Z,Baxter International,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,21,21,20
-pg,2024,1045810,2024-09-29T00:41:42Z,Nvidia,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,14,174,174,156
+pg,2024,1045810,2024-09-29T00:41:42Z,Nvidia,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,14,174,174,155
 pg,2024,105770,2024-09-29T00:41:42Z,West Pharmaceutical Services,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
 pg,2024,1065088,2024-09-29T00:41:42Z,eBay,Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,8,22,22,22
 pg,2024,1065280,2024-09-29T00:41:42Z,Netflix,Communication Services,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,21,21,21
@@ -391,11 +391,11 @@ pg,2024,1093557,2024-09-29T00:41:42Z,Dexcom,Health Care,a0018c292ffac4026b1cf4ef
 pg,2024,1097149,2024-09-29T00:41:42Z,Align Technology,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,12,50,50,50
 pg,2024,1099800,2024-09-29T00:41:42Z,Edwards Lifesciences,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,86,86,84
 pg,2024,1101239,2024-09-29T00:41:42Z,Equinix,Real Estate,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,2,2,2
-pg,2024,1108524,2024-09-29T00:41:42Z,Salesforce,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,16,63,63,55
+pg,2024,1108524,2024-09-29T00:41:42Z,Salesforce,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,16,63,63,54
 pg,2024,1120193,2024-09-29T00:41:42Z,"Nasdaq, Inc.",Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,11,11,11
 pg,2024,1145197,2024-09-29T00:41:42Z,Insulet Corporation,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,8,8,8
 pg,2024,1163165,2024-09-29T00:41:42Z,ConocoPhillips,Energy,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,10,10,10
-pg,2024,1262039,2024-09-29T00:41:42Z,Fortinet,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,32,32,32,31
+pg,2024,1262039,2024-09-29T00:41:42Z,Fortinet,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,32,32,32,29
 pg,2024,1267238,2024-09-29T00:41:42Z,Assurant,Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,4,4,4
 pg,2024,1274494,2024-09-29T00:41:42Z,First Solar,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,4,4,4
 pg,2024,1280452,2024-09-29T00:41:42Z,Monolithic Power Systems,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,3,3,3
@@ -421,7 +421,7 @@ pg,2024,1613103,2024-09-29T00:41:42Z,Medtronic,Health Care,a0018c292ffac4026b1cf
 pg,2024,1633917,2024-09-29T00:41:42Z,PayPal,Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,43,43,43
 pg,2024,1792044,2024-09-29T00:41:42Z,Viatris,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,1,1,1
 pg,2024,1800,2024-09-29T00:41:42Z,Abbott Laboratories,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,8,8,8
-pg,2024,18230,2024-09-29T00:41:42Z,Caterpillar Inc.,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,87,89,89,89
+pg,2024,18230,2024-09-29T00:41:42Z,Caterpillar Inc.,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,87,89,89,88
 pg,2024,1932393,2024-09-29T00:41:42Z,GE HealthCare,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,2,2,2
 pg,2024,21665,2024-09-29T00:41:42Z,Colgate-Palmolive,Consumer Staples,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,18,18,18,18
 pg,2024,217346,2024-09-29T00:41:42Z,Textron,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
@@ -430,10 +430,10 @@ pg,2024,2488,2024-09-29T00:41:42Z,Advanced Micro Devices,Information Technology,
 pg,2024,26172,2024-09-29T00:41:42Z,Cummins,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,10,37,37,36
 pg,2024,27904,2024-09-29T00:41:42Z,Delta Air Lines,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,3,3,3
 pg,2024,310764,2024-09-29T00:41:42Z,Stryker Corporation,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,50,64,64,62
-pg,2024,315189,2024-09-29T00:41:42Z,Deere & Company,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,7,104,104,102
+pg,2024,315189,2024-09-29T00:41:42Z,Deere & Company,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,7,104,104,101
 pg,2024,318154,2024-09-29T00:41:42Z,Amgen,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,24,44,44,44
 pg,2024,320187,2024-09-29T00:41:42Z,"Nike, Inc.",Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,26,73,73,69
-pg,2024,320193,2024-09-29T00:41:42Z,Apple Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,122,900,900,842
+pg,2024,320193,2024-09-29T00:41:42Z,Apple Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,122,900,900,840
 pg,2024,32604,2024-09-29T00:41:42Z,Emerson Electric,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,5,5,5
 pg,2024,33185,2024-09-29T00:41:42Z,Equifax,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,8,8,8
 pg,2024,37996,2024-09-29T00:41:42Z,Ford Motor Company,Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,2,3,3
@@ -444,12 +444,12 @@ pg,2024,46080,2024-09-29T00:41:42Z,Hasbro,Consumer Discretionary,a0018c292ffac40
 pg,2024,48898,2024-09-29T00:41:42Z,Hubbell Incorporated,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,4,28,28,27
 pg,2024,49071,2024-09-29T00:41:42Z,Humana,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
 pg,2024,49826,2024-09-29T00:41:42Z,Illinois Tool Works,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,20,123,123,122
-pg,2024,50863,2024-09-29T00:41:42Z,Intel,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,200,477,477,471
+pg,2024,50863,2024-09-29T00:41:42Z,Intel,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,200,477,477,470
 pg,2024,51253,2024-09-29T00:41:42Z,International Flavors & Fragrances,Materials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,5,5,5
 pg,2024,51434,2024-09-29T00:41:42Z,International Paper,Materials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,3,3,3
 pg,2024,6281,2024-09-29T00:41:42Z,Analog Devices,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,18,18,18
-pg,2024,68505,2024-09-29T00:41:42Z,Motorola Solutions,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,19,19,19
-pg,2024,6951,2024-09-29T00:41:42Z,Applied Materials,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,103,309,309,307
+pg,2024,68505,2024-09-29T00:41:42Z,Motorola Solutions,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,19,19,18
+pg,2024,6951,2024-09-29T00:41:42Z,Applied Materials,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,103,309,309,306
 pg,2024,707549,2024-09-29T00:41:42Z,Lam Research,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,77,77,76
 pg,2024,7084,2024-09-29T00:41:42Z,Archer Daniels Midland,Consumer Staples,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,3,3,3
 pg,2024,70858,2024-09-29T00:41:42Z,Bank of America,Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,91,228,228,223
@@ -468,8 +468,8 @@ pg,2024,769397,2024-09-29T00:41:42Z,Autodesk,Information Technology,a0018c292ffa
 pg,2024,77360,2024-09-29T00:41:42Z,Pentair,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,2,2,2
 pg,2024,77476,2024-09-29T00:41:42Z,PepsiCo,Consumer Staples,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,4,4,4
 pg,2024,78003,2024-09-29T00:41:42Z,Pfizer,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,11,19,19,19
-pg,2024,796343,2024-09-29T00:41:42Z,Adobe Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,40,137,137,135
-pg,2024,804328,2024-09-29T00:41:42Z,Qualcomm,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1220,1220,1210
+pg,2024,796343,2024-09-29T00:41:42Z,Adobe Inc.,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,40,137,137,134
+pg,2024,804328,2024-09-29T00:41:42Z,Qualcomm,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1220,1220,1203
 pg,2024,814547,2024-09-29T00:41:42Z,Fair Isaac,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
 pg,2024,820027,2024-09-29T00:41:42Z,Ameriprise Financial,Financials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,1,1,1
 pg,2024,820313,2024-09-29T00:41:42Z,Amphenol,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,3,3,3
@@ -487,7 +487,7 @@ pg,2024,879169,2024-09-29T00:41:42Z,Incyte,Health Care,a0018c292ffac4026b1cf4ef5
 pg,2024,8818,2024-09-29T00:41:42Z,Avery Dennison,Materials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1
 pg,2024,882095,2024-09-29T00:41:42Z,Gilead Sciences,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,9,9,9
 pg,2024,883241,2024-09-29T00:41:42Z,Synopsys,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,16,16,16
-pg,2024,896878,2024-09-29T00:41:42Z,Intuit,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,13,27,27,26
+pg,2024,896878,2024-09-29T00:41:42Z,Intuit,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,13,27,27,25
 pg,2024,898293,2024-09-29T00:41:42Z,Jabil,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,13,13,13
 pg,2024,908255,2024-09-29T00:41:42Z,BorgWarner,Consumer Discretionary,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,1,18,18,18
 pg,2024,91440,2024-09-29T00:41:42Z,Snap-on,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,5,13,13,13
@@ -498,5 +498,5 @@ pg,2024,93556,2024-09-29T00:41:42Z,Stanley Black & Decker,Industrials,a0018c292f
 pg,2024,936468,2024-09-29T00:41:42Z,Lockheed Martin,Industrials,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,2,11,11,11
 pg,2024,943819,2024-09-29T00:41:42Z,ResMed,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,3,6,6,6
 pg,2024,97210,2024-09-29T00:41:42Z,Teradyne,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,2,2,2
-pg,2024,97476,2024-09-29T00:41:42Z,Texas Instruments,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,8,268,268,252
+pg,2024,97476,2024-09-29T00:41:42Z,Texas Instruments,Information Technology,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,8,268,268,251
 pg,2024,97745,2024-09-29T00:41:42Z,Thermo Fisher Scientific,Health Care,a0018c292ffac4026b1cf4ef593c72f1b0abe3a3,0,1,1,1

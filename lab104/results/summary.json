@@ -1,5 +1,6 @@
 {
  "g2018": {
+  "MDE_weighted": 0.8730163830658888,
   "applicant_issuers": 0,
   "apps": 87597,
   "assignee_issuers": 121,
@@ -9,6 +10,7 @@
    "reissue": 120,
    "utility": 79765
   },
+  "coverage_vs_proxy": 0.2688888888888889,
   "dates": {
    "2018-10-02": 7148,
    "2018-10-09": 6960,
@@ -26,13 +28,16 @@
   },
   "days": 13,
   "docs": 87678,
+  "duplicate_different_filing_dates": 0,
+  "duplicate_serials": 80,
   "either": 121,
   "industry_hhi": 0.5961756196622298,
   "issuer_eff": 10.301286699035126,
-  "matched_components": 7190,
+  "matched_components": 7070,
   "matched_doc_pairs": 7394,
   "mde": 0.25472727272727275,
   "members": 512,
+  "name_agreement": 0,
   "org_applicant": 0,
   "org_assignee": 81292,
   "prior_publication": 73052,
@@ -51,11 +56,14 @@
    "Real Estate": 5,
    "Utilities": 3
   },
-  "shared_ref_components": 85719,
+  "shared_ref_components": 85401,
   "unique_name": 428,
-  "with_serial": 87678
+  "utility_prior": 72883,
+  "with_serial": 87678,
+  "withdrawn": 298
  },
  "g2024": {
+  "MDE_weighted": 0.7014994399686492,
   "applicant_issuers": 0,
   "apps": 95186,
   "assignee_issuers": 132,
@@ -65,6 +73,7 @@
    "reissue": 109,
    "utility": 82794
   },
+  "coverage_vs_proxy": 0.275,
   "dates": {
    "2024-10-01": 7756,
    "2024-10-08": 6896,
@@ -83,13 +92,16 @@
   },
   "days": 14,
   "docs": 95291,
+  "duplicate_different_filing_dates": 0,
+  "duplicate_serials": 104,
   "either": 132,
   "industry_hhi": 0.5218697245876848,
   "issuer_eff": 15.954441451511988,
-  "matched_components": 5807,
+  "matched_components": 5796,
   "matched_doc_pairs": 5917,
   "mde": 0.24388279599393267,
   "members": 507,
+  "name_agreement": 0,
   "org_applicant": 0,
   "org_assignee": 86890,
   "prior_publication": 77666,
@@ -109,18 +121,23 @@
    "Real Estate": 5,
    "Utilities": 2
   },
-  "shared_ref_components": 93241,
+  "shared_ref_components": 93062,
   "unique_name": 476,
-  "with_serial": 95291
+  "utility_prior": 77635,
+  "with_serial": 95291,
+  "withdrawn": 259
  },
  "pg2018": {
+  "MDE_weighted": 0.9587973233431419,
   "applicant_issuers": 120,
   "apps": 97095,
   "assignee_issuers": 78,
+  "both_org": 30125,
   "classes": {
    "plant": 130,
    "utility": 96965
   },
+  "coverage_vs_proxy": 0.26666666666666666,
   "dates": {
    "2018-10-04": 9393,
    "2018-10-11": 6837,
@@ -137,17 +154,21 @@
    "2018-12-27": 8338
   },
   "days": 13,
+  "disjoint": 400,
   "docs": 97095,
+  "duplicate_different_filing_dates": null,
+  "duplicate_serials": 0,
   "either": 120,
   "industry_hhi": 0.5875634879048858,
   "issuer_eff": 8.540487000795824,
-  "matched_components": 8262,
+  "matched_components": 7858,
   "matched_doc_pairs": 8607,
   "mde": 0.25578643435491255,
   "members": 512,
+  "name_agreement": 1491,
   "org_applicant": 88548,
   "org_assignee": 31150,
-  "prior_publication": 35,
+  "prior_publication": null,
   "proxy": 450,
   "related_apps": 47124,
   "rows": 97095,
@@ -162,18 +183,21 @@
    "Materials": 58,
    "Real Estate": 2
   },
-  "shared_ref_components": 94086,
+  "shared_ref_components": 93377,
   "unique_name": 428,
   "with_serial": 97095
  },
  "pg2024": {
+  "MDE_weighted": 0.7551440086729908,
   "applicant_issuers": 128,
   "apps": 106741,
   "assignee_issuers": 78,
+  "both_org": 35506,
   "classes": {
    "plant": 39,
    "utility": 106702
   },
+  "coverage_vs_proxy": 0.26666666666666666,
   "dates": {
    "2024-10-03": 10381,
    "2024-10-10": 6352,
@@ -190,17 +214,21 @@
    "2024-12-26": 8116
   },
   "days": 13,
+  "disjoint": 212,
   "docs": 106741,
+  "duplicate_different_filing_dates": null,
+  "duplicate_serials": 0,
   "either": 128,
   "industry_hhi": 0.5631919322845322,
   "issuer_eff": 13.768185219881898,
-  "matched_components": 6410,
+  "matched_components": 6387,
   "matched_doc_pairs": 6599,
   "mde": 0.24766415011058826,
   "members": 507,
+  "name_agreement": 1266,
   "org_applicant": 101264,
   "org_assignee": 35863,
-  "prior_publication": 13,
+  "prior_publication": null,
   "proxy": 480,
   "related_apps": 54491,
   "rows": 106741,
@@ -217,7 +245,7 @@
    "Real Estate": 5,
    "Utilities": 4
   },
-  "shared_ref_components": 104085,
+  "shared_ref_components": 103820,
   "unique_name": 476,
   "with_serial": 106741
  }

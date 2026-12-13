@@ -25,6 +25,6 @@ jobs:
           sha256sum -c lab28/frozen.sha
           git config user.name pqm-lab
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add lab29/results
+          git add -f lab29/results/coverage_sic.csv lab29/results/coverage_group.csv lab29/results/result.json lab29/results/nav.csv.gz lab29/results/active_pairs.json lab29/results/TB3MS.csv
           git commit -m 'Seal SLX29 quality diagnostics; seen history only'
           git push origin HEAD:refs/heads/research/pqm-signal-lab-slx29-20261212

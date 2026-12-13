@@ -1,0 +1,499 @@
+survey,question,concept,direction,n,some,very,not_important,share,status
+2025Q4,a. customer inventory financing needs increased,inventory,increased,15.0,8.0,1.0,6.0,0.6,counts
+2025Q4,c. customer investment in plant or equipment increased,capex,increased,15.0,9.0,3.0,3.0,0.8,counts
+2025Q4,e. customer merger or acquisition financing needs increased,ma,increased,15.0,9.0,1.0,5.0,0.6666666666666666,counts
+2025Q4,a. customer inventory financing needs decreased,inventory,decreased,9.0,6.0,0.0,3.0,0.6666666666666666,counts
+2025Q4,c. customer investment in plant or equipment decreased,capex,decreased,10.0,9.0,0.0,1.0,0.9,counts
+2025Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,5.0,0.0,4.0,0.5555555555555556,counts
+2025Q3,a. customer inventory financing needs increased,inventory,increased,6.0,4.0,0.0,2.0,0.6666666666666666,counts
+2025Q3,c. customer investment in plant or equipment increased,capex,increased,6.0,3.0,0.0,3.0,0.5,counts
+2025Q3,e. customer merger or acquisition financing needs increased,ma,increased,6.0,3.0,0.0,3.0,0.5,counts
+2025Q3,a. customer inventory financing needs decreased,inventory,decreased,21.0,10.0,1.0,10.0,0.5238095238095238,counts
+2025Q3,c. customer investment in plant or equipment decreased,capex,decreased,21.0,12.0,6.0,3.0,0.8571428571428571,counts
+2025Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,14.0,3.0,4.0,0.8095238095238095,counts
+2025Q2,a. customer inventory financing needs increased,inventory,increased,5.0,4.0,0.0,1.0,0.8,counts
+2025Q2,c. customer investment in plant or equipment increased,capex,increased,5.0,3.0,0.0,2.0,0.6,counts
+2025Q2,e. customer merger or acquisition financing needs increased,ma,increased,5.0,3.0,0.0,2.0,0.6,counts
+2025Q2,a. customer inventory financing needs decreased,inventory,decreased,20.0,7.0,1.0,12.0,0.4,counts
+2025Q2,c. customer investment in plant or equipment decreased,capex,decreased,20.0,9.0,9.0,2.0,0.9,counts
+2025Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,20.0,10.0,5.0,5.0,0.75,counts
+2025Q1,a. customer inventory financing needs increased,inventory,increased,18.0,12.0,1.0,5.0,0.7222222222222222,counts
+2025Q1,c. customer investment in plant or equipment increased,capex,increased,18.0,12.0,1.0,5.0,0.7222222222222222,counts
+2025Q1,e. customer merger or acquisition financing needs increased,ma,increased,17.0,10.0,0.0,7.0,0.5882352941176471,counts
+2025Q1,a. customer inventory financing needs decreased,inventory,decreased,14.0,6.0,1.0,7.0,0.5,counts
+2025Q1,c. customer investment in plant or equipment decreased,capex,decreased,14.0,12.0,1.0,1.0,0.9285714285714286,counts
+2025Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,5.0,2.0,7.0,0.5,counts
+2024Q4,a. customer inventory financing needs increased,inventory,increased,10.0,6.0,0.0,4.0,0.6,counts
+2024Q4,c. customer investment in plant or equipment increased,capex,increased,10.0,6.0,0.0,4.0,0.6,counts
+2024Q4,e. customer merger or acquisition financing needs increased,ma,increased,10.0,7.0,0.0,3.0,0.7,counts
+2024Q4,a. customer inventory financing needs decreased,inventory,decreased,20.0,13.0,0.0,7.0,0.65,counts
+2024Q4,c. customer investment in plant or equipment decreased,capex,decreased,20.0,14.0,3.0,3.0,0.85,counts
+2024Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,20.0,9.0,3.0,8.0,0.6,counts
+2024Q3,a. customer inventory financing needs increased,inventory,increased,14.0,10.0,1.0,3.0,0.7857142857142857,counts
+2024Q3,c. customer investment in plant or equipment increased,capex,increased,14.0,8.0,0.0,6.0,0.5714285714285714,counts
+2024Q3,e. customer merger or acquisition financing needs increased,ma,increased,14.0,10.0,0.0,4.0,0.7142857142857143,counts
+2024Q3,a. customer inventory financing needs decreased,inventory,decreased,15.0,6.0,0.0,9.0,0.4,counts
+2024Q3,c. customer investment in plant or equipment decreased,capex,decreased,15.0,11.0,2.0,2.0,0.8666666666666667,counts
+2024Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,8.0,1.0,6.0,0.6,counts
+2024Q2,a. customer inventory financing needs increased,inventory,increased,8.0,3.0,1.0,4.0,0.5,counts
+2024Q2,c. customer investment in plant or equipment increased,capex,increased,8.0,5.0,0.0,3.0,0.625,counts
+2024Q2,e. customer merger or acquisition financing needs increased,ma,increased,8.0,6.0,1.0,1.0,0.875,counts
+2024Q2,a. customer inventory financing needs decreased,inventory,decreased,25.0,16.0,0.0,9.0,0.64,counts
+2024Q2,c. customer investment in plant or equipment decreased,capex,decreased,25.0,18.0,4.0,3.0,0.88,counts
+2024Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,24.0,12.0,1.0,11.0,0.5416666666666666,counts
+2024Q1,a. customer inventory financing needs increased,inventory,increased,6.0,2.0,0.0,4.0,0.3333333333333333,counts
+2024Q1,c. customer investment in plant or equipment increased,capex,increased,6.0,3.0,0.0,3.0,0.5,counts
+2024Q1,e. customer merger or acquisition financing needs increased,ma,increased,6.0,1.0,1.0,4.0,0.3333333333333333,counts
+2024Q1,a. customer inventory financing needs decreased,inventory,decreased,20.0,16.0,0.0,4.0,0.8,counts
+2024Q1,c. customer investment in plant or equipment decreased,capex,decreased,20.0,13.0,6.0,1.0,0.95,counts
+2024Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,20.0,7.0,4.0,9.0,0.55,counts
+2023Q4,a. customer inventory financing needs increased,inventory,increased,6.0,3.0,0.0,3.0,0.5,counts
+2023Q4,c. customer investment in plant or equipment increased,capex,increased,6.0,3.0,0.0,3.0,0.5,counts
+2023Q4,e. customer merger or acquisition financing needs increased,ma,increased,7.0,7.0,0.0,0.0,1.0,counts
+2023Q4,a. customer inventory financing needs decreased,inventory,decreased,30.0,18.0,2.0,10.0,0.6666666666666666,counts
+2023Q4,c. customer investment in plant or equipment decreased,capex,decreased,30.0,18.0,9.0,3.0,0.9,counts
+2023Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,30.0,10.0,6.0,14.0,0.5333333333333333,counts
+2023Q3,a. customer inventory financing needs increased,inventory,increased,6.0,3.0,2.0,1.0,0.8333333333333334,counts
+2023Q3,c. customer investment in plant or equipment increased,capex,increased,6.0,5.0,0.0,1.0,0.8333333333333334,counts
+2023Q3,e. customer merger or acquisition financing needs increased,ma,increased,6.0,2.0,0.0,4.0,0.3333333333333333,counts
+2023Q3,a. customer inventory financing needs decreased,inventory,decreased,36.0,23.0,1.0,12.0,0.6666666666666666,counts
+2023Q3,c. customer investment in plant or equipment decreased,capex,decreased,37.0,31.0,4.0,2.0,0.9459459459459459,counts
+2023Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,36.0,17.0,7.0,12.0,0.6666666666666666,counts
+2023Q2,a. customer inventory financing needs increased,inventory,increased,7.0,6.0,0.0,1.0,0.8571428571428571,counts
+2023Q2,c. customer investment in plant or equipment increased,capex,increased,7.0,3.0,0.0,4.0,0.42857142857142855,counts
+2023Q2,e. customer merger or acquisition financing needs increased,ma,increased,7.0,1.0,0.0,6.0,0.14285714285714285,counts
+2023Q2,a. customer inventory financing needs decreased,inventory,decreased,38.0,22.0,0.0,16.0,0.5789473684210527,counts
+2023Q2,c. customer investment in plant or equipment decreased,capex,decreased,36.0,21.0,8.0,7.0,0.8055555555555556,counts
+2023Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,36.0,17.0,9.0,10.0,0.7222222222222222,counts
+2023Q1,a. customer inventory financing needs increased,inventory,increased,8.0,6.0,1.0,1.0,0.875,counts
+2023Q1,c. customer investment in plant or equipment increased,capex,increased,8.0,5.0,0.0,3.0,0.625,counts
+2023Q1,e. customer merger or acquisition financing needs increased,ma,increased,8.0,3.0,0.0,5.0,0.375,counts
+2023Q1,a. customer inventory financing needs decreased,inventory,decreased,29.0,19.0,0.0,10.0,0.6551724137931034,counts
+2023Q1,c. customer investment in plant or equipment decreased,capex,decreased,29.0,22.0,4.0,3.0,0.896551724137931,counts
+2023Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,30.0,14.0,8.0,8.0,0.7333333333333333,counts
+2022Q4,a. customer inventory financing needs increased,inventory,increased,11.0,9.0,2.0,0.0,1.0,counts
+2022Q4,c. customer investment in plant or equipment increased,capex,increased,11.0,7.0,1.0,3.0,0.7272727272727273,counts
+2022Q4,e. customer merger or acquisition financing needs increased,ma,increased,12.0,7.0,1.0,4.0,0.6666666666666666,counts
+2022Q4,a. customer inventory financing needs decreased,inventory,decreased,21.0,14.0,0.0,7.0,0.6666666666666666,counts
+2022Q4,c. customer investment in plant or equipment decreased,capex,decreased,21.0,8.0,5.0,8.0,0.6190476190476191,counts
+2022Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,20.0,9.0,3.0,8.0,0.6,counts
+2022Q3,a. customer inventory financing needs increased,inventory,increased,24.0,12.0,9.0,3.0,0.875,counts
+2022Q3,c. customer investment in plant or equipment increased,capex,increased,24.0,14.0,1.0,9.0,0.625,counts
+2022Q3,e. customer merger or acquisition financing needs increased,ma,increased,24.0,13.0,1.0,10.0,0.5833333333333334,counts
+2022Q3,a. customer inventory financing needs decreased,inventory,decreased,8.0,3.0,0.0,5.0,0.375,counts
+2022Q3,c. customer investment in plant or equipment decreased,capex,decreased,8.0,6.0,1.0,1.0,0.875,counts
+2022Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,8.0,4.0,0.0,4.0,0.5,counts
+2022Q2,a. customer inventory financing needs increased,inventory,increased,23.0,16.0,5.0,2.0,0.9130434782608695,counts
+2022Q2,c. customer investment in plant or equipment increased,capex,increased,23.0,17.0,0.0,6.0,0.7391304347826086,counts
+2022Q2,e. customer merger or acquisition financing needs increased,ma,increased,23.0,9.0,2.0,12.0,0.4782608695652174,counts
+2022Q2,a. customer inventory financing needs decreased,inventory,decreased,9.0,6.0,0.0,3.0,0.6666666666666666,counts
+2022Q2,c. customer investment in plant or equipment decreased,capex,decreased,9.0,5.0,1.0,3.0,0.6666666666666666,counts
+2022Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,3.0,3.0,3.0,0.6666666666666666,counts
+2022Q1,a. customer inventory financing needs increased,inventory,increased,24.0,16.0,5.0,3.0,0.875,counts
+2022Q1,c. customer investment in plant or equipment increased,capex,increased,24.0,15.0,3.0,6.0,0.75,counts
+2022Q1,e. customer merger or acquisition financing needs increased,ma,increased,26.0,11.0,12.0,3.0,0.8846153846153846,counts
+2022Q1,a. customer inventory financing needs decreased,inventory,decreased,10.0,6.0,2.0,2.0,0.8,counts
+2022Q1,c. customer investment in plant or equipment decreased,capex,decreased,10.0,5.0,4.0,1.0,0.9,counts
+2022Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,10.0,4.0,0.0,6.0,0.4,counts
+2021Q4,a. customer inventory financing needs increased,inventory,increased,18.0,12.0,2.0,4.0,0.7777777777777778,counts
+2021Q4,c. customer investment in plant or equipment increased,capex,increased,17.0,13.0,0.0,4.0,0.7647058823529411,counts
+2021Q4,e. customer merger or acquisition financing needs increased,ma,increased,18.0,8.0,5.0,5.0,0.7222222222222222,counts
+2021Q4,a. customer inventory financing needs decreased,inventory,decreased,15.0,8.0,1.0,6.0,0.6,counts
+2021Q4,c. customer investment in plant or equipment decreased,capex,decreased,15.0,9.0,3.0,3.0,0.8,counts
+2021Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,3.0,0.0,11.0,0.21428571428571427,counts
+2021Q3,a. customer inventory financing needs increased,inventory,increased,27.0,22.0,1.0,4.0,0.8518518518518519,counts
+2021Q3,c. customer investment in plant or equipment increased,capex,increased,27.0,20.0,1.0,6.0,0.7777777777777778,counts
+2021Q3,e. customer merger or acquisition financing needs increased,ma,increased,27.0,10.0,5.0,12.0,0.5555555555555556,counts
+2021Q3,a. customer inventory financing needs decreased,inventory,decreased,16.0,5.0,2.0,9.0,0.4375,counts
+2021Q3,c. customer investment in plant or equipment decreased,capex,decreased,15.0,5.0,1.0,9.0,0.4,counts
+2021Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,4.0,0.0,11.0,0.26666666666666666,counts
+2021Q2,a. customer inventory financing needs increased,inventory,increased,24.0,11.0,3.0,10.0,0.5833333333333334,counts
+2021Q2,c. customer investment in plant or equipment increased,capex,increased,25.0,16.0,5.0,4.0,0.84,counts
+2021Q2,e. customer merger or acquisition financing needs increased,ma,increased,23.0,7.0,6.0,10.0,0.5652173913043478,counts
+2021Q2,a. customer inventory financing needs decreased,inventory,decreased,22.0,9.0,1.0,12.0,0.45454545454545453,counts
+2021Q2,c. customer investment in plant or equipment decreased,capex,decreased,21.0,15.0,3.0,3.0,0.8571428571428571,counts
+2021Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,7.0,1.0,13.0,0.38095238095238093,counts
+2021Q1,a. customer inventory financing needs increased,inventory,increased,19.0,7.0,0.0,12.0,0.3684210526315789,counts
+2021Q1,c. customer investment in plant or equipment increased,capex,increased,19.0,7.0,1.0,11.0,0.42105263157894735,counts
+2021Q1,e. customer merger or acquisition financing needs increased,ma,increased,19.0,9.0,6.0,4.0,0.7894736842105263,counts
+2021Q1,a. customer inventory financing needs decreased,inventory,decreased,27.0,14.0,4.0,9.0,0.6666666666666666,counts
+2021Q1,c. customer investment in plant or equipment decreased,capex,decreased,28.0,15.0,7.0,6.0,0.7857142857142857,counts
+2021Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,27.0,10.0,1.0,16.0,0.4074074074074074,counts
+2020Q4,a. customer inventory financing needs increased,inventory,increased,15.0,3.0,1.0,11.0,0.26666666666666666,counts
+2020Q4,c. customer investment in plant or equipment increased,capex,increased,15.0,4.0,0.0,11.0,0.26666666666666666,counts
+2020Q4,e. customer merger or acquisition financing needs increased,ma,increased,15.0,5.0,3.0,7.0,0.5333333333333333,counts
+2020Q4,a. customer inventory financing needs decreased,inventory,decreased,39.0,19.0,8.0,12.0,0.6923076923076923,counts
+2020Q4,c. customer investment in plant or equipment decreased,capex,decreased,40.0,23.0,11.0,6.0,0.85,counts
+2020Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,38.0,14.0,7.0,17.0,0.5526315789473685,counts
+2020Q3,a. customer inventory financing needs increased,inventory,increased,21.0,4.0,1.0,16.0,0.23809523809523808,counts
+2020Q3,c. customer investment in plant or equipment increased,capex,increased,21.0,2.0,0.0,19.0,0.09523809523809523,counts
+2020Q3,e. customer merger or acquisition financing needs increased,ma,increased,21.0,2.0,0.0,19.0,0.09523809523809523,counts
+2020Q3,a. customer inventory financing needs decreased,inventory,decreased,38.0,17.0,11.0,10.0,0.7368421052631579,counts
+2020Q3,c. customer investment in plant or equipment decreased,capex,decreased,36.0,10.0,18.0,8.0,0.7777777777777778,counts
+2020Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,36.0,15.0,8.0,13.0,0.6388888888888888,counts
+2020Q2,a. customer inventory financing needs increased,inventory,increased,20.0,8.0,1.0,11.0,0.45,counts
+2020Q2,c. customer investment in plant or equipment increased,capex,increased,20.0,2.0,0.0,18.0,0.1,counts
+2020Q2,e. customer merger or acquisition financing needs increased,ma,increased,20.0,1.0,0.0,19.0,0.05,counts
+2020Q2,a. customer inventory financing needs decreased,inventory,decreased,17.0,7.0,1.0,9.0,0.47058823529411764,counts
+2020Q2,c. customer investment in plant or equipment decreased,capex,decreased,17.0,7.0,6.0,4.0,0.7647058823529411,counts
+2020Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,16.0,6.0,3.0,7.0,0.5625,counts
+2020Q1,a. customer inventory financing needs increased,inventory,increased,4.0,3.0,0.0,1.0,0.75,counts
+2020Q1,c. customer investment in plant or equipment increased,capex,increased,4.0,3.0,0.0,1.0,0.75,counts
+2020Q1,e. customer merger or acquisition financing needs increased,ma,increased,4.0,3.0,0.0,1.0,0.75,counts
+2020Q1,a. customer inventory financing needs decreased,inventory,decreased,13.0,8.0,0.0,5.0,0.6153846153846154,counts
+2020Q1,c. customer investment in plant or equipment decreased,capex,decreased,14.0,10.0,2.0,2.0,0.8571428571428571,counts
+2020Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,8.0,3.0,3.0,0.7857142857142857,counts
+2019Q4,a. customer inventory financing needs increased,inventory,increased,6.0,3.0,0.0,3.0,0.5,counts
+2019Q4,c. customer investment in plant or equipment increased,capex,increased,7.0,5.0,0.0,2.0,0.7142857142857143,counts
+2019Q4,e. customer merger or acquisition financing needs increased,ma,increased,7.0,7.0,0.0,0.0,1.0,counts
+2019Q4,a. customer inventory financing needs decreased,inventory,decreased,21.0,9.0,2.0,10.0,0.5238095238095238,counts
+2019Q4,c. customer investment in plant or equipment decreased,capex,decreased,22.0,14.0,5.0,3.0,0.8636363636363636,counts
+2019Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,13.0,2.0,6.0,0.7142857142857143,counts
+2019Q3,a. customer inventory financing needs increased,inventory,increased,11.0,6.0,0.0,5.0,0.5454545454545454,counts
+2019Q3,c. customer investment in plant or equipment increased,capex,increased,12.0,5.0,0.0,7.0,0.4166666666666667,counts
+2019Q3,e. customer merger or acquisition financing needs increased,ma,increased,13.0,6.0,2.0,5.0,0.6153846153846154,counts
+2019Q3,a. customer inventory financing needs decreased,inventory,decreased,13.0,10.0,0.0,3.0,0.7692307692307693,counts
+2019Q3,c. customer investment in plant or equipment decreased,capex,decreased,15.0,12.0,3.0,0.0,1.0,counts
+2019Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,8.0,3.0,4.0,0.7333333333333333,counts
+2019Q2,a. customer inventory financing needs increased,inventory,increased,13.0,9.0,1.0,3.0,0.7692307692307693,counts
+2019Q2,c. customer investment in plant or equipment increased,capex,increased,13.0,8.0,1.0,4.0,0.6923076923076923,counts
+2019Q2,e. customer merger or acquisition financing needs increased,ma,increased,14.0,9.0,2.0,3.0,0.7857142857142857,counts
+2019Q2,a. customer inventory financing needs decreased,inventory,decreased,19.0,7.0,0.0,12.0,0.3684210526315789,counts
+2019Q2,c. customer investment in plant or equipment decreased,capex,decreased,20.0,12.0,0.0,8.0,0.6,counts
+2019Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,14.0,2.0,5.0,0.7619047619047619,counts
+2019Q1,a. customer inventory financing needs increased,inventory,increased,10.0,7.0,0.0,3.0,0.7,counts
+2019Q1,c. customer investment in plant or equipment increased,capex,increased,11.0,7.0,0.0,4.0,0.6363636363636364,counts
+2019Q1,e. customer merger or acquisition financing needs increased,ma,increased,11.0,8.0,0.0,3.0,0.7272727272727273,counts
+2019Q1,a. customer inventory financing needs decreased,inventory,decreased,13.0,4.0,1.0,8.0,0.38461538461538464,counts
+2019Q1,c. customer investment in plant or equipment decreased,capex,decreased,13.0,5.0,2.0,6.0,0.5384615384615384,counts
+2019Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,13.0,8.0,1.0,4.0,0.6923076923076923,counts
+2018Q4,a. customer inventory financing needs increased,inventory,increased,13.0,8.0,0.0,5.0,0.6153846153846154,counts
+2018Q4,c. customer investment in plant or equipment increased,capex,increased,14.0,11.0,1.0,2.0,0.8571428571428571,counts
+2018Q4,e. customer merger or acquisition financing needs increased,ma,increased,14.0,8.0,2.0,4.0,0.7142857142857143,counts
+2018Q4,a. customer inventory financing needs decreased,inventory,decreased,20.0,7.0,0.0,13.0,0.35,counts
+2018Q4,c. customer investment in plant or equipment decreased,capex,decreased,20.0,10.0,1.0,9.0,0.55,counts
+2018Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,9.0,1.0,11.0,0.47619047619047616,counts
+2018Q3,a. customer inventory financing needs increased,inventory,increased,13.0,9.0,0.0,4.0,0.6923076923076923,counts
+2018Q3,c. customer investment in plant or equipment increased,capex,increased,13.0,8.0,0.0,5.0,0.6153846153846154,counts
+2018Q3,e. customer merger or acquisition financing needs increased,ma,increased,14.0,7.0,2.0,5.0,0.6428571428571429,counts
+2018Q3,a. customer inventory financing needs decreased,inventory,decreased,9.0,3.0,1.0,5.0,0.4444444444444444,counts
+2018Q3,c. customer investment in plant or equipment decreased,capex,decreased,9.0,3.0,2.0,4.0,0.5555555555555556,counts
+2018Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,3.0,1.0,5.0,0.4444444444444444,counts
+2018Q2,a. customer inventory financing needs increased,inventory,increased,11.0,6.0,1.0,4.0,0.6363636363636364,counts
+2018Q2,c. customer investment in plant or equipment increased,capex,increased,11.0,4.0,2.0,5.0,0.5454545454545454,counts
+2018Q2,e. customer merger or acquisition financing needs increased,ma,increased,11.0,5.0,3.0,3.0,0.7272727272727273,counts
+2018Q2,a. customer inventory financing needs decreased,inventory,decreased,12.0,6.0,0.0,6.0,0.5,counts
+2018Q2,c. customer investment in plant or equipment decreased,capex,decreased,12.0,6.0,0.0,6.0,0.5,counts
+2018Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,12.0,5.0,0.0,7.0,0.4166666666666667,counts
+2018Q1,a. customer inventory financing needs increased,inventory,increased,14.0,8.0,1.0,5.0,0.6428571428571429,counts
+2018Q1,c. customer investment in plant or equipment increased,capex,increased,15.0,6.0,2.0,7.0,0.5333333333333333,counts
+2018Q1,e. customer merger or acquisition financing needs increased,ma,increased,15.0,10.0,1.0,4.0,0.7333333333333333,counts
+2018Q1,a. customer inventory financing needs decreased,inventory,decreased,10.0,3.0,1.0,6.0,0.4,counts
+2018Q1,c. customer investment in plant or equipment decreased,capex,decreased,11.0,8.0,1.0,2.0,0.8181818181818182,counts
+2018Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,11.0,7.0,2.0,2.0,0.8181818181818182,counts
+2017Q4,a. customer inventory financing needs increased,inventory,increased,12.0,7.0,1.0,4.0,0.6666666666666666,counts
+2017Q4,c. customer investment in plant or equipment increased,capex,increased,12.0,8.0,2.0,2.0,0.8333333333333334,counts
+2017Q4,e. customer merger or acquisition financing needs increased,ma,increased,12.0,6.0,3.0,3.0,0.75,counts
+2017Q4,a. customer inventory financing needs decreased,inventory,decreased,16.0,10.0,0.0,6.0,0.625,counts
+2017Q4,c. customer investment in plant or equipment decreased,capex,decreased,16.0,12.0,0.0,4.0,0.75,counts
+2017Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,16.0,9.0,1.0,6.0,0.625,counts
+2017Q3,a. customer inventory financing needs increased,inventory,increased,10.0,4.0,0.0,6.0,0.4,counts
+2017Q3,c. customer investment in plant or equipment increased,capex,increased,11.0,8.0,0.0,3.0,0.7272727272727273,counts
+2017Q3,e. customer merger or acquisition financing needs increased,ma,increased,11.0,5.0,1.0,5.0,0.5454545454545454,counts
+2017Q3,a. customer inventory financing needs decreased,inventory,decreased,22.0,13.0,1.0,8.0,0.6363636363636364,counts
+2017Q3,c. customer investment in plant or equipment decreased,capex,decreased,22.0,14.0,3.0,5.0,0.7727272727272727,counts
+2017Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,22.0,9.0,3.0,10.0,0.5454545454545454,counts
+2017Q2,a. customer inventory financing needs increased,inventory,increased,10.0,3.0,1.0,6.0,0.4,counts
+2017Q2,c. customer investment in plant or equipment increased,capex,increased,10.0,4.0,2.0,4.0,0.6,counts
+2017Q2,e. customer merger or acquisition financing needs increased,ma,increased,9.0,4.0,1.0,4.0,0.5555555555555556,counts
+2017Q2,a. customer inventory financing needs decreased,inventory,decreased,15.0,5.0,1.0,9.0,0.4,counts
+2017Q2,c. customer investment in plant or equipment decreased,capex,decreased,16.0,9.0,4.0,3.0,0.8125,counts
+2017Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,16.0,6.0,4.0,6.0,0.625,counts
+2017Q1,a. customer inventory financing needs increased,inventory,increased,16.0,7.0,0.0,9.0,0.4375,counts
+2017Q1,c. customer investment in plant or equipment increased,capex,increased,15.0,7.0,3.0,5.0,0.6666666666666666,counts
+2017Q1,e. customer merger or acquisition financing needs increased,ma,increased,15.0,6.0,3.0,6.0,0.6,counts
+2017Q1,a. customer inventory financing needs decreased,inventory,decreased,9.0,4.0,0.0,5.0,0.4444444444444444,counts
+2017Q1,c. customer investment in plant or equipment decreased,capex,decreased,9.0,3.0,5.0,1.0,0.8888888888888888,counts
+2017Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,4.0,2.0,3.0,0.6666666666666666,counts
+2016Q4,a. customer inventory financing needs increased,inventory,increased,15.0,8.0,0.0,7.0,0.5333333333333333,counts
+2016Q4,c. customer investment in plant or equipment increased,capex,increased,16.0,5.0,4.0,7.0,0.5625,counts
+2016Q4,e. customer merger or acquisition financing needs increased,ma,increased,15.0,4.0,5.0,6.0,0.6,counts
+2016Q4,a. customer inventory financing needs decreased,inventory,decreased,18.0,9.0,0.0,9.0,0.5,counts
+2016Q4,c. customer investment in plant or equipment decreased,capex,decreased,18.0,10.0,5.0,3.0,0.8333333333333334,counts
+2016Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,18.0,8.0,2.0,8.0,0.5555555555555556,counts
+2016Q3,a. customer inventory financing needs increased,inventory,increased,17.0,12.0,2.0,3.0,0.8235294117647058,counts
+2016Q3,c. customer investment in plant or equipment increased,capex,increased,18.0,7.0,6.0,5.0,0.7222222222222222,counts
+2016Q3,e. customer merger or acquisition financing needs increased,ma,increased,17.0,3.0,2.0,12.0,0.29411764705882354,counts
+2016Q3,a. customer inventory financing needs decreased,inventory,decreased,14.0,6.0,1.0,7.0,0.5,counts
+2016Q3,c. customer investment in plant or equipment decreased,capex,decreased,16.0,8.0,6.0,2.0,0.875,counts
+2016Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,16.0,4.0,3.0,9.0,0.4375,counts
+2016Q2,a. customer inventory financing needs increased,inventory,increased,16.0,8.0,0.0,8.0,0.5,counts
+2016Q2,c. customer investment in plant or equipment increased,capex,increased,16.0,9.0,1.0,6.0,0.625,counts
+2016Q2,e. customer merger or acquisition financing needs increased,ma,increased,16.0,2.0,2.0,12.0,0.25,counts
+2016Q2,a. customer inventory financing needs decreased,inventory,decreased,20.0,10.0,1.0,9.0,0.55,counts
+2016Q2,c. customer investment in plant or equipment decreased,capex,decreased,20.0,10.0,5.0,5.0,0.75,counts
+2016Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,8.0,5.0,8.0,0.6190476190476191,counts
+2016Q1,a. customer inventory financing needs increased,inventory,increased,7.0,2.0,1.0,4.0,0.42857142857142855,counts
+2016Q1,c. customer investment in plant or equipment increased,capex,increased,7.0,2.0,1.0,4.0,0.42857142857142855,counts
+2016Q1,e. customer merger or acquisition financing needs increased,ma,increased,7.0,2.0,2.0,3.0,0.5714285714285714,counts
+2016Q1,a. customer inventory financing needs decreased,inventory,decreased,15.0,10.0,0.0,5.0,0.6666666666666666,counts
+2016Q1,c. customer investment in plant or equipment decreased,capex,decreased,15.0,9.0,3.0,3.0,0.8,counts
+2016Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,6.0,2.0,7.0,0.5333333333333333,counts
+2015Q4,a. customer inventory financing needs increased,inventory,increased,15.0,6.0,0.0,9.0,0.4,counts
+2015Q4,c. customer investment in plant or equipment increased,capex,increased,15.0,6.0,1.0,8.0,0.4666666666666667,counts
+2015Q4,e. customer merger or acquisition financing needs increased,ma,increased,15.0,4.0,6.0,5.0,0.6666666666666666,counts
+2015Q4,a. customer inventory financing needs decreased,inventory,decreased,9.0,4.0,1.0,4.0,0.5555555555555556,counts
+2015Q4,c. customer investment in plant or equipment decreased,capex,decreased,9.0,6.0,2.0,1.0,0.8888888888888888,counts
+2015Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,3.0,1.0,5.0,0.4444444444444444,counts
+2015Q3,a. customer inventory financing needs increased,inventory,increased,17.0,9.0,1.0,7.0,0.5882352941176471,counts
+2015Q3,c. customer investment in plant or equipment increased,capex,increased,18.0,10.0,1.0,7.0,0.6111111111111112,counts
+2015Q3,e. customer merger or acquisition financing needs increased,ma,increased,19.0,7.0,5.0,7.0,0.631578947368421,counts
+2015Q3,a. customer inventory financing needs decreased,inventory,decreased,11.0,2.0,0.0,9.0,0.18181818181818182,counts
+2015Q3,c. customer investment in plant or equipment decreased,capex,decreased,11.0,4.0,2.0,5.0,0.5454545454545454,counts
+2015Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,11.0,6.0,1.0,4.0,0.6363636363636364,counts
+2015Q2,a. customer inventory financing needs increased,inventory,increased,14.0,8.0,0.0,6.0,0.5714285714285714,counts
+2015Q2,c. customer investment in plant or equipment increased,capex,increased,14.0,9.0,0.0,5.0,0.6428571428571429,counts
+2015Q2,e. customer merger or acquisition financing needs increased,ma,increased,14.0,5.0,3.0,6.0,0.5714285714285714,counts
+2015Q2,a. customer inventory financing needs decreased,inventory,decreased,14.0,2.0,0.0,12.0,0.14285714285714285,counts
+2015Q2,c. customer investment in plant or equipment decreased,capex,decreased,14.0,4.0,1.0,9.0,0.35714285714285715,counts
+2015Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,7.0,1.0,6.0,0.5714285714285714,counts
+2015Q1,a. customer inventory financing needs increased,inventory,increased,18.0,11.0,0.0,7.0,0.6111111111111112,counts
+2015Q1,c. customer investment in plant or equipment increased,capex,increased,18.0,12.0,0.0,6.0,0.6666666666666666,counts
+2015Q1,e. customer merger or acquisition financing needs increased,ma,increased,18.0,7.0,6.0,5.0,0.7222222222222222,counts
+2015Q1,a. customer inventory financing needs decreased,inventory,decreased,9.0,5.0,0.0,4.0,0.5555555555555556,counts
+2015Q1,c. customer investment in plant or equipment decreased,capex,decreased,9.0,4.0,2.0,3.0,0.6666666666666666,counts
+2015Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,5.0,1.0,3.0,0.6666666666666666,counts
+2014Q4,a. customer inventory financing needs increased,inventory,increased,20.0,15.0,0.0,5.0,0.75,counts
+2014Q4,c. customer investment in plant or equipment increased,capex,increased,19.0,13.0,1.0,5.0,0.7368421052631579,counts
+2014Q4,e. customer merger or acquisition financing needs increased,ma,increased,19.0,6.0,5.0,8.0,0.5789473684210527,counts
+2014Q4,a. customer inventory financing needs decreased,inventory,decreased,9.0,2.0,0.0,7.0,0.2222222222222222,counts
+2014Q4,c. customer investment in plant or equipment decreased,capex,decreased,9.0,5.0,0.0,4.0,0.5555555555555556,counts
+2014Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,3.0,0.0,6.0,0.3333333333333333,counts
+2014Q3,a. customer inventory financing needs increased,inventory,increased,32.0,19.0,2.0,11.0,0.65625,counts
+2014Q3,c. customer investment in plant or equipment increased,capex,increased,32.0,22.0,3.0,7.0,0.78125,counts
+2014Q3,e. customer merger or acquisition financing needs increased,ma,increased,31.0,14.0,6.0,11.0,0.6451612903225806,counts
+2014Q3,a. customer inventory financing needs decreased,inventory,decreased,5.0,2.0,0.0,3.0,0.4,counts
+2014Q3,c. customer investment in plant or equipment decreased,capex,decreased,5.0,2.0,1.0,2.0,0.6,counts
+2014Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,5.0,2.0,0.0,3.0,0.4,counts
+2014Q2,a. customer inventory financing needs increased,inventory,increased,21.0,13.0,2.0,6.0,0.7142857142857143,counts
+2014Q2,c. customer investment in plant or equipment increased,capex,increased,21.0,13.0,0.0,8.0,0.6190476190476191,counts
+2014Q2,e. customer merger or acquisition financing needs increased,ma,increased,21.0,7.0,5.0,9.0,0.5714285714285714,counts
+2014Q2,a. customer inventory financing needs decreased,inventory,decreased,13.0,5.0,0.0,8.0,0.38461538461538464,counts
+2014Q2,c. customer investment in plant or equipment decreased,capex,decreased,13.0,7.0,1.0,5.0,0.6153846153846154,counts
+2014Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,13.0,6.0,2.0,5.0,0.6153846153846154,counts
+2014Q1,a. customer inventory financing needs increased,inventory,increased,20.0,11.0,1.0,8.0,0.6,counts
+2014Q1,c. customer investment in plant or equipment increased,capex,increased,21.0,15.0,1.0,5.0,0.7619047619047619,counts
+2014Q1,e. customer merger or acquisition financing needs increased,ma,increased,20.0,9.0,2.0,9.0,0.55,counts
+2014Q1,a. customer inventory financing needs decreased,inventory,decreased,6.0,3.0,0.0,3.0,0.5,counts
+2014Q1,c. customer investment in plant or equipment decreased,capex,decreased,6.0,5.0,0.0,1.0,0.8333333333333334,counts
+2014Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,6.0,2.0,2.0,2.0,0.6666666666666666,counts
+2013Q4,a. customer inventory financing needs increased,inventory,increased,15.0,7.0,1.0,7.0,0.5333333333333333,counts
+2013Q4,c. customer investment in plant or equipment increased,capex,increased,15.0,8.0,2.0,5.0,0.6666666666666666,counts
+2013Q4,e. customer merger or acquisition financing needs increased,ma,increased,15.0,9.0,2.0,4.0,0.7333333333333333,counts
+2013Q4,a. customer inventory financing needs decreased,inventory,decreased,14.0,7.0,0.0,7.0,0.5,counts
+2013Q4,c. customer investment in plant or equipment decreased,capex,decreased,14.0,10.0,1.0,3.0,0.7857142857142857,counts
+2013Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,5.0,1.0,8.0,0.42857142857142855,counts
+2013Q3,a. customer inventory financing needs increased,inventory,increased,26.0,20.0,0.0,6.0,0.7692307692307693,counts
+2013Q3,c. customer investment in plant or equipment increased,capex,increased,26.0,23.0,1.0,2.0,0.9230769230769231,counts
+2013Q3,e. customer merger or acquisition financing needs increased,ma,increased,25.0,14.0,2.0,9.0,0.64,counts
+2013Q3,a. customer inventory financing needs decreased,inventory,decreased,9.0,4.0,1.0,4.0,0.5555555555555556,counts
+2013Q3,c. customer investment in plant or equipment decreased,capex,decreased,9.0,5.0,1.0,3.0,0.6666666666666666,counts
+2013Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,9.0,5.0,2.0,2.0,0.7777777777777778,counts
+2013Q2,a. customer inventory financing needs increased,inventory,increased,18.0,13.0,0.0,5.0,0.7222222222222222,counts
+2013Q2,c. customer investment in plant or equipment increased,capex,increased,18.0,16.0,0.0,2.0,0.8888888888888888,counts
+2013Q2,e. customer merger or acquisition financing needs increased,ma,increased,17.0,8.0,0.0,9.0,0.47058823529411764,counts
+2013Q2,a. customer inventory financing needs decreased,inventory,decreased,13.0,7.0,1.0,5.0,0.6153846153846154,counts
+2013Q2,c. customer investment in plant or equipment decreased,capex,decreased,13.0,7.0,2.0,4.0,0.6923076923076923,counts
+2013Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,13.0,3.0,4.0,6.0,0.5384615384615384,counts
+2013Q1,a. customer inventory financing needs increased,inventory,increased,24.0,8.0,2.0,14.0,0.4166666666666667,counts
+2013Q1,c. customer investment in plant or equipment increased,capex,increased,24.0,17.0,0.0,7.0,0.7083333333333334,counts
+2013Q1,e. customer merger or acquisition financing needs increased,ma,increased,23.0,11.0,5.0,7.0,0.6956521739130435,counts
+2013Q1,a. customer inventory financing needs decreased,inventory,decreased,10.0,5.0,1.0,4.0,0.6,counts
+2013Q1,c. customer investment in plant or equipment decreased,capex,decreased,11.0,9.0,0.0,2.0,0.8181818181818182,counts
+2013Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,11.0,5.0,1.0,5.0,0.5454545454545454,counts
+2012Q4,a. customer inventory financing needs increased,inventory,increased,18.0,9.0,0.0,9.0,0.5,counts
+2012Q4,c. customer investment in plant or equipment increased,capex,increased,18.0,11.0,1.0,6.0,0.6666666666666666,counts
+2012Q4,e. customer merger or acquisition financing needs increased,ma,increased,18.0,11.0,1.0,6.0,0.6666666666666666,counts
+2012Q4,a. customer inventory financing needs decreased,inventory,decreased,18.0,11.0,1.0,6.0,0.6666666666666666,counts
+2012Q4,c. customer investment in plant or equipment decreased,capex,decreased,18.0,10.0,5.0,3.0,0.8333333333333334,counts
+2012Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,18.0,9.0,2.0,7.0,0.6111111111111112,counts
+2012Q2,a. customer inventory financing needs increased,inventory,increased,27.0,16.0,1.0,10.0,0.6296296296296297,counts
+2012Q2,c. customer investment in plant or equipment increased,capex,increased,27.0,19.0,1.0,7.0,0.7407407407407407,counts
+2012Q2,e. customer merger or acquisition financing needs increased,ma,increased,27.0,13.0,2.0,12.0,0.5555555555555556,counts
+2012Q2,a. customer inventory financing needs decreased,inventory,decreased,7.0,3.0,1.0,3.0,0.5714285714285714,counts
+2012Q2,c. customer investment in plant or equipment decreased,capex,decreased,7.0,2.0,3.0,2.0,0.7142857142857143,counts
+2012Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,7.0,1.0,2.0,4.0,0.42857142857142855,counts
+2012Q1,a. customer inventory financing needs increased,inventory,increased,20.0,13.0,0.0,7.0,0.65,counts
+2012Q1,c. customer investment in plant or equipment increased,capex,increased,20.0,10.0,1.0,9.0,0.55,counts
+2012Q1,e. customer merger or acquisition financing needs increased,ma,increased,19.0,12.0,2.0,5.0,0.7368421052631579,counts
+2012Q1,a. customer inventory financing needs decreased,inventory,decreased,7.0,4.0,0.0,3.0,0.5714285714285714,counts
+2012Q1,c. customer investment in plant or equipment decreased,capex,decreased,7.0,4.0,2.0,1.0,0.8571428571428571,counts
+2012Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,7.0,3.0,2.0,2.0,0.7142857142857143,counts
+2011Q4,a. customer inventory financing needs increased,inventory,increased,8.0,7.0,0.0,1.0,0.875,counts
+2011Q4,c. customer investment in plant or equipment increased,capex,increased,8.0,5.0,0.0,3.0,0.625,counts
+2011Q4,e. customer merger or acquisition financing needs increased,ma,increased,8.0,5.0,1.0,2.0,0.75,counts
+2011Q4,a. customer inventory financing needs decreased,inventory,decreased,16.0,14.0,0.0,2.0,0.875,counts
+2011Q4,c. customer investment in plant or equipment decreased,capex,decreased,16.0,10.0,4.0,2.0,0.875,counts
+2011Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,16.0,8.0,2.0,6.0,0.625,counts
+2011Q3,a. customer inventory financing needs increased,inventory,increased,19.0,13.0,0.0,6.0,0.6842105263157895,counts
+2011Q3,c. customer investment in plant or equipment increased,capex,increased,19.0,10.0,1.0,8.0,0.5789473684210527,counts
+2011Q3,e. customer merger or acquisition financing needs increased,ma,increased,19.0,10.0,2.0,7.0,0.631578947368421,counts
+2011Q3,a. customer inventory financing needs decreased,inventory,decreased,7.0,5.0,1.0,1.0,0.8571428571428571,counts
+2011Q3,c. customer investment in plant or equipment decreased,capex,decreased,7.0,5.0,2.0,0.0,1.0,counts
+2011Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,7.0,3.0,2.0,2.0,0.7142857142857143,counts
+2011Q2,a. customer inventory financing needs increased,inventory,increased,21.0,14.0,0.0,7.0,0.6666666666666666,counts
+2011Q2,c. customer investment in plant or equipment increased,capex,increased,21.0,10.0,0.0,11.0,0.47619047619047616,counts
+2011Q2,e. customer merger or acquisition financing needs increased,ma,increased,21.0,8.0,4.0,9.0,0.5714285714285714,counts
+2011Q2,a. customer inventory financing needs decreased,inventory,decreased,7.0,5.0,1.0,1.0,0.8571428571428571,counts
+2011Q2,c. customer investment in plant or equipment decreased,capex,decreased,7.0,5.0,0.0,2.0,0.7142857142857143,counts
+2011Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,7.0,1.0,0.0,6.0,0.14285714285714285,counts
+2011Q1,a. customer inventory financing needs increased,inventory,increased,22.0,10.0,0.0,12.0,0.45454545454545453,counts
+2011Q1,c. customer investment in plant or equipment increased,capex,increased,22.0,10.0,0.0,12.0,0.45454545454545453,counts
+2011Q1,e. customer merger or acquisition financing needs increased,ma,increased,22.0,11.0,6.0,5.0,0.7727272727272727,counts
+2011Q1,a. customer inventory financing needs decreased,inventory,decreased,4.0,3.0,1.0,0.0,1.0,counts
+2011Q1,c. customer investment in plant or equipment decreased,capex,decreased,4.0,2.0,2.0,0.0,1.0,counts
+2011Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,4.0,0.0,1.0,3.0,0.25,counts
+2010Q4,a. customer inventory financing needs increased,inventory,increased,11.0,2.0,0.0,9.0,0.18181818181818182,counts
+2010Q4,c. customer investment in plant or equipment increased,capex,increased,11.0,7.0,0.0,4.0,0.6363636363636364,counts
+2010Q4,e. customer merger or acquisition financing needs increased,ma,increased,11.0,4.0,3.0,4.0,0.6363636363636364,counts
+2010Q4,a. customer inventory financing needs decreased,inventory,decreased,15.0,12.0,1.0,2.0,0.8666666666666667,counts
+2010Q4,c. customer investment in plant or equipment decreased,capex,decreased,15.0,10.0,5.0,0.0,1.0,counts
+2010Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,5.0,3.0,7.0,0.5333333333333333,counts
+2010Q3,a. customer inventory financing needs increased,inventory,increased,17.0,8.0,1.0,8.0,0.5294117647058824,counts
+2010Q3,c. customer investment in plant or equipment increased,capex,increased,17.0,9.0,0.0,8.0,0.5294117647058824,counts
+2010Q3,e. customer merger or acquisition financing needs increased,ma,increased,17.0,8.0,0.0,9.0,0.47058823529411764,counts
+2010Q3,a. customer inventory financing needs decreased,inventory,decreased,15.0,14.0,0.0,1.0,0.9333333333333333,counts
+2010Q3,c. customer investment in plant or equipment decreased,capex,decreased,15.0,10.0,4.0,1.0,0.9333333333333333,counts
+2010Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,5.0,1.0,9.0,0.4,counts
+2010Q2,a. customer inventory financing needs increased,inventory,increased,9.0,5.0,1.0,3.0,0.6666666666666666,counts
+2010Q2,c. customer investment in plant or equipment increased,capex,increased,9.0,2.0,0.0,7.0,0.2222222222222222,counts
+2010Q2,e. customer merger or acquisition financing needs increased,ma,increased,9.0,5.0,0.0,4.0,0.5555555555555556,counts
+2010Q2,a. customer inventory financing needs decreased,inventory,decreased,14.0,12.0,0.0,2.0,0.8571428571428571,counts
+2010Q2,c. customer investment in plant or equipment decreased,capex,decreased,14.0,8.0,5.0,1.0,0.9285714285714286,counts
+2010Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,14.0,5.0,1.0,8.0,0.42857142857142855,counts
+2010Q1,a. customer inventory financing needs increased,inventory,increased,6.0,4.0,0.0,2.0,0.6666666666666666,counts
+2010Q1,c. customer investment in plant or equipment increased,capex,increased,6.0,1.0,0.0,5.0,0.16666666666666666,counts
+2010Q1,e. customer merger or acquisition financing needs increased,ma,increased,6.0,5.0,0.0,1.0,0.8333333333333334,counts
+2010Q1,a. customer inventory financing needs decreased,inventory,decreased,21.0,14.0,2.0,5.0,0.7619047619047619,counts
+2010Q1,c. customer investment in plant or equipment decreased,capex,decreased,21.0,12.0,8.0,1.0,0.9523809523809523,counts
+2010Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,21.0,10.0,5.0,6.0,0.7142857142857143,counts
+2009Q4,a. customer inventory financing needs increased,inventory,increased,7.0,2.0,0.0,5.0,0.2857142857142857,counts
+2009Q4,c. customer investment in plant or equipment increased,capex,increased,7.0,1.0,0.0,6.0,0.14285714285714285,counts
+2009Q4,e. customer merger or acquisition financing needs increased,ma,increased,7.0,1.0,0.0,6.0,0.14285714285714285,counts
+2009Q4,a. customer inventory financing needs decreased,inventory,decreased,25.0,17.0,4.0,4.0,0.84,counts
+2009Q4,c. customer investment in plant or equipment decreased,capex,decreased,25.0,13.0,10.0,2.0,0.92,counts
+2009Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,24.0,12.0,3.0,9.0,0.625,counts
+2009Q3,a. customer inventory financing needs increased,inventory,increased,7.0,1.0,1.0,5.0,0.2857142857142857,counts
+2009Q3,c. customer investment in plant or equipment increased,capex,increased,7.0,1.0,0.0,6.0,0.14285714285714285,counts
+2009Q3,e. customer merger or acquisition financing needs increased,ma,increased,7.0,3.0,0.0,4.0,0.42857142857142855,counts
+2009Q3,a. customer inventory financing needs decreased,inventory,decreased,34.0,25.0,6.0,3.0,0.9117647058823529,counts
+2009Q3,c. customer investment in plant or equipment decreased,capex,decreased,34.0,20.0,14.0,0.0,1.0,counts
+2009Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,34.0,18.0,7.0,9.0,0.7352941176470589,counts
+2009Q2,a. customer inventory financing needs increased,inventory,increased,4.0,0.0,0.0,4.0,0.0,counts
+2009Q2,c. customer investment in plant or equipment increased,capex,increased,4.0,0.0,0.0,4.0,0.0,counts
+2009Q2,e. customer merger or acquisition financing needs increased,ma,increased,4.0,1.0,0.0,3.0,0.25,counts
+2009Q2,a. customer inventory financing needs decreased,inventory,decreased,39.0,28.0,5.0,6.0,0.8461538461538461,counts
+2009Q2,c. customer investment in plant or equipment decreased,capex,decreased,39.0,20.0,18.0,1.0,0.9743589743589743,counts
+2009Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,39.0,20.0,11.0,8.0,0.7948717948717948,counts
+2009Q1,a. customer inventory financing needs increased,inventory,increased,6.0,3.0,0.0,3.0,0.5,counts
+2009Q1,c. customer investment in plant or equipment increased,capex,increased,6.0,1.0,0.0,5.0,0.16666666666666666,counts
+2009Q1,e. customer merger or acquisition financing needs increased,ma,increased,6.0,0.0,0.0,6.0,0.0,counts
+2009Q1,a. customer inventory financing needs decreased,inventory,decreased,37.0,23.0,7.0,7.0,0.8108108108108109,counts
+2009Q1,c. customer investment in plant or equipment decreased,capex,decreased,37.0,17.0,18.0,2.0,0.9459459459459459,counts
+2009Q1,e. customer merger or acquisition financing needs decreased,ma,decreased,37.0,17.0,14.0,6.0,0.8378378378378378,counts
+2008Q4,a. customer inventory financing needs increased,inventory,increased,14.0,3.0,0.0,11.0,0.21428571428571427,counts
+2008Q4,c. customer investment in plant or equipment increased,capex,increased,14.0,4.0,0.0,10.0,0.2857142857142857,counts
+2008Q4,e. customer merger or acquisition financing needs increased,ma,increased,13.0,0.0,0.0,13.0,0.0,counts
+2008Q4,a. customer inventory financing needs decreased,inventory,decreased,24.0,19.0,2.0,3.0,0.875,counts
+2008Q4,c. customer investment in plant or equipment decreased,capex,decreased,24.0,14.0,9.0,1.0,0.9583333333333334,counts
+2008Q4,e. customer merger or acquisition financing needs decreased,ma,decreased,24.0,12.0,8.0,4.0,0.8333333333333334,counts
+2008Q3,a. customer inventory financing needs increased,inventory,increased,13.0,3.0,1.0,9.0,0.3076923076923077,counts
+2008Q3,c. customer investment in plant or equipment increased,capex,increased,13.0,3.0,0.0,10.0,0.23076923076923078,counts
+2008Q3,e. customer merger or acquisition financing needs increased,ma,increased,13.0,0.0,1.0,12.0,0.07692307692307693,counts
+2008Q3,a. customer inventory financing needs decreased,inventory,decreased,15.0,9.0,2.0,4.0,0.7333333333333333,counts
+2008Q3,c. customer investment in plant or equipment decreased,capex,decreased,15.0,9.0,6.0,0.0,1.0,counts
+2008Q3,e. customer merger or acquisition financing needs decreased,ma,decreased,15.0,6.0,4.0,5.0,0.6666666666666666,counts
+2008Q2,a. customer inventory financing needs increased,inventory,increased,19.0,4.0,2.0,13.0,0.3157894736842105,counts
+2008Q2,c. customer investment in plant or equipment increased,capex,increased,19.0,6.0,0.0,13.0,0.3157894736842105,counts
+2008Q2,e. customer merger or acquisition financing needs increased,ma,increased,19.0,3.0,1.0,15.0,0.21052631578947367,counts
+2008Q2,a. customer inventory financing needs decreased,inventory,decreased,20.0,10.0,2.0,8.0,0.6,counts
+2008Q2,c. customer investment in plant or equipment decreased,capex,decreased,20.0,12.0,3.0,5.0,0.75,counts
+2008Q2,e. customer merger or acquisition financing needs decreased,ma,decreased,20.0,6.0,1.0,13.0,0.35,counts
+2008Q1,a. customer inventory financing needs increased:,inventory,increased,9.0,5.0,0.0,4.0,0.5555555555555556,counts
+2008Q1,c. customer investment in plant or equipment increased:,capex,increased,9.0,6.0,0.0,3.0,0.6666666666666666,counts
+2008Q1,e. customer merger or acquisition financing needs increased:,ma,increased,9.0,6.0,0.0,3.0,0.6666666666666666,counts
+2008Q1,a. customer inventory financing needs decreased:,inventory,decreased,20.0,15.0,1.0,4.0,0.8,counts
+2008Q1,c. customer investment in plant or equipment decreased:,capex,decreased,20.0,14.0,5.0,1.0,0.95,counts
+2008Q1,e. customer merger or acquisition financing needs decreased:,ma,decreased,20.0,7.0,7.0,6.0,0.7,counts
+2007Q4,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2007Q4,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2007Q4,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2007Q4,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2007Q4,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2007Q4,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2007Q3,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2007Q3,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2007Q3,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2007Q3,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2007Q3,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2007Q3,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2007Q2,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2007Q2,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2007Q2,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2007Q2,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2007Q2,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2007Q2,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2007Q1,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2007Q1,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2007Q1,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2007Q1,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2007Q1,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2007Q1,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2006Q4,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2006Q4,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2006Q4,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2006Q4,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2006Q4,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2006Q4,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2006Q3,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2006Q3,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2006Q3,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2006Q3,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2006Q3,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2006Q3,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2006Q2,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2006Q2,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2006Q2,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2006Q2,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2006Q2,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2006Q2,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2006Q1,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2006Q1,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2006Q1,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2006Q1,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2006Q1,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2006Q1,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2005Q4,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2005Q4,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2005Q4,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2005Q4,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2005Q4,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2005Q4,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2005Q3,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2005Q3,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2005Q3,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2005Q3,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2005Q3,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2005Q3,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2005Q2,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2005Q2,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2005Q2,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2005Q2,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2005Q2,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2005Q2,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched
+2005Q1,customer inventory financing needs increased,inventory,increased,,,,,,unmatched
+2005Q1,customer investment in plant or equipment increased,capex,increased,,,,,,unmatched
+2005Q1,customer merger or acquisition financing needs increased,ma,increased,,,,,,unmatched
+2005Q1,customer inventory financing needs decreased,inventory,decreased,,,,,,unmatched
+2005Q1,customer investment in plant or equipment decreased,capex,decreased,,,,,,unmatched
+2005Q1,customer merger or acquisition financing needs decreased,ma,decreased,,,,,,unmatched

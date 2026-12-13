@@ -1,0 +1,13 @@
+year,row,day,issuer,ticker,actor_label,stage
+2018,38,2018-10-25,0001585689,HLT,Pershing,investment
+2018,48,2018-10-16,0000935703,DLTR,Icahn,news
+2018,53,2018-10-10,0000079879,PPG,Trian,unverified_at_list_date
+2018,54,2018-10-09,0000829224,SBUX,Pershing,investment
+2024,16,2024-11-18,0001000228,HSIC,Ananym,news
+2024,19,2024-11-12,0000773840,HON,Elliott,explicit
+2024,20,2024-11-05,0001564708,NWS+NWSA,Irenic,follow_on
+2024,27,2024-10-21,0001944048,KVUE,Starboard,news_then_action
+2024,28,2024-10-18,0001679273,LW,JANA,explicit
+2024,31,2024-10-10,0000002969,APD,DE Shaw,explicit
+2024,33,2024-10-07,0000078003,PFE,Starboard,news_then_action
+2024,34,2024-10-04,0000002969,APD,Mantle Ridge,news

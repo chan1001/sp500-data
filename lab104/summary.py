@@ -72,7 +72,7 @@ for typ,table,di,si in [('g',g,2,1),('pg',pg,4,3)]:
     parent[s]=parent[parent[s]]
     s=parent[s]
    return s
-  refs={}
+  refs={('US',s):s for s in parent if s.isdigit() and len(s)==8}
   related=set()
   for r in rel:
    if r[0] not in app or not r[1] or r[1]=='NULL':continue
@@ -102,9 +102,19 @@ for typ,table,di,si in [('g',g,2,1),('pg',pg,4,3)]:
    clusters.update(groups)
    matched.append([typ,y,c,*names[c],len(h[c]),len(ha[c]),len(hc[c]),len(groups)])
   prior=sum(any(dt<dates[p] for dt in pub[s]) for p,s in app.items())
+  pairs=Counter(app.values())
+  checks=dict(duplicate_serials=sum(v>1 for v in pairs.values()),duplicate_different_filing_dates=None,
+    name_agreement=sum(len(h[c]&ha[c]) for c in hc),coverage_vs_proxy=n/sum(r['proxy']=='True' for r in ids),
+    MDE_weighted=2.802*math.sqrt(sum(len(v)**2 for v in hc.values()))/sum(industries.values()) if n else None)
+  if typ=='g':
+   serialdates=defaultdict(set)
+   for p,s in app.items():serialdates[s].add(ga[p][2])
+   checks.update(duplicate_different_filing_dates=sum(len(v)>1 for v in serialdates.values()),withdrawn=sum(r[4]=='1' for r in q),utility_prior=sum(r[1]=='utility' and any(dt<r[2] for dt in pub[app[r[0]]]) for r in q))
+  else:
+   checks.update(both_org=len(ass.keys()&applicant.keys()&dates.keys()),disjoint=sum(not ({norm(x) for x in ass[p]}&{norm(x) for x in applicant[p]}) for p in ass.keys()&applicant.keys()&dates.keys()))
   cnt=Counter(r[di] for r in q)
   n=len(hc)
-  results[typ+y]=dict(rows=len(q),docs=len(dates),classes=Counter(r[si] for r in q),days=len(cnt),dates=cnt,with_serial=len(app),apps=len(parent),prior_publication=prior,related_apps=len(related),shared_ref_components=len({root(s) for s in parent}),org_assignee=len(dates.keys()&ass.keys()),org_applicant=len(dates.keys()&applicant.keys()),members=len(ids),proxy=sum(r['proxy']=='True' for r in ids),unique_name=sum(len(v)==1 for v in idx.values()),assignee_issuers=sum(bool(v) for v in h.values()),applicant_issuers=sum(bool(v) for v in ha.values()),either=n,matched_doc_pairs=sum(industries.values()),matched_components=len(clusters),sector=industries,industry_hhi=sum((v/sum(industries.values()))**2 for v in industries.values()),issuer_eff=sum(industries.values())**2/sum(len(v)**2 for v in hc.values()) if n else None,mde=2.802/math.sqrt(n) if n else None)
+  results[typ+y]=dict(**checks,rows=len(q),docs=len(dates),classes=Counter(r[si] for r in q),days=len(cnt),dates=cnt,with_serial=len(app),apps=len(parent),prior_publication=prior if typ=="g" else None,related_apps=len(related),shared_ref_components=len({root(s) for s in parent}),org_assignee=len(dates.keys()&ass.keys()),org_applicant=len(dates.keys()&applicant.keys()),members=len(ids),proxy=sum(r['proxy']=='True' for r in ids),unique_name=sum(len(v)==1 for v in idx.values()),assignee_issuers=sum(bool(v) for v in h.values()),applicant_issuers=sum(bool(v) for v in ha.values()),either=n,matched_doc_pairs=sum(industries.values()),matched_components=len(clusters),sector=industries,industry_hhi=sum((v/sum(industries.values()))**2 for v in industries.values()),issuer_eff=sum(industries.values())**2/sum(len(v)**2 for v in hc.values()) if n else None,mde=2.802/math.sqrt(n) if n else None)
 save('summary.json',results)
 with open(out/'matches.csv','w') as f:
  w=csv.writer(f)
@@ -117,7 +127,7 @@ save('labels.json',dict(common=len(overlap),different=sum(v1[c][1]!=v2[c][1] for
 for typ in ['g','pg']:
  m1={r[2] for r in matched if r[0]==typ and r[1]=='2018'}
  m2={r[2] for r in matched if r[0]==typ and r[1]=='2024'}
- print(typ,'paired',len(m1&m2))
+ save(typ+'_paired.json',dict(n=len(m1&m2),mde=2.802/math.sqrt(len(m1&m2))))
 for y in ['2018','2024']:
  a=[]
  for typ in ['drug','device','food']:

@@ -1,0 +1,22 @@
+name: SLX67 academic metadata and schema audit
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx72-20261213']
+    paths: ['.github/workflows/slx72-adjacent.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          sha256sum -c lab28/frozen.sha
+          python3 lab72/get.py "$RUNNER_TEMP"
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab72/source
+          git commit -m 'SLX67 verify adjacent source coverage and timing columns'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx72-20261213

@@ -1,0 +1,1768 @@
+[
+ {
+  "key": "sloos",
+  "role": "index",
+  "url": "https://www.federalreserve.gov/data/sloos.htm",
+  "path": "lab47/results/raw/index.html",
+  "sha256": "431f1d0ed7234f3eb36718cea074cf38c07c299d6662aa6535c2a009d7679079"
+ },
+ {
+  "key": "2026Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202610.htm",
+  "utc": "2026-12-13T04:03:33.731974+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202610.htm",
+  "path": "lab55/raw/2026Q4_report.html.gz",
+  "sha256": "2299b7ca1bbba58d6ad453c2a0585fb9991c062b5f8032b1924e958a796708e0"
+ },
+ {
+  "key": "2026Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202610-chart-data.htm",
+  "utc": "2026-12-13T04:03:35.101629+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202610-chart-data.htm",
+  "path": "lab55/raw/2026Q4_chartdata.html.gz",
+  "sha256": "6a505e6ad7b52871625b0793744a6a6e34e65df97846cebf79ffa0b7413e11c3"
+ },
+ {
+  "key": "2026Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202607.htm",
+  "utc": "2026-12-13T04:03:36.629719+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202607.htm",
+  "path": "lab55/raw/2026Q3_report.html.gz",
+  "sha256": "8e91f5bd4eec5230c631fc76e746e490e977819b4b14907fc39806be5a081ab1"
+ },
+ {
+  "key": "2026Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202607-chart-data.htm",
+  "utc": "2026-12-13T04:03:37.980883+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202607-chart-data.htm",
+  "path": "lab55/raw/2026Q3_chartdata.html.gz",
+  "sha256": "5e05c151f7cad34f8b6d39c7e663de7171858e4ae3d34ffa801d6eb82a290b67"
+ },
+ {
+  "key": "2026Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202604.htm",
+  "utc": "2026-12-13T04:03:39.523936+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202604.htm",
+  "path": "lab55/raw/2026Q2_report.html.gz",
+  "sha256": "6dd3fcf81b84eee0742774b3a37310dd7ecd89dff069699576ef6c7610a58c09"
+ },
+ {
+  "key": "2026Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202604-chart-data.htm",
+  "utc": "2026-12-13T04:03:40.877237+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202604-chart-data.htm",
+  "path": "lab55/raw/2026Q2_chartdata.html.gz",
+  "sha256": "e8dc71c35f45804c776a3b0939b695d88f1de60b6bcce704f0eeb29b12ad7831"
+ },
+ {
+  "key": "2026Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202601.htm",
+  "utc": "2026-12-13T04:03:42.419271+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202601.htm",
+  "path": "lab55/raw/2026Q1_report.html.gz",
+  "sha256": "ea8e0992155eb3c251f89a2d9fb956c2b40f5451dbba6014d7161b785a895730"
+ },
+ {
+  "key": "2026Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202601-chart-data.htm",
+  "utc": "2026-12-13T04:03:43.801951+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202601-chart-data.htm",
+  "path": "lab55/raw/2026Q1_chartdata.html.gz",
+  "sha256": "0c5a63c0dcc3a7faab5eedf4a4d70f9a0bcabe1ce1590339b8994d423b402698"
+ },
+ {
+  "key": "2025Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202510.htm",
+  "utc": "2026-12-13T04:03:45.340880+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202510.htm",
+  "path": "lab55/raw/2025Q4_report.html.gz",
+  "sha256": "23b9e4c213e7bb1ce13a19bff3930542af8aebb29ed37bec8b82f8808ec57180"
+ },
+ {
+  "key": "2025Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202510-chart-data.htm",
+  "utc": "2026-12-13T04:03:46.700269+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202510-chart-data.htm",
+  "path": "lab55/raw/2025Q4_chartdata.html.gz",
+  "sha256": "ab5e5b3d95377190546e2c89fa7d36bf40e22df2e967d09ed6885066fc93c807"
+ },
+ {
+  "key": "2025Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202507.htm",
+  "utc": "2026-12-13T04:03:48.206251+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202507.htm",
+  "path": "lab55/raw/2025Q3_report.html.gz",
+  "sha256": "2a0610b0639472ffc9870bf69c426202fca7222fab205fbedf349ba75d2e2b84"
+ },
+ {
+  "key": "2025Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202507-chart-data.htm",
+  "utc": "2026-12-13T04:03:49.559937+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202507-chart-data.htm",
+  "path": "lab55/raw/2025Q3_chartdata.html.gz",
+  "sha256": "28c79937236a6655981227a98c4d589bf08cf1928bb70c69e1e2a85293c24581"
+ },
+ {
+  "key": "2025Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202504.htm",
+  "utc": "2026-12-13T04:03:51.111571+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202504.htm",
+  "path": "lab55/raw/2025Q2_report.html.gz",
+  "sha256": "a847d7b4cdd5dbda064000a9965532b5d52553a959287b9f39501b00b682af4e"
+ },
+ {
+  "key": "2025Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202504-chart-data.htm",
+  "utc": "2026-12-13T04:03:52.469573+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202504-chart-data.htm",
+  "path": "lab55/raw/2025Q2_chartdata.html.gz",
+  "sha256": "16e64ba90a615c32f5716be066f022cee38deb29e880d92fd41ad69115dd3905"
+ },
+ {
+  "key": "2025Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202501.htm",
+  "utc": "2026-12-13T04:03:53.996387+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202501.htm",
+  "path": "lab55/raw/2025Q1_report.html.gz",
+  "sha256": "d69d48ab7a7b47818aea178c88db3df86a019cf7bb7101111bc35228ac273f8b"
+ },
+ {
+  "key": "2025Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202501-chart-data.htm",
+  "utc": "2026-12-13T04:03:55.351728+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202501-chart-data.htm",
+  "path": "lab55/raw/2025Q1_chartdata.html.gz",
+  "sha256": "235017a9cbbb4f93036f6637452f6924a27923e51e9c04a0263a330db40057f9"
+ },
+ {
+  "key": "2024Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202410.htm",
+  "utc": "2026-12-13T04:03:56.890666+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202410.htm",
+  "path": "lab55/raw/2024Q4_report.html.gz",
+  "sha256": "f8773ce6e0a3468b2e420e44bd3be3de3599b90bccb540247195918f337ea9d0"
+ },
+ {
+  "key": "2024Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202410-chart-data.htm",
+  "utc": "2026-12-13T04:03:58.247637+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202410-chart-data.htm",
+  "path": "lab55/raw/2024Q4_chartdata.html.gz",
+  "sha256": "7bffe175f95c4dd345dbeffb039bbae1189c551d5f13ba7e7bb7ca353883def9"
+ },
+ {
+  "key": "2024Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202407.htm",
+  "utc": "2026-12-13T04:03:59.781842+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202407.htm",
+  "path": "lab55/raw/2024Q3_report.html.gz",
+  "sha256": "1465046a35c1b840caa3f55a7d74774513f20ed5488872b275e67b2718ced20d"
+ },
+ {
+  "key": "2024Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202407-chart-data.htm",
+  "path": "lab47/results/raw/2024_july_chart.html",
+  "sha256": "3b9a1b687c8c0c32b824abfd0cfbd09ee0c1b7a052f86893a89fa545c7ba7cd1"
+ },
+ {
+  "key": "2024Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202404.htm",
+  "utc": "2026-12-13T04:04:01.309448+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202404.htm",
+  "path": "lab55/raw/2024Q2_report.html.gz",
+  "sha256": "4e3fd7bdad758c15ad8cf188668c11b021c27fbf7c3b30f85684b3842ef4a931"
+ },
+ {
+  "key": "2024Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202404-chart-data.htm",
+  "utc": "2026-12-13T04:04:02.660254+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202404-chart-data.htm",
+  "path": "lab55/raw/2024Q2_chartdata.html.gz",
+  "sha256": "c05e8dddd078c7d29e73a9a48dc327241463ab10d00ce78e2ecd6fbaaa7f3391"
+ },
+ {
+  "key": "2024Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202401.htm",
+  "utc": "2026-12-13T04:04:04.184356+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202401.htm",
+  "path": "lab55/raw/2024Q1_report.html.gz",
+  "sha256": "55478927ea53176156caf70d224b29179e0027dc27214294e742b511f546c6c4"
+ },
+ {
+  "key": "2024Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202401-chart-data.htm",
+  "utc": "2026-12-13T04:04:05.543342+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202401-chart-data.htm",
+  "path": "lab55/raw/2024Q1_chartdata.html.gz",
+  "sha256": "c6adfd5e991f844d97dec61766d83b6d3e70242c699d15f0696d2dd82396bef1"
+ },
+ {
+  "key": "2023Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202310.htm",
+  "path": "lab47/results/raw/2023_report.html",
+  "sha256": "397b50ec60a2d1032b5bf7bf3ee25e8d2d965c090359aa06c9cbdddedf63cc9e"
+ },
+ {
+  "key": "2023Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202310-chart-data.htm",
+  "path": "lab47/results/raw/2023_chart.html",
+  "sha256": "c808b1e919794df29291a9262097b0df440327109fac25ac887881a0e15d135d"
+ },
+ {
+  "key": "2023Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202307.htm",
+  "utc": "2026-12-13T04:04:07.237713+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202307.htm",
+  "path": "lab55/raw/2023Q3_report.html.gz",
+  "sha256": "5275dec32e6f703946d2a3e6727ebf52f6710e8c05231357bb5f0b7249a0298e"
+ },
+ {
+  "key": "2023Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202307-chart-data.htm",
+  "utc": "2026-12-13T04:04:08.586876+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202307-chart-data.htm",
+  "path": "lab55/raw/2023Q3_chartdata.html.gz",
+  "sha256": "214deb5aa6fc5232c0f6602541a1f8434e7022771eed5f5194ebbc047b11ec74"
+ },
+ {
+  "key": "2023Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202304.htm",
+  "utc": "2026-12-13T04:04:10.103359+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202304.htm",
+  "path": "lab55/raw/2023Q2_report.html.gz",
+  "sha256": "b727b14a5df84fce762b629dbcf0615bd0c17d926b147dc8d370fc6328e1d8a1"
+ },
+ {
+  "key": "2023Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202304-chart-data.htm",
+  "utc": "2026-12-13T04:04:11.453237+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202304-chart-data.htm",
+  "path": "lab55/raw/2023Q2_chartdata.html.gz",
+  "sha256": "5f339825ddacf35e56aacb208fb48fbc714fb4249842defacdc6c1bc8173f80c"
+ },
+ {
+  "key": "2023Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202301.htm",
+  "utc": "2026-12-13T04:04:12.988664+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202301.htm",
+  "path": "lab55/raw/2023Q1_report.html.gz",
+  "sha256": "71eee253776f8fd4dfd5cd16b28113088172cb39e580b8ed8b61b9a31756e32f"
+ },
+ {
+  "key": "2023Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202301-chart-data.htm",
+  "utc": "2026-12-13T04:04:14.343985+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202301-chart-data.htm",
+  "path": "lab55/raw/2023Q1_chartdata.html.gz",
+  "sha256": "916e6b38cbb170d2ca3c87a687bf1f6afeade6f73af12759069ce02220eba845"
+ },
+ {
+  "key": "2022Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202210.htm",
+  "path": "lab47/results/raw/2022_report.html",
+  "sha256": "a4bfec8abe06b344d5105722083e079f7a9aeccb30801a625c8af3f554d5bc4c"
+ },
+ {
+  "key": "2022Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202210-chart-data.htm",
+  "path": "lab47/results/raw/2022_chart.html",
+  "sha256": "abb18326cd34d178b85dfc831a124fceec524b8d2335c65d00d6e80aa86169e5"
+ },
+ {
+  "key": "2022Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202207.htm",
+  "utc": "2026-12-13T04:04:16.037741+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202207.htm",
+  "path": "lab55/raw/2022Q3_report.html.gz",
+  "sha256": "860fa3ae64a755092311ccd38f5810c9681ccd714ab7cbeee7dfa51090ed8567"
+ },
+ {
+  "key": "2022Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202207-chart-data.htm",
+  "utc": "2026-12-13T04:04:17.387367+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202207-chart-data.htm",
+  "path": "lab55/raw/2022Q3_chartdata.html.gz",
+  "sha256": "190ee61ab738e39a8aeb4e835b60d364488ad542eaa77dad21f39a38a03e5854"
+ },
+ {
+  "key": "2022Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202204.htm",
+  "utc": "2026-12-13T04:04:18.893747+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202204.htm",
+  "path": "lab55/raw/2022Q2_report.html.gz",
+  "sha256": "66af2120b995e1f862eb7e1cd3fad9b389814243edbb2420d5b0d0f28902b6a2"
+ },
+ {
+  "key": "2022Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202204-charts-data.htm",
+  "utc": "2026-12-13T04:04:20.257840+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202204-charts-data.htm",
+  "path": "lab55/raw/2022Q2_chartdata.html.gz",
+  "sha256": "13ac13b980537a7195433083178bc8d2457581a57775b47e358a0a5d23d25161"
+ },
+ {
+  "key": "2022Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202201.htm",
+  "utc": "2026-12-13T04:04:21.807685+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202201.htm",
+  "path": "lab55/raw/2022Q1_report.html.gz",
+  "sha256": "b69834c40c7f9739d6b6b1af217cac314eec4dbf2cfeddbe2150ab922ef49e33"
+ },
+ {
+  "key": "2022Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202201-charts-data.htm",
+  "utc": "2026-12-13T04:04:23.159409+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202201-charts-data.htm",
+  "path": "lab55/raw/2022Q1_chartdata.html.gz",
+  "sha256": "366c029a62ccfcb20aa5c741c6cd18a050a925d534592ddaf5411846406a478e"
+ },
+ {
+  "key": "2021Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202110.htm",
+  "path": "lab47/results/raw/2021_report.html",
+  "sha256": "a4d07a67a64f8ca8b28a2a1e740e246b40546e2442352cd4d9985a91571c2a30"
+ },
+ {
+  "key": "2021Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202110-chart-data.htm",
+  "path": "lab47/results/raw/2021_chart.html",
+  "sha256": "59ea8f703d2f1bb2349cba23527b08ffd1b1cdc14a6aca541e128631a222bef1"
+ },
+ {
+  "key": "2021Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202107.htm",
+  "utc": "2026-12-13T04:04:24.845811+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202107.htm",
+  "path": "lab55/raw/2021Q3_report.html.gz",
+  "sha256": "0698a76909d7c6a70448fec8c27f33db0bd22adc7e64f2fa9bce089fe07e7768"
+ },
+ {
+  "key": "2021Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202107-chart-data.htm",
+  "utc": "2026-12-13T04:04:26.204144+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202107-chart-data.htm",
+  "path": "lab55/raw/2021Q3_chartdata.html.gz",
+  "sha256": "a1e59c153a5a63f781f21d4712113a0bb10e1df491f8b4d613068362f3fe1b68"
+ },
+ {
+  "key": "2021Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202104.htm",
+  "utc": "2026-12-13T04:04:27.733604+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202104.htm",
+  "path": "lab55/raw/2021Q2_report.html.gz",
+  "sha256": "53aac0f20d02fed62baef20aa74dc31a57853193f3056205a32f275d432de38d"
+ },
+ {
+  "key": "2021Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202104-chart-data.htm",
+  "utc": "2026-12-13T04:04:29.244236+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202104-chart-data.htm",
+  "path": "lab55/raw/2021Q2_chartdata.html.gz",
+  "sha256": "e51ced6fd04856d356f19dba0d260d33df1ff274f1dff0c2ecb642ddc4c25a96"
+ },
+ {
+  "key": "2021Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202101.htm",
+  "utc": "2026-12-13T04:04:30.736731+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202101.htm",
+  "path": "lab55/raw/2021Q1_report.html.gz",
+  "sha256": "5b4b5c979f1dc69b0656c688d7953d14ae4379bed1fe94e2fadaad62944478c7"
+ },
+ {
+  "key": "2021Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202101-chart-data.htm",
+  "utc": "2026-12-13T04:04:32.135842+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202101-chart-data.htm",
+  "path": "lab55/raw/2021Q1_chartdata.html.gz",
+  "sha256": "e131947cb1847dfb9a323be38c2f4d161f7e879667fa40e41e6980a8aec38f00"
+ },
+ {
+  "key": "2020Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202010.htm",
+  "path": "lab47/results/raw/2020_report.html",
+  "sha256": "b5b68fc3203bb83a866c9b770e264ac4b8cf3836a1423f0fcd1a6b24e23c6b85"
+ },
+ {
+  "key": "2020Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202010-chart-data.htm",
+  "path": "lab47/results/raw/2020_chart.html",
+  "sha256": "cd2010a572c50c3727eb1892898edf28ce9121a1eee0c5c4691af4bf695063e4"
+ },
+ {
+  "key": "2020Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202007.htm",
+  "utc": "2026-12-13T04:04:33.782523+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202007.htm",
+  "path": "lab55/raw/2020Q3_report.html.gz",
+  "sha256": "daa9dd4230e9f4dd0c9e725c9a97f9de9de432fe5c033e42b4cc3615399184c8"
+ },
+ {
+  "key": "2020Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202007-chart-data.htm",
+  "utc": "2026-12-13T04:04:35.136954+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202007-chart-data.htm",
+  "path": "lab55/raw/2020Q3_chartdata.html.gz",
+  "sha256": "9bcd5aec2a035f7c69dfcf4a1ca56279ac53bd53ab022d864d4e9df380a2dbad"
+ },
+ {
+  "key": "2020Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202004.htm",
+  "utc": "2026-12-13T04:04:36.651718+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202004.htm",
+  "path": "lab55/raw/2020Q2_report.html.gz",
+  "sha256": "5bebb142e172b3c965fa744f48cb826a024cc8a7fe1713c994b5f16d7429dfb1"
+ },
+ {
+  "key": "2020Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202004-chart-data.htm",
+  "utc": "2026-12-13T04:04:37.998383+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202004-chart-data.htm",
+  "path": "lab55/raw/2020Q2_chartdata.html.gz",
+  "sha256": "610a82d75958d2cd025ded370d68a3a6a291a601a0e6fb44f60a30089f5e2f91"
+ },
+ {
+  "key": "2020Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202001.htm",
+  "utc": "2026-12-13T04:04:39.517423+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202001.htm",
+  "path": "lab55/raw/2020Q1_report.html.gz",
+  "sha256": "14c70b9044fb858dde00a64a491c64e3bd0a6ca1f100ab470465303751415540"
+ },
+ {
+  "key": "2020Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202001-chart-data.htm",
+  "utc": "2026-12-13T04:04:40.871041+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-202001-chart-data.htm",
+  "path": "lab55/raw/2020Q1_chartdata.html.gz",
+  "sha256": "9d7f6837c092b1a50f536b2a4bc456996db0ac0bd30323abe36ab277833f898e"
+ },
+ {
+  "key": "2019Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201910.htm",
+  "path": "lab47/results/raw/2019_report.html",
+  "sha256": "d2aefe197c829322630863e814620adea3d0148f273c784e43463d20eec344da"
+ },
+ {
+  "key": "2019Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201910-chart-data.htm",
+  "path": "lab47/results/raw/2019_chart.html",
+  "sha256": "2388cd47bbc4a30d897703bc230a31dc2f743df746950e997f25727bf4e0e02d"
+ },
+ {
+  "key": "2019Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201907.htm",
+  "utc": "2026-12-13T04:04:42.521564+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201907.htm",
+  "path": "lab55/raw/2019Q3_report.html.gz",
+  "sha256": "32e6c1acd15f5fbbde6b2197f6262077bc3b1f2584e6076723edcf6f3814f49f"
+ },
+ {
+  "key": "2019Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201907-chart-data.htm",
+  "utc": "2026-12-13T04:04:43.879276+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201907-chart-data.htm",
+  "path": "lab55/raw/2019Q3_chartdata.html.gz",
+  "sha256": "165833887fea93833207941bc353ff9878ef02749f40ee8c77966e8f7716d5be"
+ },
+ {
+  "key": "2019Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201904.htm",
+  "utc": "2026-12-13T04:04:45.390159+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201904.htm",
+  "path": "lab55/raw/2019Q2_report.html.gz",
+  "sha256": "6b23c74b3a48912e4b8c854762961ce2f4fe30a9b7285675d815e1a859241d6f"
+ },
+ {
+  "key": "2019Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201904-chart-data.htm",
+  "utc": "2026-12-13T04:04:46.736087+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201904-chart-data.htm",
+  "path": "lab55/raw/2019Q2_chartdata.html.gz",
+  "sha256": "9e63ecbbcde25043514cf1eef8358af3967b1d7b1416282456c2354ec834d482"
+ },
+ {
+  "key": "2019Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201901.htm",
+  "utc": "2026-12-13T04:04:48.258104+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201901.htm",
+  "path": "lab55/raw/2019Q1_report.html.gz",
+  "sha256": "189e36077cd18f0a362b78517cdb0a86992e9d602a76b326c0c44630d1b84aa6"
+ },
+ {
+  "key": "2019Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201901-chart-data.htm",
+  "utc": "2026-12-13T04:04:49.607560+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201901-chart-data.htm",
+  "path": "lab55/raw/2019Q1_chartdata.html.gz",
+  "sha256": "3df89a4c322dd955dee765d2d9e9de275d56c6f5c75962b8fad4ecc563d5cea4"
+ },
+ {
+  "key": "2018Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201810.htm",
+  "path": "lab47/results/raw/2018_report.html",
+  "sha256": "d42f6f41cc21051e5800970c27907da7b1dd91045c4cee4bb91eb31efa3ff386"
+ },
+ {
+  "key": "2018Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201810-chart-data.htm",
+  "path": "lab47/results/raw/2018_chart.html",
+  "sha256": "36836b98669ce5de112b6b107debd6805f6b5791198f904354a4ba821d071959"
+ },
+ {
+  "key": "2018Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201807.htm",
+  "utc": "2026-12-13T04:04:51.258735+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201807.htm",
+  "path": "lab55/raw/2018Q3_report.html.gz",
+  "sha256": "ce68b9e792be9feccbcbb97dfc6f9d6e7b457ef9252a8c389cb9e6e2084d3819"
+ },
+ {
+  "key": "2018Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201807-chart-data.htm",
+  "utc": "2026-12-13T04:04:52.607017+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201807-chart-data.htm",
+  "path": "lab55/raw/2018Q3_chartdata.html.gz",
+  "sha256": "0101dea26811103773b86d8a122bb10726f4b122705bd4ed46d6e2f0dcb755fa"
+ },
+ {
+  "key": "2018Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201804.htm",
+  "utc": "2026-12-13T04:04:54.107990+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201804.htm",
+  "path": "lab55/raw/2018Q2_report.html.gz",
+  "sha256": "e03e8f1b2298b423178265e140330a874b7f369d02e91e39dcbf56001fd64104"
+ },
+ {
+  "key": "2018Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201804-chart-data.htm",
+  "utc": "2026-12-13T04:04:55.464319+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201804-chart-data.htm",
+  "path": "lab55/raw/2018Q2_chartdata.html.gz",
+  "sha256": "294003babec5b6e18d24503846b5b33995d93965122a4ffe8a0c9461b3774217"
+ },
+ {
+  "key": "2018Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201802.htm",
+  "utc": "2026-12-13T04:04:56.978285+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201802.htm",
+  "path": "lab55/raw/2018Q1_report.html.gz",
+  "sha256": "9c2ab6de4a851f79431a670574fa72209bdd1d4b862b0f702863266efe10e203"
+ },
+ {
+  "key": "2018Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-201802-chart-data.htm",
+  "utc": "2026-12-13T04:04:58.340168+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/sloos-201802-chart-data.htm",
+  "path": "lab55/raw/2018Q1_chartdata.html.gz",
+  "sha256": "c6ce56ea42081c51c076d08cf8a55b972cca533c8c7ca28ec0c3f2c5e40f9e81"
+ },
+ {
+  "key": "2017Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/201710/default.htm",
+  "path": "lab47/results/raw/2017_report.html",
+  "sha256": "6249f2c25c8ccaf86bc6ac7cf61dea02528204eb024065f3cd0cad0082358b97"
+ },
+ {
+  "key": "2017Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/data/sloos/201710/table1.htm",
+  "path": "lab47/repair/raw/2017_table1.html",
+  "sha256": "609f84c747fda4a0d63f80e7de81891f17c6aa1b7d3a0dfb9590cad8638367d9"
+ },
+ {
+  "key": "2017Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/201708/default.htm",
+  "utc": "2026-12-13T04:05:00.053086+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/201708/default.htm",
+  "path": "lab55/raw/2017Q3_report.html.gz",
+  "sha256": "c287779096d1ad44587e3c71ab74598b282adc74830e81fb190aef958ad9667b"
+ },
+ {
+  "key": "2017Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/201708/chartdata.htm",
+  "utc": "2026-12-13T04:05:01.411883+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/201708/chartdata.htm",
+  "path": "lab55/raw/2017Q3_chartdata.html.gz",
+  "sha256": "e497321b841bd0f158b6c32b1e3e2229d7c2c530219c1ce3aa9a66268990206a"
+ },
+ {
+  "key": "2017Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/data/sloos/201705/default.htm",
+  "utc": "2026-12-13T04:05:02.915607+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/201705/default.htm",
+  "path": "lab55/raw/2017Q2_report.html.gz",
+  "sha256": "02932e3ab642705fb4b5a79da791909bb8d0d8910d0dd02512579e1da393a1e7"
+ },
+ {
+  "key": "2017Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/data/sloos/201705/chartdata.htm",
+  "utc": "2026-12-13T04:05:04.262670+00:00",
+  "final": "https://www.federalreserve.gov/data/sloos/201705/chartdata.htm",
+  "path": "lab55/raw/2017Q2_chartdata.html.gz",
+  "sha256": "be7b2cad6d307e0d68f030631cebbb29d8f961f34da0990ed760f5df5c5224e7"
+ },
+ {
+  "key": "2017Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201702/default.htm",
+  "utc": "2026-12-13T04:05:05.766758+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201702/default.htm",
+  "path": "lab55/raw/2017Q1_report.html.gz",
+  "sha256": "e0cbb7729d877fcc2bae74d69744bdd7fe48ee34338edae5feae8c455aa794c3"
+ },
+ {
+  "key": "2017Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201702/table1.htm",
+  "utc": "2026-12-13T04:05:07.090255+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201702/table1.htm",
+  "path": "lab55/raw/2017Q1_table1.html.gz",
+  "sha256": "1ac29a9b0cf00398348a57376a707ce258b34f380093ed1ca1bc4db7d773fa52"
+ },
+ {
+  "key": "2016Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201611/default.htm",
+  "path": "lab47/results/raw/2016_report.html",
+  "sha256": "944d8ff0a6786cbcea60162bab99bd68dca15d954ccfab3822cdffd18e423306"
+ },
+ {
+  "key": "2016Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201611/table1.htm",
+  "utc": "2026-12-13T04:05:08.534993+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201611/table1.htm",
+  "path": "lab55/raw/2016Q4_table1.html.gz",
+  "sha256": "e881482e022661e5b3cdd80b4590734317bd10e5d0006c6aeafa6cdeb1d9be8d"
+ },
+ {
+  "key": "2016Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201608/default.htm",
+  "utc": "2026-12-13T04:05:10.398778+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201608/default.htm",
+  "path": "lab55/raw/2016Q3_report.html.gz",
+  "sha256": "a0a7200256577cdc215bdaf4e808a6c2ec6392150a5e239cbbeed672faf3625c"
+ },
+ {
+  "key": "2016Q3",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201608/table1.htm",
+  "utc": "2026-12-13T04:05:11.726302+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201608/table1.htm",
+  "path": "lab55/raw/2016Q3_table1.html.gz",
+  "sha256": "d4c34a6deb589b3cd60edf0297fdc7d3bd52c54b34b2cea23d37eae3522acdc3"
+ },
+ {
+  "key": "2016Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201605/default.htm",
+  "utc": "2026-12-13T04:05:13.186651+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201605/default.htm",
+  "path": "lab55/raw/2016Q2_report.html.gz",
+  "sha256": "076a507f10facbab1942f47c756541eedd9c2f7d2d8f26bbb9f675d33a31a374"
+ },
+ {
+  "key": "2016Q2",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201605/table1.htm",
+  "utc": "2026-12-13T04:05:14.514234+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201605/table1.htm",
+  "path": "lab55/raw/2016Q2_table1.html.gz",
+  "sha256": "a8f6b0147fe13cb5a6f0d12d34c9e3971c8e642818cb6873019a3d257a94a100"
+ },
+ {
+  "key": "2016Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201602/default.htm",
+  "utc": "2026-12-13T04:05:16.013879+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201602/default.htm",
+  "path": "lab55/raw/2016Q1_report.html.gz",
+  "sha256": "3fe5374c69d9cf26524d1c9e7c2a5fa7180959013c72d3b99c4866cf93d4bcbc"
+ },
+ {
+  "key": "2016Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201602/table1.htm",
+  "utc": "2026-12-13T04:05:17.346623+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201602/table1.htm",
+  "path": "lab55/raw/2016Q1_table1.html.gz",
+  "sha256": "fa69fc3e4e6622cecf132fb01a0b3f94ab72052fbb0f5acee0cfe23db910f8d4"
+ },
+ {
+  "key": "2015Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201511/default.htm",
+  "path": "lab47/results/raw/2015_report.html",
+  "sha256": "a94e5cb49ec6ae98ac4cb4132560b5922a7bedb8884dd00c87e8ce52857b49b0"
+ },
+ {
+  "key": "2015Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201511/table1.htm",
+  "utc": "2026-12-13T04:05:18.801290+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201511/table1.htm",
+  "path": "lab55/raw/2015Q4_table1.html.gz",
+  "sha256": "a1c9754606a9325706e7bbc9189cffcd25bea782656b5130d290be262b1cba0f"
+ },
+ {
+  "key": "2015Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201508/default.htm",
+  "utc": "2026-12-13T04:05:20.259913+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201508/default.htm",
+  "path": "lab55/raw/2015Q3_report.html.gz",
+  "sha256": "a85f2119d9e8b5db4de0b1e3c4fb591ff163808f95be58b66e18ad22cba0dca9"
+ },
+ {
+  "key": "2015Q3",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201508/table1.htm",
+  "utc": "2026-12-13T04:05:21.585111+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201508/table1.htm",
+  "path": "lab55/raw/2015Q3_table1.html.gz",
+  "sha256": "69c77c63c3b40a4b8a7a84d071677c9ab4451080ad7a0ccdb5c3a112215d9456"
+ },
+ {
+  "key": "2015Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201505/default.htm",
+  "utc": "2026-12-13T04:05:23.016569+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201505/default.htm",
+  "path": "lab55/raw/2015Q2_report.html.gz",
+  "sha256": "85028992e3f77c1331caee74ce513770ad761ff8092ced5d538ef5080ee92438"
+ },
+ {
+  "key": "2015Q2",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201505/table1.htm",
+  "utc": "2026-12-13T04:05:24.346600+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201505/table1.htm",
+  "path": "lab55/raw/2015Q2_table1.html.gz",
+  "sha256": "03f6b95dae3e42599b50dfd27555a6ca997b2582af5abc6b0954cb533b1d900b"
+ },
+ {
+  "key": "2015Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201502/default.htm",
+  "utc": "2026-12-13T04:05:25.828571+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201502/default.htm",
+  "path": "lab55/raw/2015Q1_report.html.gz",
+  "sha256": "5de8a2d995889ef25cdd395080386c369fad2e644a100083eeee9314b1debd74"
+ },
+ {
+  "key": "2014Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201411/default.htm",
+  "path": "lab47/results/raw/2014_report.html",
+  "sha256": "fcb9ce9e9060a1ed883337dd41574a275e3b78a30dcfee2e165bd106e23963ee"
+ },
+ {
+  "key": "2014Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201408/default.htm",
+  "utc": "2026-12-13T04:05:27.171532+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201408/default.htm",
+  "path": "lab55/raw/2014Q3_report.html.gz",
+  "sha256": "ae855cd2f3434a3d93c07720fc4dd53a93f646f90feb6940418d357ec76f7fdf"
+ },
+ {
+  "key": "2014Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201405/default.htm",
+  "utc": "2026-12-13T04:05:28.500375+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201405/default.htm",
+  "path": "lab55/raw/2014Q2_report.html.gz",
+  "sha256": "3776cf8609d23f359f0a59f7be8d1577e3fd937abaa528b87ed65b92daac5e39"
+ },
+ {
+  "key": "2014Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201402/default.htm",
+  "utc": "2026-12-13T04:05:29.824079+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201402/default.htm",
+  "path": "lab55/raw/2014Q1_report.html.gz",
+  "sha256": "d5820911108c59e917d189708d0dcede1fd9b9a04563097166dcded09b9eedb7"
+ },
+ {
+  "key": "2013Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201311/default.htm",
+  "path": "lab47/results/raw/2013_report.html",
+  "sha256": "e73e15006539455f2ba584cd2c829b4f2c8e7b7b919f4a92675ed28ddd51255d"
+ },
+ {
+  "key": "2013Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201311/table1.htm",
+  "utc": "2026-12-13T04:05:31.156388+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201311/table1.htm",
+  "path": "lab55/raw/2013Q4_table1.html.gz",
+  "sha256": "906e32a71eb28b7cd0830b4efb8ae690d963400b866f54e27ffd3f4ad21f570a"
+ },
+ {
+  "key": "2013Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201308/default.htm",
+  "utc": "2026-12-13T04:05:32.599298+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201308/default.htm",
+  "path": "lab55/raw/2013Q3_report.html.gz",
+  "sha256": "6e114537ba5c97709e7e8b5ab2602612073cd99f8ea2618050ab33bdf69f623d"
+ },
+ {
+  "key": "2013Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201305/default.htm",
+  "utc": "2026-12-13T04:05:33.931211+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201305/default.htm",
+  "path": "lab55/raw/2013Q2_report.html.gz",
+  "sha256": "efbfea6cc404e640b0de7aae9be5d5a2efe37092fb259c5d0f39268ba6b81922"
+ },
+ {
+  "key": "2013Q2",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201305/table1.htm",
+  "utc": "2026-12-13T04:05:35.258702+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201305/table1.htm",
+  "path": "lab55/raw/2013Q2_table1.html.gz",
+  "sha256": "b91f7dcec077271bf6448a6a73ae8d23266efae4018ed45daab9732ae0182649"
+ },
+ {
+  "key": "2013Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201302/default.htm",
+  "utc": "2026-12-13T04:05:36.746255+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201302/default.htm",
+  "path": "lab55/raw/2013Q1_report.html.gz",
+  "sha256": "579b619e0443348f35c4f18a630f5a23d8c18189695e3045356586c508583b9b"
+ },
+ {
+  "key": "2013Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201302/table1.htm",
+  "utc": "2026-12-13T04:05:38.066070+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201302/table1.htm",
+  "path": "lab55/raw/2013Q1_table1.html.gz",
+  "sha256": "d006bba79fa9a3c5ad3c5e1a4c87cda17a7a8fb0473b89a0e5a7ad3950a64d0d"
+ },
+ {
+  "key": "2012Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201210/default.htm",
+  "path": "lab47/results/raw/2012_report.html",
+  "sha256": "dba45903f5cccf867abfd1165632e9e27695dcbcea22659a2b6ac90f203b6122"
+ },
+ {
+  "key": "2012Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201210/table1.htm",
+  "utc": "2026-12-13T04:05:39.497233+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201210/table1.htm",
+  "path": "lab55/raw/2012Q4_table1.html.gz",
+  "sha256": "b3c0f7cb456c3183179f415bffd8760ea973da67f07ad44411cc185929d48a8a"
+ },
+ {
+  "key": "2012Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201208/default.htm",
+  "utc": "2026-12-13T04:05:40.976552+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201208/default.htm",
+  "path": "lab55/raw/2012Q3_report.html.gz",
+  "sha256": "b1f287f408a87b2006337d37797ed24c8b3a15f337fafac85ada38c34241ee1f"
+ },
+ {
+  "key": "2012Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201205/default.htm",
+  "utc": "2026-12-13T04:05:42.308459+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201205/default.htm",
+  "path": "lab55/raw/2012Q2_report.html.gz",
+  "sha256": "6254f1da89476b37515850723326194e4482ca4e8492ab0e261d64749e6e136d"
+ },
+ {
+  "key": "2012Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201201/default.htm",
+  "utc": "2026-12-13T04:05:43.640236+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201201/default.htm",
+  "path": "lab55/raw/2012Q1_report.html.gz",
+  "sha256": "88f495298baf5c3656d5dafdfeab507a54b696f788b9aa5e12eae36d5c535c5b"
+ },
+ {
+  "key": "2012Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201201/table1.htm",
+  "utc": "2026-12-13T04:05:44.963024+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201201/table1.htm",
+  "path": "lab55/raw/2012Q1_table1.html.gz",
+  "sha256": "1c30aeb0428a1806c685dc369d099a22a1d055bb9cd0b981ee9165d19af95066"
+ },
+ {
+  "key": "2011Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201111/default.htm",
+  "path": "lab47/results/raw/2011_report.html",
+  "sha256": "788b5a18185c89fd0534fd1d81d94f6a570e9fa47a682b405e2533b64b8645ee"
+ },
+ {
+  "key": "2011Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201108/default.htm",
+  "utc": "2026-12-13T04:05:46.386341+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201108/default.htm",
+  "path": "lab55/raw/2011Q3_report.html.gz",
+  "sha256": "3155f11ba0455f16c9c39352c256fef96082b9adb9caf88408ee6697ab885506"
+ },
+ {
+  "key": "2011Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201104/default.htm",
+  "utc": "2026-12-13T04:05:47.727223+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201104/default.htm",
+  "path": "lab55/raw/2011Q2_report.html.gz",
+  "sha256": "758d882fedacde53e96309d54a1663d2597512225453f25982435d729408364d"
+ },
+ {
+  "key": "2011Q2",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201104/table1.htm",
+  "utc": "2026-12-13T04:05:49.057048+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201104/table1.htm",
+  "path": "lab55/raw/2011Q2_table1.html.gz",
+  "sha256": "bce4fd47d9d5f08a072c9154a053ba0ce3031c0bbcf02c1206c642f342568ef1"
+ },
+ {
+  "key": "2011Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201102/default.htm",
+  "utc": "2026-12-13T04:05:50.497028+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201102/default.htm",
+  "path": "lab55/raw/2011Q1_report.html.gz",
+  "sha256": "7d151c0015764dff45ba8813d02e52d2d0437d926ac0f30a4782b6b088488f19"
+ },
+ {
+  "key": "2011Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201102/table1.htm",
+  "utc": "2026-12-13T04:05:51.825147+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201102/table1.htm",
+  "path": "lab55/raw/2011Q1_table1.html.gz",
+  "sha256": "8d13a9a806a207a6161354a3e0240fe058dc044a57610dbf6ea333738fd6c04b"
+ },
+ {
+  "key": "2010Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201011/default.htm",
+  "path": "lab47/results/raw/2010_report.html",
+  "sha256": "ba59233db7fa1d4fcfdb637b926ac5aa38d8e8379688919d3f5fc61a70a14086"
+ },
+ {
+  "key": "2010Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201011/table1.htm",
+  "utc": "2026-12-13T04:05:53.314173+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201011/table1.htm",
+  "path": "lab55/raw/2010Q4_table1.html.gz",
+  "sha256": "a3f8c6f2e4f5fc8b3c4de9d0128c4d18534107f9d6cd8725ad145ba9b7f48d8e"
+ },
+ {
+  "key": "2010Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201008/default.htm",
+  "utc": "2026-12-13T04:05:54.730779+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201008/default.htm",
+  "path": "lab55/raw/2010Q3_report.html.gz",
+  "sha256": "21ca35a16d052d79b2fce33506075a51d252321e89fb9d514f7383eb99b2b2d3"
+ },
+ {
+  "key": "2010Q3",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/201008/table1.htm",
+  "utc": "2026-12-13T04:05:56.067231+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/snloansurvey/201008/table1.htm",
+  "path": "lab55/raw/2010Q3_table1.html.gz",
+  "sha256": "440c3ddc95826591e26f5e7cfc9c95970889315b9da86f6a21cac367c0559897"
+ },
+ {
+  "key": "2010Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201005/default.htm",
+  "utc": "2026-12-13T04:05:57.728305+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201005/default.htm",
+  "path": "lab55/raw/2010Q2_report.html.gz",
+  "sha256": "de656fd78f1c2238fa99336d7d79016eb00b9dc9d01a2320acafa83e6c9c7f87"
+ },
+ {
+  "key": "2010Q2",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201005/table1.htm",
+  "utc": "2026-12-13T04:05:59.052141+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201005/table1.htm",
+  "path": "lab55/raw/2010Q2_table1.html.gz",
+  "sha256": "37a2cf97deaf065e1f225784e51b59caba56ca54af98a9bc1608ea04e0e1317f"
+ },
+ {
+  "key": "2010Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201002/default.htm",
+  "utc": "2026-12-13T04:06:00.507155+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201002/default.htm",
+  "path": "lab55/raw/2010Q1_report.html.gz",
+  "sha256": "ed4719044ddbbd033d6decc51f833b8dc09b9b02627ee805ba71246b92b10e1f"
+ },
+ {
+  "key": "2010Q1",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201002/table1.htm",
+  "utc": "2026-12-13T04:06:01.824207+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/201002/table1.htm",
+  "path": "lab55/raw/2010Q1_table1.html.gz",
+  "sha256": "42f08a6681777c8d0837dde89584e657a09761d7694ed6bef1acd55ae880a174"
+ },
+ {
+  "key": "2009Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200911/default.htm",
+  "path": "lab47/results/raw/2009_report.html",
+  "sha256": "b850431ba34568d33f12b3425b14e31c56ee34531b6697ea8994c962b7d042cb"
+ },
+ {
+  "key": "2009Q4",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200911/table1.htm",
+  "utc": "2026-12-13T04:06:03.405050+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200911/table1.htm",
+  "path": "lab55/raw/2009Q4_table1.html.gz",
+  "sha256": "eeffeac11546edab3a41d29be8fda5b19fb4cbd9070190015eaf55e524a92c0c"
+ },
+ {
+  "key": "2009Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200908/default.htm",
+  "utc": "2026-12-13T04:06:04.855030+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200908/default.htm",
+  "path": "lab55/raw/2009Q3_report.html.gz",
+  "sha256": "4808403200066cff85b6509bc8ecf042f2a96db9828e6c2a9c98bb565e3a6367"
+ },
+ {
+  "key": "2009Q3",
+  "role": "table1",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200908/table1.htm",
+  "utc": "2026-12-13T04:06:06.182222+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200908/table1.htm",
+  "path": "lab55/raw/2009Q3_table1.html.gz",
+  "sha256": "ed52c5b1a63630a23bfc4ef44195f86730e5f1ae8e86b8f6f0843fb1eedf67b2"
+ },
+ {
+  "key": "2009Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200905/default.htm",
+  "utc": "2026-12-13T04:06:07.647413+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200905/default.htm",
+  "path": "lab55/raw/2009Q2_report.html.gz",
+  "sha256": "1eb15ef0189f87b980567db4d086f2157b714ceb17255bfc646ea5c72c52492e"
+ },
+ {
+  "key": "2009Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200905/chartdata.htm",
+  "utc": "2026-12-13T04:06:08.979222+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200905/chartdata.htm",
+  "path": "lab55/raw/2009Q2_chartdata.html.gz",
+  "sha256": "885c841d26e2d89358323e66c913487b8424a0285ccb4eaae487d765d2f10704"
+ },
+ {
+  "key": "2009Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200902/default.htm",
+  "utc": "2026-12-13T04:06:10.352406+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200902/default.htm",
+  "path": "lab55/raw/2009Q1_report.html.gz",
+  "sha256": "998d0d9a4aef1bfdd6fab48b48eec224796524bed0e9e6491e9f945879840aa0"
+ },
+ {
+  "key": "2009Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200902/chartdata.htm",
+  "utc": "2026-12-13T04:06:11.676465+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200902/chartdata.htm",
+  "path": "lab55/raw/2009Q1_chartdata.html.gz",
+  "sha256": "f7d99845600991b600fa58f799a85d8559874b38971526d433f1aa2c27b3fc3a"
+ },
+ {
+  "key": "2008Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/default.htm",
+  "utc": "2026-12-13T04:06:13.060387+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/default.htm",
+  "path": "lab55/raw/2008Q4_report.html.gz",
+  "sha256": "3c2f018e0a8dc099bc954d9da02b3bb8267c1a6282184f13d26eb79930479b9d"
+ },
+ {
+  "key": "2008Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/chartdata.htm",
+  "utc": "2026-12-13T04:06:14.385712+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200811/chartdata.htm",
+  "path": "lab55/raw/2008Q4_chartdata.html.gz",
+  "sha256": "81aedaeab816e88fffa741cb1591422d0356ebca87f59daf161ecee7352b6eea"
+ },
+ {
+  "key": "2008Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200808/default.htm",
+  "utc": "2026-12-13T04:06:15.764245+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200808/default.htm",
+  "path": "lab55/raw/2008Q3_report.html.gz",
+  "sha256": "f1d255b567640f25629892a6d9a15fef83ac6876451e43380e2169c83a0fe378"
+ },
+ {
+  "key": "2008Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200808/chartdata.htm",
+  "utc": "2026-12-13T04:06:17.099752+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200808/chartdata.htm",
+  "path": "lab55/raw/2008Q3_chartdata.html.gz",
+  "sha256": "f66366473bb64f5bdc95f06d8f78a9d4e1f1add0c7bf232b28e8c7af0d9297b2"
+ },
+ {
+  "key": "2008Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200805/default.htm",
+  "utc": "2026-12-13T04:06:18.503682+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200805/default.htm",
+  "path": "lab55/raw/2008Q2_report.html.gz",
+  "sha256": "06ff5f039302c085147c11057542b9f512f6c7cd03eca59c7f29f4ed2b3796d5"
+ },
+ {
+  "key": "2008Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200805/chartdata.htm",
+  "utc": "2026-12-13T04:06:19.824751+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200805/chartdata.htm",
+  "path": "lab55/raw/2008Q2_chartdata.html.gz",
+  "sha256": "ec3f4ba7bb3fbbc67c5e080e2923a1bd69d744ccf85858a7521105549a6e4e13"
+ },
+ {
+  "key": "2008Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200801/default.htm",
+  "utc": "2026-12-13T04:06:21.192533+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200801/default.htm",
+  "path": "lab55/raw/2008Q1_report.html.gz",
+  "sha256": "edf2f7e274f2ae1ba38f841f92d8d00c06d56f9100b6715654ee877ae5e3a177"
+ },
+ {
+  "key": "2008Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200801/chartdata.htm",
+  "utc": "2026-12-13T04:06:22.520393+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200801/chartdata.htm",
+  "path": "lab55/raw/2008Q1_chartdata.html.gz",
+  "sha256": "7c9cc3d737ea2379287356b0e5a4439c5b2028ab777c2608d6d4c3d517f1212d"
+ },
+ {
+  "key": "2007Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200711/default.htm",
+  "utc": "2026-12-13T04:06:23.893248+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200711/default.htm",
+  "path": "lab55/raw/2007Q4_report.html.gz",
+  "sha256": "5acfa54dbca96a65e82d6434a6086403171c1987dfbee2d6f2e7f0f790419ff1"
+ },
+ {
+  "key": "2007Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200711/chartdata.htm",
+  "utc": "2026-12-13T04:06:25.216487+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200711/chartdata.htm",
+  "path": "lab55/raw/2007Q4_chartdata.html.gz",
+  "sha256": "7938178df834117ca1f4423e802c68d12e9f21b4c578bdab4b487092e9b4974a"
+ },
+ {
+  "key": "2007Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200708/default.htm",
+  "utc": "2026-12-13T04:06:26.596166+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200708/default.htm",
+  "path": "lab55/raw/2007Q3_report.html.gz",
+  "sha256": "d69bfc5ca45454f0d267dac67475025b47289e81167207c600043364150eebcc"
+ },
+ {
+  "key": "2007Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200708/chartdata.htm",
+  "utc": "2026-12-13T04:06:27.926989+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200708/chartdata.htm",
+  "path": "lab55/raw/2007Q3_chartdata.html.gz",
+  "sha256": "f3cbdb0d55e5b8914e6851447aed1dc56d0b0c01c92c9fdc9c9f46c2e134d7cf"
+ },
+ {
+  "key": "2007Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/default.htm",
+  "utc": "2026-12-13T04:06:29.301398+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/default.htm",
+  "path": "lab55/raw/2007Q2_report.html.gz",
+  "sha256": "3903255b4fe87e55f7990d0aa285e266fb9b616a443d762427943aa3ce284c64"
+ },
+ {
+  "key": "2007Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/chartdata.htm",
+  "utc": "2026-12-13T04:06:30.627979+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/chartdata.htm",
+  "path": "lab55/raw/2007Q2_chartdata.html.gz",
+  "sha256": "4dcfe0b1cf2d19bf2eb97e40b940458cd7b1f26e83581077f93f8436047b8df4"
+ },
+ {
+  "key": "2007Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200701/default.htm",
+  "utc": "2026-12-13T04:06:31.996022+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200701/default.htm",
+  "path": "lab55/raw/2007Q1_report.html.gz",
+  "sha256": "0cd5c8c29ab2a48161f57e2eaecda2bde24a238348eb2e1584f83a9a37ca6cbe"
+ },
+ {
+  "key": "2007Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200701/chartdata.htm",
+  "utc": "2026-12-13T04:06:33.323917+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200701/chartdata.htm",
+  "path": "lab55/raw/2007Q1_chartdata.html.gz",
+  "sha256": "1fb9a40008a7234d42ffd792c2c89e0a05e10f66d6420beea695b5257195931a"
+ },
+ {
+  "key": "2006Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200610/default.htm",
+  "utc": "2026-12-13T04:06:34.702512+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200610/default.htm",
+  "path": "lab55/raw/2006Q4_report.html.gz",
+  "sha256": "c4d6cc2d3dab841aa921c24e98e058fe18ba58eb4e820b88ea34ba11c2e24b70"
+ },
+ {
+  "key": "2006Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200610/chartdata.htm",
+  "utc": "2026-12-13T04:06:36.026041+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200610/chartdata.htm",
+  "path": "lab55/raw/2006Q4_chartdata.html.gz",
+  "sha256": "abe06160da2a5513fc7f283e344e52ff0061362fc5db5cfc43e5af51761a981d"
+ },
+ {
+  "key": "2006Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200608/default.htm",
+  "utc": "2026-12-13T04:06:37.374754+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200608/default.htm",
+  "path": "lab55/raw/2006Q3_report.html.gz",
+  "sha256": "86d769cae09b0d0b2a487fbb76d006d703c6251f790d4d67f69226e9232e9c3f"
+ },
+ {
+  "key": "2006Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200608/chartdata.htm",
+  "utc": "2026-12-13T04:06:38.699114+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200608/chartdata.htm",
+  "path": "lab55/raw/2006Q3_chartdata.html.gz",
+  "sha256": "5ccfe48244b6a1804ac6f532ea5a7eeaf17624a8a10075d32beb0389f1201f4d"
+ },
+ {
+  "key": "2006Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200605/default.htm",
+  "utc": "2026-12-13T04:06:40.045971+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200605/default.htm",
+  "path": "lab55/raw/2006Q2_report.html.gz",
+  "sha256": "ede26cff4fb90c1d272cffb976e9028dbdfd54c0630e23721d4be45f8d558bb7"
+ },
+ {
+  "key": "2006Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200605/chartdata.htm",
+  "utc": "2026-12-13T04:06:41.380344+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200605/chartdata.htm",
+  "path": "lab55/raw/2006Q2_chartdata.html.gz",
+  "sha256": "f9b4901cdb9c4e7b74c67b4017b480658eef02efaee8241d55d6f366ece7ae94"
+ },
+ {
+  "key": "2006Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200601/default.htm",
+  "utc": "2026-12-13T04:06:42.736918+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200601/default.htm",
+  "path": "lab55/raw/2006Q1_report.html.gz",
+  "sha256": "edb203992bb4957550f1d6770e47e3a7f96eebf4cfddce56f889dc4592c7b64f"
+ },
+ {
+  "key": "2006Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200601/chartdata.htm",
+  "utc": "2026-12-13T04:06:44.056352+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200601/chartdata.htm",
+  "path": "lab55/raw/2006Q1_chartdata.html.gz",
+  "sha256": "ff1f56c8131556bb7afe65f7bf54a4ac19b6ba394a379499587c93d7236d4505"
+ },
+ {
+  "key": "2005Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200510/default.htm",
+  "utc": "2026-12-13T04:06:45.402508+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200510/default.htm",
+  "path": "lab55/raw/2005Q4_report.html.gz",
+  "sha256": "97b55dfe82a6e89190ccea17feb8a1057e638c15ded91f0aa9b24c5091bbb59f"
+ },
+ {
+  "key": "2005Q4",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200510/chartdata.txt",
+  "utc": "2026-12-13T04:06:46.719679+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200510/chartdata.txt",
+  "error": "AssertionError()"
+ },
+ {
+  "key": "2005Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200508/default.htm",
+  "utc": "2026-12-13T04:06:48.050089+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200508/default.htm",
+  "path": "lab55/raw/2005Q3_report.html.gz",
+  "sha256": "e83c05c99d7410e93209404600c0af4aaf400fbea6edd70ce87413683308fa23"
+ },
+ {
+  "key": "2005Q3",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200508/chartdata.txt",
+  "utc": "2026-12-13T04:06:49.373988+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200508/chartdata.txt",
+  "error": "AssertionError()"
+ },
+ {
+  "key": "2005Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200505/default.htm",
+  "utc": "2026-12-13T04:06:50.690362+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200505/default.htm",
+  "path": "lab55/raw/2005Q2_report.html.gz",
+  "sha256": "5b34c90dd53c5de951f9de973c7715137585445c30ba153941590cb0f468c84c"
+ },
+ {
+  "key": "2005Q2",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200505/chartdata.txt",
+  "utc": "2026-12-13T04:06:52.018135+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200505/chartdata.txt",
+  "error": "AssertionError()"
+ },
+ {
+  "key": "2005Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200501/default.htm",
+  "utc": "2026-12-13T04:06:53.339770+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200501/default.htm",
+  "path": "lab55/raw/2005Q1_report.html.gz",
+  "sha256": "7ea55274269e0240fe8818517ed55309de80eb1e7405457e990f7f87e95190c3"
+ },
+ {
+  "key": "2005Q1",
+  "role": "chartdata",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200501/chartdata.txt",
+  "utc": "2026-12-13T04:06:54.657769+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200501/chartdata.txt",
+  "error": "AssertionError()"
+ },
+ {
+  "key": "2004Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200410/default.htm",
+  "utc": "2026-12-13T04:06:55.986783+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200410/default.htm",
+  "path": "lab55/raw/2004Q4_report.html.gz",
+  "sha256": "487586e19598fb949d65cd44f589c02bc115b314cafd52429b8f53a2b4c60545"
+ },
+ {
+  "key": "2004Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200407/default.htm",
+  "utc": "2026-12-13T04:06:57.318390+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200407/default.htm",
+  "path": "lab55/raw/2004Q3_report.html.gz",
+  "sha256": "e439a4ba9d189e23cd3ad0d62920f935f58ea0be8a0b1932965b96fe7b77afcc"
+ },
+ {
+  "key": "2004Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200405/default.htm",
+  "utc": "2026-12-13T04:06:58.655669+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200405/default.htm",
+  "path": "lab55/raw/2004Q2_report.html.gz",
+  "sha256": "c98bcab4135f93b2df5d78dfa175eebebc8d19242a60ca976b60c273636d2706"
+ },
+ {
+  "key": "2004Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200401/default.htm",
+  "utc": "2026-12-13T04:06:59.984192+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200401/default.htm",
+  "path": "lab55/raw/2004Q1_report.html.gz",
+  "sha256": "41043e26a26976975ee72a167cf5d5e348d8525165cb7eaf1ee09ed6a1e5fb96"
+ },
+ {
+  "key": "2003Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200310/default.htm",
+  "utc": "2026-12-13T04:07:01.310545+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200310/default.htm",
+  "path": "lab55/raw/2003Q4_report.html.gz",
+  "sha256": "9e1f5d2578f0a09654b16a563e0d4a1579da894f393b6fa84ee0eeb20ff40846"
+ },
+ {
+  "key": "2003Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200308/default.htm",
+  "utc": "2026-12-13T04:07:02.642608+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200308/default.htm",
+  "path": "lab55/raw/2003Q3_report.html.gz",
+  "sha256": "c82991d7aa72a1fbf4a132dce769fe0363950257bc49b64e803814f4e5aee805"
+ },
+ {
+  "key": "2003Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200305/default.htm",
+  "utc": "2026-12-13T04:07:03.980578+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200305/default.htm",
+  "path": "lab55/raw/2003Q2_report.html.gz",
+  "sha256": "675dece8eeff031c5a962923a8c5f8c6cc6ad45e663134122f4610658a9053b5"
+ },
+ {
+  "key": "2003Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200301/default.htm",
+  "utc": "2026-12-13T04:07:05.314149+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200301/default.htm",
+  "path": "lab55/raw/2003Q1_report.html.gz",
+  "sha256": "206050b5f35df90e8b55a3ec4d4cbaa59cd05dbef0ee8eca3dc567210b10ed77"
+ },
+ {
+  "key": "2002Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200211/default.htm",
+  "utc": "2026-12-13T04:07:06.653563+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200211/default.htm",
+  "path": "lab55/raw/2002Q4_report.html.gz",
+  "sha256": "648001c63eab6dc11d5cba82efbddc0f8d71e6abd5b3b9285a66116444681987"
+ },
+ {
+  "key": "2002Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200208/default.htm",
+  "utc": "2026-12-13T04:07:07.987156+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200208/default.htm",
+  "path": "lab55/raw/2002Q3_report.html.gz",
+  "sha256": "bc5fc9efa213fe9a7d5ade6e7d1413048fdac915be3a82b09c5aa80da85de1a3"
+ },
+ {
+  "key": "2002Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200205/default.htm",
+  "utc": "2026-12-13T04:07:09.318487+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200205/default.htm",
+  "path": "lab55/raw/2002Q2_report.html.gz",
+  "sha256": "71bae4e402aa8361b1e8c299b10bc378607c7c6f9c9234f68cc4a60051f69305"
+ },
+ {
+  "key": "2002Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200202/default.htm",
+  "utc": "2026-12-13T04:07:10.647273+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200202/default.htm",
+  "path": "lab55/raw/2002Q1_report.html.gz",
+  "sha256": "1c5da3a5e49c9721996d36562aaeb264befedaf79c855059d1279273cc7ac4f7"
+ },
+ {
+  "key": "2001Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200111/default.htm",
+  "utc": "2026-12-13T04:07:11.977792+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200111/default.htm",
+  "path": "lab55/raw/2001Q4_report.html.gz",
+  "sha256": "ca1b4894d44b567c0712d08151f072355f7a0eed9fcb126a8e978502015198dc"
+ },
+ {
+  "key": "2001Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200108/default.htm",
+  "utc": "2026-12-13T04:07:13.299903+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200108/default.htm",
+  "path": "lab55/raw/2001Q3_report.html.gz",
+  "sha256": "bc3168b7a23363f1293f0a1805d32b3dbb9ca0bb3f70b6412b74940df551d935"
+ },
+ {
+  "key": "2001Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200105/default.htm",
+  "utc": "2026-12-13T04:07:14.624807+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200105/default.htm",
+  "path": "lab55/raw/2001Q2_report.html.gz",
+  "sha256": "0e7eb6add096d57920cf489278ff6738012097a7cc046796fcbad0529804c210"
+ },
+ {
+  "key": "2001Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200102/default.htm",
+  "utc": "2026-12-13T04:07:15.960190+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200102/default.htm",
+  "path": "lab55/raw/2001Q1_report.html.gz",
+  "sha256": "8b2a9e1645a55daf81e59f488f6ca1c313134b8c1f59ed561fd6a0a3e582abd8"
+ },
+ {
+  "key": "2000Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200011/default.htm",
+  "utc": "2026-12-13T04:07:17.297100+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200011/default.htm",
+  "path": "lab55/raw/2000Q4_report.html.gz",
+  "sha256": "30bd0049108797ba06d253a6d58c3db6b76522a86feaa3c163b76ab279b30093"
+ },
+ {
+  "key": "2000Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200008/default.htm",
+  "utc": "2026-12-13T04:07:18.631127+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200008/default.htm",
+  "path": "lab55/raw/2000Q3_report.html.gz",
+  "sha256": "782f485390894d9b3baaea74671acf5e9d36496ef89e23aa2deeef64d9339ba4"
+ },
+ {
+  "key": "2000Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200005/default.htm",
+  "utc": "2026-12-13T04:07:19.962674+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200005/default.htm",
+  "path": "lab55/raw/2000Q2_report.html.gz",
+  "sha256": "41a74850b3f2f846b2baff25956004676e19e7a5ce621986e1d7d38221d941e5"
+ },
+ {
+  "key": "2000Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200001/default.htm",
+  "utc": "2026-12-13T04:07:21.290553+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200001/default.htm",
+  "path": "lab55/raw/2000Q1_report.html.gz",
+  "sha256": "4b606eb202ef082542b93dfc428134ca88fac4adbc321099028dea4267861616"
+ },
+ {
+  "key": "1999Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199911/default.htm",
+  "utc": "2026-12-13T04:07:22.615639+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199911/default.htm",
+  "path": "lab55/raw/1999Q4_report.html.gz",
+  "sha256": "ce8b36bfdc1e237e55758d79baf52964f578df845cd95f8c21bbc27a5c4dadb5"
+ },
+ {
+  "key": "1999Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199908/default.htm",
+  "utc": "2026-12-13T04:07:23.940190+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199908/default.htm",
+  "path": "lab55/raw/1999Q3_report.html.gz",
+  "sha256": "261455976feba313b477ed136b04763245f6858dd51e1963ab36ac9fd7fc1805"
+ },
+ {
+  "key": "1999Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199905/default.htm",
+  "utc": "2026-12-13T04:07:25.271792+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199905/default.htm",
+  "path": "lab55/raw/1999Q2_report.html.gz",
+  "sha256": "f0dec8dc4604d19e0f116c1ebd15b951e1c1747b75940e2f8bdda31a417752fa"
+ },
+ {
+  "key": "1999Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199902/default.htm",
+  "utc": "2026-12-13T04:07:26.597206+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199902/default.htm",
+  "path": "lab55/raw/1999Q1_report.html.gz",
+  "sha256": "5b0052122ada40f03b4b69c454f291774e3bc8121dd5262ec5a6ee24bc871216"
+ },
+ {
+  "key": "1998Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199811/default.htm",
+  "utc": "2026-12-13T04:07:27.925996+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199811/default.htm",
+  "path": "lab55/raw/1998Q4_report.html.gz",
+  "sha256": "8af3c4983a5451cfe37e27e48640bab85758a71deca6f64d1fe248b76899844e"
+ },
+ {
+  "key": "1998Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199808/default.htm",
+  "utc": "2026-12-13T04:07:29.260367+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199808/default.htm",
+  "path": "lab55/raw/1998Q3_report.html.gz",
+  "sha256": "f7a3a31144b53334554d0488be6fb2cdee3e9945690d870b3967be1e6874ae31"
+ },
+ {
+  "key": "1998Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199805/default.htm",
+  "utc": "2026-12-13T04:07:30.586146+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199805/default.htm",
+  "path": "lab55/raw/1998Q2_report.html.gz",
+  "sha256": "3863bcf876a357ad3d363a3b726f53331ada20716fe4929d9b17292741327072"
+ },
+ {
+  "key": "1998Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199802/default.htm",
+  "utc": "2026-12-13T04:07:31.916903+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199802/default.htm",
+  "path": "lab55/raw/1998Q1_report.html.gz",
+  "sha256": "6dbe796a2cdef90793470369c4a405b1b69af07fd7b5a3f207351fc31edf8927"
+ },
+ {
+  "key": "1997Q4",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199711/default.htm",
+  "utc": "2026-12-13T04:07:33.253676+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199711/default.htm",
+  "path": "lab55/raw/1997Q4_report.html.gz",
+  "sha256": "1cfdd0e1ba9a5e865f760e74621cb2832f54d6be06a70e48c8d03d359edfaec9"
+ },
+ {
+  "key": "1997Q3",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199708/default.htm",
+  "utc": "2026-12-13T04:07:34.577905+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199708/default.htm",
+  "path": "lab55/raw/1997Q3_report.html.gz",
+  "sha256": "1d84b87064bfe77a5a75b68378a46515166cef685ed1c2f19b8c722be0f289b2"
+ },
+ {
+  "key": "1997Q2",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199705/default.htm",
+  "utc": "2026-12-13T04:07:35.899016+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199705/default.htm",
+  "path": "lab55/raw/1997Q2_report.html.gz",
+  "sha256": "00991a9ebe4486726c40ef56faf1d176eed45234072ad03120edfe76e79085cf"
+ },
+ {
+  "key": "1997Q1",
+  "role": "report",
+  "url": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199701/default.htm",
+  "utc": "2026-12-13T04:07:37.229616+00:00",
+  "final": "https://www.federalreserve.gov/boarddocs/SnLoanSurvey/199701/default.htm",
+  "path": "lab55/raw/1997Q1_report.html.gz",
+  "sha256": "2cea53b19b726e66989898e253164963a911e4c69ca80b048bcf6f5618f0e5a6"
+ },
+ {
+  "key": "2021",
+  "role": "ebp",
+  "url": "https://www.federalreserve.gov/publications/May-2021-accessible-version.htm",
+  "utc": "2026-12-13T04:07:38.553974+00:00",
+  "final": "https://www.federalreserve.gov/publications/May-2021-accessible-version.htm",
+  "path": "lab55/raw/2021_ebp.html.gz",
+  "sha256": "6e6f6498c01724908781518cc2581a976f852b715289e098d0097bb16a6a6dad"
+ },
+ {
+  "key": "2023",
+  "role": "ebp",
+  "url": "https://www.federalreserve.gov/publications/2023-may-financial-stability-report-accessibility-tables.htm",
+  "utc": "2026-12-13T04:07:40.342199+00:00",
+  "final": "https://www.federalreserve.gov/publications/2023-may-financial-stability-report-accessibility-tables.htm",
+  "path": "lab55/raw/2023_ebp.html.gz",
+  "sha256": "bd99e57a50cbdbe6f773e59bb3939a552f8dda09bf70a0287360a10f185f71f6"
+ },
+ {
+  "key": "2025",
+  "role": "ebp",
+  "url": "https://www.federalreserve.gov/publications/2025-financial-stability-report-accessibility-tables.htm",
+  "utc": "2026-12-13T04:07:42.538908+00:00",
+  "final": "https://www.federalreserve.gov/publications/2025-financial-stability-report-accessibility-tables.htm",
+  "path": "lab55/raw/2025_ebp.html.gz",
+  "sha256": "49e8ca019886c8102e028bb4250352394747736b3c7e02bcc348d68726d71354"
+ }
+]

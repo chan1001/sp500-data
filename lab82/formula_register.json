@@ -1,0 +1,151 @@
+{
+  "status": "SOURCE_VERIFIED_SUBSET_ONLY",
+  "entries": [
+    {
+      "ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P07",
+        "P14",
+        "P22",
+        "C06",
+        "C10"
+      ],
+      "path": "tools/pqm_signal_lab_slx01.py",
+      "blob": "6bd1adec1d1de7c4fada29ab8186ce3e5b71f109",
+      "definition": "raw p[-1]/p[0]-1, 6m p[-1]/p[-127]-1, 3m p[-1]/p[-64]-1, 12-1 p[-22]/p[0]-1; multihorizon equal percent-rank; nearhigh price/max 253 prices; absolute50 all horizons positive; rebound if SPY 6m down and 1m up then lowest 6m return among positive 1m names Top30, else SPY. Distinguish cash remainder when fewer than 50 qualify."
+    },
+    {
+      "ids": [
+        "P05",
+        "P06"
+      ],
+      "path": "lab22b/residual.py",
+      "blob": "ddbb077d5fa8e4f3204d0e9cd6c439815e7a3631",
+      "definition": "252 day disjoint train then test. OLS centered train factors and return; e=test-ftest@b, no intercept subtraction; score sum(e)/(sd(e)*sqrt(n)). Industry peer equal-weight leave-one-issuer-out, historical SIC, >=5."
+    },
+    {
+      "ids": [
+        "P04",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P12",
+        "P13",
+        "C01"
+      ],
+      "path": "lab24/path_quality.py",
+      "blob": "6a2797cc693fc76e16ed42dbab5b0df298fe7d29",
+      "definition": "252 log returns: updays fraction >0; diffusion 1-top5 positive/total positive; smooth signed R2; nearhigh log price minus max log price; underwater mean log drawdown; reversal negative 21d sum; skipmonth z[-22]-z[0]. Four rank composite; blend 75/25."
+    },
+    {
+      "ids": [
+        "P23",
+        "C14",
+        "P15",
+        "P05"
+      ],
+      "path": "tools/pqm_signal_lab_sl04b1.py",
+      "blob": "be040960e77643b97d358a9d56f03fe845837973",
+      "definition": "Low beta and low vol select 6 from raw Top30; one_swap condition and eligible outsider exactly as registry. Not global minimum-beta."
+    },
+    {
+      "ids": [
+        "F05",
+        "F10"
+      ],
+      "path": "lab18/normalize.py",
+      "blob": "c93d45e9266e26fa7e88a766157b947e74856976",
+      "definition": "TTM from annual + current YTD - prior YTD; prior TTM from prior annual + prior YTD - older YTD. Margin=current OCF/revenue-prior OCF/revenue, same periods, positive sales; profit=(current income-prior income)/latest annual assets. All filings strictly before cutoff; fiscal timing and same tag gates."
+    },
+    {
+      "ids": [
+        "F04",
+        "F12",
+        "F05",
+        "F10",
+        "C01",
+        "C03"
+      ],
+      "path": "lab19/research.py",
+      "blob": "aace38d167ebbaf4be2b809b6a167c2c8e4e0086",
+      "definition": "cash_assets=(current TTM OCF-prior TTM OCF)/latest annual assets (not level). Per-factor 60% denominator, unique CIK; prior365 stable same pair, retrospective master sensitivity only. Top20 factor, matched raw, 75% raw +25% factor rank; SPY on failed year gate."
+    },
+    {
+      "ids": [
+        "F10",
+        "F11",
+        "F12",
+        "F05",
+        "F06",
+        "F23",
+        "C15"
+      ],
+      "path": "tools/pqm_signal_lab_slx14a.py",
+      "blob": "d38178c68d22539ae892bcc0f964297f65b59f04",
+      "definition": "Annual income/OCF changes divided by average of two assets; margins difference; accrual improvement=(deltaOCF-deltaIncome)/avg assets; improve3 average of income/OCF/margin ranks; bottom quintile veto matched and full."
+    },
+    {
+      "ids": [
+        "P01",
+        "P02",
+        "P05",
+        "F04",
+        "C01",
+        "C02"
+      ],
+      "path": "lab23/fusion.py",
+      "blob": "481af1fb08f0ed83514003b2597bd229fe00dd6e",
+      "definition": "dual equal 12m/6m ranks; raw_res/dual_res 75/25 residual; dual_cash 75/25 cash; fusion 75/12.5/12.5 dual/res/cash; when cash year gate fails 87.5/12.5 dual/res; neutral .5 individual missing if gate passes; voting twice dual top quintile plus residual and cash top quintile. Do not conflate with capital weights."
+    },
+    {
+      "ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A05",
+        "C04"
+      ],
+      "path": "tools/pqm_signal_lab_slx04.py",
+      "blob": "a417566f28a93f00c0d20f13a8a80f839de45646",
+      "definition": "G0=(stock scale 1, floor0, reserve0, cap1); G1=(.9,.1,0,.1); G2=(1,0,.5,.2); G3=(.95,.05,.25,.2); G4=(1,0,.5,1); G5=(.9,.1,.25,.2). Reserve fraction refers to free reserve, cap at transaction."
+    },
+    {
+      "ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A05",
+        "C04"
+      ],
+      "path": "tools/pqm_signal_lab_slx05a.py",
+      "blob": "217976f0a426883ef73672177b904861bdb9d3b8",
+      "definition": "Same G0-G5 tuple definitions; compare same equity budget and actual/synthetic gold path."
+    },
+    {
+      "ids": [
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "C03"
+      ],
+      "path": "lab20/gold.py",
+      "blob": "d847bd240c87ff24e60ccae3c7cda685091e68c0",
+      "definition": "75/25 underlying net NAV capital blend, annual reset after first session return, gross transfer fees. dynamic_always half free reserve, dynamic_vote half if vote; strategic core inside R35 vs totalcore10 67.5/22.5/10 whole portfolio distinct."
+    },
+    {
+      "ids": [
+        "R01",
+        "R02"
+      ],
+      "path": "chan1001/pqm-paper-2026:prep/pqm-live-2027:live2027/EXECUTION_CONTRACT.md",
+      "blob": "d82edb4e066beb0ad062aecc7bdf73927dc54c97",
+      "definition": "Official candidate A3+B3/Top6, LOCK state, SPY MA200 fast exit, monthly stock MA150 and 21d basket volatility, RSI14 new-entry-only >70 veto, unknown defers live candidate vs historical admits; frozen target parity not independent PIT annual picks. Defensive policy contract must reconcile before same-calendar benchmark."
+    }
+  ],
+  "limitations": "Original source read; no independent full-security replay or exhaustive formula review."
+}

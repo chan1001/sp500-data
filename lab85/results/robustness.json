@@ -1,0 +1,158 @@
+{
+  "source_blob": "bdf45f4cbe3670a2a23f2a8081c4eb114f733ddd",
+  "criteria": "Exploratory descriptive robustness, not SLX28 gate. Strict CAGR gain >1e-10, MDD no worse within 1e-10. All 3 scenarios. Late subperiods are seen, not OOS. Four core bases overlap; counts not independent.",
+  "counts": {
+    "interior_non_spy": 320,
+    "all_scenarios_cagr_and_mdd_vs_core": 0,
+    "all_scenarios_cagr_and_mdd_vs_matched_spy": 104,
+    "all_scenarios_sharpe_and_calmar_vs_matched_spy": 32,
+    "all_scenarios_cagr_and_mdd_vs_matched_spy_and_late_subperiods": 11
+  },
+  "strong": [
+    {
+      "base": "LOCK__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.1,
+      "deltaCagr": 0.0025133416118070517,
+      "deltaMdd": 0
+    },
+    {
+      "base": "LOCK__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.2,
+      "deltaCagr": 0.0050653987022515334,
+      "deltaMdd": 0
+    },
+    {
+      "base": "LOCK__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.25,
+      "deltaCagr": 0.0063560488977798535,
+      "deltaMdd": 0
+    },
+    {
+      "base": "LOCK__dynamic_vote",
+      "sleeve": "margin_prior365",
+      "weight": 0.1,
+      "deltaCagr": 0.0024924316789392,
+      "deltaMdd": 0.0048397520654688275
+    },
+    {
+      "base": "LOCK__dynamic_vote",
+      "sleeve": "margin_prior365",
+      "weight": 0.2,
+      "deltaCagr": 0.005029540945421296,
+      "deltaMdd": 0
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.1,
+      "deltaCagr": 0.002520887858766585,
+      "deltaMdd": 0
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.2,
+      "deltaCagr": 0.005078186523983064,
+      "deltaMdd": 0
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__cash",
+      "sleeve": "margin_prior365",
+      "weight": 0.25,
+      "deltaCagr": 0.006370670840158077,
+      "deltaMdd": 0
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__dynamic_vote",
+      "sleeve": "margin_prior365",
+      "weight": 0.1,
+      "deltaCagr": 0.0024975984817499075,
+      "deltaMdd": 0.007692504483836737
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__dynamic_vote",
+      "sleeve": "margin_prior365",
+      "weight": 0.2,
+      "deltaCagr": 0.005038445352286702,
+      "deltaMdd": 0
+    },
+    {
+      "base": "RSI70_candidate_missing_defer__dynamic_vote",
+      "sleeve": "margin_prior365",
+      "weight": 0.25,
+      "deltaCagr": 0.006325123855770887,
+      "deltaMdd": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "sc": "primary",
+      "margin": {
+        "cagr": 0.2296091245401588,
+        "mdd": -0.19614739828426253,
+        "sharpe": 1.0889229466198325,
+        "calmar": 1.1705948003827333
+      },
+      "spy": {
+        "cagr": 0.2245706791878721,
+        "mdd": -0.19614739828426253,
+        "sharpe": 1.0724240141038703,
+        "calmar": 1.1449077640194734
+      },
+      "core": {
+        "cagr": 0.24229560044307563,
+        "mdd": -0.23443712760376956,
+        "sharpe": 1.030342295921572,
+        "calmar": 1.0335205985486564
+      },
+      "early_identical": true
+    },
+    {
+      "sc": "cost30",
+      "margin": {
+        "cagr": 0.22078350090528742,
+        "mdd": -0.1981634910433604,
+        "sharpe": 1.0552703741243707,
+        "calmar": 1.1141482204558937
+      },
+      "spy": {
+        "cagr": 0.21597261105466026,
+        "mdd": -0.1981634910433604,
+        "sharpe": 1.0394124270118075,
+        "calmar": 1.08987084309795
+      },
+      "core": {
+        "cagr": 0.2316714072699353,
+        "mdd": -0.2405504973659056,
+        "sharpe": 0.9946394182060975,
+        "calmar": 0.9630884567140837
+      },
+      "early_identical": true
+    },
+    {
+      "sc": "unresolved_zero",
+      "margin": {
+        "cagr": 0.21895282831225682,
+        "mdd": -0.2318920215932465,
+        "sharpe": 1.0353985229566705,
+        "calmar": 0.9442016452653733
+      },
+      "spy": {
+        "cagr": 0.21449783863377303,
+        "mdd": -0.2318920215932465,
+        "sharpe": 1.021694724957835,
+        "calmar": 0.9249901620592019
+      },
+      "core": {
+        "cagr": 0.2293567202058886,
+        "mdd": -0.2770509633287196,
+        "sharpe": 0.9744849926099451,
+        "calmar": 0.8278502895287102
+      },
+      "early_identical": true
+    }
+  ]
+}

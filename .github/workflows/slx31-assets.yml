@@ -1,0 +1,28 @@
+name: SLX31 asset growth admission (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx31-20261212']
+    paths: ['.github/workflows/slx31-assets.yml']
+permissions:
+  contents: write
+jobs:
+  admission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 pandas==2.2.3 numpy==2.3.5
+          sha256sum -c lab28/frozen.sha
+          bash lab18/run.sh "$RUNNER_TEMP/slx31" prepare
+          PYTHONPATH=tools:lab18 python lab31/assets.py "$RUNNER_TEMP/slx31"
+          sha256sum -c lab28/frozen.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab31/results
+          git commit -m 'Seal asset admission and conditional research results'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx31-20261212

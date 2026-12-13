@@ -1,6 +1,1 @@
-Through SLX148. Read lab148/REPORT.md and PLAN.md. Five historical switches only, no optimization. Next isolate OCF vs same-pool momentum and SPY under identical timing. No formal changes.
-Through SLX145. Read lab145/REPORT.md. A return benchmark B optional. No parameter search. Remaining evidence gap underlying execution and unobserved data.
-Read lab141/REPORT.md first. LOCK transfer weak, only three issuer-years. No threshold search. Preserve A/B and frozen system.
-Through SLX138. Read lab138/REPORT.md. Filter holdings recovered and annual proxy done. Exact daily replay not confirmed. No new thresholds. Keep A/B. Preserve frozen protocol.
-Through SLX135. Read lab135/REPORT.md. No more weights. Core vs OCF20 risk option. Filter still unavailable from inspected data, no new alpha.
-SLX132 → 133. Read lab132/REPORT.md, lab128/REPORT.md. Fixed gold and independent audit done. Only pursue negative filter if full point-in-time factor ranks + stock paths available; no broad data engineering. Keep core vs OCF20. No promotion, frozen rules unchanged.
+Through SLX148 plus same timing controls in lab148/controls.py and controls.json. Read REPORT.md. OCF beats SPY 5/5 but matched momentum only 2/5, both 2023. No promotion, no parameter search. Keep A and observe fixed challenger.

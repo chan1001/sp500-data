@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "series": "BAA10Y",
+      "vintage": "2015-12-30",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAA10Y&vintage_date=2015-12-30&cosd=2015-09-01&coed=2015-12-29",
+      "as_of_utc": "2026-12-13T03:29:28.751253+00:00",
+      "status": "error",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "series": "BAA10Y",
+      "vintage": "2020-03-30",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAA10Y&vintage_date=2020-03-30&cosd=2019-12-01&coed=2020-03-29",
+      "as_of_utc": "2026-12-13T03:29:38.836837+00:00",
+      "status": "error",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "series": "T10Y3M",
+      "vintage": "2015-12-30",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=T10Y3M&vintage_date=2015-12-30&cosd=2015-09-01&coed=2015-12-29",
+      "as_of_utc": "2026-12-13T03:29:48.875284+00:00",
+      "status": "error",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "series": "T10Y3M",
+      "vintage": "2020-03-30",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=T10Y3M&vintage_date=2020-03-30&cosd=2019-12-01&coed=2020-03-29",
+      "as_of_utc": "2026-12-13T03:29:58.912209+00:00",
+      "status": "error",
+      "error": "TimeoutError('The read operation timed out')"
+    }
+  ],
+  "scope": "vintage endpoint only; no full calendar certification, no returns, no strategy change"
+}

@@ -1,0 +1,150 @@
+{
+  "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/VH6GVH",
+  "utc": "2026-12-13T04:31:50.124950+00:00",
+  "status": "metadata_only",
+  "sha256": "a32f7eaef6df4fcfe2b34a53de4b968f5a4fe4fdc4250cc88b717be76ec0ad60",
+  "bytes": 16391,
+  "doi": "https://doi.org/10.7910/DVN/VH6GVH",
+  "version": "430.0",
+  "release": "2026-05-21T03:52:13Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "uri": "http://creativecommons.org/licenses/by/4.0",
+    "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+  },
+  "terms": null,
+  "fileAccessRequest": false,
+  "files": [
+    {
+      "label": "lit_deriv.zip",
+      "id": 13148297,
+      "filename": "lit_deriv.zip",
+      "size": 270070294,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "e05da2381c57bc85e10b444e3ebf99fd"
+      },
+      "description": "Derivative table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_footnotes.zip",
+      "id": 13148300,
+      "filename": "lit_footnotes.zip",
+      "size": 812198396,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "6d1a9a9bd20e95fb338992e9dab17a22"
+      },
+      "description": "Footnote table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_header.zip",
+      "id": 13148284,
+      "filename": "lit_header.zip",
+      "size": 815344677,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "6b6d78176b81236e1ddae39ff81c0757"
+      },
+      "description": "Header metadata table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_nonderiv.zip",
+      "id": 13148294,
+      "filename": "lit_nonderiv.zip",
+      "size": 482893509,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "3a58202a83f6d0bcf297853a9c438f3b"
+      },
+      "description": "Non-derivative table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_panel.zip",
+      "id": 13148305,
+      "filename": "lit_panel.zip",
+      "size": 445235314,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "d1bc518ff455060e3f6bbc6bbc85f0f0"
+      },
+      "description": "Final merged panel table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_reportingowner.zip",
+      "id": 13148287,
+      "filename": "lit_reportingowner.zip",
+      "size": 414084508,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "de4ab97a117d61ec320ab67581ea7038"
+      },
+      "description": "Reporting owner table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_signatures.zip",
+      "id": 13148303,
+      "filename": "lit_signatures.zip",
+      "size": 272249856,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "a937ca49c0d4d6ca7f35da5cfb3f4d48"
+      },
+      "description": "Signature table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "lit_submission.zip",
+      "id": 13148285,
+      "filename": "lit_submission.zip",
+      "size": 887601633,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "79045477a390a95cc5b5749f5a82df59"
+      },
+      "description": "Submission table",
+      "contentType": "application/zip"
+    },
+    {
+      "label": "panel_dataset.do",
+      "id": 7082854,
+      "filename": "panel_dataset.do",
+      "size": 9070,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "9baa1616711d153c7abcaa9340afb1e7"
+      },
+      "description": "STATA code for creating panel dataset",
+      "contentType": "application/x-stata-syntax"
+    },
+    {
+      "label": "panel_dataset.py",
+      "id": 7082855,
+      "filename": "panel_dataset.py",
+      "size": 19439,
+      "restricted": false,
+      "checksum": {
+        "type": "MD5",
+        "value": "670819266575828376fc9c19ce123d0a"
+      },
+      "description": "Python code for creating panel dataset",
+      "contentType": "text/x-python"
+    }
+  ],
+  "total_bytes": 4399706696
+}

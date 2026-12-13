@@ -1,0 +1,1 @@
+Reproduce SLX184 static paths. Compare F, A, 80% A plus 20% matched momentum, margin, SPY or idle zero yield. Same January resets. Attribute on A peak to trough windows (all nonoverlapping declines at least 5%, descriptive), own MDD and calendar years. Drop each year, chain remaining daily returns. Three existing scenarios. No optimizing. Check long F/A differential separately.

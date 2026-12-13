@@ -1,0 +1,660 @@
+{
+ "header": {
+  "source": "https://dataverse.harvard.edu/api/access/datafile/13148284",
+  "utc": "2026-12-13T05:56:17.251742+00:00",
+  "status": "verified",
+  "http": 200,
+  "bytes": 815344677,
+  "md5": "6b6d78176b81236e1ddae39ff81c0757",
+  "sha256": "636bff68127a58ba2e5d5eb6be656b9fd6499b3b7b975667d1f416435eb138fc",
+  "members": [
+   [
+    "lit_header.csv",
+    5023995951,
+    587733892
+   ],
+   [
+    "lit_header_errors.csv",
+    41258,
+    2190281361
+   ]
+  ],
+  "columns": [
+   "URL",
+   "acceptanceDatetime",
+   "accessionNumber",
+   "type",
+   "publicDocumentCount",
+   "period",
+   "filingDate",
+   "dateOfFilingDateChange",
+   "sros",
+   "companyName",
+   "companyCik",
+   "companyRelationship",
+   "companySic",
+   "companyStateOfIncorporation",
+   "companyFiscalYearend",
+   "ownerName",
+   "ownerCik",
+   "ownerSic",
+   "ownerStateOfIncorporation",
+   "ownerFiscalYearEnd",
+   "ownerFormType",
+   "ownerAct",
+   "ownerFileNumber",
+   "ownerFilmNumber",
+   "ownerBusinessStreet1",
+   "ownerBusinessStreet2",
+   "ownerBusinessCity",
+   "ownerBusinessState",
+   "ownerBusinessZip",
+   "ownerBusinessPhone",
+   "ownerMailingStreet1",
+   "ownerMailingStreet2",
+   "ownerMailingCity",
+   "ownerMailingState",
+   "ownerMailingZip",
+   "issuerName",
+   "issuerCik",
+   "issuerSic",
+   "issuerIRSNumber",
+   "issuerStateOfIncorporation",
+   "issuerFiscalYearend",
+   "issuerBusinessStreet1",
+   "issuerBusinessStreet2",
+   "issuerBusinessCity",
+   "issuerBusinessState",
+   "issuerBusinessZip",
+   "issuerBusinessPhone",
+   "issuerMailingStreet1",
+   "issuerMailingStreet2",
+   "issuerMailingCity",
+   "issuerMailingState",
+   "issuerMailingZip",
+   "issuerFormerName",
+   "issuerFormerDate",
+   "subjectName",
+   "subjectCik",
+   "subjectSic",
+   "subjectIRSNumber",
+   "subjectStateOfIncorporation",
+   "subjectFiscalYearend",
+   "subjectFormType",
+   "subjectAct",
+   "subjectFileNumber",
+   "subjectFilmNumber",
+   "subjectBusinessStreet1",
+   "subjectBusinessStreet2",
+   "subjectBusinessCity",
+   "subjectBusinessState",
+   "subjectBusinessZip",
+   "subjectBusinessPhone",
+   "subjectMailingStreet1",
+   "subjectMailingStreet2",
+   "subjectMailingCity",
+   "subjectMailingState",
+   "subjectMailingZip",
+   "subjectFormerName",
+   "subjectFormerDate"
+  ],
+  "sep": ",",
+  "member": "lit_header.csv"
+ },
+ "submission": {
+  "source": "https://dataverse.harvard.edu/api/access/datafile/13148285",
+  "utc": "2026-12-13T05:56:35.546142+00:00",
+  "status": "verified",
+  "http": 200,
+  "bytes": 887601633,
+  "md5": "79045477a390a95cc5b5749f5a82df59",
+  "sha256": "84a9a5e3830af113806d80cb79758d014f1b4acbc6c94f3bb797baf667c12897",
+  "members": [
+   [
+    "lit_submission.csv",
+    5541606168,
+    2677569533
+   ],
+   [
+    "lit_submission_errors.csv",
+    26552,
+    3752698933
+   ]
+  ],
+  "columns": [
+   "URL",
+   "acceptanceDatetime",
+   "accessionNumber",
+   "filerCik",
+   "type",
+   "publicDocumentCount",
+   "period",
+   "filingDate",
+   "dateOfFilingDateChange",
+   "ownerName",
+   "ownerCik",
+   "ownerSic",
+   "ownerStateOfIncorporation",
+   "ownerFiscalYearEnd",
+   "ownerFormType",
+   "ownerAct",
+   "ownerFileNumber",
+   "ownerFilmNumber",
+   "ownerBusinessStreet1",
+   "ownerBusinessStreet2",
+   "ownerBusinessCity",
+   "ownerBusinessState",
+   "ownerBusinessZip",
+   "ownerBusinessPhone",
+   "ownerMailingStreet1",
+   "ownerMailingStreet2",
+   "ownerMailingCity",
+   "ownerMailingState",
+   "ownerMailingZip",
+   "issuerConformedName",
+   "issuerCIK",
+   "issuerSic",
+   "issuerIRSNumber",
+   "issuerStateOfIncorporation",
+   "issuerFiscalYearend",
+   "issuerBusinessStreet1",
+   "issuerBusinessStreet2",
+   "issuerBusinessCity",
+   "issuerBusinessState",
+   "issuerBusinessZip",
+   "issuerBusinessPhone",
+   "issuerMailingStreet1",
+   "issuerMailingStreet2",
+   "issuerMailingCity",
+   "issuerMailingState",
+   "issuerMailingZip",
+   "issuerFormerName",
+   "issuerFormerDate",
+   "schemaVersion",
+   "documentType",
+   "periodOfReport",
+   "dateOfOriginalSubmission",
+   "notSubjectToSection16",
+   "issuerCik",
+   "issuerName",
+   "issuerTradingSymbol",
+   "remarks"
+  ],
+  "sep": ",",
+  "member": "lit_submission.csv"
+ },
+ "reportingowner": {
+  "source": "https://dataverse.harvard.edu/api/access/datafile/13148287",
+  "utc": "2026-12-13T05:56:53.603050+00:00",
+  "status": "verified",
+  "http": 200,
+  "bytes": 414084508,
+  "md5": "de4ab97a117d61ec320ab67581ea7038",
+  "sha256": "4474992f5f2986a8dee0406f87cd22fb6f1c4ab76e6e8dbb0c0478c3f29c3108",
+  "members": [
+   [
+    "lit_reportingowner.csv",
+    2855749016,
+    3397743556
+   ],
+   [
+    "lit_reportingowner_errors.csv",
+    26552,
+    2090209370
+   ]
+  ],
+  "columns": [
+   "URL",
+   "accessionNumber",
+   "filingDate",
+   "filerCik",
+   "rptOwnerCik",
+   "rptOwnerName",
+   "rptOwnerStreet1",
+   "rptOwnerStreet2",
+   "rptOwnerCity",
+   "rptOwnerState",
+   "rptOwnerZipCode",
+   "rptOwnerStateDescription",
+   "isDirector",
+   "isOfficer",
+   "isTenPercentOwner",
+   "isOther",
+   "officerTitle",
+   "otherText"
+  ],
+  "sep": ",",
+  "member": "lit_reportingowner.csv"
+ },
+ "nonderiv": {
+  "source": "https://dataverse.harvard.edu/api/access/datafile/13148294",
+  "utc": "2026-12-13T05:57:03.887400+00:00",
+  "status": "verified",
+  "http": 200,
+  "bytes": 482893509,
+  "md5": "3a58202a83f6d0bcf297853a9c438f3b",
+  "sha256": "7fb28139059f7a259ff2e57343aaebdd256ac2e6b83bb518d516d53f809e2ae4",
+  "members": [
+   [
+    "lit_nonderiv.csv",
+    5029208653,
+    2132717937
+   ],
+   [
+    "lit_nonderiv_errors.csv",
+    26552,
+    943642105
+   ]
+  ],
+  "columns": [
+   "URL",
+   "accessionNumber",
+   "filingDate",
+   "filerCik",
+   "transactionType",
+   "tableRow",
+   "securityTitle",
+   "securityTitleFn",
+   "transactionDate",
+   "transactionDateFn",
+   "deemedExecutionDate",
+   "deemedExecutionDateFn",
+   "transactionFormType",
+   "transactionCode",
+   "equitySwapInvolved",
+   "transactionCodeFn",
+   "transactionTimeliness",
+   "transactionTimelinessFn",
+   "transactionShares",
+   "transactionSharesFn",
+   "transactionPricePerShare",
+   "transactionPricePerShareFn",
+   "transactionAcquiredDisposedCode",
+   "transactionAcquiredDisposedCdFn",
+   "sharesOwnedFollowingTransaction",
+   "sharesOwnedFolwngTransactionFn",
+   "valueOwnedFollowingTransaction",
+   "valueOwnedFolwngTransactionFn",
+   "directOrIndirectOwnership",
+   "directOrIndirectOwnershipFn",
+   "natureOfOwnership",
+   "natureOfOwnershipFn"
+  ],
+  "sep": ",",
+  "member": "lit_nonderiv.csv"
+ },
+ "footnotes": {
+  "source": "https://dataverse.harvard.edu/api/access/datafile/13148300",
+  "utc": "2026-12-13T05:57:16.106391+00:00",
+  "status": "verified",
+  "http": 200,
+  "bytes": 812198396,
+  "md5": "6d1a9a9bd20e95fb338992e9dab17a22",
+  "sha256": "71e13a4b5cb6ee175a2a26eb4708142e24bdbe2c3662e6d6fd0ab84ae71e32dc",
+  "members": [
+   [
+    "lit_footnotes.csv",
+    7900449464,
+    2670311319
+   ],
+   [
+    "lit_footnotes_errors.csv",
+    26552,
+    421595901
+   ]
+  ],
+  "columns": [
+   "URL",
+   "accessionNumber",
+   "filingDate",
+   "filerCik",
+   "id",
+   "content"
+  ],
+  "sep": ",",
+  "member": "lit_footnotes.csv"
+ },
+ "TZM1QT": {
+  "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/TZM1QT",
+  "utc": "2026-12-13T05:57:33.710504+00:00",
+  "status": "metadata",
+  "http": 200,
+  "bytes": 22555,
+  "md5": "8554406eb9ebb6c98253b34d7bd62139",
+  "sha256": "93b1adeaa23215c7ba456274f860392fed9cbefe88a8ea8d4564b190238ed9f9",
+  "version": [
+   256,
+   0
+  ],
+  "release": "2026-05-21T03:12:56Z",
+  "license": {
+   "name": "CC BY 4.0",
+   "uri": "http://creativecommons.org/licenses/by/4.0",
+   "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+  },
+  "files": [
+   [
+    "hr_panel_2013.zip",
+    false,
+    90277591,
+    10237100,
+    {
+     "type": "MD5",
+     "value": "6fcf49eebd4ad4effd4d6a296719ecc7"
+    }
+   ],
+   [
+    "hr_panel_2014.zip",
+    false,
+    126646425,
+    10237098,
+    {
+     "type": "MD5",
+     "value": "f3c1dea00f1c5bc0eddde3a3cfa44721"
+    }
+   ],
+   [
+    "hr_panel_2015.zip",
+    false,
+    131779307,
+    10237103,
+    {
+     "type": "MD5",
+     "value": "b38fbe3f1d5f345d20adf0f7633fe86a"
+    }
+   ],
+   [
+    "hr_panel_2016.zip",
+    false,
+    134645408,
+    10237105,
+    {
+     "type": "MD5",
+     "value": "74040f2f24a93aa18e967e2eb97e1527"
+    }
+   ],
+   [
+    "hr_panel_2017.zip",
+    false,
+    140272837,
+    10237101,
+    {
+     "type": "MD5",
+     "value": "f7577e8714347298ec843253061b44ff"
+    }
+   ],
+   [
+    "hr_panel_2018.zip",
+    false,
+    154272222,
+    10237096,
+    {
+     "type": "MD5",
+     "value": "6fda0f91ea831c84b131af0b9dd4306b"
+    }
+   ],
+   [
+    "hr_panel_2019.zip",
+    false,
+    157811017,
+    10237106,
+    {
+     "type": "MD5",
+     "value": "99d622cb6ac04f0ee7211d218aaf22e1"
+    }
+   ],
+   [
+    "hr_panel_2020.zip",
+    false,
+    163189130,
+    10237097,
+    {
+     "type": "MD5",
+     "value": "593b6cfb0e8a383a2c0b7e95c4175da4"
+    }
+   ],
+   [
+    "hr_panel_2021.zip",
+    false,
+    191970038,
+    10237107,
+    {
+     "type": "MD5",
+     "value": "fa09425883cc4c106a4d441716ce0dc6"
+    }
+   ],
+   [
+    "hr_panel_2022.zip",
+    false,
+    205162981,
+    10237104,
+    {
+     "type": "MD5",
+     "value": "bc6f7f8ae40556f16f89b705a97f31a9"
+    }
+   ],
+   [
+    "hr_panel_2023.zip",
+    false,
+    222099625,
+    10237099,
+    {
+     "type": "MD5",
+     "value": "bf2bb8a6ea1f290dcb7a03442e425800"
+    }
+   ],
+   [
+    "hr_panel_2024.zip",
+    false,
+    55055156,
+    10237102,
+    {
+     "type": "MD5",
+     "value": "f3f57708769628ff20bba19c43449e5b"
+    }
+   ],
+   [
+    "lhr_coverpage.zip",
+    false,
+    18147760,
+    13148282,
+    {
+     "type": "MD5",
+     "value": "cad1d33b797f068700490251a627a48e"
+    }
+   ],
+   [
+    "lhr_header.zip",
+    false,
+    49675803,
+    13148283,
+    {
+     "type": "MD5",
+     "value": "6a492ca706a68bcdf6f7c73750486817"
+    }
+   ],
+   [
+    "lhr_infotable.zip",
+    false,
+    2649160285,
+    13148286,
+    {
+     "type": "MD5",
+     "value": "9efbf9a553b07eaa9c98897a4c381c1a"
+    }
+   ],
+   [
+    "lhr_othermanager2.zip",
+    false,
+    2705056,
+    13148289,
+    {
+     "type": "MD5",
+     "value": "b60ac060887379d120d7c8d0fe3ef3ad"
+    }
+   ],
+   [
+    "lhr_othermanager.zip",
+    false,
+    3031087,
+    13148288,
+    {
+     "type": "MD5",
+     "value": "2e35c9b1837dadfe3fccc531c0db4c1c"
+    }
+   ],
+   [
+    "lhr_signature.zip",
+    false,
+    11757538,
+    13148290,
+    {
+     "type": "MD5",
+     "value": "6d3ea83d55d180a21b478b8268b1f3ef"
+    }
+   ],
+   [
+    "lhr_submission.zip",
+    false,
+    3615133,
+    13148291,
+    {
+     "type": "MD5",
+     "value": "a215eeae406d7f0237e9f5c681c2ff23"
+    }
+   ],
+   [
+    "lhr_summarypage.zip",
+    false,
+    3763278,
+    13148292,
+    {
+     "type": "MD5",
+     "value": "48ae4bc41c4f576e4bafe2beef1fbbc7"
+    }
+   ]
+  ]
+ },
+ "SHB2EC": {
+  "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/SHB2EC",
+  "utc": "2026-12-13T05:57:35.281945+00:00",
+  "status": "metadata",
+  "http": 200,
+  "bytes": 11740,
+  "md5": "0d79ab45664fc3d9d20e6764193b603a",
+  "sha256": "73a4b25662d680d0e18b7b4452bb5ad0491e13210979cae0b139ab20f2aa31e5",
+  "version": [
+   405,
+   0
+  ],
+  "release": "2026-06-18T04:08:13Z",
+  "license": {
+   "name": "CC BY 4.0",
+   "uri": "http://creativecommons.org/licenses/by/4.0",
+   "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+  },
+  "files": [
+   [
+    "lbh_blockholders.zip",
+    false,
+    184813545,
+    13148293,
+    {
+     "type": "MD5",
+     "value": "7be4428dedec9ae18dd6bca28f7fa9c3"
+    }
+   ],
+   [
+    "lbh_institutional.zip",
+    false,
+    49717892,
+    13148295,
+    {
+     "type": "MD5",
+     "value": "54bb192427f48dc928e30cec6c655874"
+    }
+   ],
+   [
+    "lbh_proxies.zip",
+    false,
+    3060939,
+    13148296,
+    {
+     "type": "MD5",
+     "value": "81c0f59a8ad1192d7aa2642fc44455b8"
+    }
+   ]
+  ]
+ },
+ "WACGV5": {
+  "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/WACGV5",
+  "utc": "2026-12-13T05:57:37.235540+00:00",
+  "status": "metadata",
+  "http": 200,
+  "bytes": 14544,
+  "md5": "9d4ca472bf641df37e3d863dc6b4599d",
+  "sha256": "b8d096c4f8e800e1e73b1b78308a5e1fa318877f997fd78261cd853243a6c0be",
+  "version": [
+   407,
+   0
+  ],
+  "release": "2026-06-18T04:10:30Z",
+  "license": {
+   "name": "CC BY 4.0",
+   "uri": "http://creativecommons.org/licenses/by/4.0",
+   "iconUri": "https://licensebuttons.net/l/by/4.0/88x31.png"
+  },
+  "files": [
+   [
+    "lcf_annual.zip",
+    false,
+    25947476,
+    13148299,
+    {
+     "type": "MD5",
+     "value": "3b8ee5713607aa4d256dd1f6ee12dab5"
+    }
+   ],
+   [
+    "lcf_complete.zip",
+    false,
+    264154882,
+    13148304,
+    {
+     "type": "MD5",
+     "value": "1c6e2fa408a723b64220f065fb004dd2"
+    }
+   ],
+   [
+    "lcf_current.zip",
+    false,
+    133621681,
+    13148298,
+    {
+     "type": "MD5",
+     "value": "1de4b6f9789378465bad41fd7c3ab809"
+    }
+   ],
+   [
+    "lcf_proxy.zip",
+    false,
+    29546032,
+    13148302,
+    {
+     "type": "MD5",
+     "value": "65c9348abd56173baf3e7a64ac21d7f6"
+    }
+   ],
+   [
+    "lcf_quarterly.zip",
+    false,
+    70601272,
+    13148301,
+    {
+     "type": "MD5",
+     "value": "61df3bae1710041099e3134792501626"
+    }
+   ]
+  ]
+ }
+}

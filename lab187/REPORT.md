@@ -1,0 +1,9 @@
+# SLX185–187 | Closing the factor screen
+
+Run node lab187/run.cjs from root. Core JS executed on decoded archived inputs, Node disk wrapper not independently run. Through 2025-12-31. Exploratory, previously seen research proxies only. No production changes.
+
+185 Reproduced SLX184 F, A and static paired CAGR/MDD in all three scenarios within 4e-13 percentage points. Order F, A, 80% A plus 20% of margin_mom_prior365, margin_prior365, SPY or idle cash respectively. Start A, rebalance after first session each January. Target weights drift. Zero yield is diagnostic only. Full and long arrays contain annualized growth (252), MDD, peak, trough, cumulative return in percent. Annual arrays contain calendar return and within-year MDD.
+
+186 Episodes use A peaks to deepest trough before recovery or end, declines >=5%, include underwater spans across years. Results store dates then matched returns. Margin loses less than A and momentum in 11/11, SPY in 4/11 and idle in 2/11 across scenarios. Same-window advantage over momentum ranges 0.047–1.763 pp primary. Not independent trials or matched market beta. 2024-07-10 to 08-05 margin improves on A by 1.675 pp, SPY by 1.50 pp vs A. Each portfolio's own MDD can differ in timing.
+
+187 Omit arrays drop 2022 through 2025 one at a time and chain retained returns, no refit. Margin beats paired momentum CAGR all four primary omissions, A only without 2024. Long F and A cover 2011–25. Edge lists annual A/F log pp. Post hoc removing 2025, 2020 and 2019 leaves −1.39 log pp cumulative primary, a concentration diagnostic not a forecast. Unresolved_zero reverses A's MDD advantage. Stop in-sample search. A is a challenger only. Independent audit of dated gold votes, investable prices and missing executions before any promotion. Keep margin for prospective comparison only.

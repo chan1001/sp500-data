@@ -1,0 +1,77 @@
+{
+  "by": {
+    "2018": {
+      "rows_per_event": 3.2454212454212454,
+      "matched_event_share": 0.029304029304029304,
+      "matched_record_share": 0.015237020316027089,
+      "matched_issuer_share_of_directory": 0.016355140186915886,
+      "issuer_effective_equal_event_weights": 4.266666666666667,
+      "illustrative_mde_issuer_equal": 1.0590564533718547,
+      "illustrative_mde_issuer_weighted": 1.356512417009148,
+      "sector_hc_event_share": 0.8125,
+      "top10_event_row_share": 0.36455981941309257
+    },
+    "2024": {
+      "rows_per_event": 2.880434782608696,
+      "matched_event_share": 0.041304347826086954,
+      "matched_record_share": 0.07169811320754717,
+      "matched_issuer_share_of_directory": 0.018907563025210083,
+      "issuer_effective_equal_event_weights": 6.5636363636363635,
+      "illustrative_mde_issuer_equal": 0.934,
+      "illustrative_mde_issuer_weighted": 1.0936941137285288,
+      "sector_hc_event_share": 0.8421052631578947,
+      "top10_event_row_share": 0.2550943396226415
+    }
+  },
+  "overlap_cik": [
+    "0000885725"
+  ],
+  "source_links": {
+    "mcCain": {
+      "event_ids": [
+        "81281",
+        "81438",
+        "81313",
+        "81312",
+        "81392"
+      ],
+      "records": 75,
+      "explicit_named_in_archived_text": true,
+      "unresolved_request_foods": "81325"
+    },
+    "brucePac": {
+      "event_ids": [
+        "95554",
+        "95592"
+      ],
+      "records": 21,
+      "requires_original_notice": true
+    },
+    "treehouse": {
+      "event_id": "95578",
+      "records": 65,
+      "notice_to_report_days": 47,
+      "expansion_to_report_days": 43
+    },
+    "aroa": {
+      "posted_to_report_days": 12,
+      "report_to_init_days": 13,
+      "posted_to_init_days": 25
+    }
+  },
+  "identity_rows_selected": [
+    "2018,COST,True,1,1993-10-22,,True,True,0000909832,True,True,BBG000F6H8W8,2018-06-30",
+    "2018,KR,True,1,1970-01-02,,True,True,0000056873,True,True,BBG000BMY992,2018-06-30",
+    "2018,SYY,True,1,1986-12-18,,True,True,0000096021,True,True,BBG000BTVJ25,2018-06-30",
+    "2018,TGT,True,1,1976-12-09,,True,True,0000027419,True,True,BBG000H8TVT2,2018-06-30",
+    "2018,WMT,True,1,1982-08-19,,True,True,0000104169,True,True,BBG000BWXBC2,2018-06-30",
+    "2024,COST,True,1,1993-10-22,,True,True,0000909832,True,True,BBG000F6H8W8,2024-06-30",
+    "2024,KR,True,1,1970-01-02,,True,True,0000056873,True,True,BBG000BMY992,2024-06-30",
+    "2024,SYY,True,1,1986-12-18,,True,True,0000096021,True,True,BBG000BTVJ25,2024-06-30",
+    "2024,TGT,True,1,1976-12-09,,True,True,0000027419,True,True,BBG000H8TVT2,2024-06-30",
+    "2024,WMT,True,1,1982-08-19,,True,True,0000104169,True,True,BBG000BWXBC2,2024-06-30"
+  ],
+  "independent_n": null,
+  "returns": 0,
+  "new_alpha": 0
+}

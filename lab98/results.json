@@ -1,0 +1,39 @@
+{
+  "stage": "SLX98",
+  "scope": "source desk audit; not quantitative admission",
+  "registry": {
+    "sha": "354144a40b7316e6e0bcfa0194059f43465f7a8d",
+    "count": 97,
+    "keyword_hits": [],
+    "exhaustive": false
+  },
+  "patent": {
+    "document": "US20180052488A1",
+    "filing": "2016-08-22",
+    "publication": "2018-02-22",
+    "lag_days": 549,
+    "source": "Google Patents transcription, original USPTO XML not downloaded",
+    "decision": "PILOT_PRIORITY_NOT_ADMITTED"
+  },
+  "contract": {
+    "date": "2018-11-14",
+    "id": "N00019-17-C-0001",
+    "ceiling": 22712874822,
+    "obligation": 6000720632,
+    "obligation_fraction": 0.26419907999438363,
+    "decision": "HOLD_PENDING_VINTAGE_AND_MATERIALITY"
+  },
+  "recall": {
+    "regulator_contact": "2018-06-19",
+    "public_alert": "2018-07-13",
+    "lag_days": 24,
+    "history_start": "2018-07-24",
+    "decision": "PILOT_SECONDARY_NOT_ADMITTED"
+  },
+  "returns_executed": 0,
+  "new_qualified_alpha": 0,
+  "coverage": null,
+  "independent_event_count": null,
+  "freeze_lock_blob": "0dad8420a6d26f662ebdf28326341cadb1c39155",
+  "freeze_manifest_blob": "9ac2a65d72243a689cc7df1df01609db06766fd9"
+}

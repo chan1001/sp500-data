@@ -1,0 +1,3650 @@
+{
+  "tier": "quality_prior365",
+  "identity_sha256": "7223cf776ded36d3b3c4123948ea0e8ad11ebbf17b7ec2d3b630ed6bd8c82e42",
+  "access_ok": 772,
+  "coverage": [
+    {
+      "year": 2009,
+      "n": 498,
+      "covered": 11,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 14,
+        "profit_ttm_change": 16
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2010,
+      "n": 499,
+      "covered": 0,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 211,
+        "profit_ttm_change": 278
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2011,
+      "n": 496,
+      "covered": 0,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 251,
+        "profit_ttm_change": 344
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2012,
+      "n": 497,
+      "covered": 231,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 239,
+        "profit_ttm_change": 333
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2013,
+      "n": 496,
+      "covered": 221,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 225,
+        "profit_ttm_change": 335
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2014,
+      "n": 501,
+      "covered": 241,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 220,
+        "profit_ttm_change": 381
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2015,
+      "n": 496,
+      "covered": 238,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 215,
+        "profit_ttm_change": 398
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2016,
+      "n": 503,
+      "covered": 236,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 217,
+        "profit_ttm_change": 409
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2017,
+      "n": 502,
+      "covered": 248,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 226,
+        "profit_ttm_change": 403
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2018,
+      "n": 505,
+      "covered": 285,
+      "active": false,
+      "counts": {
+        "cash_ttm_margin_change": 101,
+        "profit_ttm_change": 410
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "SPY"
+        ],
+        "quality": [
+          "SPY"
+        ],
+        "quality_blend": [
+          "SPY"
+        ]
+      }
+    },
+    {
+      "year": 2019,
+      "n": 500,
+      "covered": 340,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 272,
+        "financial": 65,
+        "unknown": 3
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 19,
+          "financial": 1
+        },
+        "quality": {
+          "nonfinancial": 20
+        },
+        "quality_blend": {
+          "nonfinancial": 17,
+          "financial": 3
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "36": 5,
+          "35": 2,
+          "38": 1,
+          "58": 1,
+          "37": 1,
+          "62": 1,
+          "73": 4,
+          "28": 1,
+          "59": 1,
+          "20": 1,
+          "57": 1,
+          "48": 1
+        },
+        "quality": {
+          "35": 1,
+          "73": 4,
+          "28": 2,
+          "53": 1,
+          "13": 6,
+          "38": 1,
+          "58": 1,
+          "42": 1,
+          "59": 1,
+          "51": 1,
+          "36": 1
+        },
+        "quality_blend": {
+          "28": 2,
+          "58": 1,
+          "36": 5,
+          "73": 4,
+          "29": 1,
+          "35": 2,
+          "67": 2,
+          "62": 1,
+          "20": 1,
+          "48": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 254,
+        "profit_ttm_change": 413
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "AMD",
+          "LRCX",
+          "KLAC",
+          "CMG",
+          "QRVO",
+          "AMAT",
+          "AAPL",
+          "TDG",
+          "SWKS",
+          "MKTX",
+          "ANSS",
+          "COTY",
+          "CDW",
+          "GPN",
+          "MSCI",
+          "NVDA",
+          "TSN",
+          "MCO",
+          "BBY",
+          "CHTR"
+        ],
+        "quality": [
+          "NOV",
+          "NOW",
+          "COTY",
+          "DLTR",
+          "SLB",
+          "TTWO",
+          "ADSK",
+          "ALGN",
+          "EOG",
+          "AGN",
+          "NLSN",
+          "CMG",
+          "OXY",
+          "JBHT",
+          "NBL",
+          "HP",
+          "AMZN",
+          "XEC",
+          "CAH",
+          "MU"
+        ],
+        "quality_blend": [
+          "COTY",
+          "CMG",
+          "QRVO",
+          "NOW",
+          "NVDA",
+          "MU",
+          "SWKS",
+          "GPN",
+          "HES",
+          "URI",
+          "CDNS",
+          "FTNT",
+          "AGN",
+          "QCOM",
+          "LRCX",
+          "EQIX",
+          "MKTX",
+          "SBAC",
+          "CPB",
+          "CHTR"
+        ]
+      }
+    },
+    {
+      "year": 2020,
+      "n": 502,
+      "covered": 379,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 305,
+        "financial": 71,
+        "unknown": 3
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 20
+        },
+        "quality": {
+          "nonfinancial": 19,
+          "financial": 1
+        },
+        "quality_blend": {
+          "nonfinancial": 20
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "37": 1,
+          "73": 5,
+          "36": 3,
+          "28": 3,
+          "38": 3,
+          "35": 1,
+          "17": 1,
+          "50": 1,
+          "48": 1,
+          "59": 1
+        },
+        "quality": {
+          "13": 5,
+          "35": 3,
+          "80": 1,
+          "57": 1,
+          "56": 2,
+          "73": 4,
+          "29": 1,
+          "62": 1,
+          "59": 1,
+          "52": 1
+        },
+        "quality_blend": {
+          "73": 5,
+          "59": 1,
+          "37": 1,
+          "17": 1,
+          "52": 2,
+          "42": 1,
+          "58": 1,
+          "36": 3,
+          "38": 1,
+          "28": 1,
+          "35": 1,
+          "50": 1,
+          "45": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 346,
+        "profit_ttm_change": 420
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "TSLA",
+          "ETSY",
+          "NVDA",
+          "PYPL",
+          "ALB",
+          "ABMD",
+          "CDNS",
+          "NOW",
+          "IDXX",
+          "ALGN",
+          "AMD",
+          "CTLT",
+          "SNPS",
+          "AAPL",
+          "PWR",
+          "QCOM",
+          "POOL",
+          "TER",
+          "TMUS",
+          "AMZN"
+        ],
+        "quality": [
+          "CXO",
+          "FANG",
+          "NOV",
+          "HAL",
+          "HCA",
+          "SLB",
+          "BBY",
+          "BKR",
+          "ROST",
+          "TJX",
+          "DXC",
+          "HES",
+          "CBOE",
+          "ETSY",
+          "TWTR",
+          "ADSK",
+          "AMZN",
+          "IR",
+          "EOG",
+          "LOW"
+        ],
+        "quality_blend": [
+          "ETSY",
+          "AMZN",
+          "NOW",
+          "TWTR",
+          "ADSK",
+          "TSLA",
+          "TTWO",
+          "PWR",
+          "TSCO",
+          "UPS",
+          "CMG",
+          "LOW",
+          "XLNX",
+          "DXCM",
+          "NVDA",
+          "ALXN",
+          "FTNT",
+          "POOL",
+          "MU",
+          "FDX"
+        ]
+      }
+    },
+    {
+      "year": 2021,
+      "n": 504,
+      "covered": 376,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 302,
+        "financial": 70,
+        "unknown": 4
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 16,
+          "financial": 4
+        },
+        "quality": {
+          "nonfinancial": 20
+        },
+        "quality_blend": {
+          "nonfinancial": 19,
+          "financial": 1
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "13": 3,
+          "28": 2,
+          "35": 2,
+          "36": 2,
+          "33": 1,
+          "87": 1,
+          "67": 3,
+          "29": 1,
+          "73": 3,
+          "55": 1,
+          "65": 1
+        },
+        "quality": {
+          "28": 2,
+          "35": 1,
+          "73": 4,
+          "47": 1,
+          "79": 1,
+          "13": 3,
+          "51": 1,
+          "36": 2,
+          "29": 2,
+          "37": 1,
+          "48": 1,
+          "21": 1
+        },
+        "quality_blend": {
+          "28": 2,
+          "35": 2,
+          "13": 4,
+          "29": 1,
+          "79": 1,
+          "87": 2,
+          "55": 2,
+          "73": 2,
+          "37": 1,
+          "62": 1,
+          "42": 1,
+          "51": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 355,
+        "profit_ttm_change": 423
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "MRO",
+          "MRNA",
+          "FTNT",
+          "FANG",
+          "NVDA",
+          "NUE",
+          "IT",
+          "EXR",
+          "ANET",
+          "EOG",
+          "MAA",
+          "COP",
+          "EPAM",
+          "AMAT",
+          "RHI",
+          "JCI",
+          "AZO",
+          "CBRE",
+          "PLD",
+          "MOS"
+        ],
+        "quality": [
+          "MRNA",
+          "FTNT",
+          "NOW",
+          "EXPE",
+          "BMY",
+          "LYV",
+          "CERN",
+          "FANG",
+          "PXD",
+          "MCK",
+          "ENPH",
+          "MRO",
+          "MPWR",
+          "COP",
+          "TWTR",
+          "TSLA",
+          "LUMN",
+          "URI",
+          "HES",
+          "MO"
+        ],
+        "quality_blend": [
+          "MRNA",
+          "FTNT",
+          "FANG",
+          "MRO",
+          "COP",
+          "EOG",
+          "PXD",
+          "LYV",
+          "IT",
+          "AZO",
+          "INTU",
+          "PFE",
+          "IQV",
+          "IPG",
+          "TSLA",
+          "RJF",
+          "ORLY",
+          "JBHT",
+          "MCK",
+          "ZBRA"
+        ]
+      }
+    },
+    {
+      "year": 2022,
+      "n": 502,
+      "covered": 387,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 308,
+        "financial": 76,
+        "unknown": 3
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 19,
+          "financial": 1
+        },
+        "quality": {
+          "nonfinancial": 19,
+          "financial": 1
+        },
+        "quality_blend": {
+          "nonfinancial": 18,
+          "financial": 2
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "29": 7,
+          "13": 5,
+          "36": 2,
+          "51": 2,
+          "49": 1,
+          "38": 1,
+          "20": 1,
+          "63": 1
+        },
+        "quality": {
+          "38": 4,
+          "73": 4,
+          "48": 1,
+          "44": 1,
+          "47": 1,
+          "63": 1,
+          "36": 2,
+          "35": 1,
+          "49": 1,
+          "51": 1,
+          "45": 1,
+          "20": 1,
+          "29": 1
+        },
+        "quality_blend": {
+          "29": 4,
+          "51": 1,
+          "36": 1,
+          "49": 2,
+          "13": 5,
+          "37": 1,
+          "28": 1,
+          "63": 2,
+          "35": 1,
+          "55": 1,
+          "73": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 368,
+        "profit_ttm_change": 431
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "HES",
+          "XOM",
+          "MPC",
+          "SLB",
+          "VLO",
+          "HAL",
+          "COP",
+          "FSLR",
+          "MRO",
+          "CVX",
+          "EOG",
+          "EQT",
+          "CAH",
+          "MCK",
+          "PSX",
+          "TRGP",
+          "NOC",
+          "LW",
+          "ENPH",
+          "ACGL"
+        ],
+        "quality": [
+          "BIO",
+          "ETSY",
+          "ILMN",
+          "WBD",
+          "NOW",
+          "NCLH",
+          "EXPE",
+          "HUM",
+          "XRAY",
+          "META",
+          "ADSK",
+          "ENPH",
+          "FTNT",
+          "AMD",
+          "TRGP",
+          "BAX",
+          "CAH",
+          "ALK",
+          "STZ",
+          "COP"
+        ],
+        "quality_blend": [
+          "COP",
+          "CAH",
+          "ENPH",
+          "TRGP",
+          "MRO",
+          "HES",
+          "PXD",
+          "EOG",
+          "EQT",
+          "XOM",
+          "LMT",
+          "GILD",
+          "FANG",
+          "HUM",
+          "PGR",
+          "AES",
+          "BKR",
+          "ORLY",
+          "CVX",
+          "URI"
+        ]
+      }
+    },
+    {
+      "year": 2023,
+      "n": 501,
+      "covered": 387,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 309,
+        "unknown": 4,
+        "financial": 74
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 18,
+          "unknown": 1,
+          "financial": 1
+        },
+        "quality": {
+          "nonfinancial": 20
+        },
+        "quality_blend": {
+          "nonfinancial": 18,
+          "unknown": 2
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "36": 6,
+          "73": 5,
+          "44": 1,
+          "52": 1,
+          "unknown": 1,
+          "15": 1,
+          "37": 1,
+          "35": 3,
+          "62": 1
+        },
+        "quality": {
+          "73": 3,
+          "38": 1,
+          "35": 2,
+          "47": 1,
+          "23": 1,
+          "28": 3,
+          "42": 1,
+          "36": 2,
+          "22": 1,
+          "13": 1,
+          "44": 1,
+          "49": 1,
+          "59": 1,
+          "29": 1
+        },
+        "quality_blend": {
+          "73": 7,
+          "35": 1,
+          "52": 1,
+          "59": 1,
+          "23": 1,
+          "unknown": 2,
+          "44": 2,
+          "58": 1,
+          "36": 2,
+          "47": 1,
+          "53": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 367,
+        "profit_ttm_change": 431
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "NVDA",
+          "META",
+          "RCL",
+          "BLDR",
+          "UBER",
+          "CCL",
+          "AMD",
+          "PHM",
+          "TSLA",
+          "PANW",
+          "CRM",
+          "INTC",
+          "GE",
+          "ANET",
+          "LRCX",
+          "FICO",
+          "JBL",
+          "NOW",
+          "BX",
+          "MPWR"
+        ],
+        "quality": [
+          "FIS",
+          "MMM",
+          "META",
+          "FTNT",
+          "CHRW",
+          "LULU",
+          "PANW",
+          "CLX",
+          "JBHT",
+          "ETSY",
+          "WHR",
+          "ABBV",
+          "MHK",
+          "MRO",
+          "CTLT",
+          "NCLH",
+          "ATO",
+          "AMZN",
+          "ENPH",
+          "HES"
+        ],
+        "quality_blend": [
+          "META",
+          "PANW",
+          "BLDR",
+          "AMZN",
+          "LULU",
+          "ADBE",
+          "CCL",
+          "NOW",
+          "NCLH",
+          "RCL",
+          "CMG",
+          "INTC",
+          "EXPE",
+          "URI",
+          "CRM",
+          "TTWO",
+          "COST",
+          "CDNS",
+          "AOS",
+          "INTU"
+        ]
+      }
+    },
+    {
+      "year": 2024,
+      "n": 500,
+      "covered": 398,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 316,
+        "financial": 79,
+        "unknown": 3
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "nonfinancial": 16,
+          "financial": 4
+        },
+        "quality": {
+          "nonfinancial": 20
+        },
+        "quality_blend": {
+          "nonfinancial": 18,
+          "financial": 1,
+          "unknown": 1
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "73": 2,
+          "49": 4,
+          "36": 2,
+          "45": 1,
+          "34": 1,
+          "67": 1,
+          "33": 1,
+          "35": 1,
+          "78": 1,
+          "30": 1,
+          "62": 2,
+          "44": 1,
+          "61": 1,
+          "53": 1
+        },
+        "quality": {
+          "73": 5,
+          "39": 1,
+          "28": 3,
+          "53": 1,
+          "36": 3,
+          "48": 1,
+          "13": 2,
+          "29": 2,
+          "59": 2
+        },
+        "quality_blend": {
+          "73": 6,
+          "49": 2,
+          "36": 2,
+          "53": 1,
+          "59": 1,
+          "17": 1,
+          "44": 1,
+          "63": 1,
+          "33": 1,
+          "23": 1,
+          "35": 2,
+          "unknown": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 373,
+        "profit_ttm_change": 437
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "PLTR",
+          "VST",
+          "NVDA",
+          "UAL",
+          "AXON",
+          "TPL",
+          "AVGO",
+          "TRGP",
+          "HWM",
+          "CEG",
+          "ANET",
+          "GDDY",
+          "NFLX",
+          "DECK",
+          "APO",
+          "KKR",
+          "RCL",
+          "NRG",
+          "SYF",
+          "WMT"
+        ],
+        "quality": [
+          "TTWO",
+          "HAS",
+          "BMY",
+          "CRWD",
+          "DLTR",
+          "NOW",
+          "GILD",
+          "SWKS",
+          "WBD",
+          "MPWR",
+          "ALB",
+          "INTC",
+          "DVN",
+          "HES",
+          "EOG",
+          "WBA",
+          "AMZN",
+          "META",
+          "PLTR",
+          "COP"
+        ],
+        "quality_blend": [
+          "PLTR",
+          "TRGP",
+          "META",
+          "AVGO",
+          "NOW",
+          "WMT",
+          "AMZN",
+          "PWR",
+          "FICO",
+          "VST",
+          "RCL",
+          "MSI",
+          "PGR",
+          "CRWD",
+          "GLW",
+          "RL",
+          "FTNT",
+          "ORCL",
+          "ANET",
+          "CCL"
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "n": 501,
+      "covered": 402,
+      "active": true,
+      "pool_groups": {
+        "nonfinancial": 321,
+        "financial": 79,
+        "unknown": 2
+      },
+      "selection_groups": {
+        "raw_matched": {
+          "financial": 1,
+          "nonfinancial": 19
+        },
+        "quality": {
+          "nonfinancial": 19,
+          "financial": 1
+        },
+        "quality_blend": {
+          "nonfinancial": 20
+        }
+      },
+      "selection_sic": {
+        "raw_matched": {
+          "62": 1,
+          "48": 1,
+          "10": 1,
+          "35": 1,
+          "73": 2,
+          "17": 1,
+          "55": 1,
+          "36": 5,
+          "33": 2,
+          "59": 1,
+          "37": 1,
+          "53": 1,
+          "49": 1,
+          "51": 1
+        },
+        "quality": {
+          "73": 8,
+          "39": 1,
+          "36": 1,
+          "20": 2,
+          "28": 2,
+          "13": 2,
+          "42": 1,
+          "35": 1,
+          "63": 1,
+          "38": 1
+        },
+        "quality_blend": {
+          "73": 6,
+          "39": 1,
+          "80": 1,
+          "47": 1,
+          "53": 1,
+          "28": 2,
+          "37": 2,
+          "51": 1,
+          "13": 1,
+          "38": 1,
+          "79": 1,
+          "49": 1,
+          "70": 1
+        }
+      },
+      "counts": {
+        "cash_ttm_margin_change": 386,
+        "profit_ttm_change": 438
+      },
+      "picks": {
+        "SPY": [
+          "SPY"
+        ],
+        "raw_matched": [
+          "HOOD",
+          "WBD",
+          "NEM",
+          "LRCX",
+          "PLTR",
+          "FIX",
+          "APP",
+          "CVNA",
+          "GEV",
+          "APH",
+          "GLW",
+          "CVS",
+          "HWM",
+          "HII",
+          "GE",
+          "INTC",
+          "DG",
+          "NRG",
+          "CAH",
+          "AMD"
+        ],
+        "quality": [
+          "TTWO",
+          "HAS",
+          "CRWD",
+          "META",
+          "QCOM",
+          "NOW",
+          "DDOG",
+          "TAP",
+          "ABBV",
+          "DVN",
+          "DASH",
+          "JBHT",
+          "SJM",
+          "PANW",
+          "WDAY",
+          "BMY",
+          "PLTR",
+          "CNC",
+          "EXE",
+          "DXCM"
+        ],
+        "quality_blend": [
+          "PLTR",
+          "HAS",
+          "APP",
+          "HCA",
+          "TTWO",
+          "EXPE",
+          "DG",
+          "CRWD",
+          "DASH",
+          "ABBV",
+          "GM",
+          "EA",
+          "CAH",
+          "DVN",
+          "APTV",
+          "TER",
+          "TKO",
+          "ALB",
+          "NRG",
+          "WYNN"
+        ]
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "model": "R35",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.23970004792046917,
+          "mdd": -0.23443712760376934,
+          "vol": 0.23836833526796009,
+          "sharpe_zero": 1.0211771274061967,
+          "calmar": 1.0224491759069616,
+          "beta": 0.6108661630391322,
+          "terminal": 30.910316755960817,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.13616940346643003,
+          "mdd": -0.20346834050820384,
+          "vol": 0.2107092040668428,
+          "sharpe_zero": 0.7115313057414512,
+          "calmar": 0.669241234908188,
+          "beta": 0.6606345107461314,
+          "terminal": 2.441527406560473,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.3268396945038847,
+          "mdd": -0.23443712760376934,
+          "vol": 0.257819296437666,
+          "sharpe_zero": 1.2265995261706606,
+          "calmar": 1.3941464726367416,
+          "beta": 0.5836262962792463,
+          "terminal": 12.660237469750973,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.18697732202872563,
+          "mdd": -0.23443712760376934,
+          "vol": 0.22272670956498647,
+          "sharpe_zero": 0.8812598432114754,
+          "calmar": 0.7975584922911305,
+          "beta": 0.5579559148431847,
+          "terminal": 10.975427951961366,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.00876324618784241,
+          "mdd": -0.1176832097461098,
+          "vol": 0.1514359682308754,
+          "sharpe_zero": 0.1328698535216773,
+          "calmar": 0.07446471086868102,
+          "beta": 0.12943032336059523,
+          "terminal": 1.0087283200791526,
+          "sessions": 251
+        }
+      },
+      "turnover": 68.07791495545261,
+      "fee_usd": 4371.345490042436,
+      "stock_orders": 470,
+      "gold_orders": 103,
+      "missing_events": 1,
+      "verified_events": 0,
+      "rejected": 5,
+      "mean_gold": 0.09071202861079189,
+      "max_gold": 0.5226751338974098,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.2160042493864384
+    },
+    {
+      "model": "R35",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.22917122888491726,
+          "mdd": -0.24415655875524778,
+          "vol": 0.2382574286521862,
+          "sharpe_zero": 0.9857224168214951,
+          "calmar": 0.9386240945288207,
+          "beta": 0.6095853033969008,
+          "terminal": 26.97449616813852,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1277981908202268,
+          "mdd": -0.20586359485229844,
+          "vol": 0.21077861478601415,
+          "sharpe_zero": 0.6762772554414378,
+          "calmar": 0.6207906303779381,
+          "beta": 0.6585764786630373,
+          "terminal": 2.318489962995276,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.3144091084270366,
+          "mdd": -0.24415655875524778,
+          "vol": 0.2575949402931491,
+          "sharpe_zero": 1.190869214823829,
+          "calmar": 1.2877356644849045,
+          "beta": 0.5827704338036258,
+          "terminal": 11.63451065075561,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1766703510501213,
+          "mdd": -0.24415655875524778,
+          "vol": 0.22260460379823843,
+          "sharpe_zero": 0.8424291007195674,
+          "calmar": 0.7235945327490574,
+          "beta": 0.5564288183996227,
+          "terminal": 9.715945947425796,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.005372675978521757,
+          "mdd": -0.1232225647634787,
+          "vol": 0.1500813625142729,
+          "sharpe_zero": 0.03875608687533611,
+          "calmar": -0.04360139710477879,
+          "beta": 0.12916609403283627,
+          "terminal": 0.9946485870155696,
+          "sessions": 251
+        }
+      },
+      "turnover": 68.00709717933513,
+      "fee_usd": 11844.597598957773,
+      "stock_orders": 470,
+      "gold_orders": 103,
+      "missing_events": 1,
+      "verified_events": 0,
+      "rejected": 5,
+      "mean_gold": 0.09071018881558733,
+      "max_gold": 0.5226751338974099,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.21600797946338562
+    },
+    {
+      "model": "R35",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.2267882011391098,
+          "mdd": -0.28126721968942703,
+          "vol": 0.24237699947712646,
+          "sharpe_zero": 0.965506702705446,
+          "calmar": 0.8063086817920961,
+          "beta": 0.6135517706266834,
+          "terminal": 26.15142535166695,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.10932482427706924,
+          "mdd": -0.28126721968942703,
+          "vol": 0.22087092314177065,
+          "sharpe_zero": 0.5816044670909138,
+          "calmar": 0.3886866887573491,
+          "beta": 0.6682111834693585,
+          "terminal": 2.065634662394795,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.3268396945038845,
+          "mdd": -0.23443712760376945,
+          "vol": 0.25781929643766593,
+          "sharpe_zero": 1.2265995261706588,
+          "calmar": 1.39414647263674,
+          "beta": 0.5836262962792462,
+          "terminal": 12.660237469750955,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.17286302204511972,
+          "mdd": -0.28126721968942703,
+          "vol": 0.22760715555559616,
+          "sharpe_zero": 0.8151794256910467,
+          "calmar": 0.6145864499816,
+          "beta": 0.5609703663853003,
+          "terminal": 9.285672710971696,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.00876324618784241,
+          "mdd": -0.1176832097461099,
+          "vol": 0.15143596823087538,
+          "sharpe_zero": 0.13286985352167144,
+          "calmar": 0.07446471086868095,
+          "beta": 0.12943032336059473,
+          "terminal": 1.0087283200791526,
+          "sessions": 251
+        }
+      },
+      "turnover": 68.14229745395491,
+      "fee_usd": 3714.294967764181,
+      "stock_orders": 470,
+      "gold_orders": 103,
+      "missing_events": 1,
+      "verified_events": 0,
+      "rejected": 5,
+      "mean_gold": 0.0907120286107919,
+      "max_gold": 0.5226751338974098,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.21600424938643856
+    },
+    {
+      "model": "SPY",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.13924513928707216,
+          "mdd": -0.33699813656214517,
+          "vol": 0.17206707539917998,
+          "sharpe_zero": 0.8440862251890157,
+          "calmar": 0.41319260903804506,
+          "beta": 0.9993780222421995,
+          "terminal": 8.018212794690669,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.15072523821057815,
+          "mdd": -0.33699813656214517,
+          "vol": 0.18479973952999046,
+          "sharpe_zero": 0.8525462017478607,
+          "calmar": 0.44725837284498815,
+          "beta": 1.0000000000000009,
+          "terminal": 3.5260871282388235,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.12905087734536735,
+          "mdd": -0.33699813656214517,
+          "vol": 0.1732455714219253,
+          "sharpe_zero": 0.7877182767327213,
+          "calmar": 0.38294240633455057,
+          "beta": 0.9992975702932684,
+          "terminal": 5.454238093853865,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.18237181194649044,
+          "mdd": -0.24497244199288049,
+          "vol": 0.24242446810236123,
+          "sharpe_zero": -0.7094291291547609,
+          "calmar": -0.7444584805657063,
+          "beta": 1.0000000000000009,
+          "terminal": 0.8182817326803222,
+          "sessions": 251
+        }
+      },
+      "turnover": 0.9990009990009999,
+      "fee_usd": 9.99000999000964,
+      "stock_orders": 1,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    {
+      "model": "SPY",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.13910274419244373,
+          "mdd": -0.3369981365621446,
+          "vol": 0.1720689399172846,
+          "sharpe_zero": 0.8433520836742491,
+          "calmar": 0.4127700693288323,
+          "beta": 0.999309031206092,
+          "terminal": 8.002224334481935,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12435407055826042,
+          "mdd": -0.1860912675377132,
+          "vol": 0.154238625682645,
+          "sharpe_zero": 0.8373404893762422,
+          "calmar": 0.6682423748500658,
+          "beta": 0.9980305840269706,
+          "terminal": 2.2694346575828384,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.15072523821057815,
+          "mdd": -0.3369981365621446,
+          "vol": 0.18479973952999046,
+          "sharpe_zero": 0.8525462017478599,
+          "calmar": 0.44725837284498887,
+          "beta": 1.0000000000000007,
+          "terminal": 3.526087128238827,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.12888964353836307,
+          "mdd": -0.3369981365621446,
+          "vol": 0.17324765860646854,
+          "sharpe_zero": 0.7868860918812762,
+          "calmar": 0.38246396509256364,
+          "beta": 0.9992196553635903,
+          "terminal": 5.4433622452120884,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.182371811946489,
+          "mdd": -0.24497244199287938,
+          "vol": 0.24242446810236123,
+          "sharpe_zero": -0.7094291291547594,
+          "calmar": -0.7444584805657039,
+          "beta": 1.0000000000000007,
+          "terminal": 0.8182817326803237,
+          "sessions": 251
+        }
+      },
+      "turnover": 0.9970089730807569,
+      "fee_usd": 29.910269192423584,
+      "stock_orders": 1,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    {
+      "model": "SPY",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.13924513928707216,
+          "mdd": -0.33699813656214517,
+          "vol": 0.17206707539917998,
+          "sharpe_zero": 0.8440862251890157,
+          "calmar": 0.41319260903804506,
+          "beta": 0.9993780222421995,
+          "terminal": 8.018212794690669,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.15072523821057815,
+          "mdd": -0.33699813656214517,
+          "vol": 0.18479973952999046,
+          "sharpe_zero": 0.8525462017478607,
+          "calmar": 0.44725837284498815,
+          "beta": 1.0000000000000009,
+          "terminal": 3.5260871282388235,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.12905087734536735,
+          "mdd": -0.33699813656214517,
+          "vol": 0.1732455714219253,
+          "sharpe_zero": 0.7877182767327213,
+          "calmar": 0.38294240633455057,
+          "beta": 0.9992975702932684,
+          "terminal": 5.454238093853865,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.18237181194649044,
+          "mdd": -0.24497244199288049,
+          "vol": 0.24242446810236123,
+          "sharpe_zero": -0.7094291291547609,
+          "calmar": -0.7444584805657063,
+          "beta": 1.0000000000000009,
+          "terminal": 0.8182817326803222,
+          "sessions": 251
+        }
+      },
+      "turnover": 0.9990009990009999,
+      "fee_usd": 9.99000999000964,
+      "stock_orders": 1,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    {
+      "model": "raw_matched",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.16237746454951774,
+          "mdd": -0.37251558017950226,
+          "vol": 0.2160250912333196,
+          "sharpe_zero": 0.8051368331303508,
+          "calmar": 0.43589442479499435,
+          "beta": 1.124567241625223,
+          "terminal": 11.053005622706447,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.19261955269090225,
+          "mdd": -0.37251558017950226,
+          "vol": 0.25396039179850866,
+          "sharpe_zero": 0.8213451415374415,
+          "calmar": 0.5170778430209164,
+          "beta": 1.1931542430591688,
+          "terminal": 4.860666815974681,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1442384526948668,
+          "mdd": -0.37251558017950226,
+          "vol": 0.20375329558625688,
+          "sharpe_zero": 0.7638078788099246,
+          "calmar": 0.387201127602135,
+          "beta": 1.0713600481103536,
+          "terminal": 6.5741299737620285,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.04819636437670838,
+          "mdd": -0.23528456215260496,
+          "vol": 0.29091135621044395,
+          "sharpe_zero": -0.024234456151869144,
+          "calmar": -0.20484286744426666,
+          "beta": 1.0442321430435193,
+          "terminal": 0.9519902245346155,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.98972902987307,
+      "fee_usd": 672.9219334744103,
+      "stock_orders": 212,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -3.019267835526817e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.5459433703763817e-16
+    },
+    {
+      "model": "raw_matched",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.1606315281319639,
+          "mdd": -0.37251558017950226,
+          "vol": 0.21605558654638848,
+          "sharpe_zero": 0.7980923541601362,
+          "calmar": 0.4312075431974179,
+          "beta": 1.1245901885872622,
+          "terminal": 10.79085935514724,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12435407055826042,
+          "mdd": -0.1860912675377132,
+          "vol": 0.154238625682645,
+          "sharpe_zero": 0.8373404893762422,
+          "calmar": 0.6682423748500658,
+          "beta": 0.9980305840269706,
+          "terminal": 2.2694346575828384,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.18969918363083105,
+          "mdd": -0.37251558017950226,
+          "vol": 0.25400550640379327,
+          "sharpe_zero": 0.8115854194558099,
+          "calmar": 0.5092382539796634,
+          "beta": 1.193299318286997,
+          "terminal": 4.754866732598736,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.14288013433396918,
+          "mdd": -0.37251558017950226,
+          "vol": 0.20379214609615473,
+          "sharpe_zero": 0.757869958661249,
+          "calmar": 0.38355478786986635,
+          "beta": 1.0713008622750633,
+          "terminal": 6.465894361565871,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.05182144763870922,
+          "mdd": -0.23528456215260518,
+          "vol": 0.2908872994240198,
+          "sharpe_zero": -0.03737809639564332,
+          "calmar": -0.22025009700848078,
+          "beta": 1.043809452432187,
+          "terminal": 0.9483787913668993,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.969241122974664,
+      "fee_usd": 1990.0848372287837,
+      "stock_orders": 212,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -1.9472434851784106e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.0875850776331158e-16
+    },
+    {
+      "model": "raw_matched",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.16237746454951774,
+          "mdd": -0.37251558017950226,
+          "vol": 0.2160250912333196,
+          "sharpe_zero": 0.8051368331303508,
+          "calmar": 0.43589442479499435,
+          "beta": 1.124567241625223,
+          "terminal": 11.053005622706447,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.19261955269090225,
+          "mdd": -0.37251558017950226,
+          "vol": 0.25396039179850866,
+          "sharpe_zero": 0.8213451415374415,
+          "calmar": 0.5170778430209164,
+          "beta": 1.1931542430591688,
+          "terminal": 4.860666815974681,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1442384526948668,
+          "mdd": -0.37251558017950226,
+          "vol": 0.20375329558625688,
+          "sharpe_zero": 0.7638078788099246,
+          "calmar": 0.387201127602135,
+          "beta": 1.0713600481103536,
+          "terminal": 6.5741299737620285,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.04819636437670838,
+          "mdd": -0.23528456215260496,
+          "vol": 0.29091135621044395,
+          "sharpe_zero": -0.024234456151869144,
+          "calmar": -0.20484286744426666,
+          "beta": 1.0442321430435193,
+          "terminal": 0.9519902245346155,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.98972902987307,
+      "fee_usd": 672.9219334744103,
+      "stock_orders": 212,
+      "gold_orders": 0,
+      "missing_events": 0,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -3.019267835526817e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.5459433703763817e-16
+    },
+    {
+      "model": "quality",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.15517186344027123,
+          "mdd": -0.43373246051300884,
+          "vol": 0.1954574046068629,
+          "sharpe_zero": 0.8365328088806313,
+          "calmar": 0.3577593967874516,
+          "beta": 1.0386547876111578,
+          "terminal": 10.008220258605371,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.1794993655634467,
+          "mdd": -0.43373246051300884,
+          "vol": 0.2223549579049693,
+          "sharpe_zero": 0.8546994769768018,
+          "calmar": 0.41384812506571206,
+          "beta": 1.0605786225794207,
+          "terminal": 4.401212281846014,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1412082951989755,
+          "mdd": -0.43373246051300884,
+          "vol": 0.19496412819465944,
+          "sharpe_zero": 0.7758734464175261,
+          "calmar": 0.3255654304313713,
+          "beta": 1.0372956728004976,
+          "terminal": 6.334947872840339,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.06308556796370879,
+          "mdd": -0.17780478615998896,
+          "vol": 0.26908466693369576,
+          "sharpe_zero": 0.36191372168152236,
+          "calmar": 0.3548024174497998,
+          "beta": 0.9282211712931433,
+          "terminal": 1.0628275243267853,
+          "sessions": 251
+        }
+      },
+      "turnover": 10.98690530777813,
+      "fee_usd": 514.813873358411,
+      "stock_orders": 194,
+      "gold_orders": 0,
+      "missing_events": 9,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": 0.0,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": 0.0
+    },
+    {
+      "model": "quality",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.15358225596182806,
+          "mdd": -0.43373246051300895,
+          "vol": 0.1955128740113971,
+          "sharpe_zero": 0.8293048831546859,
+          "calmar": 0.35409444748537944,
+          "beta": 1.0386575060952357,
+          "terminal": 9.790554293818499,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12435407055826042,
+          "mdd": -0.1860912675377132,
+          "vol": 0.154238625682645,
+          "sharpe_zero": 0.8373404893762422,
+          "calmar": 0.6682423748500658,
+          "beta": 0.9980305840269706,
+          "terminal": 2.2694346575828384,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.1768751861681117,
+          "mdd": -0.43373246051300895,
+          "vol": 0.22244010483768475,
+          "sharpe_zero": 0.8444394487678831,
+          "calmar": 0.40779789909869263,
+          "beta": 1.0606921742554596,
+          "terminal": 4.314093935732154,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.13993836803224458,
+          "mdd": -0.43373246051300895,
+          "vol": 0.1950015748836212,
+          "sharpe_zero": 0.7700501529017555,
+          "calmar": 0.322637526060947,
+          "beta": 1.0372278841388052,
+          "terminal": 6.2371312190619355,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.05946781384624855,
+          "mdd": -0.17780478615998885,
+          "vol": 0.2689717797090749,
+          "sharpe_zero": 0.34927565810936084,
+          "calmar": 0.3344556416650077,
+          "beta": 0.9278407855269741,
+          "terminal": 1.059224976679788,
+          "sessions": 251
+        }
+      },
+      "turnover": 10.968175994086392,
+      "fee_usd": 1524.1505320407705,
+      "stock_orders": 194,
+      "gold_orders": 0,
+      "missing_events": 9,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -7.324952486243756e-18,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.4974291175792389e-18
+    },
+    {
+      "model": "quality",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.12373689000005106,
+          "mdd": -0.43373246051300884,
+          "vol": 0.2027079107366372,
+          "sharpe_zero": 0.677761778647979,
+          "calmar": 0.28528390486083954,
+          "beta": 1.050599897675629,
+          "terminal": 6.442075471557465,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.12300662043219823,
+          "mdd": -0.43373246051300884,
+          "vol": 0.23363311069799503,
+          "sharpe_zero": 0.6145633629281412,
+          "calmar": 0.2836002181776038,
+          "beta": 1.0790754677584047,
+          "terminal": 2.8329653977807845,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.12262995844670432,
+          "mdd": -0.43373246051300884,
+          "vol": 0.20001383024273492,
+          "sharpe_zero": 0.6792543833284385,
+          "calmar": 0.2827317980804582,
+          "beta": 1.0451144578752332,
+          "terminal": 5.036358958684666,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.053260097441785836,
+          "mdd": -0.22341444840950841,
+          "vol": 0.28970592545906015,
+          "sharpe_zero": -0.04375878160059386,
+          "calmar": -0.23839146402994726,
+          "beta": 0.9470458369997223,
+          "terminal": 0.9469455435622101,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.270716748541226,
+      "fee_usd": 444.31038144716695,
+      "stock_orders": 194,
+      "gold_orders": 0,
+      "missing_events": 9,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -3.6767951724582317e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.3007700894716068e-16
+    },
+    {
+      "model": "quality_blend",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.15972168863731429,
+          "mdd": -0.33084176207265636,
+          "vol": 0.19781459984363658,
+          "sharpe_zero": 0.8484484301870553,
+          "calmar": 0.48277366084828705,
+          "beta": 1.0478666857472447,
+          "terminal": 10.656571192243964,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.18777643705034364,
+          "mdd": -0.33084176207265636,
+          "vol": 0.22602974850260485,
+          "sharpe_zero": 0.8748746169615678,
+          "calmar": 0.5675717475144687,
+          "beta": 1.0747865147084172,
+          "terminal": 4.686330916162936,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.15091844756443762,
+          "mdd": -0.33084176207265636,
+          "vol": 0.1901656342340525,
+          "sharpe_zero": 0.8347559403732477,
+          "calmar": 0.4561650458483966,
+          "beta": 1.013196226680171,
+          "terminal": 7.131325760720287,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.016402561458710885,
+          "mdd": -0.16576965960965517,
+          "vol": 0.2635856961863118,
+          "sharpe_zero": 0.19362773814076908,
+          "calmar": 0.09894791059675631,
+          "beta": 0.927085986876817,
+          "terminal": 1.0163369431247935,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.017261871152279,
+      "fee_usd": 626.1511132860232,
+      "stock_orders": 201,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -7.780852865149966e-18,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -3.7535229820231195e-17
+    },
+    {
+      "model": "quality_blend",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.15812093066195088,
+          "mdd": -0.33084176207265614,
+          "vol": 0.19785995567169606,
+          "sharpe_zero": 0.8413146715897168,
+          "calmar": 0.4779352209689475,
+          "beta": 1.0478678146836893,
+          "terminal": 10.424101632652564,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12435407055826042,
+          "mdd": -0.1860912675377132,
+          "vol": 0.154238625682645,
+          "sharpe_zero": 0.8373404893762422,
+          "calmar": 0.6682423748500658,
+          "beta": 0.9980305840269706,
+          "terminal": 2.2694346575828384,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.1851249414372731,
+          "mdd": -0.33084176207265614,
+          "vol": 0.22609891272133678,
+          "sharpe_zero": 0.8647856710562675,
+          "calmar": 0.5595573553879749,
+          "beta": 1.0748976274954234,
+          "terminal": 4.5932592056892325,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1496631251347067,
+          "mdd": -0.33084176207265614,
+          "vol": 0.19021546876710796,
+          "sharpe_zero": 0.8288472874273181,
+          "calmar": 0.45237071703734666,
+          "beta": 1.0131185052632625,
+          "terminal": 7.023381642495313,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.012819007749823585,
+          "mdd": -0.16576965960965506,
+          "vol": 0.26368506040576317,
+          "sharpe_zero": 0.18025725132258374,
+          "calmar": 0.07733024113103118,
+          "beta": 0.9266982789705646,
+          "terminal": 1.0127678153040205,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.000409899426453,
+      "fee_usd": 1853.9961596985486,
+      "stock_orders": 201,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -3.0666950098389704e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -8.22638100042472e-17
+    },
+    {
+      "model": "quality_blend",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.1538968158870866,
+          "mdd": -0.33084176207265636,
+          "vol": 0.19908226736277151,
+          "sharpe_zero": 0.8190191624831282,
+          "calmar": 0.4651674411445349,
+          "beta": 1.0503250306473029,
+          "terminal": 9.833271816334008,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12467508320440057,
+          "mdd": -0.18609126753771366,
+          "vol": 0.15423399024257356,
+          "sharpe_zero": 0.8392128366223769,
+          "calmar": 0.6699674028451317,
+          "beta": 0.9982272239471894,
+          "terminal": 2.2739689925630198,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.17718433831909763,
+          "mdd": -0.33084176207265636,
+          "vol": 0.2280056313825475,
+          "sharpe_zero": 0.8299725503984637,
+          "calmar": 0.5355561438467555,
+          "beta": 1.0785918596992023,
+          "terminal": 4.324277001354711,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.14431622547564116,
+          "mdd": -0.33084176207265636,
+          "vol": 0.19167009592846515,
+          "sharpe_zero": 0.7996908519731497,
+          "calmar": 0.43620921546158303,
+          "beta": 1.0159605560305804,
+          "terminal": 6.580377811112939,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.01619407597946232,
+          "mdd": -0.16576965960965528,
+          "vol": 0.26359020524765836,
+          "sharpe_zero": 0.1928505238052379,
+          "calmar": 0.09769022882471487,
+          "beta": 0.9270634307936687,
+          "terminal": 1.0161292982906458,
+          "sessions": 251
+        }
+      },
+      "turnover": 11.09179665923391,
+      "fee_usd": 590.8088510210855,
+      "stock_orders": 201,
+      "gold_orders": 0,
+      "missing_events": 2,
+      "verified_events": 0,
+      "rejected": 0,
+      "mean_gold": -3.609541896259838e-17,
+      "max_gold": 0.0,
+      "cap_breach_days": 0,
+      "guard_trades": 0,
+      "direct_gold_excess": -1.1167413181070117e-16
+    },
+    {
+      "model": "mix_SPY",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.21800848983887144,
+          "mdd": -0.20361861516453095,
+          "vol": 0.20301959449081,
+          "sharpe_zero": 1.0734968720042135,
+          "calmar": 1.0706707226287389,
+          "beta": 0.7017368963312802,
+          "terminal": 23.317714988315366,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1337556655722112,
+          "mdd": -0.1814198832255416,
+          "vol": 0.17991750386385044,
+          "sharpe_zero": 0.7880311084954702,
+          "calmar": 0.7372712582221534,
+          "beta": 0.7432809304007111,
+          "terminal": 2.405490233762505,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.2879526442875109,
+          "mdd": -0.20361861516453095,
+          "vol": 0.219302452110066,
+          "sharpe_zero": 1.2643109029186255,
+          "calmar": 1.4141764202395497,
+          "beta": 0.6790091913023807,
+          "terminal": 9.693539662326286,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.17471018391016813,
+          "mdd": -0.20361861516453095,
+          "vol": 0.1900355229220411,
+          "sharpe_zero": 0.9427344922253353,
+          "calmar": 0.8580265795884929,
+          "beta": 0.659885577545893,
+          "terminal": 9.492164493549963,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.03891035937066034,
+          "mdd": -0.11764812559830795,
+          "vol": 0.13846095303674935,
+          "sharpe_zero": -0.2176308824392767,
+          "calmar": -0.33073505568217876,
+          "beta": 0.32363525680364524,
+          "terminal": 0.9612410149984554,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.4115408181194337,
+      "transfer_fee": 70.06693842215691
+    },
+    {
+      "model": "mix_SPY",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.21000146467706227,
+          "mdd": -0.20551269773709202,
+          "vol": 0.20286309802811808,
+          "sharpe_zero": 1.0416378541473204,
+          "calmar": 1.0218417985331136,
+          "beta": 0.7010915825637617,
+          "terminal": 20.986799460237357,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12735829088672124,
+          "mdd": -0.18324527349698794,
+          "vol": 0.17989558379520812,
+          "sharpe_zero": 0.7566443342973989,
+          "calmar": 0.6950154208960521,
+          "beta": 0.741871612415857,
+          "terminal": 2.312174203277248,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.27855233193755913,
+          "mdd": -0.20551269773709202,
+          "vol": 0.21906048061778102,
+          "sharpe_zero": 1.231997204115966,
+          "calmar": 1.3554020506017839,
+          "beta": 0.6787812503246475,
+          "terminal": 9.076651504238269,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1668545584905703,
+          "mdd": -0.20551269773709202,
+          "vol": 0.18986722389044822,
+          "sharpe_zero": 0.9080494237390446,
+          "calmar": 0.8118941570414483,
+          "beta": 0.6590791058527574,
+          "terminal": 8.642483204306354,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.04963585448054819,
+          "mdd": -0.12043948071667299,
+          "vol": 0.13755884819958164,
+          "sharpe_zero": -0.30148407939380956,
+          "calmar": -0.41212278718897594,
+          "beta": 0.3245191268178996,
+          "terminal": 0.95055616131387,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.41451132775862765,
+      "transfer_fee": 191.61928155936658
+    },
+    {
+      "model": "mix_SPY",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.20865889868509058,
+          "mdd": -0.2238773503472824,
+          "vol": 0.20574103027632257,
+          "sharpe_zero": 1.0247582145743968,
+          "calmar": 0.932023263458386,
+          "beta": 0.7038124879849543,
+          "terminal": 20.618033656591457,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1139782168364194,
+          "mdd": -0.2238773503472824,
+          "vol": 0.18681867271234906,
+          "sharpe_zero": 0.6720523534255058,
+          "calmar": 0.5091100848728753,
+          "beta": 0.749137484199832,
+          "terminal": 2.1269870836473634,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.2879526442875111,
+          "mdd": -0.20361861516453095,
+          "vol": 0.219302452110066,
+          "sharpe_zero": 1.2643109029186244,
+          "calmar": 1.4141764202395508,
+          "beta": 0.6790091913023808,
+          "terminal": 9.693539662326296,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16441335516129985,
+          "mdd": -0.2238773503472824,
+          "vol": 0.193344210366393,
+          "sharpe_zero": 0.8846093886741182,
+          "calmar": 0.7343903030219852,
+          "beta": 0.6622155247870586,
+          "terminal": 8.393179481779688,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.038910359370660674,
+          "mdd": -0.1176481255983085,
+          "vol": 0.1384609530367493,
+          "sharpe_zero": -0.2176308824392703,
+          "calmar": -0.33073505568218003,
+          "beta": 0.32363525680364574,
+          "terminal": 0.961241014998455,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.4200860009941077,
+      "transfer_fee": 62.661382937290824
+    },
+    {
+      "model": "mix_raw_matched",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.2223701678778891,
+          "mdd": -0.21636887667111993,
+          "vol": 0.2140294718731551,
+          "sharpe_zero": 1.04578262866743,
+          "calmar": 1.0277363884265625,
+          "beta": 0.7302875429337994,
+          "terminal": 24.687410381400994,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1337556655722112,
+          "mdd": -0.1814198832255416,
+          "vol": 0.17991750386385044,
+          "sharpe_zero": 0.7880311084954702,
+          "calmar": 0.7372712582221534,
+          "beta": 0.7432809304007111,
+          "terminal": 2.405490233762505,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.29616889518756473,
+          "mdd": -0.21636887667111993,
+          "vol": 0.2371885027422678,
+          "sharpe_zero": 1.2131275954698248,
+          "calmar": 1.3688146823340983,
+          "beta": 0.7230614543930044,
+          "terminal": 10.262943509351363,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.17736343494326734,
+          "mdd": -0.21636887667111993,
+          "vol": 0.19808359150932714,
+          "sharpe_zero": 0.9237143343054168,
+          "calmar": 0.8197271145094461,
+          "beta": 0.6781608233124871,
+          "terminal": 9.796236664851744,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.004300422306329765,
+          "mdd": -0.1279800015301954,
+          "vol": 0.15240170114516066,
+          "sharpe_zero": 0.04771742136216248,
+          "calmar": -0.03360229922575154,
+          "beta": 0.35205349760613364,
+          "terminal": 0.9957166062607359,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.5069064769374685,
+      "transfer_fee": 52.99161553524891
+    },
+    {
+      "model": "mix_raw_matched",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.2139925514948362,
+          "mdd": -0.21824950506006457,
+          "vol": 0.21389059888592055,
+          "sharpe_zero": 1.0141514612049343,
+          "calmar": 0.9804950138876292,
+          "beta": 0.7297164606093617,
+          "terminal": 22.11988319449664,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12735829088672124,
+          "mdd": -0.18324527349698794,
+          "vol": 0.17989558379520812,
+          "sharpe_zero": 0.7566443342973989,
+          "calmar": 0.6950154208960521,
+          "beta": 0.741871612415857,
+          "terminal": 2.312174203277248,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.28606417640100035,
+          "mdd": -0.21824950506006457,
+          "vol": 0.23698081874654653,
+          "sharpe_zero": 1.1809290949771754,
+          "calmar": 1.310720848243264,
+          "beta": 0.722948731664381,
+          "terminal": 9.566702700490378,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16924114805284773,
+          "mdd": -0.21824950506006457,
+          "vol": 0.1979340872071075,
+          "sharpe_zero": 0.8892749110854351,
+          "calmar": 0.7754480268180712,
+          "beta": 0.6773982439819339,
+          "terminal": 8.892840553549528,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.015903828512453644,
+          "mdd": -0.1303068068639388,
+          "vol": 0.1514697717794222,
+          "sharpe_zero": -0.03025886522344606,
+          "calmar": -0.12204910008315828,
+          "beta": 0.35299103707805046,
+          "terminal": 0.9841587793790829,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.5079451100502993,
+      "transfer_fee": 144.71377203190445
+    },
+    {
+      "model": "mix_raw_matched",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.21298709591773468,
+          "mdd": -0.2238773503472824,
+          "vol": 0.2166133946454687,
+          "sharpe_zero": 1.0005023709255476,
+          "calmar": 0.9513561581256229,
+          "beta": 0.732363134587473,
+          "terminal": 21.829148284592833,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1139782168364194,
+          "mdd": -0.2238773503472824,
+          "vol": 0.18681867271234906,
+          "sharpe_zero": 0.6720523534255058,
+          "calmar": 0.5091100848728753,
+          "beta": 0.749137484199832,
+          "terminal": 2.1269870836473634,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.2961688951875643,
+          "mdd": -0.21636887667112026,
+          "vol": 0.23718850274226774,
+          "sharpe_zero": 1.2131275954698237,
+          "calmar": 1.3688146823340943,
+          "beta": 0.7230614543930034,
+          "terminal": 10.262943509351336,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16704334933335363,
+          "mdd": -0.2238773503472824,
+          "vol": 0.20126062487628466,
+          "sharpe_zero": 0.8687924650167189,
+          "calmar": 0.746137780683187,
+          "beta": 0.680490770553652,
+          "terminal": 8.662046747078787,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.00430042230633032,
+          "mdd": -0.12798000153019584,
+          "vol": 0.15240170114516072,
+          "sharpe_zero": 0.04771742136216758,
+          "calmar": -0.033602299225755757,
+          "beta": 0.3520534976061333,
+          "terminal": 0.9957166062607353,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.5089571175439485,
+      "transfer_fee": 47.563008926121206
+    },
+    {
+      "model": "mix_quality",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.22282991836531774,
+          "mdd": -0.22793441323899166,
+          "vol": 0.20462569919154608,
+          "sharpe_zero": 1.0860035714928642,
+          "calmar": 0.9776054225373954,
+          "beta": 0.7100987868821099,
+          "terminal": 24.83609818037878,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1337556655722112,
+          "mdd": -0.1814198832255416,
+          "vol": 0.17991750386385044,
+          "sharpe_zero": 0.7880311084954702,
+          "calmar": 0.7372712582221534,
+          "beta": 0.7432809304007111,
+          "terminal": 2.405490233762505,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.29703627644851105,
+          "mdd": -0.22793441323899166,
+          "vol": 0.22193427214127281,
+          "sharpe_zero": 1.28365193742491,
+          "calmar": 1.3031655563877727,
+          "beta": 0.6919052629928051,
+          "terminal": 10.324755358300433,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.17808522540248783,
+          "mdd": -0.22793441323899166,
+          "vol": 0.1920095716073247,
+          "sharpe_zero": 0.949980908260978,
+          "calmar": 0.7813002998181041,
+          "beta": 0.6669331893328629,
+          "terminal": 9.88050742295474,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.024511803953511713,
+          "mdd": -0.11077982997282931,
+          "vol": 0.15147055783483604,
+          "sharpe_zero": 0.23536579502495944,
+          "calmar": 0.2212659466937588,
+          "beta": 0.338887031519268,
+          "terminal": 1.0244133571230405,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.3252542029123707,
+      "transfer_fee": 72.31552174785978
+    },
+    {
+      "model": "mix_quality",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.2144715063003959,
+          "mdd": -0.22982976656446596,
+          "vol": 0.20446862254997125,
+          "sharpe_zero": 1.0531172913056313,
+          "calmar": 0.9331754955258933,
+          "beta": 0.7094934122788088,
+          "terminal": 22.25964920798415,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12735829088672124,
+          "mdd": -0.18324527349698794,
+          "vol": 0.17989558379520812,
+          "sharpe_zero": 0.7566443342973989,
+          "calmar": 0.6950154208960521,
+          "beta": 0.741871612415857,
+          "terminal": 2.312174203277248,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.28696693836403697,
+          "mdd": -0.22982976656446596,
+          "vol": 0.22169282596891454,
+          "sharpe_zero": 1.2496233074707646,
+          "calmar": 1.2486064910288475,
+          "beta": 0.6917395754718918,
+          "terminal": 9.627150573876998,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16996638508659379,
+          "mdd": -0.22982976656446596,
+          "vol": 0.19183391241814046,
+          "sharpe_zero": 0.9146125330892999,
+          "calmar": 0.7395316439087936,
+          "beta": 0.6661444669061726,
+          "terminal": 8.970242833133005,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.012844363507636958,
+          "mdd": -0.11301647850745389,
+          "vol": 0.15043509006193054,
+          "sharpe_zero": 0.15985816977724338,
+          "calmar": 0.113650360348025,
+          "beta": 0.3397269497349921,
+          "terminal": 1.012793069165984,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.32695570549815517,
+      "transfer_fee": 199.27214166786743
+    },
+    {
+      "model": "mix_quality",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.20650057176244485,
+          "mdd": -0.227934413238992,
+          "vol": 0.20815067709633817,
+          "sharpe_zero": 1.0067151812832167,
+          "calmar": 0.9059648730879725,
+          "beta": 0.7139939867998993,
+          "terminal": 20.037906108432278,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1139782168364194,
+          "mdd": -0.2238773503472824,
+          "vol": 0.18681867271234906,
+          "sharpe_zero": 0.6720523534255058,
+          "calmar": 0.5091100848728753,
+          "beta": 0.749137484199832,
+          "terminal": 2.1269870836473634,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.2838640262116874,
+          "mdd": -0.227934413238992,
+          "vol": 0.22331439487233268,
+          "sharpe_zero": 1.2313496188832875,
+          "calmar": 1.2453759051909925,
+          "beta": 0.6947265828589043,
+          "terminal": 9.420793507627334,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16351087387585905,
+          "mdd": -0.227934413238992,
+          "vol": 0.19587392260543462,
+          "sharpe_zero": 0.8717620047719757,
+          "calmar": 0.7173593120597193,
+          "beta": 0.6701702380546112,
+          "terminal": 8.30271799604334,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": -0.005283377485557406,
+          "mdd": -0.12337438983884164,
+          "vol": 0.15358353697434096,
+          "sharpe_zero": 0.04204574638439913,
+          "calmar": -0.042823940142349165,
+          "beta": 0.3372891352133496,
+          "terminal": 0.9947375330350252,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.32678131587803105,
+      "transfer_fee": 67.90315768143893
+    },
+    {
+      "model": "mix_quality_blend",
+      "scenario": "primary",
+      "periods": {
+        "full": {
+          "cagr": 0.22243098626605384,
+          "mdd": -0.2066016161710399,
+          "vol": 0.21038164390775826,
+          "sharpe_zero": 1.0604481152152312,
+          "calmar": 1.0766178425337642,
+          "beta": 0.7157338141880184,
+          "terminal": 24.70703163977048,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1337556655722112,
+          "mdd": -0.1814198832255416,
+          "vol": 0.17991750386385044,
+          "sharpe_zero": 0.7880311084954702,
+          "calmar": 0.7372712582221534,
+          "beta": 0.7432809304007111,
+          "terminal": 2.405490233762505,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.2962836226918366,
+          "mdd": -0.2066016161710399,
+          "vol": 0.2313101060746415,
+          "sharpe_zero": 1.2383470785839235,
+          "calmar": 1.434081824638542,
+          "beta": 0.7006005017331737,
+          "terminal": 10.2711003740495,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.1789715177575646,
+          "mdd": -0.2066016161710399,
+          "vol": 0.1955346997529167,
+          "sharpe_zero": 0.9401701849737689,
+          "calmar": 0.8662638805758369,
+          "beta": 0.6668603366000899,
+          "terminal": 9.984904749945292,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.012578767188979878,
+          "mdd": -0.10996962220849271,
+          "vol": 0.14879458610967994,
+          "sharpe_zero": 0.15822801294615868,
+          "calmar": 0.11438401748013323,
+          "beta": 0.33063749888234883,
+          "terminal": 1.0125285400607724,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.4595695833061171,
+      "transfer_fee": 59.13200473410399
+    },
+    {
+      "model": "mix_quality_blend",
+      "scenario": "cost30",
+      "periods": {
+        "full": {
+          "cagr": 0.2140897875152068,
+          "mdd": -0.20848499195621462,
+          "vol": 0.21024001220637237,
+          "sharpe_zero": 1.0284351414987125,
+          "calmar": 1.0268834485705776,
+          "beta": 0.7151216264256647,
+          "terminal": 22.14819136292381,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.12735829088672124,
+          "mdd": -0.18324527349698794,
+          "vol": 0.17989558379520812,
+          "sharpe_zero": 0.7566443342973989,
+          "calmar": 0.6950154208960521,
+          "beta": 0.741871612415857,
+          "terminal": 2.312174203277248,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.28624743008499576,
+          "mdd": -0.20848499195621462,
+          "vol": 0.23109649477104127,
+          "sharpe_zero": 1.2056159246710485,
+          "calmar": 1.372988182022774,
+          "beta": 0.7004242657455227,
+          "terminal": 9.578945795490334,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.17087154620578238,
+          "mdd": -0.20848499195621462,
+          "vol": 0.19538372521087644,
+          "sharpe_zero": 0.9054469816960571,
+          "calmar": 0.8195867942459297,
+          "beta": 0.6660573746779804,
+          "terminal": 9.067725357200933,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.000997873889874823,
+          "mdd": -0.11222707381592611,
+          "vol": 0.14790397225002325,
+          "sharpe_zero": 0.0805573488640025,
+          "calmar": 0.008891561153162803,
+          "beta": 0.3314629392933555,
+          "terminal": 1.0009939121056495,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.46064396715198835,
+      "transfer_fee": 162.8763211060773
+    },
+    {
+      "model": "mix_quality_blend",
+      "scenario": "unresolved_zero",
+      "periods": {
+        "full": {
+          "cagr": 0.21171674585885247,
+          "mdd": -0.2238773503472824,
+          "vol": 0.21326954132791529,
+          "sharpe_zero": 1.0078774125383063,
+          "calmar": 0.9456818455749714,
+          "beta": 0.7183640083742614,
+          "terminal": 21.466938071725057,
+          "sessions": 4024
+        },
+        "early": {
+          "cagr": 0.1139782168364194,
+          "mdd": -0.2238773503472824,
+          "vol": 0.18681867271234906,
+          "sharpe_zero": 0.6720523534255058,
+          "calmar": 0.5091100848728753,
+          "beta": 0.749137484199832,
+          "terminal": 2.1269870836473634,
+          "sessions": 1762
+        },
+        "late": {
+          "cagr": 0.29375500782665376,
+          "mdd": -0.20660161617104011,
+          "vol": 0.23173791811572397,
+          "sharpe_zero": 1.2280529333917969,
+          "calmar": 1.4218427390396675,
+          "beta": 0.7014589043130663,
+          "terminal": 10.09265088479686,
+          "sessions": 2262
+        },
+        "pre2024": {
+          "cagr": 0.16717274244825298,
+          "mdd": -0.2238773503472824,
+          "vol": 0.19906975553278902,
+          "sharpe_zero": 0.8767032131512529,
+          "calmar": 0.7467157449779165,
+          "beta": 0.6698139631804778,
+          "terminal": 8.675478909984527,
+          "sessions": 3522
+        },
+        "2022": {
+          "cagr": 0.012952791972036026,
+          "mdd": -0.10996962220849271,
+          "vol": 0.14890028591998644,
+          "sharpe_zero": 0.16069728735407635,
+          "calmar": 0.11778518205217323,
+          "beta": 0.33068000311364953,
+          "terminal": 1.0129010618663168,
+          "sessions": 251
+        }
+      },
+      "monthly_corr": 0.47222924104817204,
+      "transfer_fee": 54.2451988600819
+    }
+  ],
+  "pairs": [
+    {
+      "model": "raw_matched",
+      "base": "SPY",
+      "scenario": "primary",
+      "annual_log": 0.02006167747140389,
+      "wins": 5,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.020061677471403888,
+          "lo": -0.010862963911550927,
+          "hi": 0.0517540728881947,
+          "nonpositive": 0.113
+        },
+        {
+          "block": 12,
+          "annual_log": 0.020061677471403888,
+          "lo": -0.007547921985961606,
+          "hi": 0.05231198748045363,
+          "nonpositive": 0.0775
+        },
+        {
+          "block": 24,
+          "annual_log": 0.020061677471403888,
+          "lo": -0.0033563872400493005,
+          "hi": 0.04975649240462639,
+          "nonpositive": 0.0635
+        }
+      ]
+    },
+    {
+      "model": "raw_matched",
+      "base": "SPY",
+      "scenario": "cost30",
+      "annual_log": 0.018686242182513312,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "raw_matched",
+      "base": "SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": 0.02006167747140389,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "quality",
+      "base": "SPY",
+      "scenario": "primary",
+      "annual_log": 0.01385570173037728,
+      "wins": 2,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.013855701730377284,
+          "lo": -0.023758875338708952,
+          "hi": 0.055278276661138805,
+          "nonpositive": 0.2335
+        },
+        {
+          "block": 12,
+          "annual_log": 0.013855701730377284,
+          "lo": -0.02682194880207702,
+          "hi": 0.05504649477225771,
+          "nonpositive": 0.2655
+        },
+        {
+          "block": 24,
+          "annual_log": 0.013855701730377284,
+          "lo": -0.01752246909864938,
+          "hi": 0.0537500593143376,
+          "nonpositive": 0.233
+        }
+      ]
+    },
+    {
+      "model": "quality",
+      "base": "raw_matched",
+      "scenario": "primary",
+      "annual_log": -0.006205975741026611,
+      "wins": 3,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.006205975741026607,
+          "lo": -0.05591967182040679,
+          "hi": 0.0435304168706572,
+          "nonpositive": 0.584
+        },
+        {
+          "block": 12,
+          "annual_log": -0.006205975741026607,
+          "lo": -0.05476505156474703,
+          "hi": 0.03219560130629297,
+          "nonpositive": 0.609
+        },
+        {
+          "block": 24,
+          "annual_log": -0.006205975741026607,
+          "lo": -0.04519973629284688,
+          "hi": 0.025964255279482096,
+          "nonpositive": 0.6145
+        }
+      ]
+    },
+    {
+      "model": "quality",
+      "base": "SPY",
+      "scenario": "cost30",
+      "annual_log": 0.012606158028975708,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "quality",
+      "base": "raw_matched",
+      "scenario": "cost30",
+      "annual_log": -0.006080084153537611,
+      "wins": 3,
+      "bootstrap": []
+    },
+    {
+      "model": "quality",
+      "base": "SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.013679049193898493,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "quality",
+      "base": "raw_matched",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.03374072666530238,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "quality_blend",
+      "base": "SPY",
+      "scenario": "primary",
+      "annual_log": 0.01777882260917928,
+      "wins": 4,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.017778822609179283,
+          "lo": -0.01894108835470752,
+          "hi": 0.054234232088588845,
+          "nonpositive": 0.179
+        },
+        {
+          "block": 12,
+          "annual_log": 0.017778822609179283,
+          "lo": -0.017302525888515736,
+          "hi": 0.05608976446283588,
+          "nonpositive": 0.1745
+        },
+        {
+          "block": 24,
+          "annual_log": 0.017778822609179283,
+          "lo": -0.016409604874379778,
+          "hi": 0.056215859043262664,
+          "nonpositive": 0.169
+        }
+      ]
+    },
+    {
+      "model": "quality_blend",
+      "base": "raw_matched",
+      "scenario": "primary",
+      "annual_log": -0.00228285486222461,
+      "wins": 4,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.002282854862224609,
+          "lo": -0.024758383151214768,
+          "hi": 0.018265847483107056,
+          "nonpositive": 0.566
+        },
+        {
+          "block": 12,
+          "annual_log": -0.002282854862224609,
+          "lo": -0.022655380939359596,
+          "hi": 0.01321106890400719,
+          "nonpositive": 0.5775
+        },
+        {
+          "block": 24,
+          "annual_log": -0.002282854862224609,
+          "lo": -0.021885060585620883,
+          "hi": 0.013117108286091078,
+          "nonpositive": 0.562
+        }
+      ]
+    },
+    {
+      "model": "quality_blend",
+      "base": "SPY",
+      "scenario": "cost30",
+      "annual_log": 0.016525065300133385,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "quality_blend",
+      "base": "raw_matched",
+      "scenario": "cost30",
+      "annual_log": -0.002161176882379933,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "quality_blend",
+      "base": "SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": 0.012753510325108337,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "quality_blend",
+      "base": "raw_matched",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.007308167146295555,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_SPY",
+      "base": "R35",
+      "scenario": "primary",
+      "annual_log": -0.017617289509956544,
+      "wins": 5,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.017617289509956547,
+          "lo": -0.03670679678621156,
+          "hi": 0.002076004605760071,
+          "nonpositive": 0.9565
+        },
+        {
+          "block": 12,
+          "annual_log": -0.017617289509956547,
+          "lo": -0.03799035568339787,
+          "hi": 0.0018450783356231406,
+          "nonpositive": 0.966
+        },
+        {
+          "block": 24,
+          "annual_log": -0.017617289509956547,
+          "lo": -0.03421797502032772,
+          "hi": -0.0023986397583853495,
+          "nonpositive": 0.99
+        }
+      ]
+    },
+    {
+      "model": "mix_SPY",
+      "base": "mix_raw_matched",
+      "scenario": "primary",
+      "annual_log": -0.003567502557281714,
+      "wins": 1,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.003567502557281715,
+          "lo": -0.011199567372906682,
+          "hi": 0.004063542260268377,
+          "nonpositive": 0.817
+        },
+        {
+          "block": 12,
+          "annual_log": -0.003567502557281715,
+          "lo": -0.01113355515643445,
+          "hi": 0.002842332113849938,
+          "nonpositive": 0.8645
+        },
+        {
+          "block": 24,
+          "annual_log": -0.003567502557281715,
+          "lo": -0.01044063450309513,
+          "hi": 0.001957277396086467,
+          "nonpositive": 0.885
+        }
+      ]
+    },
+    {
+      "model": "mix_SPY",
+      "base": "R35",
+      "scenario": "cost30",
+      "annual_log": -0.015687386893399765,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_SPY",
+      "base": "mix_raw_matched",
+      "scenario": "cost30",
+      "annual_log": -0.0032864533225128896,
+      "wins": 1,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_SPY",
+      "base": "R35",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.014858598919986137,
+      "wins": 6,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_SPY",
+      "base": "mix_raw_matched",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.0035675025572814716,
+      "wins": 1,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "R35",
+      "scenario": "primary",
+      "annual_log": -0.014049786952674833,
+      "wins": 5,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.014049786952674833,
+          "lo": -0.031242796860804146,
+          "hi": 0.0038227946116037295,
+          "nonpositive": 0.9395
+        },
+        {
+          "block": 12,
+          "annual_log": -0.014049786952674833,
+          "lo": -0.03138872701982223,
+          "hi": 0.0017435156368088892,
+          "nonpositive": 0.956
+        },
+        {
+          "block": 24,
+          "annual_log": -0.014049786952674833,
+          "lo": -0.027352633515077242,
+          "hi": -0.0009790400979024635,
+          "nonpositive": 0.981
+        }
+      ]
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "mix_SPY",
+      "scenario": "primary",
+      "annual_log": 0.003567502557281711,
+      "wins": 5,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.0035675025572817105,
+          "lo": -0.004063542260268376,
+          "hi": 0.011199567372906661,
+          "nonpositive": 0.183
+        },
+        {
+          "block": 12,
+          "annual_log": 0.0035675025572817105,
+          "lo": -0.0028423321138499416,
+          "hi": 0.011133555156434419,
+          "nonpositive": 0.1355
+        },
+        {
+          "block": 24,
+          "annual_log": 0.0035675025572817105,
+          "lo": -0.0019572773960864673,
+          "hi": 0.01044063450309512,
+          "nonpositive": 0.1215
+        }
+      ]
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "R35",
+      "scenario": "cost30",
+      "annual_log": -0.012400933570886877,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "mix_SPY",
+      "scenario": "cost30",
+      "annual_log": 0.0032864533225128918,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "R35",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.011291096362704665,
+      "wins": 6,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_raw_matched",
+      "base": "mix_SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": 0.0035675025572814746,
+      "wins": 5,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "R35",
+      "scenario": "primary",
+      "annual_log": -0.01367448982090309,
+      "wins": 7,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.013674489820903087,
+          "lo": -0.0371591247323175,
+          "hi": 0.008678761345890315,
+          "nonpositive": 0.8885
+        },
+        {
+          "block": 12,
+          "annual_log": -0.013674489820903087,
+          "lo": -0.0371139354892938,
+          "hi": 0.005431208220197555,
+          "nonpositive": 0.905
+        },
+        {
+          "block": 24,
+          "annual_log": -0.013674489820903087,
+          "lo": -0.030176195750857074,
+          "hi": 0.002126877399853224,
+          "nonpositive": 0.9465
+        }
+      ]
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_SPY",
+      "scenario": "primary",
+      "annual_log": 0.003942799689053462,
+      "wins": 2,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.00394279968905346,
+          "lo": -0.004838119097155104,
+          "hi": 0.01387660896580617,
+          "nonpositive": 0.194
+        },
+        {
+          "block": 12,
+          "annual_log": 0.00394279968905346,
+          "lo": -0.005360901730812655,
+          "hi": 0.01363356580531451,
+          "nonpositive": 0.2215
+        },
+        {
+          "block": 24,
+          "annual_log": 0.00394279968905346,
+          "lo": -0.0033062767317579007,
+          "hi": 0.013454285415545787,
+          "nonpositive": 0.1915
+        }
+      ]
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_raw_matched",
+      "scenario": "primary",
+      "annual_log": 0.00037529713177174946,
+      "wins": 3,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.000375297131771749,
+          "lo": -0.011144070156777968,
+          "hi": 0.012702963637651726,
+          "nonpositive": 0.459
+        },
+        {
+          "block": 12,
+          "annual_log": 0.000375297131771749,
+          "lo": -0.010094477555358056,
+          "hi": 0.009253462266300425,
+          "nonpositive": 0.4645
+        },
+        {
+          "block": 24,
+          "annual_log": 0.000375297131771749,
+          "lo": -0.00840656473769624,
+          "hi": 0.007686726496221845,
+          "nonpositive": 0.443
+        }
+      ]
+    },
+    {
+      "model": "mix_quality",
+      "base": "R35",
+      "scenario": "cost30",
+      "annual_log": -0.012007265397730992,
+      "wins": 7,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_SPY",
+      "scenario": "cost30",
+      "annual_log": 0.003680121495668782,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_raw_matched",
+      "scenario": "cost30",
+      "annual_log": 0.00039366817315588873,
+      "wins": 3,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "R35",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.016642369414431753,
+      "wins": 6,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.001783770494445612,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality",
+      "base": "mix_raw_matched",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.005351273051727086,
+      "wins": 2,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "R35",
+      "scenario": "primary",
+      "annual_log": -0.014000132430327116,
+      "wins": 6,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": -0.014000132430327116,
+          "lo": -0.033197839540103156,
+          "hi": 0.004594446604316372,
+          "nonpositive": 0.93
+        },
+        {
+          "block": 12,
+          "annual_log": -0.014000132430327116,
+          "lo": -0.032611129076673136,
+          "hi": 0.0025702424394357134,
+          "nonpositive": 0.951
+        },
+        {
+          "block": 24,
+          "annual_log": -0.014000132430327116,
+          "lo": -0.028418640391359887,
+          "hi": 0.0004184475529046634,
+          "nonpositive": 0.971
+        }
+      ]
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_SPY",
+      "scenario": "primary",
+      "annual_log": 0.0036171570796294248,
+      "wins": 4,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 0.0036171570796294248,
+          "lo": -0.005107725624926741,
+          "hi": 0.01212174064745677,
+          "nonpositive": 0.204
+        },
+        {
+          "block": 12,
+          "annual_log": 0.0036171570796294248,
+          "lo": -0.0045817250298769065,
+          "hi": 0.012445697891676717,
+          "nonpositive": 0.203
+        },
+        {
+          "block": 24,
+          "annual_log": 0.0036171570796294248,
+          "lo": -0.004375665173839525,
+          "hi": 0.012228965448111908,
+          "nonpositive": 0.1965
+        }
+      ]
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_raw_matched",
+      "scenario": "primary",
+      "annual_log": 4.965452234771564e-05,
+      "wins": 4,
+      "bootstrap": [
+        {
+          "block": 6,
+          "annual_log": 4.9654522347715425e-05,
+          "lo": -0.004558286407645434,
+          "hi": 0.004596851186997766,
+          "nonpositive": 0.483
+        },
+        {
+          "block": 12,
+          "annual_log": 4.9654522347715425e-05,
+          "lo": -0.003714482287869081,
+          "hi": 0.0033757829963310675,
+          "nonpositive": 0.477
+        },
+        {
+          "block": 24,
+          "annual_log": 4.9654522347715425e-05,
+          "lo": -0.0036449078088863626,
+          "hi": 0.0032250357687603755,
+          "nonpositive": 0.472
+        }
+      ]
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "R35",
+      "scenario": "cost30",
+      "annual_log": -0.012320999632690965,
+      "wins": 6,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_SPY",
+      "scenario": "cost30",
+      "annual_log": 0.0033663872607087994,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_raw_matched",
+      "scenario": "cost30",
+      "annual_log": 7.993393819590727e-05,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "R35",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.012336856770396358,
+      "wins": 7,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_SPY",
+      "scenario": "unresolved_zero",
+      "annual_log": 0.0025217421495897824,
+      "wins": 4,
+      "bootstrap": []
+    },
+    {
+      "model": "mix_quality_blend",
+      "base": "mix_raw_matched",
+      "scenario": "unresolved_zero",
+      "annual_log": -0.0010457604076916953,
+      "wins": 2,
+      "bootstrap": []
+    }
+  ],
+  "limits": [
+    "All history seen. Full price eligible SP500, no momentum prefilter. Both factors must exist in common pool; at least 60% of all eligible securities after one issuer per CIK, otherwise SPY fallback for every matched arm. 20 equal-weight names, annual formation, SIC arms only: Q4 pre-cutoff proxy, two-digit groups >=5, paired global comparator, no valuation data. Divergence ranks fundamental minus price momentum, not valuation. R35 target proxy, separate 75/25 capital. Unverified exits last mark or zero; six prior cash events only. No tax. No independent OOS."
+  ]
+}

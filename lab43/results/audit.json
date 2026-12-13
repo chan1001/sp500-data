@@ -1,0 +1,309 @@
+{
+  "identity": [
+    {
+      "arm": "confirm",
+      "slots": 192,
+      "linked_correct": 149,
+      "prior": 149,
+      "unique": 184,
+      "gap": 12,
+      "terms": 0,
+      "unknown_gap": 12,
+      "malformed": 192,
+      "linked_reported": 149,
+      "link_overstatement": 0,
+      "executed_gap": 12.0,
+      "executed_terms": 0.0
+    },
+    {
+      "arm": "dual",
+      "slots": 192,
+      "linked_correct": 154,
+      "prior": 156,
+      "unique": 184,
+      "gap": 2,
+      "terms": 1,
+      "unknown_gap": 1,
+      "malformed": 192,
+      "linked_reported": 156,
+      "link_overstatement": 2,
+      "executed_gap": 2.0,
+      "executed_terms": 1.0
+    },
+    {
+      "arm": "fusionL",
+      "slots": 192,
+      "linked_correct": 151,
+      "prior": 151,
+      "unique": 185,
+      "gap": 14,
+      "terms": 2,
+      "unknown_gap": 12,
+      "malformed": 192,
+      "linked_reported": 151,
+      "link_overstatement": 0,
+      "executed_gap": 14.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "fusionL10",
+      "slots": 160,
+      "linked_correct": 128,
+      "prior": 128,
+      "unique": 154,
+      "gap": 13,
+      "terms": 2,
+      "unknown_gap": 11,
+      "malformed": 160,
+      "linked_reported": 128,
+      "link_overstatement": 0,
+      "executed_gap": 13.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "fusionL14",
+      "slots": 224,
+      "linked_correct": 176,
+      "prior": 176,
+      "unique": 216,
+      "gap": 16,
+      "terms": 2,
+      "unknown_gap": 14,
+      "malformed": 224,
+      "linked_reported": 176,
+      "link_overstatement": 0,
+      "executed_gap": 16.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "fusionV",
+      "slots": 192,
+      "linked_correct": 152,
+      "prior": 153,
+      "unique": 187,
+      "gap": 7,
+      "terms": 3,
+      "unknown_gap": 4,
+      "malformed": 192,
+      "linked_reported": 153,
+      "link_overstatement": 1,
+      "executed_gap": 7.0,
+      "executed_terms": 3.0
+    },
+    {
+      "arm": "fusionV10",
+      "slots": 160,
+      "linked_correct": 126,
+      "prior": 127,
+      "unique": 156,
+      "gap": 7,
+      "terms": 3,
+      "unknown_gap": 4,
+      "malformed": 160,
+      "linked_reported": 127,
+      "link_overstatement": 1,
+      "executed_gap": 7.0,
+      "executed_terms": 3.0
+    },
+    {
+      "arm": "fusionV14",
+      "slots": 224,
+      "linked_correct": 175,
+      "prior": 176,
+      "unique": 217,
+      "gap": 8,
+      "terms": 3,
+      "unknown_gap": 5,
+      "malformed": 224,
+      "linked_reported": 176,
+      "link_overstatement": 1,
+      "executed_gap": 8.0,
+      "executed_terms": 3.0
+    },
+    {
+      "arm": "lowmax",
+      "slots": 192,
+      "linked_correct": 155,
+      "prior": 155,
+      "unique": 189,
+      "gap": 20,
+      "terms": 2,
+      "unknown_gap": 18,
+      "malformed": 192,
+      "linked_reported": 155,
+      "link_overstatement": 0,
+      "executed_gap": 20.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "mom",
+      "slots": 192,
+      "linked_correct": 157,
+      "prior": 157,
+      "unique": 188,
+      "gap": 4,
+      "terms": 2,
+      "unknown_gap": 2,
+      "malformed": 192,
+      "linked_reported": 157,
+      "link_overstatement": 0,
+      "executed_gap": 4.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "mom10",
+      "slots": 160,
+      "linked_correct": 132,
+      "prior": 132,
+      "unique": 158,
+      "gap": 3,
+      "terms": 2,
+      "unknown_gap": 1,
+      "malformed": 160,
+      "linked_reported": 132,
+      "link_overstatement": 0,
+      "executed_gap": 3.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "mom14",
+      "slots": 224,
+      "linked_correct": 177,
+      "prior": 177,
+      "unique": 216,
+      "gap": 5,
+      "terms": 2,
+      "unknown_gap": 3,
+      "malformed": 224,
+      "linked_reported": 177,
+      "link_overstatement": 0,
+      "executed_gap": 5.0,
+      "executed_terms": 2.0
+    },
+    {
+      "arm": "res",
+      "slots": 192,
+      "linked_correct": 149,
+      "prior": 150,
+      "unique": 183,
+      "gap": 3,
+      "terms": 0,
+      "unknown_gap": 3,
+      "malformed": 192,
+      "linked_reported": 150,
+      "link_overstatement": 1,
+      "executed_gap": 3.0,
+      "executed_terms": 0.0
+    }
+  ],
+  "volume": [
+    {
+      "era": "2017on",
+      "group": "excluded",
+      "n": 357,
+      "incomplete_volume": 318,
+      "mixed_source": 39,
+      "future_n": 321,
+      "future_gap": 0,
+      "future_gap_rate": 0.0
+    },
+    {
+      "era": "2017on",
+      "group": "included",
+      "n": 53384,
+      "incomplete_volume": 0,
+      "mixed_source": 0,
+      "future_n": 47401,
+      "future_gap": 762,
+      "future_gap_rate": 0.016075610219193688
+    },
+    {
+      "era": "through2016",
+      "group": "excluded",
+      "n": 1526,
+      "incomplete_volume": 1155,
+      "mixed_source": 371,
+      "future_n": 1526,
+      "future_gap": 316,
+      "future_gap_rate": 0.20707732634338138
+    },
+    {
+      "era": "through2016",
+      "group": "included",
+      "n": 40811,
+      "incomplete_volume": 0,
+      "mixed_source": 0,
+      "future_n": 40811,
+      "future_gap": 644,
+      "future_gap_rate": 0.015780059297738354
+    }
+  ],
+  "cot": {
+    "n": 53,
+    "oi_min": 1986672,
+    "oi_max": 2704540,
+    "top_oi_jump": [
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-06-25",
+        "oi_chg": -0.24372112570539317,
+        "Asset_Mgr_ratio_delta": 0.1222756008,
+        "Lev_Money_ratio_delta": -0.009679253799999982
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-03-19",
+        "oi_chg": -0.21930198850821214,
+        "Asset_Mgr_ratio_delta": 0.11061676549999999,
+        "Lev_Money_ratio_delta": -0.02453330549999999
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-09-24",
+        "oi_chg": -0.2085608583882005,
+        "Asset_Mgr_ratio_delta": 0.1275314308,
+        "Lev_Money_ratio_delta": -0.019642987599999995
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-12-24",
+        "oi_chg": -0.20236408385271887,
+        "Asset_Mgr_ratio_delta": 0.10086012020000001,
+        "Lev_Money_ratio_delta": -0.06445408143999999
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-09-17",
+        "oi_chg": 0.19702970068876846,
+        "Asset_Mgr_ratio_delta": -0.06073764389999997,
+        "Lev_Money_ratio_delta": -0.0189653298
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-06-18",
+        "oi_chg": 0.14384595354605212,
+        "Asset_Mgr_ratio_delta": -0.0547482574,
+        "Lev_Money_ratio_delta": 0.017806690900000005
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-03-12",
+        "oi_chg": 0.12634445098756197,
+        "Asset_Mgr_ratio_delta": -0.04440672670000001,
+        "Lev_Money_ratio_delta": -0.012177108599999986
+      },
+      {
+        "Report_Date_as_YYYY-MM-DD": "2024-12-17",
+        "oi_chg": 0.11692555103826896,
+        "Asset_Mgr_ratio_delta": -0.0669564742,
+        "Lev_Money_ratio_delta": 0.029229881139999997
+      }
+    ],
+    "Asset_Mgr": {
+      "corr_ratio_raw": 0.45605746488424365,
+      "sign_disagree": 10
+    },
+    "Lev_Money": {
+      "corr_ratio_raw": 0.8657884484158977,
+      "sign_disagree": 4
+    }
+  },
+  "limits": [
+    "Identity correction only, no selection or NAV changed.",
+    "Future gaps are ex-post diagnostics on overlapping monthly member-observations, not independent companies, not delisting labels; no filtering by future gap.",
+    "COT current archive, no release or vintage certification and no trading results."
+  ]
+}

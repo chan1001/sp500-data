@@ -1,0 +1,5 @@
+era,group,n,incomplete_volume,mixed_source,future_n,future_gap,future_gap_rate
+2017on,excluded,357,318,39,321,0,0.0
+2017on,included,53384,0,0,47401,762,0.016075610219193688
+through2016,excluded,1526,1155,371,1526,316,0.20707732634338138
+through2016,included,40811,0,0,40811,644,0.015780059297738354

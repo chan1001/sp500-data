@@ -7,27 +7,32 @@ D=Path('lab104/out')
 def save(name,x):
  (out/name).write_text(json.dumps(x,indent=1,sort_keys=True))
 import requests,zipfile,io
-for y in ['2018','2024']:
- ids={int(r['cik']) for r in csv.DictReader(open('lab62/results/identity.csv')) if r['year']==y and r['proxy']=='True'}
- for url in [f'https://www.sec.gov/files/dera/data/financial-statement-data-sets/{y}q3.zip',f'https://www.sec.gov/Archives/edgar/full-index/{y}/QTR3/master.idx']:
-  try:
-   r=requests.get(url,headers={'User-Agent':'PQM research chan1001 https://github.com/chan1001/sp500-data'},timeout=75)
-   print(url,r.status_code)
-   if r.status_code in [403,429]:break
-   r.raise_for_status()
-   a={}
-   if url.endswith('zip'):
-    z=zipfile.ZipFile(io.BytesIO(r.content))
-    assert z.testzip() is None
-    for t in csv.DictReader(io.TextIOWrapper(z.open('sub.txt'),encoding='utf-8'),delimiter='\t',quoting=csv.QUOTE_NONE):
-     if int(t['cik']) in ids and t['filed']<y+'1001':
-      a.setdefault(str(int(t['cik'])),[]).append([t['filed'],t['name'],t['sic'],t['adsh']])
-   else:
-    for line in r.content.decode('latin1').splitlines():
-     t=line.split('|')
-     if len(t)==5 and t[0].isdigit() and int(t[0]) in ids:
-      a.setdefault(str(int(t[0])),[]).append([t[3],t[1],'',t[4]])
-   save(y+'.json',dict(url=url,sha256=hashlib.sha256(r.content).hexdigest(),data={k:max(v) for k,v in a.items()}))
-   print(len(a))
-   break
-  except Exception as e:print(repr(e))
+m=json.load(open('lab62/source/manifest.json'))['header']
+p=Path('/tmp/lit.zip')
+with requests.get(m['source'],stream=True,timeout=180) as r,p.open('wb') as b:
+ r.raise_for_status()
+ for block in r.iter_content(1024**2):b.write(block)
+assert p.stat().st_size==m['bytes']
+for alg in ['sha256','md5']:
+ with p.open('rb') as b:assert hashlib.file_digest(b,alg).hexdigest()==m[alg]
+ids={(r['year'],str(int(r['cik']))) for r in csv.DictReader(open('lab62/results/identity.csv')) if r['proxy']=='True'}
+a={'2018':{},'2024':{}}
+csv.field_size_limit(10000000)
+with zipfile.ZipFile(p) as z,z.open('lit_header.csv') as stream:
+ it=csv.reader(io.TextIOWrapper(stream,encoding='utf-8-sig',errors='replace'))
+ h=next(it)
+ print(h[:5])
+ ix=[h.index(t) for t in ['filingDate','issuerCik','issuerName','issuerSic','accessionNumber']]
+ sample=0
+ for row in it:
+  if len(row)!=len(h):continue
+  dt=row[ix[0]].replace('-','')[:8]
+  if sample<2:print(dt,row[ix[1]]);sample+=1
+  y=dt[:4]
+  if y not in a or not y+'0101'<=dt<y+'1001':continue
+  cik=row[ix[1]].split('.')[0].lstrip('0')
+  if (y,cik) not in ids or not row[ix[2]]:continue
+  a[y][cik]=max(a[y].get(cik,[]),[dt,row[ix[2]],row[ix[3]],row[ix[4]]])
+for y in a:
+ print(y,len(a[y]),list(a[y].items())[:2])
+ save(y+'.json',dict(url=m['source'],sha256=m['sha256'],data=a[y]))

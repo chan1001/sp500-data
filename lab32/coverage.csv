@@ -1,0 +1,14 @@
+n,asset_pair,id_pair,share_pair,basis_match,ni_linked,cover_present,market_cap_admitted,common3,common3_linked,fcf_linked_nonfin,capital_inputs,tax_inputs,roic_screen,roiic_income_inputs,roiic_screen,wc_before_tax_inputs,wc_inputs,buy,issue,div,capex,ocf,income,fcf_arithmetic,date,group,eligible
+16,16,11,10,8,6,16,0,2,0,3,1,3,0,5,0,1,0,14,7,10,7,14,12,7,,,
+8,8,5,5,4,2,8,0,0,0,1,0,0,0,2,0,0,0,6,3,4,4,6,6,4,2018-12-31,,
+8,8,6,5,4,4,8,0,2,0,2,1,3,0,3,0,1,0,8,4,6,3,8,6,3,2024-12-31,,
+8,8,6,5,4,3,8,0,1,0,0,0,0,0,0,0,0,0,7,1,7,2,7,5,2,,financial,
+8,8,5,5,4,3,8,0,1,0,3,1,3,0,5,0,1,0,7,6,3,5,7,7,5,,nonfinancial,
+2,2,1,1,1,0,2,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,2,0,2,2018-12-31,financial,False
+2,2,2,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,1,2,0,2018-12-31,financial,True
+2,2,0,1,1,0,2,0,0,0,0,0,0,0,1,0,0,0,1,2,0,1,1,2,1,2018-12-31,nonfinancial,False
+2,2,2,2,1,1,2,0,0,0,1,0,0,0,1,0,0,0,2,1,1,1,2,2,1,2018-12-31,nonfinancial,True
+2,2,1,2,1,1,2,0,1,0,0,0,0,0,0,0,0,0,2,1,2,0,2,1,0,2024-12-31,financial,False
+2,2,2,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,2,2,0,2024-12-31,financial,True
+2,2,1,0,0,0,2,0,1,0,1,1,1,0,1,0,1,0,2,2,1,2,2,1,2,2024-12-31,nonfinancial,False
+2,2,2,2,2,2,2,0,0,0,1,0,2,0,2,0,0,0,2,1,1,1,2,2,1,2024-12-31,nonfinancial,True

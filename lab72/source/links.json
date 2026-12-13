@@ -1,0 +1,18 @@
+{
+ "pinned": {
+  "obs": [
+   "https://raw.githubusercontent.com/royelee/delist-detection/main/output/observation_map.csv",
+   "cba0cfd92b26e2b7f846712ebe9581443d0e5802"
+  ],
+  "sec": [
+   "https://raw.githubusercontent.com/royelee/delist-detection/main/output/securities.csv",
+   "e1a87748fa00fc7c6361d9e30cdd922d36153d1c"
+  ]
+ },
+ "obs": "cd42c6bd3dd6f8db59b6e70ffa65de0b723e59bf417de3b778895603fa5ffaeb",
+ "sec": "fc0825683581ba9f2dede4a9564d283ac5f11cdda7584c35c7e3ac92fb7ec0d9",
+ "rows": 34965,
+ "first": "2008-01-16",
+ "last": "2026-06-30",
+ "status": "verified"
+}

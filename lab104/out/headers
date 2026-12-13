@@ -1,0 +1,12 @@
+{
+ "application": "\"id\"\t\"patent_id\"\t\"series_code\"\t\"number\"\t\"country\"\t\"date\"",
+ "g_application": "\"application_id\"\t\"patent_id\"\t\"patent_application_type\"\t\"filing_date\"\t\"series_code\"\t\"rule_47_flag\"",
+ "g_assignee_not_disambiguated": "\"patent_id\"\t\"assignee_sequence\"\t\"assignee_id\"\t\"raw_assignee_individual_name_first\"\t\"raw_assignee_individual_name_last\"\t\"raw_assignee_organization\"\t\"assignee_type\"\t\"rawlocation_id\"",
+ "g_patent": "\"patent_id\"\t\"patent_type\"\t\"patent_date\"\t\"patent_title\"\t\"wipo_kind\"\t\"num_claims\"\t\"withdrawn\"\t\"filename\"",
+ "g_us_rel_doc": "500 Server Error: INTERNAL SERVER ERROR for url: https://zenodo.org/api/records/15783125/files/g_us_rel_doc.tsv.zip/content",
+ "patent": "\"id\"\t\"type\"\t\"number\"\t\"country\"\t\"date\"\t\"abstract\"\t\"title\"\t\"kind\"\t\"num_claims\"\t\"filename\"\t\"withdrawn\"",
+ "pg_applicant_not_disambiguated": "\"pgpub_id\"\t\"applicant_sequence\"\t\"raw_applicant_name_first\"\t\"raw_applicant_name_last\"\t\"raw_applicant_organization\"\t\"applicant_type\"\t\"applicant_designation\"\t\"applicant_authority\"\t\"rawlocation_id\"",
+ "pg_assignee_not_disambiguated": "\"pgpub_id\"\t\"assignee_sequence\"\t\"assignee_id\"\t\"raw_assignee_individual_name_first\"\t\"raw_assignee_individual_name_last\"\t\"raw_assignee_organization\"\t\"assignee_type\"\t\"rawlocation_id\"",
+ "pg_published_application": "\"pgpub_id\"\t\"application_id\"\t\"filing_date\"\t\"patent_type\"\t\"filing_type\"\t\"published_date\"\t\"wipo_kind\"\t\"series_code\"\t\"application_title\"\t\"rule_47_flag\"\t\"filename\"",
+ "pg_us_rel_doc": "\"pgpub_id\"\t\"related_doc_number\"\t\"published_country\"\t\"related_doc_type\"\t\"related_doc_kind\"\t\"related_doc_published_date\"\t\"related_doc_sequence\""
+}

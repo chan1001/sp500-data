@@ -11,6 +11,7 @@ def read(k):return json.load(open(D/(k+'.json')))
 def get(url):
  r=requests.get(url,timeout=90)
  print(url,r.status_code)
+ if not r.ok:print(r.text[:250])
  r.raise_for_status()
  return r
 def fda():
@@ -21,7 +22,7 @@ def fda():
     n=read(k)['meta']['results']['total']
     a=[]
     for start in range(0,n,500):
-     d=get(f'https://api.fda.gov/{typ}/enforcement.json?search=report_date:[{y}1001+TO+{y}1231]&limit=500&skip={start}&sort=recall_number:asc').json()
+     d=get(f'https://api.fda.gov/{typ}/enforcement.json?search=report_date:[{y}1001+TO+{y}1231]&limit=500&skip={start}').json()
      assert d['meta']['results']['total']==n
      a.extend(d['results'])
     assert len(a)==n==len(set(r['recall_number'] for r in a))

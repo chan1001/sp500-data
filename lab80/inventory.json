@@ -1,0 +1,271 @@
+{
+  "status": "AUDIT_ONLY_SEEN_HISTORY",
+  "base": "69bfbb77",
+  "sources": {
+    "lab28/archive.csv": "4271aa539d84858e9fdaec65dbf7b9d83d4c003e",
+    "lab28/arms.csv": "c55609329e1378e4ac1a37c53a7b5c8847d3c624",
+    "lab28/lock.json": "0dad8420a6d26f662ebdf28326341cadb1c39155",
+    "lab28/paired.json": "7ca5ead453284a180290b2b1a208e0f6cd93145e",
+    "lab28/test_family.py": "3e5751069c903435108ff441042c4b43f16b10e5",
+    "lab24/engine_adapter.py": "9852399da76200d4344ee4cdf6512bdc70f25073",
+    "lab42/results/pairs.csv": "8f0fed96b401ecbc6b99ebcee16a6bb548b6e91f",
+    "lab43/results/identity_summary.csv": "8efb1ea89116ec585d1638566de91a7c0ae25155",
+    "lab55/results/pairs.csv": "56c2f2d045ee1b85bad9bd5cdad9a6375a187850",
+    "lab74/DECISION.md": "61a737857707ac81c2565a9bf8815c2ce3dfa0aa",
+    "lab75/results.json": "8d7780546aca19a8c5e8e1b89d61d7460667c139",
+    "lab76/results.json": "f55aa67d9f217ff75fd41aa959d238e7a84e43da",
+    "lab77/results/summary.json": "f180948f6ef274a9d607c1c8dfdc6441ffa41789",
+    "lab77/results/identity_corrected.json": "21ac3f8c2b3aabbed1fc3769160bc9e603226722",
+    "lab78/results/summary.json": "01beca861411382d3afa11f4f5b01f2cf274712c",
+    "lab79/results/summary.json": "08e5d900e5e1f5b5554fbe6af0d497867b6c8f09"
+  },
+  "historical_registry_at_slx28": {
+    "files": 71,
+    "recognized_arrays": 32,
+    "recorded_rows": 3781,
+    "pair_rows": 1187,
+    "directories": 20,
+    "arm_rows": 860,
+    "nav_columns": 2436,
+    "interpretation": "counts overlap, not independent tests or complete current project total"
+  },
+  "selected_families": [
+    {
+      "lab": 42,
+      "tests": 8,
+      "passes": 0
+    },
+    {
+      "lab": 55,
+      "tests": 4,
+      "passes": 0
+    },
+    {
+      "lab": 78,
+      "tests": 2,
+      "passes": 0,
+      "paths": 24,
+      "parity": 15
+    },
+    {
+      "lab": 79,
+      "tests": 3,
+      "passes": 0,
+      "paths": 36,
+      "parity": 18
+    }
+  ],
+  "selected_tests": 17,
+  "selected_passes": 0,
+  "slx75": {
+    "descriptive_pairs": 6,
+    "promotion": 0
+  },
+  "slx76": {
+    "years": 16,
+    "target_rows": 112,
+    "pair_overlaps": [
+      {
+        "pair": "mom/dual",
+        "meanOverlap": 7.375,
+        "min": 6,
+        "max": 10,
+        "meanJaccard": 0.45236344537815126
+      },
+      {
+        "pair": "mom/res",
+        "meanOverlap": 4.625,
+        "min": 2,
+        "max": 8,
+        "meanJaccard": 0.24970338613914467
+      },
+      {
+        "pair": "dual/res",
+        "meanOverlap": 5.9375,
+        "min": 3,
+        "max": 9,
+        "meanJaccard": 0.3436523293527937
+      }
+    ]
+  },
+  "slx77": {
+    "status": "STOP_COVERAGE",
+    "performance_tests": 0,
+    "identity_parity_with_slx43": true,
+    "arms": 13,
+    "slots": 2496,
+    "overstatement_slots": 114,
+    "coverage": [
+      {
+        "year": 2010,
+        "eligible": 440,
+        "prior_unique": 355,
+        "rate": 0.8068181818181818
+      },
+      {
+        "year": 2011,
+        "eligible": 467,
+        "prior_unique": 0,
+        "rate": 0
+      },
+      {
+        "year": 2012,
+        "eligible": 430,
+        "prior_unique": 0,
+        "rate": 0
+      },
+      {
+        "year": 2013,
+        "eligible": 483,
+        "prior_unique": 365,
+        "rate": 0.7556935817805382
+      },
+      {
+        "year": 2014,
+        "eligible": 483,
+        "prior_unique": 365,
+        "rate": 0.7556935817805382
+      },
+      {
+        "year": 2015,
+        "eligible": 472,
+        "prior_unique": 400,
+        "rate": 0.847457627118644
+      },
+      {
+        "year": 2016,
+        "eligible": 489,
+        "prior_unique": 427,
+        "rate": 0.8732106339468303
+      },
+      {
+        "year": 2017,
+        "eligible": 488,
+        "prior_unique": 428,
+        "rate": 0.8770491803278688
+      },
+      {
+        "year": 2018,
+        "eligible": 496,
+        "prior_unique": 434,
+        "rate": 0.875
+      },
+      {
+        "year": 2019,
+        "eligible": 500,
+        "prior_unique": 445,
+        "rate": 0.89
+      },
+      {
+        "year": 2020,
+        "eligible": 496,
+        "prior_unique": 451,
+        "rate": 0.9092741935483871
+      },
+      {
+        "year": 2021,
+        "eligible": 492,
+        "prior_unique": 454,
+        "rate": 0.9227642276422764
+      },
+      {
+        "year": 2022,
+        "eligible": 497,
+        "prior_unique": 460,
+        "rate": 0.9255533199195171
+      },
+      {
+        "year": 2023,
+        "eligible": 499,
+        "prior_unique": 474,
+        "rate": 0.9498997995991983
+      },
+      {
+        "year": 2024,
+        "eligible": 497,
+        "prior_unique": 471,
+        "rate": 0.9476861167002012
+      },
+      {
+        "year": 2025,
+        "eligible": 493,
+        "prior_unique": 473,
+        "rate": 0.9594320486815415
+      }
+    ]
+  },
+  "forward": {
+    "lock": {
+      "id": "SLX28-F01",
+      "registered_ET": "2026-12-12",
+      "code_base": "d5268f15a93bfdc1b3b4c3001a4c1b3ef7a9774f",
+      "reason": "Omitting the last month may reduce reversal contamination. Test standalone and incremental to residual momentum.",
+      "selector": "lab24/path_quality.py + lab24/engine_adapter.py, annual December, tier 12, unmixed, same eligible securities, execution and frozen risk rules",
+      "pairs": [
+        [
+          "skipmonth",
+          "raw"
+        ],
+        [
+          "dr_skipmonth",
+          "dual_res"
+        ]
+      ],
+      "stress": [
+        "cost30",
+        "unresolved_zero"
+      ],
+      "first": 2027,
+      "last": 2042,
+      "first_formation": "2026-12-31",
+      "looks": 1,
+      "metric": "mean annual paired net log return, one-sided positive",
+      "test": "exact nonoverlapping adjacent 2-year block sign randomization; Holm FWER within 2 hypotheses",
+      "alpha": 0.05,
+      "required": "adjusted p <= alpha, positive mean in both halves, after removing best two years and in both stress scenarios",
+      "integrity": "No historical OOS. Seal targets, executable version and source hashes before each execution, both arms and daily cost/exit logs append-only. Missing vintage, unknown execution, retrospective edits or protocol change invalidate confirmation. No interim efficacy looks or automatic deployment."
+    },
+    "prior_historical_results": {
+      "mode": "seen_history_only",
+      "results": [
+        {
+          "pair": [
+            "skipmonth",
+            "raw"
+          ],
+          "mean": 0.006937502171642035,
+          "p": 0.26171875,
+          "first8": 0.014378284209826347,
+          "last8": -0.0005032798665422777,
+          "drop_best2": -0.005141621724573857,
+          "loo_min": 0.0011601099066720273,
+          "cost30": 0.006898745215911954,
+          "unresolved_zero": 0.01149652130852457,
+          "holm": 0.5234375,
+          "numeric_gate": false
+        },
+        {
+          "pair": [
+            "dr_skipmonth",
+            "dual_res"
+          ],
+          "mean": -0.010605408883575543,
+          "p": 0.8671875,
+          "first8": -0.0024461375681576187,
+          "last8": -0.01876468019899347,
+          "drop_best2": -0.018725623478512022,
+          "loo_min": -0.014483785799736448,
+          "cost30": -0.010544811478614448,
+          "unresolved_zero": -0.004789802384656769,
+          "holm": 0.8671875,
+          "numeric_gate": false
+        }
+      ]
+    },
+    "adapter_hardcoded_panel_rows": true,
+    "adapter_hardcoded_years": true,
+    "stats_only": true,
+    "operational_readiness": "NOT_ESTABLISHED_BY_REVIEWED_FILES",
+    "no_forward_efficacy_run": true
+  }
+}

@@ -1,0 +1,25 @@
+name: SLX55 original publication legends
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx55-20261212']
+    paths: ['.github/workflows/slx55-covers.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -eu
+          pip -q install beautifulsoup4 lxml pymupdf
+          python lab55/covers.py
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab55/covers.json lab55/reasons
+          git commit -m 'SLX55 record original report release legends'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx55-20261212

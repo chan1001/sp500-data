@@ -1,0 +1,26 @@
+name: SLX81 cross-branch research inventory
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx81-20261213']
+    paths: ['.github/workflows/slx81-inventory.yml']
+permissions:
+  contents: write
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin '+refs/heads/research/pqm-signal-lab-*:refs/remotes/origin/research/pqm-signal-lab-*'
+          sha256sum -c lab28/frozen.sha
+          python -u lab81/inventory.py
+          sha256sum lab81/results/* > lab81/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab81/results lab81/results.sha
+          git commit -m 'Seal SLX81 cross-branch inventory'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx81-20261213

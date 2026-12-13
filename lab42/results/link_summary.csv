@@ -1,0 +1,14 @@
+arm,slots,linked,gap,terms
+confirm,192,149,12,0
+dual,192,156,2,1
+fusionL,192,151,14,2
+fusionL10,160,128,13,2
+fusionL14,224,176,16,2
+fusionV,192,153,7,3
+fusionV10,160,127,7,3
+fusionV14,224,176,8,3
+lowmax,192,155,20,2
+mom,192,157,4,2
+mom10,160,132,3,2
+mom14,224,177,5,2
+res,192,150,3,0

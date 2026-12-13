@@ -1,2 +1,2 @@
-# SLX89 → SLX90
-Read lab89/REPORT.md and results/{summary.json,resolved.jsonl,remaining.jsonl}. 123 additional exact source-field mappings, 176 labels remain; 97 IDs/73 structural versions unchanged. No new alpha. Next fixed-weight capital-sleeve tests on sealed common-date archives, no weight optimization; distinguish core risk from allocation. No frozen/live/paper/Polaris/tasks edits.
+# SLX90 → SLX91
+Read lab90/REPORT.md, results/phase_diagnostic.json and concentration_control.json. Stagger4 beats all four single-date Top24 controls in nine overlapping common cases, but never best Top6; no 75/25 historical R35 mix dominates December Top6 or Top24 on CAGR/MDD. Effective holdings ~13–16, not 24. No promotion. SLX89 176 labels remain; 97 IDs/73 structures unchanged. Next fixed multiasset satellite capital tests on sealed daily NAVs, no weight optimization. Preserve SLX28/live/paper/Polaris/tasks.

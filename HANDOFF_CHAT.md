@@ -1,3 +1,4 @@
+Through SLX181. Read lab181/REPORT.md. Monthly proxy only. No weight promotion. F frozen A competitor. Next seek daily matched execution data, avoid parameter tuning.
 Through SLX178. Read lab178/REPORT.md. No cap promotion. Need aligned stock returns for same-budget inverse vol. No threshold search. F frozen A competitor.
 Through SLX175. Read lab175/REPORT.md. No switch to unfiltered raw20. Agreement descriptive only. F frozen, A competitor. No threshold tuning.
 Through SLX172 read lab172/REPORT.md. Agreement candidate only, not validated. No threshold search. F frozen A competitor.

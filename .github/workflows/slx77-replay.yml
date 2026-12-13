@@ -1,0 +1,31 @@
+name: SLX77 isolated consensus replay
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx77-20261213']
+    paths: ['.github/workflows/slx77-replay.yml']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install duckdb==1.4.3 pandas==2.2.3 numpy==2.3.5
+          sha256sum -c lab28/frozen.sha
+          sha256sum -c lab42/inputs.sha
+          sha256sum -c lab42/results.sha
+          bash lab18/run.sh "$RUNNER_TEMP/w77" prepare
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=tools:lab18:lab26:lab28
+          python -u lab77/study.py "$RUNNER_TEMP/w77"
+          sha256sum lab77/results/* > lab77/results.sha
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab77/results lab77/results.sha
+          git commit -m 'Seal SLX77 matched consensus or coverage stop evidence'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx77-20261213

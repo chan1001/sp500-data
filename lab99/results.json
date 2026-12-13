@@ -1,0 +1,321 @@
+{
+  "stage": "SLX99",
+  "calendar_count": {
+    "2018_grant": 13,
+    "2018_pregrant": 13,
+    "2024_grant": 14,
+    "2024_pregrant": 13
+  },
+  "scheduled_slots": 53,
+  "confirmed_weekly_archives": 0,
+  "coverage": null,
+  "payloads_downloaded": 0,
+  "calendar": [
+    {
+      "date": "2018-10-02",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-04",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-09",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-11",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-16",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-18",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-23",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-25",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-10-30",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-01",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-06",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-08",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-13",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-15",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-20",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-22",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-27",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-11-29",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-04",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-06",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-11",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-13",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-18",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-20",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-25",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2018-12-27",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-01",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-03",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-08",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-10",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-15",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-17",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-22",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-24",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-29",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-10-31",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-05",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-07",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-12",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-14",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-19",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-21",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-26",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-11-28",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-03",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-05",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-10",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-12",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-17",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-19",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-24",
+      "type": "grant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-26",
+      "type": "pregrant",
+      "archive_confirmed": null
+    },
+    {
+      "date": "2024-12-31",
+      "type": "grant",
+      "archive_confirmed": null
+    }
+  ],
+  "example": {
+    "selection": "illustrative search result on first 2024 grant date; not representative",
+    "events": [
+      {
+        "id": "US20230083466A1",
+        "application": "US17/728737",
+        "date": "2023-03-16",
+        "type": "publication",
+        "first_observed_application": true
+      },
+      {
+        "id": "US12107335B2",
+        "application": "US17/728737",
+        "date": "2024-10-01",
+        "type": "grant",
+        "first_observed_application": false
+      }
+    ],
+    "days_between": 565,
+    "document_count": 2,
+    "application_count": 1
+  },
+  "network": {
+    "ODP_web": "four dataset pages zero readable lines",
+    "container": "DNS failure for data.uspto.gov, api.uspto.gov, zenodo.org; not HTTP denial",
+    "official_account_required_since": "2026-06-18"
+  },
+  "mirror": {
+    "url": "https://zenodo.org/records/15783125",
+    "snapshot_through": "2024-12-31",
+    "published_after_snapshot": true,
+    "metadata_index_only": true,
+    "known_file": {
+      "name": "g_application.tsv.zip",
+      "md5": "26001068098f4240e0762c63ffbb331e",
+      "display_size": "68.7 MB"
+    },
+    "payload_verified": false
+  },
+  "new_alpha": 0,
+  "returns": 0
+}

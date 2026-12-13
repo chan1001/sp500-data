@@ -1,0 +1,22 @@
+{
+  "mode": "source_feasibility_no_returns",
+  "quarters": {
+    "2018q4": {
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q4_form345.zip",
+      "utc": "2026-12-13T02:37:12.206237+00:00",
+      "status": "blocked",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "2024q4": {
+      "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip",
+      "utc": "2026-12-13T02:37:12.428138+00:00",
+      "status": "not_attempted_access_guard"
+    }
+  },
+  "limits": [
+    "Current archived structured extract, not original filing completeness or historical vintage proof.",
+    "Year-end issuer mapping is diagnostic only and not event-date membership.",
+    "Code P may be private purchase; security class and amendment reconciliation not verified.",
+    "Cluster counts are candidates only. No missing-as-zero, no return test."
+  ]
+}

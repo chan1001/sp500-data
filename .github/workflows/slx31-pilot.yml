@@ -1,0 +1,25 @@
+name: SLX31 SEC capital allocation probe (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx31-20261212']
+    paths: ['.github/workflows/slx31-pilot.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -euo pipefail
+          pip -q install pandas==2.2.3 numpy==2.3.5
+          PYTHONPATH=tools python lab31/pilot.py
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab31/pilot.json
+          git commit -m 'Seal bounded SEC source availability pilot'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx31-20261212

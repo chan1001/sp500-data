@@ -1,0 +1,401 @@
+{
+  "source_blobs": {
+    "lab24/results/path_6/result.json": "e21ed64c89e0139aed1281d07cc3bf4abb015f08",
+    "evidence/slx15d_exit_audit_20261212.json": "49ee0d0c03856525f8a7e15692656f1f3df46095",
+    "evidence/slx15d_primary_cash_terms_20261212.json": "bdaa27f8857e5af7b3d117fa3f2cbb2bb0d88bc3"
+  },
+  "source_ref": "research/pqm-signal-lab-slx24-20261212",
+  "rows": [
+    {
+      "formation_year": 2009,
+      "holding_year": 2010,
+      "dual": [
+        "AMD",
+        "MU",
+        "THC",
+        "BKNG",
+        "PXD",
+        "JWN"
+      ],
+      "overlaps": {
+        "raw": [
+          "AMD",
+          "MU",
+          "THC"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2010,
+      "holding_year": 2011,
+      "dual": [
+        "FFIV",
+        "CMI",
+        "NFLX",
+        "BKNG",
+        "CAT",
+        "ETN"
+      ],
+      "overlaps": {
+        "raw": [
+          "FFIV",
+          "CMI",
+          "NFLX"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2011,
+      "holding_year": 2012,
+      "dual": [
+        "ISRG",
+        "EP-201205",
+        "FAST",
+        "TJX",
+        "MA",
+        "OKE"
+      ],
+      "overlaps": {
+        "raw": [
+          "ISRG",
+          "EP-201205",
+          "MA"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": [
+        {
+          "ticker": "EP-201205",
+          "gap": "2012-05-25",
+          "last": "2012-05-24",
+          "raw_close": 28.75,
+          "verified_cash": false
+        }
+      ]
+    },
+    {
+      "formation_year": 2012,
+      "holding_year": 2013,
+      "dual": [
+        "PHM",
+        "WHR",
+        "S-202004",
+        "BAC",
+        "LYB",
+        "GILD"
+      ],
+      "overlaps": {
+        "raw": [
+          "PHM",
+          "WHR",
+          "S-202004",
+          "BAC"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2013,
+      "holding_year": 2014,
+      "dual": [
+        "NFLX",
+        "AABA",
+        "MU",
+        "DAL",
+        "GILD",
+        "LUV"
+      ],
+      "overlaps": {
+        "raw": [
+          "NFLX",
+          "MU",
+          "DAL"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2014,
+      "holding_year": 2015,
+      "dual": [
+        "LUV",
+        "EW",
+        "RCL",
+        "AVGO",
+        "KR",
+        "EA"
+      ],
+      "overlaps": {
+        "raw": [
+          "LUV",
+          "EW",
+          "AVGO",
+          "EA"
+        ],
+        "path_quality": [
+          "LUV"
+        ]
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2015,
+      "holding_year": 2016,
+      "dual": [
+        "ATVI",
+        "AMZN",
+        "HRL",
+        "NVDA",
+        "VRSN",
+        "GOOGL"
+      ],
+      "overlaps": {
+        "raw": [
+          "ATVI",
+          "AMZN",
+          "HRL",
+          "NVDA"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2016,
+      "holding_year": 2017,
+      "dual": [
+        "NVDA",
+        "CMA",
+        "PWR",
+        "ZION",
+        "RF",
+        "AMAT"
+      ],
+      "overlaps": {
+        "raw": [
+          "NVDA",
+          "AMAT"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2017,
+      "holding_year": 2018,
+      "dual": [
+        "BA",
+        "DHI",
+        "ALGN",
+        "CAT",
+        "PYPL",
+        "PHM"
+      ],
+      "overlaps": {
+        "raw": [
+          "BA",
+          "DHI",
+          "ALGN"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2018,
+      "holding_year": 2019,
+      "dual": [
+        "LLY",
+        "MRK",
+        "HCA",
+        "NRG",
+        "ORLY",
+        "MKC"
+      ],
+      "overlaps": {
+        "raw": [],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2019,
+      "holding_year": 2020,
+      "dual": [
+        "TGT",
+        "AAPL",
+        "KLAC",
+        "LRCX",
+        "TDG",
+        "AMD"
+      ],
+      "overlaps": {
+        "raw": [
+          "TGT",
+          "KLAC",
+          "LRCX",
+          "AMD"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2020,
+      "holding_year": 2021,
+      "dual": [
+        "TSLA",
+        "ALB",
+        "FCX",
+        "ETSY",
+        "BBWI",
+        "PWR"
+      ],
+      "overlaps": {
+        "raw": [
+          "TSLA",
+          "ALB",
+          "ETSY",
+          "BBWI"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2021,
+      "holding_year": 2022,
+      "dual": [
+        "FTNT",
+        "DVN",
+        "ANET",
+        "F",
+        "EXR",
+        "NVDA"
+      ],
+      "overlaps": {
+        "raw": [
+          "FTNT",
+          "DVN"
+        ],
+        "path_quality": []
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2022,
+      "holding_year": 2023,
+      "dual": [
+        "MPC",
+        "SLB",
+        "CAH",
+        "STLD",
+        "FSLR",
+        "HES"
+      ],
+      "overlaps": {
+        "raw": [
+          "MPC",
+          "SLB",
+          "HES"
+        ],
+        "path_quality": [
+          "MPC"
+        ]
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2023,
+      "holding_year": 2024,
+      "dual": [
+        "UBER",
+        "FICO",
+        "INTC",
+        "PHM",
+        "AVGO",
+        "ANET"
+      ],
+      "overlaps": {
+        "raw": [
+          "UBER"
+        ],
+        "path_quality": [
+          "FICO"
+        ]
+      },
+      "prior_exit_matches": []
+    },
+    {
+      "formation_year": 2024,
+      "holding_year": 2025,
+      "dual": [
+        "PLTR",
+        "VST",
+        "AXON",
+        "UAL",
+        "TPL",
+        "TRGP"
+      ],
+      "overlaps": {
+        "raw": [
+          "PLTR",
+          "VST",
+          "AXON",
+          "UAL",
+          "TPL"
+        ],
+        "path_quality": [
+          "TRGP"
+        ]
+      },
+      "prior_exit_matches": []
+    }
+  ],
+  "mean_overlap": {
+    "raw": 3,
+    "path_quality": 0.25
+  },
+  "metrics": [
+    {
+      "scenario": "primary",
+      "missing_events": 1,
+      "verified_events": 0
+    },
+    {
+      "scenario": "cost30",
+      "missing_events": 1,
+      "verified_events": 0
+    },
+    {
+      "scenario": "unresolved_zero",
+      "missing_events": 1,
+      "verified_events": 0
+    }
+  ],
+  "ep": {
+    "cash": 14.65,
+    "stock_ratio": 0.4187,
+    "stock_close_20120524": 32.11,
+    "warrant_ratio": 0.64,
+    "warrant_close_20120524": 1.71,
+    "reference_value": 29.188857,
+    "last_mark": 28.75,
+    "reference_return": 0.015264591304347874,
+    "without_warrants_return": -0.02280149565217393,
+    "source": "https://www.sec.gov/Archives/edgar/data/1506307/000150630712000056/kmi8ka060112ex99_1.htm",
+    "terms": "https://www.sec.gov/Archives/edgar/data/1506307/000119312512253766/d361051d8k.htm",
+    "status": "consideration verified; pre-effective reference valuation only, not execution or realized settlement"
+  },
+  "limitations": [
+    "Exact historical label overlaps not issuer/sector overlap; core targets unavailable here",
+    "Annual target intersection with existing 17-case audit, not independent price panel gap scan",
+    "No NAV rerun or historical series repair"
+  ]
+}

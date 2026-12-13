@@ -1,0 +1,155 @@
+[
+  {
+    "cik": "0000036270",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000036270.json",
+    "utc": "2026-12-13T02:03:51.161262+00:00",
+    "status": "ok",
+    "size": 6174944,
+    "sha256": "6a66e2337559b7bee16e321507854117d17150649ab2604753853aa3283ab483",
+    "gzip_sha256": "463e3c80a7624b41df64a242bcb827791499ad8a34049a1d4082a95fd9f8c319"
+  },
+  {
+    "cik": "0000086312",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+    "utc": "2026-12-13T02:03:53.436778+00:00",
+    "status": "ok",
+    "size": 4393196,
+    "sha256": "590033535bac24bbe16b0f90a3e3fb051e6c8d800643ee9cb654acb6a4a69b61",
+    "gzip_sha256": "f162c423bed70de5ead865b6d502643a8a9e3de4108502c5b87632fc540f3265"
+  },
+  {
+    "cik": "0000315293",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+    "utc": "2026-12-13T02:03:56.110235+00:00",
+    "status": "ok",
+    "size": 4802248,
+    "sha256": "0b8b6dd4df9025ba7445bbc51054e1ab9a5cdb769d5a64b80247c85a8ff9ca23",
+    "gzip_sha256": "0060c9faeb9c3fcafa1b6b464a024881e102671732a34549a0a8e3a6c85b257c"
+  },
+  {
+    "cik": "0000320193",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+    "utc": "2026-12-13T02:03:58.712271+00:00",
+    "status": "ok",
+    "size": 3859564,
+    "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+    "gzip_sha256": "aeb40a4d2fccbf02033f370a8883b08bed86802775a83fb948c9be50de51a3fe"
+  },
+  {
+    "cik": "0000719739",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719739.json",
+    "utc": "2026-12-13T02:04:00.953439+00:00",
+    "status": "ok",
+    "size": 4282477,
+    "sha256": "2b1278480cfaa1439509ba399dcff93565427be053b9b9f43e4c27f581a15c31",
+    "gzip_sha256": "8fb1497e57c275d3ba8458220d9385e976dc54cb353e0c7708c9f64c192aad91"
+  },
+  {
+    "cik": "0000779152",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779152.json",
+    "utc": "2026-12-13T02:04:03.516054+00:00",
+    "status": "ok",
+    "size": 3366207,
+    "sha256": "10a6c2c5bf54fb9de862ed1771fa0e056151dda432712a42627ee90d06867497",
+    "gzip_sha256": "a4255064b3cc87b5f230991029fe78a74cc85c7737f1bf7b4c525b6bb79f295a"
+  },
+  {
+    "cik": "0000804328",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+    "utc": "2026-12-13T02:04:05.900742+00:00",
+    "status": "ok",
+    "size": 4438530,
+    "sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe",
+    "gzip_sha256": "2084f500f2613a2188f69619b442de50db3cc2b2308400622139fe055183e655"
+  },
+  {
+    "cik": "0001018724",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+    "utc": "2026-12-13T02:04:08.380812+00:00",
+    "status": "ok",
+    "size": 4554378,
+    "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+    "gzip_sha256": "360d0fe4b2913a7ce27a2cfd840c6d2542bfeecd0e941fb33a95732fa03a1522"
+  },
+  {
+    "cik": "0001045810",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+    "utc": "2026-12-13T02:04:10.528241+00:00",
+    "status": "ok",
+    "size": 4146627,
+    "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+    "gzip_sha256": "be3680391d0e0c7c9b747bf79f7f3c9ad78f18ad63cf591e4bd69ba5d8ce9403"
+  },
+  {
+    "cik": "0001051470",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001051470.json",
+    "utc": "2026-12-13T02:04:12.710355+00:00",
+    "status": "ok",
+    "size": 3873481,
+    "sha256": "be82cc4293b227d37eef728b95c2646e647158d807042bd2ce0b1b24306606de",
+    "gzip_sha256": "6aa3bf26f27d88e02c9f41def8797c1076a0c18a8eb451f53457f6c00c8799e6"
+  },
+  {
+    "cik": "0001285785",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001285785.json",
+    "utc": "2026-12-13T02:04:15.171216+00:00",
+    "status": "ok",
+    "size": 4526258,
+    "sha256": "800981760034225703e3f5133acd90caf8aeba1c7a976b71b8c77bc9040ad809",
+    "gzip_sha256": "3bf7a6024c3dbf4d5f3cba20de8bf2142a34efd7c4f8f7e7e5ea13f1b81fa783"
+  },
+  {
+    "cik": "0001318605",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+    "utc": "2026-12-13T02:04:17.705889+00:00",
+    "status": "ok",
+    "size": 3700279,
+    "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
+    "gzip_sha256": "2ed67045f35faf803a600bbc577b69b5a247007cc30564823197b4a27d1bc136"
+  },
+  {
+    "cik": "0001404912",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001404912.json",
+    "utc": "2026-12-13T02:04:19.899037+00:00",
+    "status": "ok",
+    "size": 3137791,
+    "sha256": "c6bd3dd63e650e74207841ab0c9a9f6f2c780e69c943cc5dbb5300e708885a6e",
+    "gzip_sha256": "5540afcfe6d89208cf787ab28ad26580ee0312b1dd212eef7fa75ea839254c20"
+  },
+  {
+    "cik": "0001539838",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001539838.json",
+    "utc": "2026-12-13T02:04:23.205041+00:00",
+    "status": "ok",
+    "size": 3636040,
+    "sha256": "c879b269a1a2e3efc3e97bc4b34537ac9fa5bb7656839cd6f32989d3a3e16ab2",
+    "gzip_sha256": "561f00e3836976213f223a333c6bfa111569254c72ed24206a85ae982dd74e70"
+  },
+  {
+    "cik": "0001652044",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "utc": "2026-12-13T02:04:25.357730+00:00",
+    "status": "ok",
+    "size": 3251685,
+    "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+    "gzip_sha256": "a3a2cb974b85c141a1405764ad839da3e32e7005c479f330729a64e4be1dcb99"
+  },
+  {
+    "cik": "0001707925",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+    "utc": "2026-12-13T02:04:27.558540+00:00",
+    "status": "ok",
+    "size": 2275222,
+    "sha256": "faeccf860ecf8f18af89c7f059191b0aa900d00645f1a0168b8511b1cbbe1b9f",
+    "gzip_sha256": "1fca7c73b152b5c51a5c8cd801384bba033e9842a08dd873a3ec5684bffced0f"
+  },
+  {
+    "cik": "0001792044",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792044.json",
+    "utc": "2026-12-13T02:04:29.695308+00:00",
+    "status": "ok",
+    "size": 1707604,
+    "sha256": "d604630f1fd66ec4129e97525f8d1bfe5de16dd94505b2570550e07ac6e6af2f",
+    "gzip_sha256": "3d23e9a4db78358e8caef0b2e6d180740053dbc5276a83e76c1c82ff258f1a83"
+  }
+]

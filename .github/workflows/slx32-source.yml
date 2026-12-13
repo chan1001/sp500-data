@@ -1,0 +1,24 @@
+name: SLX32 bounded archive only
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx32-20261212']
+    paths: ['.github/workflows/slx32-source.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -eu
+          PYTHONPATH=tools python lab32/acquire.py
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab32/raw
+          git commit -m 'SLX32 preserve bounded SEC responses and errors'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx32-20261212

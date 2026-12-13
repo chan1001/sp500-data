@@ -1,0 +1,13 @@
+# SLX182–184 | SPY volatility regime
+Predefined in PLAN.md. Node lab184/run.cjs from root. Core executed in JS with CRC verified gzip archives, not disk wrapper. 4025 common dates. Research proxies only. Month end 21 vs 252 day log return SD, trade next close. Start from A, reset on switches and January, gross transfer fees 10/30bp. Same histories used previously.
+182 Residual 2011–25 elevated vs other next interval mean log spread −0.287 vs +0.042 pp, 26/58 vs 60/122 positive. Under unresolved_zero first-half ordering reverses.
+183 Margin 2022–25 +0.123 vs +0.528 pp, elevated weaker both halves. No stable sign reversal.
+184 Both switches trail static split and A in all scenarios. No promotion or inversion. Next isolate existing margin sleeve exposure vs A for drawdown contributions, no new threshold.
+Rows family, scenario, full/early/late [elevated,other] each [months, mean log pp, positive count], [CAGR %, daily MDD %] for F,A,price,factor,split,switch, then switches. Price means paired comparator including margin_mom_prior365 for margin.
+
+- ["residual","primary",[[58,-0.28696,26],[122,0.04153,60]],[[28,-0.11011,14],[62,0.2013,33]],[[30,-0.45202,12],[60,-0.12357,27]],[[24.40084,-25.75604],[25.5556,-23.44371],[24.07551,-21.44476],[23.95215,-20.24741],[24.01563,-20.84602],[23.63591,-21.44476]],50]
+- ["margin","primary",[[20,0.12262,8],[28,0.52788,16]],[[10,-0.07887,4],[14,0.41799,6]],[[10,0.32412,4],[14,0.63778,10]],[[27.67097,-18.88692],[29.88977,-18.88692],[27.62743,-18.11834],[28.88749,-17.212],[28.26159,-17.66777],[27.33516,-17.72798]],13]
+- ["residual","cost30",[[58,-0.29005,26],[122,0.04065,60]],[[28,-0.11044,14],[62,0.20016,33]],[[30,-0.45768,12],[60,-0.12418,27]],[[23.53521,-26.57969],[24.48382,-24.05505],[23.12343,-21.44476],[22.99382,-20.24741],[23.06051,-20.84602],[22.35592,-21.76611]],50]
+- ["margin","cost30",[[20,0.11811,8],[28,0.53274,16]],[[10,-0.08103,4],[14,0.42771,6]],[[10,0.31726,4],[14,0.63778,10]],[[26.73478,-18.88692],[28.60539,-18.88692],[26.4895,-18.11965],[27.74995,-17.21054],[27.12394,-17.66671],[25.86734,-17.79653]],13]
+- ["residual","unresolved_zero",[[58,-0.20333,25],[122,-0.13763,56]],[[28,0.06444,13],[62,-0.14261,30]],[[30,-0.45325,12],[60,-0.13248,26]],[[23.02445,-26.43505],[24.16102,-27.7051],[22.45051,-25.17469],[22.05661,-26.35003],[22.25613,-25.72693],[22.09628,-26.07358]],50]
+- ["margin","unresolved_zero",[[20,0.12262,8],[28,0.52788,16]],[[10,-0.07887,4],[14,0.41799,6]],[[10,0.32412,4],[14,0.63778,10]],[[27.67097,-18.88692],[29.88977,-18.88692],[27.62743,-18.11834],[28.88749,-17.212],[28.26159,-17.66777],[27.33516,-17.72798]],13]

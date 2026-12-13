@@ -1,0 +1,25 @@
+name: SLX55 bounded Fed archival pass
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx55-20261212']
+    paths: ['.github/workflows/slx55-source.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          set -eu
+          pip -q install beautifulsoup4 lxml
+          python lab55/archive.py
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f lab55/raw
+          git commit -m 'SLX55 freeze Fed archive with hashes'
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx55-20261212

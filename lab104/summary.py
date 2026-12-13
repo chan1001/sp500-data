@@ -102,6 +102,7 @@ for typ,table,di,si in [('g',g,2,1),('pg',pg,4,3)]:
    clusters.update(groups)
    matched.append([typ,y,c,*names[c],len(h[c]),len(ha[c]),len(hc[c]),len(groups)])
   prior=sum(any(dt<dates[p] for dt in pub[s]) for p,s in app.items())
+  n=len(hc)
   pairs=Counter(app.values())
   checks=dict(duplicate_serials=sum(v>1 for v in pairs.values()),duplicate_different_filing_dates=None,
     name_agreement=sum(len(h[c]&ha[c]) for c in hc),coverage_vs_proxy=n/sum(r['proxy']=='True' for r in ids),

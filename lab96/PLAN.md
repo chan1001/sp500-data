@@ -1,0 +1,2 @@
+# SLX96
+Read exact frozen target bridge and SLX18 dated SIC ledger; verify gzip CRC and size, target counts and dates. Compute overlap of annual dual/raw/path picks with prior year-end and daily LOCK requested stock targets (not RSI actual holdings), target-weight overlap and coverage-aware two-digit SIC/CIK concentration using formation-year records. No parameters, no fills inferred. Retain unknowns. Recheck EP documentary evidence; distinguish fair value from tradable warrant quote. No official changes.

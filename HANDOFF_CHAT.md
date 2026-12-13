@@ -1,2 +1,3 @@
+SLX125 → 126. Read lab125/REPORT.md. Retain 20% margin change as risk candidate only. Next compare against matched cash dilution, then direct negative filter only if full rank inputs exist. No expansion.
 # SLX122 → 123
 Read lab122/REPORT.md and results.json. User wants convergence, conserve usage, skip fine gold year attribution. Compare research core 3 vs challenger 7 with cash control 1. Next only if existing same-engine inputs allow: 10% strategic gold plus dynamic vs matched reduced cash and dynamic alone on RSI mirror. Avoid parameter search, keep calendar optional. Preserve SLX28 and all past failures 97 IDs/176 labels/73 versions. No formal/paper/tasks changes. No new qualified alpha.

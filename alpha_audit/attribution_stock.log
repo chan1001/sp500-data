@@ -1,0 +1,21 @@
+missing ticker
+AGN-201503     27
+EP-201205     151
+UST-200901    150
+dtype: int64
+defer days {2006: 0, 2007: 0, 2008: 0, 2009: 150, 2010: 5, 2011: 0, 2012: 2, 2013: 0, 2014: 0, 2015: 27, 2016: 5, 2017: 0, 2018: 0, 2019: 5, 2020: 0, 2021: 0, 2022: 0, 2023: 6, 2024: 1, 2025: 0}
+H 0.25 gains [ 0.00268  0.00137 -0.00384  0.01176]
+H 0.5 gains [ 0.00526  0.00269 -0.007    0.02297]
+CN 0.25 gains [ 0.00269  0.00275 -0.00386  0.0142 ]
+CN 0.5 gains [ 0.00531  0.00535 -0.00729  0.02781]
+CN80 0.25 gains [ 0.00268  0.0022  -0.00384  0.01329]
+CN80 0.5 gains [ 0.00529  0.0043  -0.00712  0.02578]
+H 0 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.7674  0.1163  0.0651 -0.0709]
+H 0.25 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.5755  0.2122  0.0363 -0.0469]
+H 0.5 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.3837  0.3082  0.0076 -0.023 ]
+CN 0 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.7674  0.2326  0.0535 -0.0651]
+CN 0.25 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.5755  0.4245  0.0151 -0.0363]
+CN 0.5 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.3837  0.6163 -0.0233 -0.0076]
+CN80 0 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.7674  0.1861  0.0581 -0.0674]
+CN80 0.25 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.5755  0.3396  0.0236 -0.0406]
+CN80 0.5 mean_target stock gold;mean shock gold-10 stocks+10; gold+5 stocks-10 [ 0.3837  0.4931 -0.0109 -0.0137]

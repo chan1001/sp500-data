@@ -1,0 +1,36 @@
+name: slx198fg (research only)
+on:
+  push:
+    branches: ['research/pqm-signal-lab-slx198-20261214']
+    paths: ['.github/workflows/slx198fg.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          git config user.name pqm-lab
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          pip -q install duckdb==1.4.3 numpy==2.2.6 pandas==2.2.3
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH="$PWD/tools"
+          mkdir -p "$RUNNER_TEMP/input" "$RUNNER_TEMP/results"
+          sha256sum -c lab18/v1/sic.sha
+          sha256sum -c lab18/v1/price.sha
+          cat lab18/v1/price/part* > "$RUNNER_TEMP/input/sp500-pqm-research.zip"
+          (cd "$RUNNER_TEMP/input" && echo "b47ce438a4c1c2a2876f6292a71aefadaa2dcbd26b839595a7bc6b7565e2eb1a  sp500-pqm-research.zip" | sha256sum -c -)
+          python tools/pqm_mirror_unpack.py "$RUNNER_TEMP/input/sp500-pqm-research.zip" "$RUNNER_TEMP/input" "$RUNNER_TEMP/results"
+          
+          python lab196/exact.py --root "$RUNNER_TEMP/input"
+          git add lab196/exact_output/metrics.csv lab196/exact_output/nav.csv.gz
+          git commit -m "Research only: verified F/A mirrors and fixed-half GLD replay"
+          git push origin HEAD:refs/heads/research/pqm-signal-lab-slx198-20261214

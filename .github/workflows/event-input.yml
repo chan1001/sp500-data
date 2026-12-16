@@ -15,8 +15,11 @@ jobs:
           sparse-checkout: |
             lab18/v1/price
             tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - run: |
-          pip install numpy pandas duckdb
+          pip install numpy==2.2.6 pandas==2.2.3 duckdb==1.3.2
           cat lab18/v1/price/part* > /tmp/p.zip
           python tools/pqm_mirror_unpack.py /tmp/p.zip /tmp/db /tmp/report
           PYTHONPATH=tools python - <<'PY'
@@ -26,6 +29,7 @@ jobs:
           print(h)
           c=duckdb.connect()
           print(c.execute("describe select * from '/tmp/db/data/universe/membership_intervals.parquet'").fetchall())
+          c.execute("select * from '/tmp/db/data/universe/membership_intervals.parquet'").df().to_csv('members.csv',index=False)
           g=c.execute("select date,adj_close from '/tmp/db/data/prices.parquet' where ticker='GLD' order by date").df().set_index('date').adj_close.reindex(d)
           u=np.zeros(p.shape,dtype=bool)
           u[d.get_indexer(m.date),m.col_id]=True
@@ -39,6 +43,7 @@ jobs:
           name: event-input
           retention-days: 2
           path: |
+            members.csv
             panel.npz
             rates.csv
             cash.csv

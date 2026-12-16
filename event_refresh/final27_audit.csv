@@ -1,0 +1,245 @@
+signal,model,ticker,AB,top6,sector,complete
+2005-12-30,base,ESRX-201812,2,1,Health Care,True
+2005-12-30,base,AAPL,2,1,Information Technology,True
+2005-12-30,base,VLO,2,1,Energy,True
+2005-12-30,base,SUN-201210,0,1,?,True
+2005-12-30,base,EOG,0,1,Energy,True
+2005-12-30,base,BR-200603,0,1,?,False
+2005-12-30,N,ESRX-201812,2,1,Health Care,True
+2005-12-30,N,AAPL,2,1,Information Technology,True
+2005-12-30,N,VLO,2,1,Energy,True
+2005-12-30,N,SUN-201210,0,1,?,True
+2005-12-30,N,EOG,0,1,Energy,True
+2005-12-30,N,BR-200603,0,1,?,False
+2006-12-29,base,OMX-201311,0,1,?,True
+2006-12-29,base,ATI,2,1,Materials,True
+2006-12-29,base,NVDA,2,1,Information Technology,True
+2006-12-29,base,BLS-200612,0,1,?,False
+2006-12-29,base,TEX,2,1,Industrials,True
+2006-12-29,base,BIG,0,1,Consumer Discretionary,True
+2006-12-29,N,OMX-201311,0,1,?,True
+2006-12-29,N,ATI,2,1,Materials,True
+2006-12-29,N,BLS-200612,0,1,?,False
+2006-12-29,N,NVDA,2,1,Information Technology,True
+2006-12-29,N,TEX,2,1,Industrials,True
+2006-12-29,N,BIG,0,1,Consumer Discretionary,True
+2007-12-31,base,AAPL,0,1,Information Technology,True
+2007-12-31,base,SUNEQ-201712,0,1,?,True
+2007-12-31,base,J,2,1,Industrials,True
+2007-12-31,base,NOV,2,1,Energy,True
+2007-12-31,base,AMZN,2,1,Consumer Discretionary,True
+2007-12-31,base,GME,0,1,Consumer Discretionary,True
+2007-12-31,N,AAPL,0,1,Information Technology,True
+2007-12-31,N,SUNEQ-201712,0,1,?,True
+2007-12-31,N,J,2,1,Industrials,True
+2007-12-31,N,NOV,2,1,Energy,True
+2007-12-31,N,AMZN,2,1,Consumer Discretionary,True
+2007-12-31,N,GME,0,1,Consumer Discretionary,True
+2008-12-31,base,WMT,0,1,Consumer Staples,True
+2008-12-31,base,FDO-201507,2,1,Consumer Staples,True
+2008-12-31,base,AMGN,1,1,Health Care,True
+2008-12-31,base,HRB,2,1,Consumer Discretionary,True
+2008-12-31,base,CELG,0,1,?,True
+2008-12-31,base,UST-200901,1,1,Consumer Staples,False
+2008-12-31,N,AMGN,1,1,Health Care,True
+2008-12-31,N,WMT,1,1,Consumer Staples,True
+2008-12-31,N,FDO-201507,2,1,Consumer Staples,True
+2008-12-31,N,HRB,1,1,Consumer Discretionary,True
+2008-12-31,N,CELG,0,1,?,True
+2008-12-31,N,UST-200901,1,1,Consumer Staples,False
+2009-12-31,base,MU,0,1,Information Technology,True
+2009-12-31,base,GNW,0,1,Financials,True
+2009-12-31,base,AMD,2,1,Information Technology,True
+2009-12-31,base,F,0,1,Consumer Discretionary,True
+2009-12-31,base,XL-201809,2,1,Financials,True
+2009-12-31,base,THC,2,1,Health Care,True
+2009-12-31,N,MU,0,1,Information Technology,True
+2009-12-31,N,GNW,0,1,Financials,True
+2009-12-31,N,AMD,0,1,Information Technology,True
+2009-12-31,N,F,2,1,Consumer Discretionary,True
+2009-12-31,N,XL-201809,2,1,Financials,True
+2009-12-31,N,THC,2,1,Health Care,True
+2010-12-31,base,NFLX,2,1,Communication Services,True
+2010-12-31,base,Q-201103,0,1,Communication Services,False
+2010-12-31,base,FFIV,2,1,Information Technology,True
+2010-12-31,base,CMI,2,1,Industrials,True
+2010-12-31,base,AIG,0,1,Financials,True
+2010-12-31,base,WYNN,0,1,Consumer Discretionary,True
+2010-12-31,N,NFLX,2,1,Communication Services,True
+2010-12-31,N,Q-201103,0,1,Communication Services,False
+2010-12-31,N,FFIV,2,1,Information Technology,True
+2010-12-31,N,CMI,2,1,Industrials,True
+2010-12-31,N,AIG,0,1,Financials,True
+2010-12-31,N,WYNN,0,1,Consumer Discretionary,True
+2011-12-30,base,HUM,0,1,Health Care,True
+2011-12-30,base,ISRG,2,1,Health Care,True
+2011-12-30,base,EP-201205,1,1,Energy,False
+2011-12-30,base,MA,1,1,Financials,True
+2011-12-30,base,CTRA,2,1,Energy,True
+2011-12-30,base,BIIB,0,1,Health Care,True
+2011-12-30,N,HUM,0,1,Health Care,True
+2011-12-30,N,ISRG,0,1,Health Care,True
+2011-12-30,N,EP-201205,1,1,Energy,False
+2011-12-30,N,MA,1,1,Financials,True
+2011-12-30,N,CTRA,2,1,Energy,True
+2011-12-30,N,BIIB,2,1,Health Care,True
+2012-12-31,base,WHR,1,1,Consumer Discretionary,True
+2012-12-31,base,LEN,0,1,Consumer Discretionary,True
+2012-12-31,base,EXPE,0,1,Consumer Discretionary,True
+2012-12-31,base,S-202004,2,1,Communication Services,True
+2012-12-31,base,BAC,1,1,Financials,True
+2012-12-31,base,PHM,2,1,Consumer Discretionary,True
+2012-12-31,N,WHR,1,1,Consumer Discretionary,True
+2012-12-31,N,LEN,0,1,Consumer Discretionary,True
+2012-12-31,N,EXPE,0,1,Consumer Discretionary,True
+2012-12-31,N,S-202004,2,1,Communication Services,True
+2012-12-31,N,BAC,1,1,Financials,True
+2012-12-31,N,PHM,2,1,Consumer Discretionary,True
+2013-12-31,base,MU,2,1,Information Technology,True
+2013-12-31,base,BBY,2,1,Consumer Discretionary,True
+2013-12-31,base,NFLX,2,1,Communication Services,True
+2013-12-31,base,ETFC,0,1,?,True
+2013-12-31,base,DAL,0,1,Industrials,True
+2013-12-31,base,PBI,0,1,?,True
+2013-12-31,N,MU,2,1,Information Technology,True
+2013-12-31,N,BBY,2,1,Consumer Discretionary,True
+2013-12-31,N,NFLX,2,1,Communication Services,True
+2013-12-31,N,ETFC,0,1,?,True
+2013-12-31,N,DAL,0,1,Industrials,True
+2013-12-31,N,PBI,0,1,?,True
+2014-12-31,base,LUV,2,1,Industrials,True
+2014-12-31,base,AVGO,0,1,Information Technology,True
+2014-12-31,base,EW,2,1,Health Care,True
+2014-12-31,base,AGN-201503,0,1,Health Care,False
+2014-12-31,base,EA,2,1,Communication Services,True
+2014-12-31,base,MNK,0,1,Health Care,True
+2014-12-31,N,LUV,2,1,Industrials,True
+2014-12-31,N,AVGO,0,1,Information Technology,True
+2014-12-31,N,EW,2,1,Health Care,True
+2014-12-31,N,AGN-201503,0,1,Health Care,False
+2014-12-31,N,EA,2,1,Communication Services,True
+2014-12-31,N,MNK,0,1,Health Care,True
+2015-12-31,base,CVC-201606,0,1,Communication Services,False
+2015-12-31,base,NFLX,2,1,Communication Services,True
+2015-12-31,base,NVDA,1,1,Information Technology,True
+2015-12-31,base,ATVI,1,1,Communication Services,True
+2015-12-31,base,HRL,0,1,Consumer Staples,True
+2015-12-31,base,AMZN,2,1,Consumer Discretionary,True
+2015-12-31,N,CVC-201606,0,1,Communication Services,False
+2015-12-31,N,NFLX,2,1,Communication Services,True
+2015-12-31,N,NVDA,1,1,Information Technology,True
+2015-12-31,N,ATVI,1,1,Communication Services,True
+2015-12-31,N,HRL,0,1,Consumer Staples,True
+2015-12-31,N,AMZN,2,1,Consumer Discretionary,True
+2016-12-30,base,OKE,2,1,Energy,True
+2016-12-30,base,NEM,0,1,Materials,True
+2016-12-30,base,FCX,2,1,Materials,True
+2016-12-30,base,NVDA,2,1,Information Technology,True
+2016-12-30,base,AMAT,0,1,Information Technology,True
+2016-12-30,base,SE-201702,0,1,?,False
+2016-12-30,N,OKE,2,1,Energy,True
+2016-12-30,N,NEM,0,1,Materials,True
+2016-12-30,N,FCX,2,1,Materials,True
+2016-12-30,N,NVDA,2,1,Information Technology,True
+2016-12-30,N,AMAT,0,1,Information Technology,True
+2016-12-30,N,SE-201702,0,1,?,False
+2017-12-29,base,ALGN,2,1,Health Care,True
+2017-12-29,base,BA,0,1,Industrials,True
+2017-12-29,base,DHI,0,1,Consumer Discretionary,True
+2017-12-29,base,VRTX,1,1,Health Care,True
+2017-12-29,base,WYNN,1,1,Consumer Discretionary,True
+2017-12-29,base,NRG,2,1,Utilities,True
+2017-12-29,N,ALGN,2,1,Health Care,True
+2017-12-29,N,BA,2,1,Industrials,True
+2017-12-29,N,DHI,0,1,Consumer Discretionary,True
+2017-12-29,N,VRTX,0,1,Health Care,True
+2017-12-29,N,WYNN,0,1,Consumer Discretionary,True
+2017-12-29,N,NRG,2,1,Utilities,True
+2018-12-31,base,AAP,1,1,Consumer Discretionary,True
+2018-12-31,base,FTNT,1,1,Information Technology,True
+2018-12-31,base,AMD,2,1,Information Technology,True
+2018-12-31,base,ABMD,2,1,Health Care,True
+2018-12-31,base,CMG,0,1,Consumer Discretionary,True
+2018-12-31,base,TRIP,0,1,Consumer Discretionary,True
+2018-12-31,N,AAP,1,1,Consumer Discretionary,True
+2018-12-31,N,FTNT,1,1,Information Technology,True
+2018-12-31,N,AMD,2,1,Information Technology,True
+2018-12-31,N,ABMD,2,1,Health Care,True
+2018-12-31,N,CMG,0,1,Consumer Discretionary,True
+2018-12-31,N,TRIP,0,1,Consumer Discretionary,True
+2019-12-31,base,LRCX,1,1,Information Technology,True
+2019-12-31,base,KLAC,1,1,Information Technology,True
+2019-12-31,base,CMG,1,1,Consumer Discretionary,True
+2019-12-31,base,XRX,0,1,?,True
+2019-12-31,base,AMD,2,1,Information Technology,True
+2019-12-31,base,TGT,1,1,Consumer Staples,True
+2019-12-31,N,LRCX,1,1,Information Technology,True
+2019-12-31,N,KLAC,1,1,Information Technology,True
+2019-12-31,N,CMG,1,1,Consumer Discretionary,True
+2019-12-31,N,XRX,0,1,?,True
+2019-12-31,N,AMD,2,1,Information Technology,True
+2019-12-31,N,TGT,1,1,Consumer Staples,True
+2020-12-31,base,TSLA,2,1,Consumer Discretionary,True
+2020-12-31,base,ALB,0,1,Materials,True
+2020-12-31,base,BBWI,0,1,Consumer Discretionary,True
+2020-12-31,base,NVDA,2,1,Information Technology,True
+2020-12-31,base,ETSY,1,1,Consumer Discretionary,True
+2020-12-31,base,PYPL,1,1,Financials,True
+2020-12-31,N,TSLA,2,1,Consumer Discretionary,True
+2020-12-31,N,ALB,1,1,Materials,True
+2020-12-31,N,BBWI,0,1,Consumer Discretionary,True
+2020-12-31,N,NVDA,2,1,Information Technology,True
+2020-12-31,N,ETSY,1,1,Consumer Discretionary,True
+2020-12-31,N,PYPL,0,1,Financials,True
+2021-12-31,base,SBNY,0,1,?,True
+2021-12-31,base,BBWI,2,1,Consumer Discretionary,True
+2021-12-31,base,FTNT,0,1,Information Technology,True
+2021-12-31,base,MRNA,1,1,Health Care,True
+2021-12-31,base,MRO,1,1,Energy,True
+2021-12-31,base,DVN,2,1,Energy,True
+2021-12-31,N,SBNY,0,1,?,True
+2021-12-31,N,BBWI,2,1,Consumer Discretionary,True
+2021-12-31,N,FTNT,0,1,Information Technology,True
+2021-12-31,N,MRNA,1,1,Health Care,True
+2021-12-31,N,MRO,1,1,Energy,True
+2021-12-31,N,DVN,2,1,Energy,True
+2022-12-30,base,OXY,2,1,Energy,True
+2022-12-30,base,XOM,1,1,Energy,True
+2022-12-30,base,FSLR,1,0,Information Technology,True
+2022-12-30,base,STLD,1,0,Materials,True
+2022-12-30,base,HES,1,1,Energy,True
+2022-12-30,base,MPC,0,1,Energy,True
+2022-12-30,base,APA,0,1,Energy,True
+2022-12-30,base,SLB,0,1,Energy,True
+2022-12-30,N,OXY,2,1,Energy,True
+2022-12-30,N,XOM,0,1,Energy,True
+2022-12-30,N,FSLR,1,0,Information Technology,True
+2022-12-30,N,STLD,1,0,Materials,True
+2022-12-30,N,HES,1,1,Energy,True
+2022-12-30,N,MPC,1,1,Energy,True
+2022-12-30,N,APA,0,1,Energy,True
+2022-12-30,N,SLB,0,1,Energy,True
+2023-12-29,base,RCL,2,1,Consumer Discretionary,True
+2023-12-29,base,BLDR,0,1,Industrials,True
+2023-12-29,base,NVDA,2,1,Information Technology,True
+2023-12-29,base,CCL,0,1,Consumer Discretionary,True
+2023-12-29,base,UBER,0,1,Industrials,True
+2023-12-29,base,META,2,1,Communication Services,True
+2023-12-29,N,RCL,2,1,Consumer Discretionary,True
+2023-12-29,N,BLDR,0,1,Industrials,True
+2023-12-29,N,NVDA,2,1,Information Technology,True
+2023-12-29,N,CCL,0,1,Consumer Discretionary,True
+2023-12-29,N,UBER,0,1,Industrials,True
+2023-12-29,N,META,2,1,Communication Services,True
+2024-12-31,base,PLTR,2,1,Information Technology,True
+2024-12-31,base,NVDA,1,1,Information Technology,True
+2024-12-31,base,TPL,0,1,Energy,True
+2024-12-31,base,AXON,0,1,Industrials,True
+2024-12-31,base,UAL,1,1,Industrials,True
+2024-12-31,base,VST,2,1,Utilities,True
+2024-12-31,N,PLTR,2,1,Information Technology,True
+2024-12-31,N,NVDA,1,1,Information Technology,True
+2024-12-31,N,TPL,0,1,Energy,True
+2024-12-31,N,AXON,0,1,Industrials,True
+2024-12-31,N,UAL,1,1,Industrials,True
+2024-12-31,N,VST,2,1,Utilities,True

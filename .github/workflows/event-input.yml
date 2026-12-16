@@ -1,0 +1,45 @@
+name: Event refresh research inputs
+on:
+  push:
+    branches: [research/pqm-event-refresh-20261216]
+    paths: [.github/workflows/event-input.yml]
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            lab18/v1/price
+            tools
+      - run: |
+          pip install numpy pandas duckdb
+          cat lab18/v1/price/part* > /tmp/p.zip
+          python tools/pqm_mirror_unpack.py /tmp/p.zip /tmp/db /tmp/report
+          PYTHONPATH=tools python - <<'PY'
+          import numpy as np,duckdb
+          from pqm_signal_lab_sl04a import load
+          d,n,p,s,m,h=load('/tmp/db')
+          print(h)
+          c=duckdb.connect()
+          print(c.execute("describe select * from '/tmp/db/data/universe/membership_intervals.parquet'").fetchall())
+          g=c.execute("select date,adj_close from '/tmp/db/data/prices.parquet' where ticker='GLD' order by date").df().set_index('date').adj_close.reindex(d)
+          u=np.zeros(p.shape,dtype=bool)
+          u[d.get_indexer(m.date),m.col_id]=True
+          np.savez_compressed('panel.npz',d=d.strftime('%Y-%m-%d').to_numpy(dtype=str),n=np.array(n),p=p,u=u,g=g.to_numpy())
+          PY
+          curl -fsSL --max-time 40 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10' > rates.csv || true
+          curl -fsSL --max-time 40 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3' > cash.csv || true
+          curl -fsSL --max-time 30 'https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv' > sectors.csv || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: event-input
+          retention-days: 2
+          path: |
+            panel.npz
+            rates.csv
+            cash.csv
+            sectors.csv

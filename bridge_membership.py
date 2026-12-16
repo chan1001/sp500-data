@@ -411,6 +411,15 @@ MANUAL_CHANGES = [   # (effective date, added, removed) from S&P DJI announcemen
     ("2026-10-01", "VYLR", ""),       # Vylor added on its spin-off from Corteva
     ("2026-10-06", "",     "CTVA"),   # Corteva removed (Vylor replaces it)
     ("2026-10-06", "TWLO", "WBD"),    # Twilio replaces Warner Bros. Discovery (acquired by Paramount Skydance)
+    ("2026-11-04", "OKTA", "KVUE"),   # Okta replaces Kenvue (acquired by Kimberly-Clark; deal closed and KVUE stopped trading before the
+                                      #   2026-11-02 open, last bar 2026-10-30; S&P DJI release 2026-10-30, effective prior to the 11/4 open)
+    ("2026-12-02", "SN",   "AES"),    # SharkNinja replaces AES (acquired by a consortium incl. Global Infrastructure Partners and EQT;
+                                      #   S&P DJI release 2026-11-23, effective prior to the 12/2 open; AES's last bar is 2026-12-01)
+    ("2026-12-04", "RKT",  "TECH"),   # Rocket Companies replaces Bio-Techne (being acquired by Merck KGaA; S&P DJI release 2026-12-01
+                                      #   "Rocket Companies Set to Join S&P 500", effective prior to the 12/4 open; TECH had no 12-03 bar)
+    ("2026-12-21", "LNG",  "ARE"),    # quarterly rebalance: Cheniere Energy and Roivant Sciences replace Alexandria Real Estate Equities
+    ("2026-12-21", "ROIV", "MOS"),    #   and Mosaic (both move to the SmallCap 600); S&P DJI release 2026-12-04 "Cheniere Energy and
+                                      #   Roivant Sciences Set to Join S&P 500", effective prior to the open on Monday 2026-12-21
 ]
 
 
@@ -473,10 +482,24 @@ def main():
     for c in ["added_ticker", "removed_ticker"]:
         ch[c] = ch[c].astype(str).map(norm).map(lambda t: KNOWN_RENAMES.get(t, t))
     current = {norm(t) for t in current}
-    # manual post-log changes become ordinary change rows at their effective dates
+    # Wikipedia's live table can lag an S&P DJI change by a day or two. A manual change that is
+    # already in effect overrides it, otherwise the 'today' snapshot below would bring the removed
+    # name back and make the added one a one-day member (AES/SN, 2026-12-02).
+    today = pd.Timestamp.today().normalize()
+    for d, a, r in sorted(MANUAL_CHANGES):
+        if pd.Timestamp(d) <= today:
+            if r:
+                current.discard(norm(r))
+            if a:
+                current.add(norm(a))
+    # manual post-log changes become ordinary change rows at their effective dates. A change whose
+    # effective date is still ahead is left out until then: a future-dated snapshot would sit after
+    # the 'today' snapshot and break the gap-bridging below (LIN and TT lost their spans in a local
+    # test with the 2026-12-21 rebalance booked on 12-10), and S&P announces changes a week or more
+    # ahead, so rows can be booked as soon as the release is out.
     extra = pd.DataFrame([{"date": pd.Timestamp(d), "added_ticker": a, "added_name": "",
                            "removed_ticker": r, "removed_name": "", "reason": "manual"}
-                          for d, a, r in MANUAL_CHANGES])
+                          for d, a, r in MANUAL_CHANGES if pd.Timestamp(d) <= today])
     ch = pd.concat([ch, extra], ignore_index=True).sort_values("date")
     held = set(members[members.date == members.date.max()].ticker)
     print(f"2019-01-11 snapshot: {len(held)} names")

@@ -36,6 +36,9 @@ jobs:
           set -euo pipefail
           python sf_audit/compare.py /tmp/mirror-screened.parquet /tmp/arch.csv
           python sf_audit/third_check.py /tmp/mirror-screened.parquet /tmp/alpha-public.zip
+      - name: Check benchmark and held-date discrepancies
+        if: success() || failure()
+        run: python sf_audit/index_check.py /tmp/db
       - name: Verify the recent supplement
         if: success() || failure()
         run: |

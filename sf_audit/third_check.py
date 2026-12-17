@@ -23,6 +23,9 @@ def get(db,dst):
             raw=z.read(key)
             git=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
             if git!=r.git_sha1:raise ValueError(key)
+            if r.ticker=='BF.B' and len(raw)==18 and b'Error Message' in raw:
+                print('SKIP_BAD_PAYLOAD',r.ticker,r.git_sha1)
+                continue
             q=pd.read_csv(io.BytesIO(raw),usecols=['timestamp','close','adjusted_close','volume','split_coefficient','dividend_amount'])
             q['ticker']=r.ticker.replace('.','-')
             frames.append(q)

@@ -1,0 +1,3 @@
+# SF 收敛验收
+结论：SF 冻结为防守研究首选，不上线。复用 RESCUE 数据和限制。校验 bridge26_inputs.sha256 后 OPENBLAS_NUM_THREADS=1 python converge.py，再 python summ.py。before 是旧口径，10/9/2026 WBD 无成交价仍被分配，修正为成交日缺价不买入，剩余资金按防守规则处理。已有持仓缺价仍沿用研究并购代理，不能用于实盘。
+none/stop/stepsfast 分别为 NVRED/D15/SF。delay 1 为信号排队多一天，days 统计连续在均线上或相等的天数含防守前。ann/dd 为2006–25，ytd/dd26 至12/15，allDD 为全期。前3条共用同一信号，持股数量法及二分成本逐日相对误差小于1e-9。非零交易腿859/893/1061。summ 为重复一次2026收益差所需周期的简化估计，非预测。时点行业、企业行动、完整复权、独立信号和实盘接口仍未通过。

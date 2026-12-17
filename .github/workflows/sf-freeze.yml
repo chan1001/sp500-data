@@ -1,0 +1,48 @@
+name: SF public input audit
+on:
+  push:
+    branches: [research/sf-price-audit-20261217]
+    paths: [.github/workflows/sf-freeze.yml, sf_audit/extract.py]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            lab18/v1
+            tools
+            event_refresh
+            sf_audit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: event-input
+          path: frozen
+          run-id: 49731472587
+          github-token: ${{ github.token }}
+      - name: Verify public data and reproduce stored price panel
+        run: |
+          set -euo pipefail
+          (cd frozen && sha256sum -c ../event_refresh/hashes.txt)
+          sha256sum -c lab18/v1/price.sha
+          pip -q install numpy==2.2.6 pandas==2.2.3 duckdb==1.3.2
+          cat lab18/v1/price/part* > /tmp/sp.zip
+          python tools/pqm_mirror_unpack.py /tmp/sp.zip /tmp/db /tmp/report
+          curl -fsSL --retry 2 --max-time 75 https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet -o /tmp/latest.parquet || true
+          PYTHONPATH=tools:event_refresh python -u sf_audit/extract.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sf-public-checks
+          retention-days: 14
+          path: |
+            checks/
+            /tmp/report/mirror-verified.json

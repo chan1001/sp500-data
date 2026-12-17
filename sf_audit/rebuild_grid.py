@@ -29,13 +29,16 @@ def rankcheck(N,D,P,M):
     E=np.flatnonzero(U.any(axis=1))
     lookup={n:i for i,n in enumerate(N)}
     mask=r.mask_suspect(P,D,lookup)
+    cuts=pd.read_csv(ROOT/'identity_rules.csv',parse_dates=['start'])
     old={};issues=[];calls=[]
     for h,t in enumerate(E):
         if D[t].year<2004:continue
         j=E[h-12];pool=np.flatnonzero(U[t])
         def rank(pr,filter_):
             ok=np.isfinite(pr[t-149:t+1]).all(0)&np.isfinite(pr[j])
-            if filter_ and D[j]<pd.Timestamp('2013-07-11')<=D[t]:ok[lookup['S-202004']]=False
+            if filter_:
+                for row in cuts.itertuples():
+                    if D[j]<row.start<=D[t]:ok[lookup[row.ticker]]=False
             return sorted([int(k) for k in pool if ok[k]],key=lambda k:-pr[t,k]/pr[j,k])
         a=rank(P,False); b=rank(mask,True);old[t]=a
         def selected(li):

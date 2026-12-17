@@ -51,6 +51,7 @@ jobs:
           python sf_audit/panel.py --db /tmp/db --quotes /tmp/latest.parquet --output /tmp/fresh-screened.parquet
           python sf_audit/panel.py --db /tmp/db --output /tmp/mirror-screened.parquet
           python sf_audit/compare.py /tmp/fresh-screened.parquet /tmp/arch.csv
+          python sf_audit/third_check.py /tmp/fresh-screened.parquet /tmp/alpha-public.zip
       - name: Independent rebuild from mirror after original input expires
         if: success() || failure()
         run: |

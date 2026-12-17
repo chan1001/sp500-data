@@ -33,7 +33,10 @@ def mask_suspect(panel,dates,lookup):
     def null(ticker,datesel):
         if ticker in lookup:clean[datesel,lookup[ticker]]=np.nan
     flags=pd.read_csv(F/'spot_flags.csv')
+    from clean import corroborated
+    valid=corroborated().set_index(['ticker','date']).raw_close.to_dict()
     for item in flags.loc[(flags.volume==0)|flags.nt_flag].itertuples():
+        if not item.nt_flag and abs(valid.get((item.ticker,item.date),-1.)-item.close)<.00001:continue
         null(item.ticker,dates==pd.Timestamp(item.date))
     for row in pd.read_csv(ROOT/'overrides.csv').fillna('').itertuples():
         if row.reason=='IDENTITY':continue # handled as a conversion with a separate quote series
@@ -181,13 +184,14 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
                 due=D.get_loc('2013-12-31')
                 pending.append((b+lag,num*usd,'',0.,n));usd=0.
             pending.append((due,num*usd,recipient,num*ratio,n))
-            notes.append([ds[b],n,'receivable',old/nav[-1],ref,(usd+ratio*successor_quote(recipient,ds[b]) if recipient and recipient!='S-202004' else ref if recipient else usd),ds[due]])
+            notes.append([ds[b],n,'receivable',old/nav[-1],ref,(usd+ratio*successor_quote(recipient,ds[b]) if recipient and recipient!='S-202004' else float(e['cash_usd'])+ratio*6.28 if recipient else usd),ds[due]])
         unpaid=0.;retained=[]
         for entry in pending:
             due,amount,s,u,n=entry
-            # Keep the pre-conversion mark for one when-issued session; no sale on that mark.
+            # SEC EX-99.1 0001193125-13-465897: first post-completion mark.
+            # No execution on the July 11 when-issued market.
             if s=='S-202004' and ds[b]=='2013-07-11':
-                gross=u/float(events[n]['ratio'])*(prices[(n,'2013-07-10')]-(float(events[n]['cash_usd']) if case=='hold' else 0))
+                gross=amount+6.28*u
             elif s=='S-202004':gross=amount+u*A[b,ix[s]]*prices[(s,'2013-07-12')]/A[D.get_loc('2013-07-12'),ix[s]]
             else:gross=amount+(u*successor_quote(s,ds[b]) if u else 0)
             if b>=due:

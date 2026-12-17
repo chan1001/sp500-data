@@ -74,7 +74,15 @@ class BasketTests(unittest.TestCase):
         x=self.sample('X','2024-01-02')
         self.assertFalse(screen(x.assign(volume=0)).price_pass.any())
         flags=pd.read_csv(ROOT/'checks'/'spot_flags.csv').query("volume==0")
-        self.assertFalse(screen(flags[['ticker','date','close','adj_close']]).price_pass.any())
+        checked=screen(flags[['ticker','date','close','adj_close']])
+        self.assertEqual(checked.price_pass.sum(),39)
+        self.assertEqual(set(checked[checked.price_pass].ticker),{'UA','HWM','AET-201811','CNC','TDC'})
+        self.assertFalse(screen(flags[['ticker','date','close','adj_close']].assign(close=1.)).price_pass.any())
+    def test_scale_no_change_to_source(self):
+        x=self.sample('CNC','2020-02-26').assign(close=54.39,volume=0)
+        y=screen(x)
+        self.assertEqual(y.volume.iloc[0],0.)
+        self.assertAlmostEqual(y.eligible_close.iloc[0],54.39)
     def test_duplicate(self):
         z=self.sample('X','2024-01-02')
         with self.assertRaises(ValueError):screen(pd.concat([z,z]))

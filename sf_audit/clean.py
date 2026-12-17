@@ -7,6 +7,12 @@ import pandas as pd
 import numpy as np
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
+def corroborated(root=ROOT):
+    x=pd.read_csv(root/'verified_activity.csv')
+    valid=(x.witness_volume>0)|((x.witness_market=='issuer_first_regular_close')&(x.ticker=='AET-201811'))
+    assert len(x)==39 and valid.all() and not x.duplicated(['ticker','date']).any()
+    assert ((x.witness_close/x.scale-x.raw_close).abs()<=.0051).all()
+    return x
 def screen(data,root=ROOT):
     need={'ticker','date','close','adj_close'}
     if not need<=set(data):raise ValueError('expected date, issue label, close and adj_close')
@@ -44,7 +50,16 @@ def screen(data,root=ROOT):
     exits=events.loc[events.ticker!='S-202004'].set_index('ticker').block_from.to_dict()
     ex=z.ticker.map(exits).fillna('9999-12-31')
     z.loc[z.date>=ex,'status']='CANCELLED_OLD_ISSUE'
-    z['price_pass']=z.status=='OBSERVED'
+    witnesses=corroborated(root).set_index(['ticker','date'])
+    trusted=witnesses.raw_close.reindex(idx).values
+    matched=(z.status=='REVIEW_ZERO_VOLUME') & np.isfinite(trusted) & (abs(z.close-trusted)<.00001)
+    z.loc[matched,'status']='CORROBORATED_CLOSE'
+    # Preserve raw zero volume. The witness shows trading took place, not capacity or fill size.
+    cuts=pd.read_csv(root/'identity_rules.csv')
+    for t in cuts.itertuples():
+        hit=(z.ticker==t.ticker)&(z.date>=t.start)
+        z.loc[hit,'security_id']=t.ticker+'@'+t.start
+    z['price_pass']=z.status.isin(['OBSERVED','CORROBORATED_CLOSE'])
     z['eligible_close']=z.close.where(z.price_pass)
     z['signal_close']=z.adj_close.where(z.price_pass)
     return z
@@ -69,6 +84,8 @@ def build(root=ROOT):
         jump[model+'_exposure']=[n in held[d].split(',') if d in held else None for n,d in zip(jump.ticker,jump.date)]
     jump.to_csv(o/'large_moves.csv',index=False)
     assert (jump.loc[jump.SF_exposure==True].ticker.tolist()==['THC'])
-    assert (y.loc[y.status!='OBSERVED','eligible_close'].isna()).all()
+    assert (y.loc[~y.price_pass,'eligible_close'].isna()).all()
+    assert len(zero)==3
+    assert len(y[y.status=='CORROBORATED_CLOSE'])==39
     print('review_zero_volume',len(zero),'jumps',len(jump))
 if __name__=='__main__':build()

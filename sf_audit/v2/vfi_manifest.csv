@@ -1,0 +1,10 @@
+filingDate,reportDate,form,url,sha256
+2000-08-29,2000-06-30,N-30D,https://www.sec.gov/Archives/edgar/data/36405/0000893220-00-001034.txt,ceda654ca8a6cb14b47e7cbe807116ce242574d4c3ede0abad2c62a099f4cb3e
+2001-03-02,2000-12-31,N-30D,https://www.sec.gov/Archives/edgar/data/36405/000089322001000239/w44584n-30d.txt,cb98d7a4f7e302e5f8cda560fb66c32f73370feb8a6af41453d75163fe125517
+2001-08-30,2001-06-30,N-30D,https://www.sec.gov/Archives/edgar/data/36405/000093247101500324/usstockindex.txt,f5c9ab76c05883e5e4f29aa306f55d63ff2f39bb9c2d98d733007998919472f0
+2002-03-11,2001-12-31,N-30D/A,https://www.sec.gov/Archives/edgar/data/36405/000093247102000470/indexfunds.txt,9cccdf13fc9a8cd6467ba632bc4e6e38a88c5a5b55b7f25f73132a5cbfc759b1
+2002-08-22,2002-06-30,N-30D,https://www.sec.gov/Archives/edgar/data/36405/000093247102000769/usstockindex02.txt,c349d567c8d00633dd0f6b26ffcb4b09981d3550c0a6c13b46e2bcfa7cf5dde3
+2003-03-04,2002-12-31,N-30D,https://www.sec.gov/Archives/edgar/data/36405/000093247103000327/largecapfund.txt,2d1f60b1de20ed02ef68162d65c2cc76293903ec555064f75a0bf9ca3f6b45ec
+2003-08-22,2003-06-30,N-CSR,https://www.sec.gov/Archives/edgar/data/36405/000093247103000714/usstockindexformncsr.txt,c16d675c90d7162a7874e6cc550031607400138c049233ec789beae1475898ea
+2004-02-27,2003-12-31,N-CSR,https://www.sec.gov/Archives/edgar/data/36405/000093247104000399/indextrustncsr.txt,535d69f1f4c37ba4ce0bca626b5672b0bfc94989f91eb09e8739445e984071d1
+2004-08-26,2004-06-30,N-CSRS,https://www.sec.gov/Archives/edgar/data/36405/000093247104000761/usstockindexfundsfinal.htm,13311acfbfed6f96418e88073e6e6eccfe8b8e49e8d885232d8393a64e46a0ad

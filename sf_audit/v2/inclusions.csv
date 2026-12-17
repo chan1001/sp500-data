@@ -1,0 +1,63 @@
+ticker,start,sector,source
+MA,2008-07-18,Information Technology,"https://www.marketscreener.com/quote/stock/CHESAPEAKE-12193/news/CHESAPEAKE-Standard-Poor-s-Announces-Changes-to-U-S-Indices-538324/"
+FFIV,2010-12-20,Information Technology,"https://www.prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-111631204.html"
+STX,2012-07-02,Information Technology,"https://www.spglobal.com/spdji/en/documents/index-news-and-announcements/duk5gate.pdf#page=1"
+SWKS,2015-03-12,Information Technology,"https://press.spglobal.com/2015-03-09-Skyworks-Solutions-Set-to-Join-the-S-P-500-Maximus-to-Join-the-S-P-MidCap-400-Republic-Airways-to-Join-the-S-P-SmallCap-600"
+ATVI,2015-08-31,Information Technology,"https://press.spglobal.com/2015-08-27-Activision-Blizzard-United-Continental-Holdings-Set-to-Join-the-S-P-500"
+AMD,2017-03-20,Information Technology,"https://press.spglobal.com/2017-03-10-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-and-Updates-to-U-S-Indices-Methodology-and-Market-Cap-Guidelines"
+IPGP,2018-03-07,Information Technology,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20180302-671577/671577_ipgalenymtgnl5466.pdf#page=2"
+TWTR,2018-06-07,Information Technology,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20180604-719152/719152_nflx1twtr5rgnx6.pdf#page=2"
+FTNT,2018-10-11,Information Technology,"https://press.spglobal.com/2018-10-04-Fortinet-Set-to-Join-S-P-500-ASGN-and-Penn-National-Gaming-to-Join-S-P-MidCap-400-Veritex-Holdings-and-The-Chefs-Warehouse-to-Join-S-P-SmallCap-600?asPDF=1#page=2"
+LDOS,2019-08-09,Information Technology,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20190801-969367/969367_1leidos546foot6fizz6.pdf?force_download=true#page=2"
+ENPH,2021-01-07,Information Technology,"https://press.spglobal.com/2020-12-30-Enphase-Energy-Set-to-Join-S-P-500-Capri-Holdings-Brooks-Automation-to-Join-S-P-MidCap-400-Celsius-Holdings-e-l-f-Beauty-to-Join-S-P-SmallCap-600"
+ON,2022-06-21,Information Technology,"https://press.spglobal.com/2022-06-03-Keurig-Dr-Pepper%2C-VICI-Properties-and-ON-Semiconductor-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400%2C-and-S-P-SmallCap-600"
+FICO,2023-03-20,Information Technology,"https://press.spglobal.com/2023-03-03-Fair-Isaac-Co-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+APP,2025-09-22,Information Technology,"https://press.spglobal.com/2025-09-05-AppLovin%2C-Robinhood-Markets-and-Emcor-Group-Set-to-Join-S-P-500-Others-to-Join-S-P-100%2C-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=1"
+NFLX,2010-12-20,Consumer Discretionary,"https://www.prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-111631204.html"
+CMG,2011-04-28,Consumer Discretionary,"https://www.prnewswire.com/news-releases/standard--poors-announces-changes-to-us-indices-120314899.html"
+DLTR,2011-12-19,Consumer Discretionary,"https://www.prnewswire.com/news-releases/sp-indices-announces-changes-to-us-indices-135279958.html"
+UAA,2014-05-01,Consumer Discretionary,"https://press.spglobal.com/2014-04-24-Navient-Under-Armour-Set-to-Join-the-S-P-500-SLM-PolyOne-to-Join-S-P-MidCap-400-Aceto-to-Join-S-P-SmallCap-600"
+ULTA,2016-04-18,Consumer Discretionary,"https://press.spglobal.com/2016-04-07-Ulta-Salon-Cosmetics-Fragrance-Set-to-Join-the-S-P-500-Tenet-Healthcare-to-Join-S-P-MidCap-400"
+ETSY,2020-09-21,Consumer Discretionary,"https://press.spglobal.com/2020-09-04-Etsy-Teradyne-and-Catalent-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1&source=news_body_link#page=1"
+TSLA,2020-12-21,Consumer Discretionary,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20201211-1277389/1277389_tes15aircaivspindnkn4.pdf#page=1"
+GME,2007-12-14,Consumer Discretionary,"https://media.corporate-ir.net/media_files/IROL/13/130125/S%26P500announcement.pdf#page=1"
+DLR,2016-05-18,Financials,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20160513-346753/346753_ntdigitalcable5.pdf#page=1"
+MKTX,2019-07-01,Financials,"https://press.spglobal.com/2019-06-24-MarketAxess-Holdings-Set-to-Join-S-P-500-Axon-Enterprise-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600?asPDF=1#page=1"
+SBNY,2021-12-20,Financials,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20211203-1445690/1445690_5shuffle64pr.pdf#page=1"
+HOOD,2025-09-22,Financials,"https://press.spglobal.com/2025-09-05-AppLovin%2C-Robinhood-Markets-and-Emcor-Group-Set-to-Join-S-P-500-Others-to-Join-S-P-100%2C-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=1"
+ALXN,2012-05-25,Health Care,"https://press.spglobal.com/2012-05-21-S-P-Indices-Announces-Change-to-U-S-Index"
+MNK,2014-08-19,Health Care,"https://press.spglobal.com/2014-08-14-Mallinckrodt-Set-to-Join-the-S-P-500-Rowan-to-Join-S-P-MidCap-400-GulfMark-Offshore-to-Join-S-P-SmallCap-600"
+ALGN,2017-06-19,Health Care,"https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20170609-538160/538160_yhoohlt5anssalgnrydertera.pdf#page=2"
+NKTR,2018-03-19,Health Care,"https://press.spglobal.com/2018-03-09-Take-Two-Interactive-Software-SVB-Financial-and-Nektar-Pharmaceuticals-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=2"
+ABMD,2018-05-31,Health Care,"https://press.spglobal.com/2018-05-25-ABIOMED-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+DAL,2013-09-11,Industrials,"https://press.spglobal.com/2013-09-06-Delta-Air-Lines-Set-to-Join-the-S-P-500"
+XEC,2014-06-23,Energy,"https://press.spglobal.com/2014-06-12-Cimarex-Energy-to-Join-the-S-P-500-Changes-to-the-S-P-MidCap-400-and-the-S-P-SmallCap-600"
+MNST,2012-06-29,Consumer Staples,"https://www.spglobal.com/spdji/en/documents/index-news-and-announcements/2spinslealex54.pdf#page=1"
+DINO,2018-06-18,Energy,"https://press.spglobal.com/2018-06-08-HollyFrontier-Broadridge-Financial-Solutions-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=1"
+EQT,2022-10-03,Energy,"https://press.spglobal.com/2022-09-23-PG-E-and-EQT-Set-to-Join-S-P-500-ExlService-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600?asPDF=1#page=1"
+PAYC,2020-01-28,Information Technology,"https://press.spglobal.com/2020-01-22-Paycom-Software-Set-to-Join-S-P-500"
+KEYS,2018-11-06,Information Technology,"https://press.spglobal.com/2018-10-30-Keysight-Technologies-Set-to-Join-S-P-500-Ligand-Pharmaceuticals-to-Join-S-P-MidCap-400-Marcus-Millichap-and-Arcosa-to-Join-S-P-SmallCap-600"
+DXC,2017-04-04,Information Technology,"https://press.spglobal.com/2017-03-28-Computer-Sciences-Set-to-Join-S-P-500-Southwestern-Energy-to-Join-S-P-MidCap-400"
+META,2013-12-23,Information Technology,https://press.spglobal.com/2013-12-11-Facebook-Set-to-Join-the-S-P-100-500-Alliance-Data-Systems-and-Mohawk-to-Join-the-S-P-500-Changes-to-the-S-P-MidCap-400-and-the-S-P-SmallCap-600
+ALB,2016-07-01,Materials,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20160623-365754/365754_tecocolumbiaspindhr.pdf#page=2
+IDXX,2017-01-05,Health Care,https://press.spglobal.com/2017-01-03-IDEXX-Laboratories-Set-to-Join-the-S-P-500-Chemours-to-Join-S-P-MidCap-400-Shake-Shack-to-Join-S-P-SmallCap-600
+ODFL,2019-12-09,Industrials,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20191202-1042569/1042569_14Dominion5Ready6Cabot4Logistics.pdf#page=2
+DXCM,2020-05-12,Health Care,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200506-1138565/1138565_dexdomino456capristor.pdf#page=2
+WST,2020-05-22,Health Care,https://press.spglobal.com/2020-05-18-West-Pharmaceutical-Services-Set-to-Join-S-P-500-Physicians-Realty-Trust-to-Join-S-P-MidCap-400-Helmerich-Payne-to-Join-S-P-SmallCap-600
+CZR,2021-03-22,Consumer Discretionary,https://press.spglobal.com/2021-03-12-NXP-Semiconductors-Penn-National-Gaming-Generac-Holdings-and-Caesars-Entertainment-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-S-P-SmallCap-600-and-S-P-100?asPDF=1#page=1
+GNRC,2021-03-22,Industrials,https://press.spglobal.com/2021-03-12-NXP-Semiconductors-Penn-National-Gaming-Generac-Holdings-and-Caesars-Entertainment-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-S-P-SmallCap-600-and-S-P-100?asPDF=1#page=1
+PENN,2021-03-22,Consumer Discretionary,https://press.spglobal.com/2021-03-12-NXP-Semiconductors-Penn-National-Gaming-Generac-Holdings-and-Caesars-Entertainment-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-S-P-SmallCap-600-and-S-P-100?asPDF=1#page=1
+MRNA,2021-07-21,Health Care,https://press.spglobal.com/2021-07-15-Moderna-Set-to-Join-S-P-500
+FSLR,2022-12-19,Information Technology,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221212-1460145/1460145_5fbhs.pdf#page=1
+STLD,2022-12-22,Materials,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221219-1460299/1460299_5abmd.pdf#page=1
+AXON,2023-05-04,Industrials,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20230501-1463787/1463787_frc5.pdf#page=1
+BLDR,2023-12-18,Industrials,https://press.spglobal.com/2023-12-01-Uber-Technologies%2C-Jabil-and-Builders-FirstSource-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=1
+UBER,2023-12-18,Industrials,https://press.spglobal.com/2023-12-01-Uber-Technologies%2C-Jabil-and-Builders-FirstSource-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1#page=1
+DECK,2024-03-18,Consumer Discretionary,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf#page=2
+SMCI,2024-03-18,Information Technology,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240301-1470916/1470916_mar2024shuf.pdf#page=2
+VST,2024-05-08,Utilities,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20240503-1472096/1472096_5pxd.pdf#page=1
+CRWD,2024-06-24,Information Technology,https://press.spglobal.com/2024-06-07-KKR%2C-CrowdStrike-Holdings-and-GoDaddy-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+GDDY,2024-06-24,Information Technology,https://press.spglobal.com/2024-06-07-KKR%2C-CrowdStrike-Holdings-and-GoDaddy-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+KKR,2024-06-24,Financials,https://press.spglobal.com/2024-06-07-KKR%2C-CrowdStrike-Holdings-and-GoDaddy-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+PLTR,2024-09-23,Information Technology,https://press.spglobal.com/2024-09-06-Palantir-Technologies%2C-Dell-Technologies%2C-and-Erie-Indemnity-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?os=avefgi
+TPL,2024-11-26,Energy,https://press.spglobal.com/2024-11-21-Texas-Pacific-Land-Set-to-Join-S-P-500%2C-Mueller-Industries-to-Join-S-P-MidCap-400-and-Atlas-Energy-Solutions-to-Join-S-P-SmallCap-600?asPDF=1#page=1

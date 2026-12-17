@@ -1,0 +1,288 @@
+JCI Johnson Controls
+AGN Allergan
+LSI LSI Logic|LSI Corp
+MOLX Molex
+BMC BMC Software
+SUN Sunoco
+GR Goodrich Corp|Goodrich Co|Goodrich B F|B F Goodrich|BFGoodrich
+PGN Progress Energy|Carolina Power|CP L Energy|CP L Inc
+EP El Paso
+TLAB Tellabs
+GAS Nicor
+NSM National Semiconductor
+NOVL Novell
+EKDKQ Eastman Kodak
+PTV Pactiv
+Q Qwest
+CBE Cooper Industries
+MIL Millipore
+KG King Pharmaceuticals
+BDK Black Decker|Black and Decker
+RX IMS Health
+BNI Burlington Northern
+JAVA Sun Microsystems
+SGP Schering Plough
+WYE Wyeth|American Home Products
+CTX Centex
+MI Marshall Ilsley
+MTLQQ General Motors
+GENZ Genzyme
+DYN Dynegy
+UST UST Inc|U S T Inc
+WB Wachovia
+NCC National City
+AW Allied Waste
+ABI Applied Biosystems|Applera|PE Corp
+BUD Anheuser Busch
+WWY Wrigley
+WEN Wendy
+WAMUQ Washington Mutual
+SAF Safeco
+LEHMQ Lehman Brothers
+EDS Electronic Data Systems
+CFC Countrywide
+BSC Bear Stearns|Bear Steams
+CCTYQ Circuit City
+HET Harrah
+TIN Temple Inland
+TRB Tribune
+DJ Dow Jones
+PLD ProLogis
+AT Alltel
+TEK Tektronix
+HCR Manor Care|Manorcare
+BOL Bausch Lomb
+HLT Hilton
+TXU TXU Corp|Texas Utilities
+SLR Solectron
+FDC First Data
+BMET Biomet
+DG Dollar General
+ABKFQ Ambac
+MEL Mellon Financial|Mellon Bank
+PD Phelps Dodge
+PGL Peoples Energy
+CMVT Comverse
+AV Avaya
+TSG Sabre
+KSE KeySpan
+ROH Rohm
+MER Merrill Lynch
+BLS BellSouth|Bell South
+OMX OfficeMax|Boise Cascade
+HPC Hercules Inc
+CEG Constellation Energy
+MEDI MedImmune
+LU Lucent
+HCA HCA Inc|Columbia HCA|HCA Healthcare|HCA The Healthcare
+ACV Alberto Culver
+ASO AmSouth
+ANDW Andrew Corp
+GDW Golden West
+APCC American Power Conversion
+KMG Kerr McGee
+GTW Gateway
+NVLS Novellus
+KRI Knight Ridder
+KMI Kinder Morgan
+EC Engelhard
+ABS Albertson
+GDT Guidant
+CIN Cinergy
+BR Burlington Resources
+JP Jefferson Pilot
+MYG Maytag
+DCNAQ Dana Corp
+SFA Scientific Atlanta
+UVN Univision
+TT Trane|American Standard
+RBK Reebok
+SBL Symbol Technologies
+AYE Allegheny Energy
+KRB MBNA
+SKYD Viacom
+GP Georgia Pacific
+T AT T Corp
+ACS Affiliated Computer
+DPHIQ Delphi
+PVN Providian
+G Gillette
+SEBL Siebel
+MAY May Department
+DALRQ Delta Air
+NXTL Nextel Communications
+UCL Unocal
+TOY Toys
+MERQ Mercury Interactive
+VSTNQ Visteon
+GLK Great Lakes Chemical
+CHIR Chiron
+EOP Equity Office
+HMA Health Management Associates
+VRTS Veritas Software
+S Sears Roebuck
+CPNLQ Calpine
+PSFT PeopleSoft
+CR Crane Co
+WNDXQ Winn Dixie
+WLP WellPoint|Well Point
+SOTR SouthTrust
+CITGQ CIT Group
+BJS BJ Services|B J Services
+TNB Thomas Betts
+ONE Bank One|Banc One
+UPC Union Planters
+NFB North Fork
+PWER Power One
+AM American Greetings
+PCS Sprint PCS|Sprint Corp PCS
+FBF FleetBoston|Fleet Boston
+CF Charter One
+MEE Massey Energy
+SII Smith International
+BGEN Biogen
+QTRN Quintiles
+MHS Medco Health|MedcoHealth
+AWE AT T Wireless
+PHA Pharmacia Corp
+HI Household International
+EQ Embarq
+SDS SunGard
+CMX Caremark
+TRW TRW Inc
+CE Concord EFS
+JHF John Hancock
+ASN Archstone
+CBSS Compass Bancshares
+COC-B Conoco Inc
+CNC Conseco
+AL Alcan
+ABX Barrick Gold
+RDS-A Royal Dutch
+INCLF Inco
+UN Unilever
+PDG Placer Dome
+NRTLQ Nortel
+SOV Sovereign Bancorp
+CNXT Conexant
+WCOEQ WorldCom
+UAWGQ US Airways|U S Airways
+CPQ Compaq
+FSH Fisher Scientific
+MIR Mirant
+WLL Willamette
+NMK Niagara Mohawk
+MEA Mead Corp
+PALM Palm Inc
+KM Kmart
+FSL Freescale
+HM Homestake
+RAL Ralston Purina
+NSI National Service
+ENRNQ Enron
+GPU GPU Inc
+CBH Commerce Bancorp
+GX Global Crossing
+TX Texaco
+TOS Tosco
+AGC American General
+TAP Travelers Property
+OAT Quaker Oats
+LDG Longs Drug
+H Harcourt General
+AZA-A ALZA
+MMI Motorola Mobility
+CVH Coventry
+OK Old Kent Financial
+CEN Ceridian
+CCU Clear Channel
+SUB Summit Bancorp
+UK Union Carbide
+CGP Coastal Corp
+RATL Rational Software
+HNZ Heinz
+TWX Time Warner
+ADCT ADC Telecommunications
+AAMRQ AMR Corp
+JPM J P Morgan|Morgan J P
+NGH Nabisco
+PRD Polaroid
+RML Russell Corp
+VO Seagram
+BHMSQ Bethlehem Steel
+AFS-A Associates First Capital
+FPC Florida Progress
+FJ Fort James
+SEG Seagate
+ACKH Armstrong
+CIT-A CIT Group
+BRL Barr Laboratories|Barr Pharmaceuticals
+PWJ PaineWebber|Paine Webber
+EFU Eastern Enterprises
+UCM Unicom
+IMNX Immunex
+MKG Mallinckrodt
+BFO Bestfoods
+OWENQ Owens Corning
+GAPTQ Great Atlantic
+NCE New Century Energies
+COMS 3Com
+UPR Union Pacific Resources
+USW US West|U S West
+GTE GTE Corp
+IKN Ikon
+SGID Silicon Graphics
+WLA Warner Lambert
+CHA Champion International
+CSR Central and South West|Central South West
+TMC Times Mirror
+SMS Shared Medical
+JOS Jostens
+RLM Reynolds Metals
+CBS CBS Corp
+ARC Atlantic Richfield
+PNU Pharmacia Upjohn
+FLTWQ Fleetwood
+CNG Consolidated Natural Gas
+XTO XTO Energy
+PBG Pepsi Bottling
+NYX NYSE Euronext
+RAI Reynolds American
+EMC EMC Corp
+TE TECO Energy
+TEG Integrys Energy|WPS Resources
+CVC Cablevision
+PCL Plum Creek
+HAR Harman International
+PCP Precision Castparts
+CAM Cameron International
+HSP Hospira
+TWC Time Warner Cable
+HOT Starwood
+BCR C R Bard|Bard C R
+TIE Titanium Metals
+SVU Supervalu
+STJ St Jude
+ADT ADT Corp
+HSH Sara Lee
+PLL Pall Corp
+NE Noble Corp
+AMCC Applied Micro
+JNS Janus
+APC Anadarko
+COV Covidien
+SNI Scripps Networks
+ARG Airgas
+EA Electronic Arts
+POM Pepco
+SWY Safeway
+AET Aetna
+CEPH Cephalon
+YNR Young Rubicam
+ETS Cabletron Systems
+UMG MediaOne Group
+CG Columbia Energy
+MZIAQ Milacron
+PNU Pharmacia Upjohn
+SMI Springs Industries
+SXCL Adaptec

@@ -1,0 +1,1608 @@
+date,rank,ticker,old_sector,sector,source,known_by,company
+2005-01-31,1,AAPL,Information Technology,Information Technology,FUND,2004-12-03,apple computer
+2005-01-31,2,TXU-200710,TXU-200710,Utilities,FUND,2004-12-03,txu
+2005-01-31,3,ATI,Materials,Materials,FUND,2004-12-03,allegheny technologies
+2005-01-31,4,ADSK,Information Technology,Information Technology,FUND,2004-12-03,autodesk
+2005-01-31,5,NUE,Materials,Materials,FUND,2004-12-03,nucor
+2005-01-31,6,VLO,Energy,Energy,FUND,2004-12-03,valero
+2005-02-28,1,AAPL,Information Technology,Information Technology,FUND,2005-02-25,apple computer
+2005-02-28,2,TXU-200710,TXU-200710,Utilities,FUND,2005-02-25,txu
+2005-02-28,3,VLO,Energy,Energy,FUND,2005-02-25,valero
+2005-02-28,4,ROK,Industrials,Industrials,FUND,2005-02-25,rockwell automation
+2005-02-28,5,ADSK,Information Technology,Information Technology,FUND,2005-02-25,autodesk
+2005-02-28,6,EOG,Energy,Energy,FUND,2005-02-25,eog resources
+2005-03-31,1,SHLD-201810,SHLD-201810,Consumer Discretionary,SIC_PROXY,2005-03-24,Sears Holdings (SIC 5311)
+2005-03-31,2,AAPL,Information Technology,Information Technology,FUND,2005-02-25,apple computer
+2005-03-31,3,TXU-200710,TXU-200710,Utilities,FUND,2005-02-25,txu
+2005-03-31,4,VLO,Energy,Energy,FUND,2005-02-25,valero
+2005-03-31,5,EOG,Energy,Energy,FUND,2005-02-25,eog resources
+2005-03-31,6,ATI,Materials,Materials,FUND,2005-02-25,allegheny technologies
+2005-04-29,1,SHLD-201810,SHLD-201810,Consumer Discretionary,SIC_PROXY,2005-03-24,Sears Holdings (SIC 5311)
+2005-04-29,2,AAPL,Information Technology,Information Technology,FUND,2005-02-25,apple computer
+2005-04-29,3,TXU-200710,TXU-200710,Utilities,FUND,2005-02-25,txu
+2005-04-29,4,ATI,Materials,Materials,FUND,2005-02-25,allegheny technologies
+2005-04-29,5,VLO,Energy,Energy,FUND,2005-02-25,valero
+2005-04-29,6,HUM,Health Care,Health Care,FUND,2005-02-25,humana
+2005-05-31,1,AAPL,Information Technology,Information Technology,FUND,2005-02-25,apple computer
+2005-05-31,2,SHLD-201810,SHLD-201810,Consumer Discretionary,SIC_PROXY,2005-03-24,Sears Holdings (SIC 5311)
+2005-05-31,3,ADSK,Information Technology,Information Technology,FUND,2005-02-25,autodesk
+2005-05-31,4,TXU-200710,TXU-200710,Utilities,FUND,2005-02-25,txu
+2005-05-31,5,HUM,Health Care,Health Care,FUND,2005-02-25,humana
+2005-05-31,6,VLO,Energy,Energy,FUND,2005-02-25,valero
+2005-06-30,1,HUM,Health Care,Health Care,FUND,2005-06-06,humana
+2005-06-30,2,AAPL,Information Technology,Information Technology,FUND,2005-06-06,apple computer
+2005-06-30,3,KBH,KBH,Consumer Discretionary,FUND,2005-06-06,kb home
+2005-06-30,4,VLO,Energy,Energy,FUND,2005-06-06,valero
+2005-06-30,5,TXU-200710,TXU-200710,Utilities,FUND,2005-06-06,txu
+2005-06-30,6,SHLD-201810,SHLD-201810,Consumer Discretionary,FUND,2005-06-06,sears holdings
+2005-07-29,1,AAPL,Information Technology,Information Technology,FUND,2005-06-06,apple computer
+2005-07-29,2,KBH,KBH,Consumer Discretionary,FUND,2005-06-06,kb home
+2005-07-29,3,TXU-200710,TXU-200710,Utilities,FUND,2005-06-06,txu
+2005-07-29,4,VLO,Energy,Energy,FUND,2005-06-06,valero
+2005-07-29,5,HUM,Health Care,Health Care,FUND,2005-06-06,humana
+2005-07-29,6,DHI,Consumer Discretionary,Consumer Discretionary,VANGUARD,2005-07-15,d r horton
+2005-08-31,1,VLO,Energy,Energy,FUND,2005-08-29,valero
+2005-08-31,2,AAPL,Information Technology,Information Technology,FUND,2005-08-29,apple computer
+2005-08-31,3,HUM,Health Care,Health Care,FUND,2005-08-29,humana
+2005-08-31,4,NVDA,Information Technology,Information Technology,FUND,2005-08-29,nvidia
+2005-08-31,5,TXU-200710,TXU-200710,Utilities,FUND,2005-08-29,txu
+2005-08-31,6,SUN-201210,SUN-201210,Energy,FUND,2005-08-29,sunoco
+2005-09-30,1,VLO,Energy,Energy,FUND,2005-08-29,valero
+2005-09-30,2,AAPL,Information Technology,Information Technology,FUND,2005-08-29,apple computer
+2005-09-30,3,TXU-200710,TXU-200710,Utilities,FUND,2005-08-29,txu
+2005-09-30,4,HUM,Health Care,Health Care,FUND,2005-08-29,humana
+2005-09-30,5,NVDA,Information Technology,Information Technology,FUND,2005-08-29,nvidia
+2005-09-30,6,LSI-201405,LSI-201405,Information Technology,FUND,2005-08-29,lsi logic
+2005-10-31,1,VLO,Energy,Energy,FUND,2005-08-29,valero
+2005-10-31,2,ESRX-201812,Health Care,Health Care,FUND,2005-08-29,express scripts
+2005-10-31,3,NVDA,Information Technology,Information Technology,FUND,2005-08-29,nvidia
+2005-10-31,4,HUM,Health Care,Health Care,FUND,2005-08-29,humana
+2005-10-31,5,AAPL,Information Technology,Information Technology,FUND,2005-08-29,apple computer
+2005-10-31,6,EOG,Energy,Energy,FUND,2005-08-29,eog resources
+2005-11-30,1,ESRX-201812,Health Care,Health Care,FUND,2005-08-29,express scripts
+2005-11-30,2,VLO,Energy,Energy,FUND,2005-08-29,valero
+2005-11-30,3,AAPL,Information Technology,Information Technology,FUND,2005-08-29,apple computer
+2005-11-30,4,EOG,Energy,Energy,FUND,2005-08-29,eog resources
+2005-11-30,5,SUN-201210,SUN-201210,Energy,FUND,2005-08-29,sunoco
+2005-11-30,6,NVDA,Information Technology,Information Technology,FUND,2005-08-29,nvidia
+2005-12-30,1,VLO,Energy,Energy,FUND,2005-12-07,valero
+2005-12-30,2,AAPL,Information Technology,Information Technology,FUND,2005-12-07,apple computer
+2005-12-30,3,ESRX-201812,Health Care,Health Care,FUND,2005-12-07,express scripts
+2005-12-30,4,EOG,Energy,Energy,FUND,2005-12-07,eog resources
+2005-12-30,5,BR-200603,BR-200603,Energy,FUND,2005-12-07,burlington resources
+2005-12-30,6,SUN-201210,SUN-201210,Energy,FUND,2005-12-07,sunoco
+2006-01-31,1,AMD,Information Technology,Information Technology,FUND,2005-12-07,advanced micro devices
+2006-01-31,2,ESRX-201812,Health Care,Health Care,FUND,2005-12-07,express scripts
+2006-01-31,3,VLO,Energy,Energy,FUND,2005-12-07,valero
+2006-01-31,4,EOG,Energy,Energy,FUND,2005-12-07,eog resources
+2006-01-31,5,GLW,Information Technology,Information Technology,FUND,2005-12-07,corning inc
+2006-01-31,6,SUN-201210,SUN-201210,Energy,FUND,2005-12-07,sunoco
+2006-02-28,1,ESRX-201812,Health Care,Health Care,FUND,2005-12-07,express scripts
+2006-02-28,2,AMD,Information Technology,Information Technology,FUND,2005-12-07,advanced micro devices
+2006-02-28,3,GLW,Information Technology,Information Technology,FUND,2005-12-07,corning inc
+2006-02-28,4,BRCM-201601,Information Technology,Information Technology,FUND,2005-12-07,broadcom
+2006-02-28,5,ATI,Materials,Materials,FUND,2005-12-07,allegheny technologies
+2006-02-28,6,TLAB-201312,Information Technology,Information Technology,FUND,2005-12-07,tellabs
+2006-03-31,1,CIEN,Information Technology,Information Technology,FUND,2006-02-28,ciena
+2006-03-31,2,ATI,Materials,Materials,FUND,2006-02-28,allegheny technologies
+2006-03-31,3,VIAV,Information Technology,Information Technology,FUND,2006-02-28,jds uniphase
+2006-03-31,4,GLW,Information Technology,Information Technology,FUND,2006-02-28,corning inc
+2006-03-31,5,NVDA,Information Technology,Information Technology,FUND,2006-02-28,nvidia
+2006-03-31,6,ETFC,ETFC,Financials,FUND,2006-02-28,e trade
+2006-04-28,1,ATI,Materials,Materials,FUND,2006-02-28,allegheny technologies
+2006-04-28,2,SNDK-201605,Information Technology,Information Technology,VANGUARD,2006-01-27,sandisk
+2006-04-28,3,NVDA,Information Technology,Information Technology,FUND,2006-02-28,nvidia
+2006-04-28,4,MWW-201610,MWW-201610,Industrials,FUND,2006-02-28,monster worldwide
+2006-04-28,5,VIAV,Information Technology,Information Technology,FUND,2006-02-28,jds uniphase
+2006-04-28,6,AMD,Information Technology,Information Technology,FUND,2006-02-28,advanced micro devices
+2006-05-31,1,ATI,Materials,Materials,FUND,2006-02-28,allegheny technologies
+2006-05-31,2,SNDK-201605,Information Technology,Information Technology,VANGUARD,2006-01-27,sandisk
+2006-05-31,3,PD-200703,Materials,Materials,FUND,2006-02-28,phelps dodge
+2006-05-31,4,ADM,Consumer Staples,Consumer Staples,FUND,2006-02-28,archer daniels
+2006-05-31,5,ODP,Consumer Discretionary,Consumer Discretionary,FUND,2006-02-28,office depot
+2006-05-31,6,NUE,Materials,Materials,FUND,2006-02-28,nucor
+2006-06-30,1,ATI,Materials,Materials,FUND,2006-06-02,allegheny technologies
+2006-06-30,2,NUE,Materials,Materials,FUND,2006-06-02,nucor
+2006-06-30,3,CIEN,Information Technology,Information Technology,FUND,2006-06-02,ciena
+2006-06-30,4,Q-201103,Communication Services,Telecommunication Services,FUND,2006-06-02,qwest
+2006-06-30,5,SNDK-201605,Information Technology,Information Technology,VANGUARD,2006-01-27,sandisk
+2006-06-30,6,X,X,Materials,FUND,2006-06-02,united states steel
+2006-07-31,1,ATI,Materials,Materials,FUND,2006-06-02,allegheny technologies
+2006-07-31,2,Q-201103,Communication Services,Telecommunication Services,FUND,2006-06-02,qwest
+2006-07-31,3,NUE,Materials,Materials,FUND,2006-06-02,nucor
+2006-07-31,4,ADM,Consumer Staples,Consumer Staples,FUND,2006-06-02,archer daniels
+2006-07-31,5,KMG-200608,KMG-200608,Energy,FUND,2006-06-02,kerr mcgee
+2006-07-31,6,PD-200703,Materials,Materials,FUND,2006-06-02,phelps dodge
+2006-08-31,1,Q-201103,Communication Services,Telecommunication Services,FUND,2006-08-29,qwest
+2006-08-31,2,ATI,Materials,Materials,FUND,2006-08-29,allegheny technologies
+2006-08-31,3,NVDA,Information Technology,Information Technology,FUND,2006-08-29,nvidia
+2006-08-31,4,ADM,Consumer Staples,Consumer Staples,FUND,2006-08-29,archer daniels
+2006-08-31,5,PD-200703,Materials,Materials,FUND,2006-08-29,phelps dodge
+2006-08-31,6,NUE,Materials,Materials,FUND,2006-08-29,nucor
+2006-09-29,1,Q-201103,Communication Services,Telecommunication Services,FUND,2006-08-29,qwest
+2006-09-29,2,ATI,Materials,Materials,FUND,2006-08-29,allegheny technologies
+2006-09-29,3,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2006-08-29,big lots
+2006-09-29,4,NUE,Materials,Materials,FUND,2006-08-29,nucor
+2006-09-29,5,NVDA,Information Technology,Information Technology,FUND,2006-08-29,nvidia
+2006-09-29,6,BLS-200612,BLS-200612,Telecommunication Services,FUND,2006-08-29,bellsouth
+2006-10-31,1,ATI,Materials,Materials,FUND,2006-08-29,allegheny technologies
+2006-10-31,2,NVDA,Information Technology,Information Technology,FUND,2006-08-29,nvidia
+2006-10-31,3,NUE,Materials,Materials,FUND,2006-08-29,nucor
+2006-10-31,4,Q-201103,Communication Services,Telecommunication Services,FUND,2006-08-29,qwest
+2006-10-31,5,X,X,Materials,FUND,2006-08-29,united states steel
+2006-10-31,6,PD-200703,Materials,Materials,FUND,2006-08-29,phelps dodge
+2006-11-30,1,ATI,Materials,Materials,FUND,2006-08-29,allegheny technologies
+2006-11-30,2,NVDA,Information Technology,Information Technology,FUND,2006-08-29,nvidia
+2006-11-30,3,PD-200703,Materials,Materials,FUND,2006-08-29,phelps dodge
+2006-11-30,4,NUE,Materials,Materials,FUND,2006-08-29,nucor
+2006-11-30,5,CELG,CELG,Health Care,VANGUARD,2006-07-21,celgene
+2006-11-30,6,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2006-08-29,big lots
+2006-12-29,1,ATI,Materials,Materials,FUND,2006-12-01,allegheny technologies
+2006-12-29,2,TEX,Industrials,Industrials,VANGUARD,2006-07-21,terex
+2006-12-29,3,NVDA,Information Technology,Information Technology,FUND,2006-12-01,nvidia
+2006-12-29,4,OMX-201311,OMX-201311,Consumer Discretionary,FUND,2006-12-01,officemax
+2006-12-29,5,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2006-12-01,big lots
+2006-12-29,6,BLS-200612,BLS-200612,Telecommunication Services,FUND,2006-12-01,bellsouth
+2007-01-31,1,ATI,Materials,Materials,FUND,2006-12-01,allegheny technologies
+2007-01-31,2,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2006-12-01,big lots
+2007-01-31,3,EOP-200702,Financials,Financials,FUND,2006-12-01,equity office
+2007-01-31,4,CBRE,Real Estate,Financials,VANGUARD,2007-01-26,cb richard ellis
+2007-01-31,5,DTV-201507,DTV-201507,Consumer Discretionary,VANGUARD,2007-01-26,directv
+2007-01-31,6,BXP,Real Estate,Financials,FUND,2006-12-01,boston properties
+2007-02-28,1,ATI,Materials,Materials,FUND,2007-02-27,allegheny technologies
+2007-02-28,2,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,big lots
+2007-02-28,3,PD-200703,Materials,Materials,FUND,2007-02-27,phelps dodge
+2007-02-28,4,OMX-201311,OMX-201311,Consumer Discretionary,FUND,2007-02-27,officemax
+2007-02-28,5,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,goodyear
+2007-02-28,6,HPC-200811,HPC-200811,Materials,FUND,2007-02-27,hercules inc
+2007-02-28,7,TEX,Industrials,Industrials,FUND,2007-02-27,terex
+2007-03-30,1,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,big lots
+2007-03-30,2,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,goodyear
+2007-03-30,3,DYN-201804,Utilities,Utilities,FUND,2007-02-27,dynegy
+2007-03-30,4,TEX,Industrials,Industrials,FUND,2007-02-27,terex
+2007-03-30,5,OMX-201311,OMX-201311,Consumer Discretionary,FUND,2007-02-27,officemax
+2007-03-30,6,ATI,Materials,Materials,FUND,2007-02-27,allegheny technologies
+2007-04-30,1,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,goodyear
+2007-04-30,2,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,big lots
+2007-04-30,3,DYN-201804,Utilities,Utilities,FUND,2007-02-27,dynegy
+2007-04-30,4,PCAR,Industrials,Industrials,FUND,2007-02-27,paccar
+2007-04-30,5,MEDI-200706,MEDI-200706,Health Care,FUND,2007-02-27,medimmune
+2007-04-30,6,MAT,MAT,Consumer Discretionary,FUND,2007-02-27,mattel
+2007-05-31,1,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,goodyear
+2007-05-31,2,RSHCQ-201510,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,radioshack
+2007-05-31,3,AAPL,Information Technology,Information Technology,FUND,2007-02-27,apple computer
+2007-05-31,4,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,amazon
+2007-05-31,5,BIG,Consumer Discretionary,Consumer Discretionary,FUND,2007-02-27,big lots
+2007-05-31,6,TEX,Industrials,Industrials,FUND,2007-02-27,terex
+2007-06-29,1,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-06-01,goodyear
+2007-06-29,2,RSHCQ-201510,Consumer Discretionary,Consumer Discretionary,FUND,2007-06-01,radioshack
+2007-06-29,3,AAPL,Information Technology,Information Technology,FUND,2007-06-01,apple inc
+2007-06-29,4,PCP-201601,Industrials,Industrials,VANGUARD,2007-01-26,precision castparts
+2007-06-29,5,NVDA,Information Technology,Information Technology,FUND,2007-06-01,nvidia
+2007-06-29,6,RL,Consumer Discretionary,Consumer Discretionary,FUND,2007-06-01,polo ralph
+2007-07-31,1,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-06-01,amazon
+2007-07-31,2,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-06-01,goodyear
+2007-07-31,3,PCP-201601,Industrials,Industrials,VANGUARD,2007-07-27,precision castparts
+2007-07-31,4,JNPR,Information Technology,Information Technology,FUND,2007-06-01,juniper networks
+2007-07-31,5,NVDA,Information Technology,Information Technology,FUND,2007-06-01,nvidia
+2007-07-31,6,CMI,Industrials,Industrials,FUND,2007-06-01,cummins
+2007-08-31,1,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,amazon
+2007-08-31,2,JNPR,Information Technology,Information Technology,FUND,2007-08-28,juniper networks
+2007-08-31,3,PCP-201601,Industrials,Industrials,FUND,2007-08-28,precision castparts
+2007-08-31,4,CMI,Industrials,Industrials,FUND,2007-08-28,cummins
+2007-08-31,5,AAPL,Information Technology,Information Technology,FUND,2007-08-28,apple inc
+2007-08-31,6,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,goodyear
+2007-09-28,1,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,amazon
+2007-09-28,2,NOV,Energy,Energy,FUND,2007-08-28,national oilwell
+2007-09-28,3,PCP-201601,Industrials,Industrials,FUND,2007-08-28,precision castparts
+2007-09-28,4,CMI,Industrials,Industrials,FUND,2007-08-28,cummins
+2007-09-28,5,JNPR,Information Technology,Information Technology,FUND,2007-08-28,juniper networks
+2007-09-28,6,GT,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,goodyear
+2007-10-31,1,NOV,Energy,Energy,FUND,2007-08-28,national oilwell
+2007-10-31,2,AAPL,Information Technology,Information Technology,FUND,2007-08-28,apple inc
+2007-10-31,3,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,amazon
+2007-10-31,4,J,Industrials,Industrials,VANGUARD,2007-07-27,jacobs engineering
+2007-10-31,5,MON-201806,Materials,Materials,FUND,2007-08-28,monsanto
+2007-10-31,6,PCP-201601,Industrials,Industrials,FUND,2007-08-28,precision castparts
+2007-11-30,1,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-08-28,amazon
+2007-11-30,2,MON-201806,Materials,Materials,FUND,2007-08-28,monsanto
+2007-11-30,3,NOV,Energy,Energy,FUND,2007-08-28,national oilwell
+2007-11-30,4,J,Industrials,Industrials,VANGUARD,2007-07-27,jacobs engineering
+2007-11-30,5,MHS-201203,MHS-201203,Health Care,FUND,2007-08-28,medco health
+2007-11-30,6,AAPL,Information Technology,Information Technology,FUND,2007-08-28,apple inc
+2007-12-31,1,NOV,Energy,Energy,FUND,2007-12-05,national oilwell
+2007-12-31,2,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-12-05,amazon
+2007-12-31,3,J,Industrials,Industrials,VANGUARD,2007-07-27,jacobs engineering
+2007-12-31,4,AAPL,Information Technology,Information Technology,FUND,2007-12-05,apple inc
+2007-12-31,5,SUNEQ-201712,SUNEQ-201712,Information Technology,FUND,2007-12-05,memc electronic
+2007-12-31,6,GME,Consumer Discretionary,Consumer Discretionary,ADDITION,2007-12-14,GME
+2008-01-31,1,CNX,Energy,Energy,FUND,2007-12-05,consol energy
+2008-01-31,2,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2007-12-05,amazon
+2008-01-31,3,MON-201806,Materials,Materials,FUND,2007-12-05,monsanto
+2008-01-31,4,NOV,Energy,Energy,FUND,2007-12-05,national oilwell
+2008-01-31,5,ESRX-201812,Health Care,Health Care,FUND,2007-12-05,express scripts
+2008-01-31,6,GME,Consumer Discretionary,Consumer Discretionary,ADDITION,2007-12-14,GME
+2008-02-29,1,MON-201806,Materials,Materials,FUND,2008-02-26,monsanto
+2008-02-29,2,CNX,Energy,Energy,FUND,2008-02-26,consol energy
+2008-02-29,3,RRC,Energy,Energy,FUND,2008-02-26,range resources
+2008-02-29,4,NOV,Energy,Energy,FUND,2008-02-26,national oilwell
+2008-02-29,5,FCX,Materials,Materials,FUND,2008-02-26,freeport
+2008-02-29,6,J,Industrials,Industrials,FUND,2008-02-26,jacobs engineering
+2008-03-31,1,MON-201806,Materials,Materials,FUND,2008-02-26,monsanto
+2008-03-31,2,RRC,Energy,Energy,FUND,2008-02-26,range resources
+2008-03-31,3,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2008-02-26,amazon
+2008-03-31,4,CNX,Energy,Energy,FUND,2008-02-26,consol energy
+2008-03-31,5,APA,Energy,Energy,FUND,2008-02-26,apache corp
+2008-03-31,6,EOG,Energy,Energy,FUND,2008-02-26,eog resources
+2008-04-30,1,MON-201806,Materials,Materials,FUND,2008-02-26,monsanto
+2008-04-30,2,CNX,Energy,Energy,FUND,2008-02-26,consol energy
+2008-04-30,3,HES,Energy,Energy,FUND,2008-02-26,hess corp
+2008-04-30,4,APA,Energy,Energy,FUND,2008-02-26,apache corp
+2008-04-30,5,RRC,Energy,Energy,FUND,2008-02-26,range resources
+2008-04-30,6,EOG,Energy,Energy,FUND,2008-02-26,eog resources
+2008-04-30,7,AAPL,Information Technology,Information Technology,FUND,2008-02-26,apple inc
+2008-05-30,1,HES,Energy,Energy,FUND,2008-02-26,hess corp
+2008-05-30,2,MON-201806,Materials,Materials,FUND,2008-02-26,monsanto
+2008-05-30,3,CNX,Energy,Energy,FUND,2008-02-26,consol energy
+2008-05-30,4,FLR,FLR,Industrials,FUND,2008-02-26,fluor
+2008-05-30,5,NOV,Energy,Energy,FUND,2008-02-26,national oilwell
+2008-05-30,6,RRC,Energy,Energy,FUND,2008-02-26,range resources
+2008-06-30,1,MEE-201106,Energy,Energy,VANGUARD,2008-01-25,massey energy
+2008-06-30,2,CNX,Energy,Energy,FUND,2008-06-03,consol energy
+2008-06-30,3,HES,Energy,Energy,FUND,2008-06-03,hess corp
+2008-06-30,4,SWN,Energy,Energy,VANGUARD,2008-01-25,southwestern energy
+2008-06-30,5,BTUUQ-201704,BTUUQ-201704,Energy,FUND,2008-06-03,peabody energy
+2008-06-30,6,ISRG,Health Care,Health Care,VANGUARD,2008-01-25,intuitive surgical
+2008-06-30,7,CHK,CHK,Energy,FUND,2008-06-03,chesapeake energy
+2008-06-30,8,MON-201806,Materials,Materials,FUND,2008-06-03,monsanto
+2008-07-31,1,MEE-201106,Energy,Energy,VANGUARD,2008-07-25,massey energy
+2008-07-31,2,MON-201806,Materials,Materials,FUND,2008-06-03,monsanto
+2008-07-31,3,CNX,Energy,Energy,FUND,2008-06-03,consol energy
+2008-07-31,4,SWN,Energy,Energy,VANGUARD,2008-07-25,southwestern energy
+2008-07-31,5,BTUUQ-201704,BTUUQ-201704,Energy,FUND,2008-06-03,peabody energy
+2008-07-31,6,HES,Energy,Energy,FUND,2008-06-03,hess corp
+2008-07-31,7,X,X,Materials,FUND,2008-06-03,united states steel
+2008-07-31,8,AKS,AKS,Materials,VANGUARD,2008-07-25,ak steel
+2008-07-31,9,HCBK-201510,HCBK-201510,Financials,FUND,2008-06-03,hudson city
+2008-08-29,1,MEE-201106,Energy,Energy,FUND,2008-08-28,massey energy
+2008-08-29,2,CF,Materials,Materials,VANGUARD,2008-07-25,cf industries
+2008-08-29,3,SWN,Energy,Energy,FUND,2008-08-28,southwestern energy
+2008-08-29,4,THC,Health Care,Health Care,FUND,2008-08-28,tenet healthcare
+2008-08-29,5,MA,Financials,Information Technology,ADDITION,2008-07-18,MA
+2008-08-29,6,HES,Energy,Energy,FUND,2008-08-28,hess corp
+2008-09-30,1,THC,Health Care,Health Care,FUND,2008-08-28,tenet healthcare
+2008-09-30,2,MEE-201106,Energy,Energy,FUND,2008-08-28,massey energy
+2008-09-30,3,SWN,Energy,Energy,FUND,2008-08-28,southwestern energy
+2008-09-30,4,UST-200901,Consumer Staples,Consumer Staples,FUND,2008-08-28,ust inc
+2008-09-30,5,WMT,Consumer Staples,Consumer Staples,FUND,2008-08-28,wal mart
+2008-09-30,6,VAR,VAR,Health Care,FUND,2008-08-28,varian medical
+2008-10-31,1,ROH-200904,Materials,Materials,FUND,2008-08-28,rohm
+2008-10-31,2,SWN,Energy,Energy,FUND,2008-08-28,southwestern energy
+2008-10-31,3,UST-200901,Consumer Staples,Consumer Staples,FUND,2008-08-28,ust inc
+2008-10-31,4,WMT,Consumer Staples,Consumer Staples,FUND,2008-08-28,wal mart
+2008-10-31,5,THC,Health Care,Health Care,FUND,2008-08-28,tenet healthcare
+2008-10-31,6,BUD-200811,BUD-200811,Consumer Staples,FUND,2008-08-28,anheuser
+2008-11-28,1,SWN,Energy,Energy,FUND,2008-08-28,southwestern energy
+2008-11-28,2,ROH-200904,Materials,Materials,FUND,2008-08-28,rohm
+2008-11-28,3,UST-200901,Consumer Staples,Consumer Staples,FUND,2008-08-28,ust inc
+2008-11-28,4,BRL-200812,BRL-200812,Health Care,FUND,2008-08-28,barr pharmaceuticals
+2008-11-28,5,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2008-08-28,family dollar
+2008-11-28,6,WMT,Consumer Staples,Consumer Staples,FUND,2008-08-28,wal mart
+2008-12-31,1,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2008-12-03,family dollar
+2008-12-31,2,UST-200901,Consumer Staples,Consumer Staples,FUND,2008-12-03,ust inc
+2008-12-31,3,HRB,Consumer Discretionary,Consumer Discretionary,FUND,2008-12-03,h r block
+2008-12-31,4,AMGN,Health Care,Health Care,FUND,2008-12-03,amgen
+2008-12-31,5,WMT,Consumer Staples,Consumer Staples,FUND,2008-12-03,wal mart
+2008-12-31,6,CELG,CELG,Health Care,FUND,2008-12-03,celgene
+2009-01-30,1,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2008-12-03,family dollar
+2009-01-30,2,AMGN,Health Care,Health Care,FUND,2008-12-03,amgen
+2009-01-30,3,CEPH-201110,Health Care,Health Care,VANGUARD,2009-01-29,cephalon
+2009-01-30,4,SWN,Energy,Energy,FUND,2008-12-03,southwestern energy
+2009-01-30,5,GIS,Consumer Staples,Consumer Staples,FUND,2008-12-03,general mills
+2009-01-30,6,WYE-200910,WYE-200910,Health Care,FUND,2008-12-03,wyeth
+2009-02-27,1,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2008-12-03,family dollar
+2009-02-27,2,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2008-12-03,autozone
+2009-02-27,3,APOL-201702,Consumer Discretionary,Consumer Discretionary,FUND,2008-12-03,apollo group
+2009-02-27,4,CEPH-201110,Health Care,Health Care,VANGUARD,2009-01-29,cephalon
+2009-02-27,5,AMGN,Health Care,Health Care,FUND,2008-12-03,amgen
+2009-02-27,6,PBCT,PBCT,Financials,VANGUARD,2009-01-29,people s united
+2009-03-31,1,APOL-201702,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,apollo group
+2009-03-31,2,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2009-02-27,family dollar
+2009-03-31,3,SGP-200911,Health Care,Health Care,FUND,2009-02-27,schering plough
+2009-03-31,4,ROH-200904,Materials,Materials,FUND,2009-02-27,rohm
+2009-03-31,5,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,autozone
+2009-03-31,6,ORLY,Consumer Discretionary,Consumer Discretionary,VANGUARD,2009-01-29,o reilly
+2009-04-30,1,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2009-02-27,family dollar
+2009-04-30,2,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,autozone
+2009-04-30,3,ORLY,Consumer Discretionary,Consumer Discretionary,VANGUARD,2009-01-29,o reilly
+2009-04-30,4,SGP-200911,Health Care,Health Care,FUND,2009-02-27,schering plough
+2009-04-30,5,APOL-201702,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,apollo group
+2009-04-30,6,FHN,Financials,Financials,FUND,2009-02-27,first horizon
+2009-05-29,1,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2009-02-27,family dollar
+2009-05-29,2,FHN,Financials,Financials,FUND,2009-02-27,first horizon
+2009-05-29,3,ORLY,Consumer Discretionary,Consumer Discretionary,VANGUARD,2009-01-29,o reilly
+2009-05-29,4,APOL-201702,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,apollo group
+2009-05-29,5,SGP-200911,Health Care,Health Care,FUND,2009-02-27,schering plough
+2009-05-29,6,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2009-02-27,autozone
+2009-06-30,1,FHN,Financials,Financials,FUND,2009-06-04,first horizon
+2009-06-30,2,AN,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,autonation
+2009-06-30,3,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,o reilly
+2009-06-30,4,APOL-201702,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,apollo group
+2009-06-30,5,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2009-06-04,family dollar
+2009-06-30,6,SJM,Consumer Staples,Consumer Staples,FUND,2009-06-04,j m smucker
+2009-07-31,1,AN,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,autonation
+2009-07-31,2,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,ford motor
+2009-07-31,3,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2009-06-04,o reilly
+2009-07-31,4,FHN,Financials,Financials,FUND,2009-06-04,first horizon
+2009-07-31,5,FDO-201507,Consumer Staples,Consumer Discretionary,FUND,2009-06-04,family dollar
+2009-07-31,6,MFE-201102,MFE-201102,Information Technology,FUND,2009-06-04,mcafee
+2009-08-31,1,MU,Information Technology,Information Technology,FUND,2009-08-28,micron technology
+2009-08-31,2,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,ford motor
+2009-08-31,3,AN,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,autonation
+2009-08-31,4,WFM-201708,Consumer Staples,Consumer Staples,FUND,2009-08-28,whole foods
+2009-08-31,5,SGP-200911,Health Care,Health Care,FUND,2009-08-28,schering plough
+2009-08-31,6,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,o reilly
+2009-09-30,1,MU,Information Technology,Information Technology,FUND,2009-08-28,micron technology
+2009-09-30,2,RHT,Information Technology,Information Technology,VANGUARD,2009-07-27,red hat
+2009-09-30,3,WDC,Information Technology,Information Technology,FUND,2009-08-28,western digital
+2009-09-30,4,TLAB-201312,Information Technology,Information Technology,FUND,2009-08-28,tellabs
+2009-09-30,5,CTSH,Information Technology,Information Technology,FUND,2009-08-28,cognizant
+2009-09-30,6,BRCM-201601,Information Technology,Information Technology,FUND,2009-08-28,broadcom
+2009-09-30,7,AAPL,Information Technology,Information Technology,FUND,2009-08-28,apple inc
+2009-09-30,8,CIEN,Information Technology,Information Technology,FUND,2009-08-28,ciena
+2009-09-30,9,AN,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,autonation
+2009-09-30,10,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,expedia
+2009-09-30,11,CTXS,CTXS,Information Technology,FUND,2009-08-28,citrix
+2009-09-30,12,SGP-200911,Health Care,Health Care,FUND,2009-08-28,schering plough
+2009-10-30,1,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,ford motor
+2009-10-30,2,WFM-201708,Consumer Staples,Consumer Staples,FUND,2009-08-28,whole foods
+2009-10-30,3,FCX,Materials,Materials,FUND,2009-08-28,freeport
+2009-10-30,4,AN,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,autonation
+2009-10-30,5,HIG,Financials,Financials,FUND,2009-08-28,hartford financial
+2009-10-30,6,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,expedia
+2009-11-30,1,GNW,Financials,Financials,FUND,2009-08-28,genworth
+2009-11-30,2,WYND,Consumer Discretionary,Consumer Discretionary,FUND,2009-08-28,wyndham
+2009-11-30,3,XL-201809,Financials,Financials,FUND,2009-08-28,xl capital
+2009-11-30,4,THC,Health Care,Health Care,FUND,2009-08-28,tenet healthcare
+2009-11-30,5,PLD-201106,PLD-201106,Financials,FUND,2009-08-28,prologis
+2009-11-30,6,FCX,Materials,Materials,FUND,2009-08-28,freeport
+2009-12-31,1,XL-201809,Financials,Financials,FUND,2009-12-07,xl capital
+2009-12-31,2,THC,Health Care,Health Care,FUND,2009-12-07,tenet healthcare
+2009-12-31,3,AMD,Information Technology,Information Technology,FUND,2009-12-07,advanced micro devices
+2009-12-31,4,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,ford motor
+2009-12-31,5,GNW,Financials,Financials,FUND,2009-12-07,genworth
+2009-12-31,6,MU,Information Technology,Information Technology,FUND,2009-12-07,micron technology
+2010-01-29,1,XL-201809,Financials,Financials,FUND,2009-12-07,xl capital
+2010-01-29,2,GNW,Financials,Financials,FUND,2009-12-07,genworth
+2010-01-29,3,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,ford motor
+2010-01-29,4,FITB,Financials,Financials,FUND,2009-12-07,fifth third
+2010-01-29,5,THC,Health Care,Health Care,FUND,2009-12-07,tenet healthcare
+2010-01-29,6,WYND,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,wyndham
+2010-02-26,1,GNW,Financials,Financials,FUND,2009-12-07,genworth
+2010-02-26,2,ODP,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,office depot
+2010-02-26,3,WYND,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,wyndham
+2010-02-26,4,F,Consumer Discretionary,Consumer Discretionary,FUND,2009-12-07,ford motor
+2010-02-26,5,FITB,Financials,Financials,FUND,2009-12-07,fifth third
+2010-02-26,6,XL-201809,Financials,Financials,FUND,2009-12-07,xl capital
+2010-02-26,7,TGNA,Communication Services,Consumer Discretionary,FUND,2009-12-07,gannett
+2010-02-26,8,THC,Health Care,Health Care,FUND,2009-12-07,tenet healthcare
+2010-03-31,1,GNW,Financials,Financials,FUND,2010-02-26,genworth
+2010-03-31,2,TGNA,Communication Services,Consumer Discretionary,FUND,2010-02-26,gannett
+2010-03-31,3,WYND,Consumer Discretionary,Consumer Discretionary,FUND,2010-02-26,wyndham
+2010-03-31,4,ODP,Consumer Discretionary,Consumer Discretionary,FUND,2010-02-26,office depot
+2010-03-31,5,MEE-201106,Energy,Energy,FUND,2010-02-26,massey energy
+2010-03-31,6,THC,Health Care,Health Care,FUND,2010-02-26,tenet healthcare
+2010-04-30,1,GNW,Financials,Financials,FUND,2010-02-26,genworth
+2010-04-30,2,TGNA,Communication Services,Consumer Discretionary,FUND,2010-02-26,gannett
+2010-04-30,3,FITB,Financials,Financials,FUND,2010-02-26,fifth third
+2010-04-30,4,AIV,AIV,Financials,FUND,2010-02-26,apartment investment
+2010-04-30,5,VIAV,Information Technology,Information Technology,FUND,2010-02-26,jds uniphase
+2010-04-30,6,PXD,Energy,Energy,FUND,2010-02-26,pioneer natural
+2010-05-28,1,TGNA,Communication Services,Consumer Discretionary,FUND,2010-02-26,gannett
+2010-05-28,2,SNDK-201605,Information Technology,Information Technology,FUND,2010-02-26,sandisk
+2010-05-28,3,GNW,Financials,Financials,FUND,2010-02-26,genworth
+2010-05-28,4,WHR,Consumer Discretionary,Consumer Discretionary,FUND,2010-02-26,whirlpool
+2010-05-28,5,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2010-02-26,wynn
+2010-05-28,6,LXK-201611,Information Technology,Information Technology,FUND,2010-02-26,lexmark
+2010-06-30,1,TGNA,Communication Services,Consumer Discretionary,FUND,2010-06-04,gannett
+2010-06-30,2,SNDK-201605,Information Technology,Information Technology,FUND,2010-06-04,sandisk
+2010-06-30,3,PXD,Energy,Energy,FUND,2010-06-04,pioneer natural
+2010-06-30,4,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2010-06-04,wynn
+2010-06-30,5,AIV,AIV,Financials,FUND,2010-06-04,apartment investment
+2010-06-30,6,CRM,Information Technology,Information Technology,FUND,2010-06-04,salesforce
+2010-07-30,1,AIG,Financials,Financials,FUND,2010-06-04,american international group
+2010-07-30,2,TIE-201301,Materials,Materials,FUND,2010-06-04,titanium metals
+2010-07-30,3,LXK-201611,Information Technology,Information Technology,FUND,2010-06-04,lexmark
+2010-07-30,4,SNDK-201605,Information Technology,Information Technology,FUND,2010-06-04,sandisk
+2010-07-30,5,AIV,AIV,Financials,FUND,2010-06-04,apartment investment
+2010-07-30,6,AKAM,Information Technology,Information Technology,FUND,2010-06-04,akamai
+2010-08-31,1,AKAM,Information Technology,Information Technology,FUND,2010-08-30,akamai
+2010-08-31,2,CLF,Materials,Materials,FUND,2010-08-30,cliffs natural
+2010-08-31,3,TIE-201301,Materials,Materials,FUND,2010-08-30,titanium metals
+2010-08-31,4,CRM,Information Technology,Information Technology,FUND,2010-08-30,salesforce
+2010-08-31,5,PXD,Energy,Energy,FUND,2010-08-30,pioneer natural
+2010-08-31,6,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2010-08-30,priceline
+2010-09-30,1,AKAM,Information Technology,Information Technology,FUND,2010-08-30,akamai
+2010-09-30,2,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2010-08-30,priceline
+2010-09-30,3,TIE-201301,Materials,Materials,FUND,2010-08-30,titanium metals
+2010-09-30,4,LXK-201611,Information Technology,Information Technology,FUND,2010-08-30,lexmark
+2010-09-30,5,CMI,Industrials,Industrials,FUND,2010-08-30,cummins
+2010-09-30,6,CLF,Materials,Materials,FUND,2010-08-30,cliffs natural
+2010-10-29,1,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2010-08-30,priceline
+2010-10-29,2,AKAM,Information Technology,Information Technology,FUND,2010-08-30,akamai
+2010-10-29,3,TIE-201301,Materials,Materials,FUND,2010-08-30,titanium metals
+2010-10-29,4,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2010-08-30,wynn
+2010-10-29,5,CMI,Industrials,Industrials,FUND,2010-08-30,cummins
+2010-10-29,6,CRM,Information Technology,Information Technology,FUND,2010-08-30,salesforce
+2010-11-30,1,SNDK-201605,Information Technology,Information Technology,FUND,2010-08-30,sandisk
+2010-11-30,2,CRM,Information Technology,Information Technology,FUND,2010-08-30,salesforce
+2010-11-30,3,CMI,Industrials,Industrials,FUND,2010-08-30,cummins
+2010-11-30,4,AKAM,Information Technology,Information Technology,FUND,2010-08-30,akamai
+2010-11-30,5,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2010-08-30,limited brands
+2010-11-30,6,Q-201103,Communication Services,Telecommunication Services,FUND,2010-08-30,qwest
+2010-12-31,1,NFLX,Communication Services,Consumer Discretionary,ADDITION,2010-12-20,NFLX
+2010-12-31,2,FFIV,Information Technology,Information Technology,ADDITION,2010-12-20,FFIV
+2010-12-31,3,CMI,Industrials,Industrials,FUND,2010-12-06,cummins
+2010-12-31,4,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2010-12-06,wynn
+2010-12-31,5,AIG,Financials,Financials,FUND,2010-12-06,american international group
+2010-12-31,6,Q-201103,Communication Services,Telecommunication Services,FUND,2010-12-06,qwest
+2011-01-31,1,NFLX,Communication Services,Consumer Discretionary,ADDITION,2010-12-20,NFLX
+2011-01-31,2,CMI,Industrials,Industrials,FUND,2010-12-06,cummins
+2011-01-31,3,TMUS,Communication Services,Telecommunication Services,FUND,2010-12-06,metropcs
+2011-01-31,4,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2010-12-06,priceline
+2011-01-31,5,FFIV,Information Technology,Information Technology,ADDITION,2010-12-20,FFIV
+2011-01-31,6,PXD,Energy,Energy,FUND,2010-12-06,pioneer natural
+2011-02-28,1,NFLX,Communication Services,Consumer Discretionary,ADDITION,2010-12-20,NFLX
+2011-02-28,2,TMUS,Communication Services,Telecommunication Services,FUND,2010-12-06,metropcs
+2011-02-28,3,VIAV,Information Technology,Information Technology,FUND,2010-12-06,jds uniphase
+2011-02-28,4,PXD,Energy,Energy,FUND,2010-12-06,pioneer natural
+2011-02-28,5,FFIV,Information Technology,Information Technology,ADDITION,2010-12-20,FFIV
+2011-02-28,6,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2010-12-06,wynn
+2011-03-31,1,NFLX,Communication Services,Consumer Discretionary,FUND,2011-03-01,netflix
+2011-03-31,2,TMUS,Communication Services,Telecommunication Services,FUND,2011-03-01,metropcs
+2011-03-31,3,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2011-03-01,priceline
+2011-03-31,4,NOV,Energy,Energy,FUND,2011-03-01,national oilwell
+2011-03-31,5,AN,Consumer Discretionary,Consumer Discretionary,FUND,2011-03-01,autonation
+2011-03-31,6,ANDV-201809,Energy,Energy,FUND,2011-03-01,tesoro
+2011-04-29,1,NFLX,Communication Services,Consumer Discretionary,FUND,2011-03-01,netflix
+2011-04-29,2,TMUS,Communication Services,Telecommunication Services,FUND,2011-03-01,metropcs
+2011-04-29,3,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2011-03-01,priceline
+2011-04-29,4,ANDV-201809,Energy,Energy,FUND,2011-03-01,tesoro
+2011-04-29,5,CMG,Consumer Discretionary,Consumer Discretionary,ADDITION,2011-04-28,CMG
+2011-04-29,6,ALTR-201512,ALTR-201512,Information Technology,FUND,2011-03-01,altera
+2011-05-31,1,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2011-03-01,priceline
+2011-05-31,2,NFLX,Communication Services,Consumer Discretionary,FUND,2011-03-01,netflix
+2011-05-31,3,CF,Materials,Materials,FUND,2011-03-01,cf industries
+2011-05-31,4,ANF,ANF,Consumer Discretionary,FUND,2011-03-01,abercrombie
+2011-05-31,5,ANDV-201809,Energy,Energy,FUND,2011-03-01,tesoro
+2011-05-31,6,ALTR-201512,ALTR-201512,Information Technology,FUND,2011-03-01,altera
+2011-06-30,1,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2011-06-03,priceline
+2011-06-30,2,NFLX,Communication Services,Consumer Discretionary,FUND,2011-06-03,netflix
+2011-06-30,3,NOV,Energy,Energy,FUND,2011-06-03,national oilwell
+2011-06-30,4,BIIB,Health Care,Health Care,FUND,2011-06-03,biogen
+2011-06-30,5,CMG,Consumer Discretionary,Consumer Discretionary,ADDITION,2011-04-28,CMG
+2011-06-30,6,CF,Materials,Materials,FUND,2011-06-03,cf industries
+2011-07-29,1,NFLX,Communication Services,Consumer Discretionary,FUND,2011-06-03,netflix
+2011-07-29,2,CTRA,Energy,Energy,FUND,2011-06-03,cabot oil
+2011-07-29,3,BKNG,Consumer Discretionary,Consumer Discretionary,FUND,2011-06-03,priceline
+2011-07-29,4,CMG,Consumer Discretionary,Consumer Discretionary,ADDITION,2011-04-28,CMG
+2011-07-29,5,NOV,Energy,Energy,FUND,2011-06-03,national oilwell
+2011-07-29,6,ANF,ANF,Consumer Discretionary,FUND,2011-06-03,abercrombie
+2011-07-29,7,TIF,TIF,Consumer Discretionary,FUND,2011-06-03,tiffany
+2011-07-29,8,CF,Materials,Materials,FUND,2011-06-03,cf industries
+2011-08-31,1,CTRA,Energy,Energy,FUND,2011-08-26,cabot oil
+2011-08-31,2,ANDV-201809,Energy,Energy,FUND,2011-08-26,tesoro
+2011-08-31,3,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2011-08-26,wynn
+2011-08-31,4,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2011-08-26,chipotle
+2011-08-31,5,NSM-201109,NSM-201109,Information Technology,FUND,2011-08-26,national semiconductor
+2011-08-31,6,CF,Materials,Materials,FUND,2011-08-26,cf industries
+2011-09-30,1,CTRA,Energy,Energy,FUND,2011-08-26,cabot oil
+2011-09-30,2,WFM-201708,Consumer Staples,Consumer Staples,FUND,2011-08-26,whole foods
+2011-09-30,3,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2011-08-26,chipotle
+2011-09-30,4,BIIB,Health Care,Health Care,FUND,2011-08-26,biogen
+2011-09-30,5,GR-201207,GR-201207,Industrials,FUND,2011-08-26,goodrich corp
+2011-09-30,6,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2011-08-26,limited brands
+2011-10-31,1,CTRA,Energy,Energy,FUND,2011-08-26,cabot oil
+2011-10-31,2,ANDV-201809,Energy,Energy,FUND,2011-08-26,tesoro
+2011-10-31,3,EP-201205,Energy,Energy,FUND,2011-08-26,el paso
+2011-10-31,4,BIIB,Health Care,Health Care,FUND,2011-08-26,biogen
+2011-10-31,5,RRC,Energy,Energy,FUND,2011-08-26,range resources
+2011-10-31,6,WFM-201708,Consumer Staples,Consumer Staples,FUND,2011-08-26,whole foods
+2011-11-30,1,CTRA,Energy,Energy,FUND,2011-08-26,cabot oil
+2011-11-30,2,EP-201205,Energy,Energy,FUND,2011-08-26,el paso
+2011-11-30,3,BIIB,Health Care,Health Care,FUND,2011-08-26,biogen
+2011-11-30,4,VFC,VFC,Consumer Discretionary,FUND,2011-08-26,v f corp
+2011-11-30,5,RRC,Energy,Energy,FUND,2011-08-26,range resources
+2011-11-30,6,OKE,Energy,Utilities,FUND,2011-08-26,oneok
+2011-12-30,1,CTRA,Energy,Energy,FUND,2011-12-02,cabot oil
+2011-12-30,2,EP-201205,Energy,Energy,FUND,2011-12-02,el paso
+2011-12-30,3,ISRG,Health Care,Health Care,FUND,2011-12-02,intuitive surgical
+2011-12-30,4,MA,Financials,Information Technology,FUND,2011-12-02,mastercard
+2011-12-30,5,BIIB,Health Care,Health Care,FUND,2011-12-02,biogen
+2011-12-30,6,HUM,Health Care,Health Care,FUND,2011-12-02,humana
+2012-01-31,1,BIIB,Health Care,Health Care,FUND,2011-12-02,biogen
+2012-01-31,2,EP-201205,Energy,Energy,FUND,2011-12-02,el paso
+2012-01-31,3,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2011-12-02,chipotle
+2012-01-31,4,DLTR,Consumer Staples,Consumer Discretionary,ADDITION,2011-12-19,DLTR
+2012-01-31,5,FAST,Industrials,Industrials,FUND,2011-12-02,fastenal
+2012-01-31,6,VFC,VFC,Consumer Discretionary,FUND,2011-12-02,v f corp
+2012-02-29,1,LO-201506,Consumer Staples,Consumer Staples,FUND,2012-02-28,lorillard
+2012-02-29,2,DLTR,Consumer Staples,Consumer Discretionary,FUND,2012-02-28,dollar tree
+2012-02-29,3,MA,Financials,Information Technology,FUND,2012-02-28,mastercard
+2012-02-29,4,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,expedia
+2012-02-29,5,FAST,Industrials,Industrials,FUND,2012-02-28,fastenal
+2012-02-29,6,BIIB,Health Care,Health Care,FUND,2012-02-28,biogen
+2012-03-30,1,AAPL,Information Technology,Information Technology,FUND,2012-02-28,apple inc
+2012-03-30,2,BIIB,Health Care,Health Care,FUND,2012-02-28,biogen
+2012-03-30,3,DLTR,Consumer Staples,Consumer Discretionary,FUND,2012-02-28,dollar tree
+2012-03-30,4,FAST,Industrials,Industrials,FUND,2012-02-28,fastenal
+2012-03-30,5,MA,Financials,Information Technology,FUND,2012-02-28,mastercard
+2012-03-30,6,M,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,macy s inc
+2012-04-30,1,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,o reilly
+2012-04-30,2,DLTR,Consumer Staples,Consumer Discretionary,FUND,2012-02-28,dollar tree
+2012-04-30,3,M,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,macy s inc
+2012-04-30,4,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,expedia
+2012-04-30,5,ROST,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,ross stores
+2012-04-30,6,AAPL,Information Technology,Information Technology,FUND,2012-02-28,apple inc
+2012-04-30,7,ISRG,Health Care,Health Care,FUND,2012-02-28,intuitive surgical
+2012-05-31,1,ALXN,Health Care,Health Care,ADDITION,2012-05-25,ALXN
+2012-05-31,2,AAPL,Information Technology,Information Technology,FUND,2012-02-28,apple inc
+2012-05-31,3,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,expedia
+2012-05-31,4,TJX,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,tjx
+2012-05-31,5,DLTR,Consumer Staples,Consumer Discretionary,FUND,2012-02-28,dollar tree
+2012-05-31,6,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2012-02-28,o reilly
+2012-06-29,1,ALXN,Health Care,Health Care,ADDITION,2012-05-25,ALXN
+2012-06-29,2,MNST,Consumer Staples,Consumer Staples,ADDITION,2012-06-29,MNST
+2012-06-29,3,AAPL,Information Technology,Information Technology,FUND,2012-06-04,apple inc
+2012-06-29,4,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-06-04,lennar
+2012-06-29,5,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-06-04,expedia
+2012-06-29,6,TJX,Consumer Discretionary,Consumer Discretionary,FUND,2012-06-04,tjx
+2012-07-31,1,STX,Information Technology,Information Technology,ADDITION,2012-07-02,STX
+2012-07-31,2,ALXN,Health Care,Health Care,ADDITION,2012-05-25,ALXN
+2012-07-31,3,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-06-04,expedia
+2012-07-31,4,ROST,Consumer Discretionary,Consumer Discretionary,FUND,2012-06-04,ross stores
+2012-07-31,5,SHW,Materials,Materials,FUND,2012-06-04,sherwin
+2012-07-31,6,MNST,Consumer Staples,Consumer Staples,ADDITION,2012-06-29,MNST
+2012-08-31,1,STX,Information Technology,Information Technology,FUND,2012-08-29,seagate
+2012-08-31,2,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,pulte
+2012-08-31,3,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,lennar
+2012-08-31,4,GAP,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,gap inc
+2012-08-31,5,SHW,Materials,Materials,FUND,2012-08-29,sherwin
+2012-08-31,6,DF,DF,Consumer Staples,FUND,2012-08-29,dean foods
+2012-09-28,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,pulte
+2012-09-28,2,STX,Information Technology,Information Technology,FUND,2012-08-29,seagate
+2012-09-28,3,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,lennar
+2012-09-28,4,LYB,Materials,Materials,VANGUARD,2012-07-27,lyondellbasell
+2012-09-28,5,DHI,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,d r horton
+2012-09-28,6,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,expedia
+2012-10-31,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,pulte
+2012-10-31,2,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,lennar
+2012-10-31,3,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,expedia
+2012-10-31,4,S-202004,Communication Services,Telecommunication Services,FUND,2012-08-29,sprint
+2012-10-31,5,WHR,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,whirlpool
+2012-10-31,6,LYB,Materials,Materials,VANGUARD,2012-07-27,lyondellbasell
+2012-11-30,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,pulte
+2012-11-30,2,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,expedia
+2012-11-30,3,WHR,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,whirlpool
+2012-11-30,4,S-202004,Communication Services,Telecommunication Services,FUND,2012-08-29,sprint
+2012-11-30,5,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-08-29,lennar
+2012-11-30,6,GILD,Health Care,Health Care,FUND,2012-08-29,gilead
+2012-12-31,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,pulte
+2012-12-31,2,S-202004,Communication Services,Telecommunication Services,FUND,2012-12-05,sprint
+2012-12-31,3,WHR,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,whirlpool
+2012-12-31,4,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,expedia
+2012-12-31,5,BAC,Financials,Financials,FUND,2012-12-05,bank of america
+2012-12-31,6,LEN,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,lennar
+2013-01-31,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,pulte
+2013-01-31,2,S-202004,Communication Services,Telecommunication Services,FUND,2012-12-05,sprint
+2013-01-31,3,WHR,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,whirlpool
+2013-01-31,4,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2012-12-05,expedia
+2013-01-31,5,MPC,Energy,Energy,FUND,2012-12-05,marathon petroleum
+2013-01-31,6,ANDV-201809,Energy,Energy,FUND,2012-12-05,tesoro
+2013-02-28,1,S-202004,Communication Services,Telecommunication Services,FUND,2013-02-27,sprint
+2013-02-28,2,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2013-02-27,pulte
+2013-02-28,3,ANDV-201809,Energy,Energy,FUND,2013-02-27,tesoro
+2013-02-28,4,MPC,Energy,Energy,FUND,2013-02-27,marathon petroleum
+2013-02-28,5,STZ,Consumer Staples,Consumer Staples,FUND,2013-02-27,constellation brands
+2013-02-28,6,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2013-02-27,expedia
+2013-03-28,1,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2013-02-27,pulte
+2013-03-28,2,THC,Health Care,Health Care,FUND,2013-02-27,tenet healthcare
+2013-03-28,3,ANDV-201809,Energy,Energy,FUND,2013-02-27,tesoro
+2013-03-28,4,S-202004,Communication Services,Telecommunication Services,FUND,2013-02-27,sprint
+2013-03-28,5,CTRA,Energy,Energy,FUND,2013-02-27,cabot oil
+2013-03-28,6,MPC,Energy,Energy,FUND,2013-02-27,marathon petroleum
+2013-04-30,1,S-202004,Communication Services,Telecommunication Services,FUND,2013-02-27,sprint
+2013-04-30,2,NFLX,Communication Services,Consumer Discretionary,FUND,2013-02-27,netflix
+2013-04-30,3,FSLR,Information Technology,Information Technology,FUND,2013-02-27,first solar
+2013-04-30,4,ANDV-201809,Energy,Energy,FUND,2013-02-27,tesoro
+2013-04-30,5,STZ,Consumer Staples,Consumer Staples,FUND,2013-02-27,constellation brands
+2013-04-30,6,THC,Health Care,Health Care,FUND,2013-02-27,tenet healthcare
+2013-05-31,1,FSLR,Information Technology,Information Technology,FUND,2013-02-27,first solar
+2013-05-31,2,NFLX,Communication Services,Consumer Discretionary,FUND,2013-02-27,netflix
+2013-05-31,3,S-202004,Communication Services,Telecommunication Services,FUND,2013-02-27,sprint
+2013-05-31,4,ANDV-201809,Energy,Energy,FUND,2013-02-27,tesoro
+2013-05-31,5,STZ,Consumer Staples,Consumer Staples,FUND,2013-02-27,constellation brands
+2013-05-31,6,THC,Health Care,Health Care,FUND,2013-02-27,tenet healthcare
+2013-06-28,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-06-04,netflix
+2013-06-28,2,FSLR,Information Technology,Information Technology,FUND,2013-06-04,first solar
+2013-06-28,3,GME,Consumer Discretionary,Consumer Discretionary,FUND,2013-06-04,gamestop
+2013-06-28,4,MU,Information Technology,Information Technology,FUND,2013-06-04,micron technology
+2013-06-28,5,THC,Health Care,Health Care,FUND,2013-06-04,tenet healthcare
+2013-06-28,6,S-202004,Communication Services,Telecommunication Services,FUND,2013-06-04,sprint
+2013-07-31,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-06-04,netflix
+2013-07-31,2,GME,Consumer Discretionary,Consumer Discretionary,FUND,2013-06-04,gamestop
+2013-07-31,3,FSLR,Information Technology,Information Technology,FUND,2013-06-04,first solar
+2013-07-31,4,GNW,Financials,Financials,FUND,2013-06-04,genworth
+2013-07-31,5,THC,Health Care,Health Care,FUND,2013-06-04,tenet healthcare
+2013-07-31,6,EA,Communication Services,Information Technology,FUND,2013-06-04,electronic arts
+2013-08-30,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-08-29,netflix
+2013-08-30,2,GME,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,gamestop
+2013-08-30,3,GNW,Financials,Financials,FUND,2013-08-29,genworth
+2013-08-30,4,TRIP,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,tripadvisor
+2013-08-30,5,MU,Information Technology,Information Technology,FUND,2013-08-29,micron technology
+2013-08-30,6,BBY,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,best buy
+2013-09-30,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-08-29,netflix
+2013-09-30,2,MU,Information Technology,Information Technology,FUND,2013-08-29,micron technology
+2013-09-30,3,DAL,Industrials,Industrials,ADDITION,2013-09-11,DAL
+2013-09-30,4,GNW,Financials,Financials,FUND,2013-08-29,genworth
+2013-09-30,5,GME,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,gamestop
+2013-09-30,6,TRIP,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,tripadvisor
+2013-10-31,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-08-29,netflix
+2013-10-31,2,MU,Information Technology,Information Technology,FUND,2013-08-29,micron technology
+2013-10-31,3,BBY,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,best buy
+2013-10-31,4,DAL,Industrials,Industrials,ADDITION,2013-09-11,DAL
+2013-10-31,5,TRIP,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,tripadvisor
+2013-10-31,6,GME,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,gamestop
+2013-11-29,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-08-29,netflix
+2013-11-29,2,MU,Information Technology,Information Technology,FUND,2013-08-29,micron technology
+2013-11-29,3,BBY,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,best buy
+2013-11-29,4,DAL,Industrials,Industrials,ADDITION,2013-09-11,DAL
+2013-11-29,5,GNW,Financials,Financials,FUND,2013-08-29,genworth
+2013-11-29,6,TRIP,Consumer Discretionary,Consumer Discretionary,FUND,2013-08-29,tripadvisor
+2013-12-31,1,NFLX,Communication Services,Consumer Discretionary,FUND,2013-12-06,netflix
+2013-12-31,2,BBY,Consumer Discretionary,Consumer Discretionary,FUND,2013-12-06,best buy
+2013-12-31,3,MU,Information Technology,Information Technology,FUND,2013-12-06,micron technology
+2013-12-31,4,DAL,Industrials,Industrials,FUND,2013-12-06,delta air lines
+2013-12-31,5,PBI,PBI,Industrials,FUND,2013-12-06,pitney bowes
+2013-12-31,6,ETFC,ETFC,Financials,FUND,2013-12-06,e trade
+2014-01-31,1,MU,Information Technology,Information Technology,FUND,2013-12-06,micron technology
+2014-01-31,2,NFLX,Communication Services,Consumer Discretionary,FUND,2013-12-06,netflix
+2014-01-31,3,STZ,Consumer Staples,Consumer Staples,FUND,2013-12-06,constellation brands
+2014-01-31,4,HAR-201703,Consumer Discretionary,Consumer Discretionary,FUND,2013-12-06,harman international
+2014-01-31,5,DAL,Industrials,Industrials,FUND,2013-12-06,delta air lines
+2014-01-31,6,AGN,Health Care,Health Care,FUND,2013-12-06,actavis
+2014-02-28,1,MU,Information Technology,Information Technology,FUND,2013-12-06,micron technology
+2014-02-28,2,FRX-201406,Health Care,Health Care,FUND,2013-12-06,forest laboratories
+2014-02-28,3,AGN,Health Care,Health Care,FUND,2013-12-06,actavis
+2014-02-28,4,META,Communication Services,Information Technology,ADDITION,2013-12-23,META
+2014-02-28,5,HAR-201703,Consumer Discretionary,Consumer Discretionary,FUND,2013-12-06,harman international
+2014-02-28,6,NFLX,Communication Services,Consumer Discretionary,FUND,2013-12-06,netflix
+2014-03-31,1,FSLR,Information Technology,Information Technology,FUND,2014-03-03,first solar
+2014-03-31,2,FRX-201406,Health Care,Health Care,FUND,2014-03-03,forest laboratories
+2014-03-31,3,HAR-201703,Consumer Discretionary,Consumer Discretionary,FUND,2014-03-03,harman international
+2014-03-31,4,MU,Information Technology,Information Technology,FUND,2014-03-03,micron technology
+2014-03-31,5,META,Communication Services,Information Technology,FUND,2014-03-03,facebook
+2014-03-31,6,AGN,Health Care,Health Care,FUND,2014-03-03,actavis
+2014-04-30,1,MU,Information Technology,Information Technology,FUND,2014-03-03,micron technology
+2014-04-30,2,HAR-201703,Consumer Discretionary,Consumer Discretionary,FUND,2014-03-03,harman international
+2014-04-30,3,FRX-201406,Health Care,Health Care,FUND,2014-03-03,forest laboratories
+2014-04-30,4,ETFC,ETFC,Financials,FUND,2014-03-03,e trade
+2014-04-30,5,DAL,Industrials,Industrials,FUND,2014-03-03,delta air lines
+2014-04-30,6,META,Communication Services,Information Technology,FUND,2014-03-03,facebook
+2014-05-30,1,META,Communication Services,Information Technology,FUND,2014-03-03,facebook
+2014-05-30,2,MU,Information Technology,Information Technology,FUND,2014-03-03,micron technology
+2014-05-30,3,FRX-201406,Health Care,Health Care,FUND,2014-03-03,forest laboratories
+2014-05-30,4,DAL,Industrials,Industrials,FUND,2014-03-03,delta air lines
+2014-05-30,5,HAR-201703,Consumer Discretionary,Consumer Discretionary,FUND,2014-03-03,harman international
+2014-05-30,6,PBI,PBI,Industrials,FUND,2014-03-03,pitney bowes
+2014-06-30,1,META,Communication Services,Information Technology,FUND,2014-06-05,facebook
+2014-06-30,2,FRX-201406,Health Care,Health Care,FUND,2014-06-05,forest laboratories
+2014-06-30,3,MU,Information Technology,Information Technology,FUND,2014-06-05,micron technology
+2014-06-30,4,XEC,XEC,Energy,ADDITION,2014-06-23,XEC
+2014-06-30,5,LUV,Industrials,Industrials,FUND,2014-06-05,southwest airlines
+2014-06-30,6,DAL,Industrials,Industrials,FUND,2014-06-05,delta air lines
+2014-07-31,1,MU,Information Technology,Information Technology,FUND,2014-06-05,micron technology
+2014-07-31,2,HWM,Industrials,Materials,FUND,2014-06-05,alcoa
+2014-07-31,3,LUV,Industrials,Industrials,FUND,2014-06-05,southwest airlines
+2014-07-31,4,UAA,Consumer Discretionary,Consumer Discretionary,ADDITION,2014-05-01,UAA
+2014-07-31,5,META,Communication Services,Information Technology,FUND,2014-06-05,facebook
+2014-07-31,6,AVGO,Information Technology,Information Technology,FUND,2014-06-05,broadcom
+2014-08-29,1,LUV,Industrials,Industrials,FUND,2014-06-05,southwest airlines
+2014-08-29,2,MU,Information Technology,Information Technology,FUND,2014-06-05,micron technology
+2014-08-29,3,HWM,Industrials,Materials,FUND,2014-06-05,alcoa
+2014-08-29,4,AVGO,Information Technology,Information Technology,FUND,2014-06-05,broadcom
+2014-08-29,5,DAL,Industrials,Industrials,FUND,2014-06-05,delta air lines
+2014-08-29,6,FSLR,Information Technology,Information Technology,FUND,2014-06-05,first solar
+2014-09-30,1,LUV,Industrials,Industrials,FUND,2014-08-29,southwest airlines
+2014-09-30,2,AVGO,Information Technology,Information Technology,FUND,2014-08-29,broadcom
+2014-09-30,3,MNK,Health Care,Health Care,ADDITION,2014-08-19,MNK
+2014-09-30,4,HWM,Industrials,Materials,FUND,2014-08-29,alcoa
+2014-09-30,5,AGN-201503,Health Care,Health Care,FUND,2014-08-29,allergan
+2014-09-30,6,MU,Information Technology,Information Technology,FUND,2014-08-29,micron technology
+2014-10-31,1,GMCR-201603,Consumer Staples,Consumer Staples,FUND,2014-08-29,green mountain
+2014-10-31,2,MNK,Health Care,Health Care,ADDITION,2014-08-19,MNK
+2014-10-31,3,AGN-201503,Health Care,Health Care,FUND,2014-08-29,allergan
+2014-10-31,4,LUV,Industrials,Industrials,FUND,2014-08-29,southwest airlines
+2014-10-31,5,AVGO,Information Technology,Information Technology,FUND,2014-08-29,broadcom
+2014-10-31,6,MU,Information Technology,Information Technology,FUND,2014-08-29,micron technology
+2014-11-28,1,LUV,Industrials,Industrials,FUND,2014-08-29,southwest airlines
+2014-11-28,2,AGN-201503,Health Care,Health Care,FUND,2014-08-29,allergan
+2014-11-28,3,GMCR-201603,Consumer Staples,Consumer Staples,FUND,2014-08-29,green mountain
+2014-11-28,4,AVGO,Information Technology,Information Technology,FUND,2014-08-29,broadcom
+2014-11-28,5,EA,Communication Services,Information Technology,FUND,2014-08-29,electronic arts
+2014-11-28,6,EW,Health Care,Health Care,FUND,2014-08-29,edwards lifesciences
+2014-12-31,1,LUV,Industrials,Industrials,FUND,2014-12-05,southwest airlines
+2014-12-31,2,EA,Communication Services,Information Technology,FUND,2014-12-05,electronic arts
+2014-12-31,3,EW,Health Care,Health Care,FUND,2014-12-05,edwards lifesciences
+2014-12-31,4,AVGO,Information Technology,Information Technology,FUND,2014-12-05,broadcom
+2014-12-31,5,AGN-201503,Health Care,Health Care,FUND,2014-12-05,allergan
+2014-12-31,6,MNK,Health Care,Health Care,FUND,2014-12-05,mallinckrodt
+2015-01-30,1,LUV,Industrials,Industrials,FUND,2014-12-05,southwest airlines
+2015-01-30,2,EA,Communication Services,Information Technology,FUND,2014-12-05,electronic arts
+2015-01-30,3,KR,Consumer Staples,Consumer Staples,FUND,2014-12-05,kroger
+2015-01-30,4,EW,Health Care,Health Care,FUND,2014-12-05,edwards lifesciences
+2015-01-30,5,AGN-201503,Health Care,Health Care,FUND,2014-12-05,allergan
+2015-01-30,6,AVGO,Information Technology,Information Technology,FUND,2014-12-05,broadcom
+2015-02-27,1,AVGO,Information Technology,Information Technology,FUND,2014-12-05,broadcom
+2015-02-27,2,HSP-201509,Health Care,Health Care,FUND,2014-12-05,hospira
+2015-02-27,3,EA,Communication Services,Information Technology,FUND,2014-12-05,electronic arts
+2015-02-27,4,LUV,Industrials,Industrials,FUND,2014-12-05,southwest airlines
+2015-02-27,5,MNST,Consumer Staples,Consumer Staples,FUND,2014-12-05,monster beverage
+2015-02-27,6,EW,Health Care,Health Care,FUND,2014-12-05,edwards lifesciences
+2015-03-31,1,SWKS,Information Technology,Information Technology,ADDITION,2015-03-12,SWKS
+2015-03-31,2,HSP-201509,Health Care,Health Care,FUND,2015-03-02,hospira
+2015-03-31,3,EA,Communication Services,Information Technology,FUND,2015-03-02,electronic arts
+2015-03-31,4,AVGO,Information Technology,Information Technology,FUND,2015-03-02,broadcom
+2015-03-31,5,MNK,Health Care,Health Care,FUND,2015-03-02,mallinckrodt
+2015-03-31,6,MNST,Consumer Staples,Consumer Staples,FUND,2015-03-02,monster beverage
+2015-04-30,1,SWKS,Information Technology,Information Technology,ADDITION,2015-03-12,SWKS
+2015-04-30,2,EA,Communication Services,Information Technology,FUND,2015-03-02,electronic arts
+2015-04-30,3,MNST,Consumer Staples,Consumer Staples,FUND,2015-03-02,monster beverage
+2015-04-30,4,HSP-201509,Health Care,Health Care,FUND,2015-03-02,hospira
+2015-04-30,5,AVGO,Information Technology,Information Technology,FUND,2015-03-02,broadcom
+2015-04-30,6,VRTX,Health Care,Health Care,FUND,2015-03-02,vertex pharmaceuticals
+2015-05-29,1,SWKS,Information Technology,Information Technology,ADDITION,2015-03-12,SWKS
+2015-05-29,2,AVGO,Information Technology,Information Technology,FUND,2015-03-02,broadcom
+2015-05-29,3,MNST,Consumer Staples,Consumer Staples,FUND,2015-03-02,monster beverage
+2015-05-29,4,BRCM-201601,Information Technology,Information Technology,FUND,2015-03-02,broadcom
+2015-05-29,5,HSP-201509,Health Care,Health Care,FUND,2015-03-02,hospira
+2015-05-29,6,EA,Communication Services,Information Technology,FUND,2015-03-02,electronic arts
+2015-06-30,1,SWKS,Information Technology,Information Technology,FUND,2015-06-08,skyworks
+2015-06-30,2,MNST,Consumer Staples,Consumer Staples,FUND,2015-06-08,monster beverage
+2015-06-30,3,AVGO,Information Technology,Information Technology,FUND,2015-06-08,broadcom
+2015-06-30,4,EA,Communication Services,Information Technology,FUND,2015-06-08,electronic arts
+2015-06-30,5,REGN,Health Care,Health Care,FUND,2015-06-08,regeneron
+2015-06-30,6,CI,Health Care,Health Care,FUND,2015-06-08,cigna
+2015-07-31,1,MNST,Consumer Staples,Consumer Staples,FUND,2015-06-08,monster beverage
+2015-07-31,2,EA,Communication Services,Information Technology,FUND,2015-06-08,electronic arts
+2015-07-31,3,SWKS,Information Technology,Information Technology,FUND,2015-06-08,skyworks
+2015-07-31,4,NFLX,Communication Services,Consumer Discretionary,FUND,2015-06-08,netflix
+2015-07-31,5,AVGO,Information Technology,Information Technology,FUND,2015-06-08,broadcom
+2015-07-31,6,MNK,Health Care,Health Care,FUND,2015-06-08,mallinckrodt
+2015-08-31,1,EA,Communication Services,Information Technology,FUND,2015-06-08,electronic arts
+2015-08-31,2,NFLX,Communication Services,Consumer Discretionary,FUND,2015-06-08,netflix
+2015-08-31,3,HSP-201509,Health Care,Health Care,FUND,2015-06-08,hospira
+2015-08-31,4,MNST,Consumer Staples,Consumer Staples,FUND,2015-06-08,monster beverage
+2015-08-31,5,AVGO,Information Technology,Information Technology,FUND,2015-06-08,broadcom
+2015-08-31,6,SWKS,Information Technology,Information Technology,FUND,2015-06-08,skyworks
+2015-09-30,1,CVC-201606,Communication Services,Consumer Discretionary,FUND,2015-08-31,cablevision
+2015-09-30,2,EA,Communication Services,Information Technology,FUND,2015-08-31,electronic arts
+2015-09-30,3,ORLY,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,o reilly
+2015-09-30,4,ANDV-201809,Energy,Energy,FUND,2015-08-31,tesoro
+2015-09-30,5,NFLX,Communication Services,Consumer Discretionary,FUND,2015-08-31,netflix
+2015-09-30,6,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,amazon
+2015-10-30,1,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,amazon
+2015-10-30,2,NFLX,Communication Services,Consumer Discretionary,FUND,2015-08-31,netflix
+2015-10-30,3,CVC-201606,Communication Services,Consumer Discretionary,FUND,2015-08-31,cablevision
+2015-10-30,4,ATVI,Communication Services,Information Technology,ADDITION,2015-08-31,ATVI
+2015-10-30,5,EA,Communication Services,Information Technology,FUND,2015-08-31,electronic arts
+2015-10-30,6,SBUX,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,starbucks
+2015-10-30,7,EXPE,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,expedia
+2015-10-30,8,RAI-201707,RAI-201707,Consumer Staples,FUND,2015-08-31,reynolds american
+2015-11-30,1,NFLX,Communication Services,Consumer Discretionary,FUND,2015-08-31,netflix
+2015-11-30,2,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-08-31,amazon
+2015-11-30,3,ATVI,Communication Services,Information Technology,ADDITION,2015-08-31,ATVI
+2015-11-30,4,TSS,TSS,Information Technology,FUND,2015-08-31,total system services
+2015-11-30,5,VMC,Materials,Materials,FUND,2015-08-31,vulcan materials
+2015-11-30,6,EA,Communication Services,Information Technology,FUND,2015-08-31,electronic arts
+2015-12-31,1,NFLX,Communication Services,Consumer Discretionary,FUND,2015-12-04,netflix
+2015-12-31,2,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-12-04,amazon
+2015-12-31,3,ATVI,Communication Services,Information Technology,FUND,2015-12-04,activision
+2015-12-31,4,NVDA,Information Technology,Information Technology,FUND,2015-12-04,nvidia
+2015-12-31,5,CVC-201606,Communication Services,Consumer Discretionary,FUND,2015-12-04,cablevision
+2015-12-31,6,HRL,Consumer Staples,Consumer Staples,FUND,2015-12-04,hormel
+2016-01-29,1,CVC-201606,Communication Services,Consumer Discretionary,FUND,2015-12-04,cablevision
+2016-01-29,2,ATVI,Communication Services,Information Technology,FUND,2015-12-04,activision
+2016-01-29,3,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-12-04,amazon
+2016-01-29,4,FSLR,Information Technology,Information Technology,FUND,2015-12-04,first solar
+2016-01-29,5,HRL,Consumer Staples,Consumer Staples,FUND,2015-12-04,hormel
+2016-01-29,6,NVDA,Information Technology,Information Technology,FUND,2015-12-04,nvidia
+2016-02-29,1,CVC-201606,Communication Services,Consumer Discretionary,FUND,2015-12-04,cablevision
+2016-02-29,2,TSN,Consumer Staples,Consumer Staples,FUND,2015-12-04,tyson foods
+2016-02-29,3,HRL,Consumer Staples,Consumer Staples,FUND,2015-12-04,hormel
+2016-02-29,4,TE-201606,Utilities,Utilities,FUND,2015-12-04,teco energy
+2016-02-29,5,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2015-12-04,amazon
+2016-02-29,6,EQIX,Real Estate,Financials,FUND,2015-12-04,equinix
+2016-03-31,1,CVC-201606,Communication Services,Consumer Discretionary,FUND,2016-02-29,cablevision
+2016-03-31,2,TSN,Consumer Staples,Consumer Staples,FUND,2016-02-29,tyson foods
+2016-03-31,3,NVDA,Information Technology,Information Technology,FUND,2016-02-29,nvidia
+2016-03-31,4,NFLX,Communication Services,Consumer Discretionary,FUND,2016-02-29,netflix
+2016-03-31,5,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2016-02-29,amazon
+2016-03-31,6,MAT,MAT,Consumer Discretionary,FUND,2016-02-29,mattel
+2016-04-29,1,CVC-201606,Communication Services,Consumer Discretionary,FUND,2016-02-29,cablevision
+2016-04-29,2,TSN,Consumer Staples,Consumer Staples,FUND,2016-02-29,tyson foods
+2016-04-29,3,EW,Health Care,Health Care,FUND,2016-02-29,edwards lifesciences
+2016-04-29,4,NVDA,Information Technology,Information Technology,FUND,2016-02-29,nvidia
+2016-04-29,5,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2016-02-29,amazon
+2016-04-29,6,TE-201606,Utilities,Utilities,FUND,2016-02-29,teco energy
+2016-05-31,1,NVDA,Information Technology,Information Technology,FUND,2016-02-29,nvidia
+2016-05-31,2,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2016-02-29,amazon
+2016-05-31,3,ATVI,Communication Services,Information Technology,FUND,2016-02-29,activision
+2016-05-31,4,ULTA,Consumer Discretionary,Consumer Discretionary,ADDITION,2016-04-18,ULTA
+2016-05-31,5,DLR,Real Estate,Financials,ADDITION,2016-05-18,DLR
+2016-05-31,6,TSN,Consumer Staples,Consumer Staples,FUND,2016-02-29,tyson foods
+2016-06-30,1,NVDA,Information Technology,Information Technology,FUND,2016-06-03,nvidia
+2016-06-30,2,AWK,Utilities,Utilities,FUND,2016-06-03,american water works
+2016-06-30,3,DLR,Real Estate,Financials,ADDITION,2016-05-18,DLR
+2016-06-30,4,NEM,Materials,Materials,FUND,2016-06-03,newmont
+2016-06-30,5,NI,Utilities,Utilities,FUND,2016-06-03,nisource
+2016-06-30,6,ATVI,Communication Services,Information Technology,FUND,2016-06-03,activision
+2016-07-29,1,NVDA,Information Technology,Information Technology,FUND,2016-06-03,nvidia
+2016-07-29,2,NEM,Materials,Materials,FUND,2016-06-03,newmont
+2016-07-29,3,DLR,Real Estate,Financials,ADDITION,2016-05-18,DLR
+2016-07-29,4,TSN,Consumer Staples,Consumer Staples,FUND,2016-06-03,tyson foods
+2016-07-29,5,AWK,Utilities,Utilities,FUND,2016-06-03,american water works
+2016-07-29,6,ALB,Materials,Materials,ADDITION,2016-07-01,ALB
+2016-08-31,1,NVDA,Information Technology,Information Technology,FUND,2016-08-26,nvidia
+2016-08-31,2,NEM,Materials,Materials,FUND,2016-08-26,newmont
+2016-08-31,3,AMAT,Information Technology,Information Technology,FUND,2016-08-26,applied materials
+2016-08-31,4,ALB,Materials,Materials,FUND,2016-08-26,albemarle
+2016-08-31,5,TSN,Consumer Staples,Consumer Staples,FUND,2016-08-26,tyson foods
+2016-08-31,6,DLR,Real Estate,Financials,ADDITION,2016-05-18,DLR
+2016-09-30,1,NVDA,Information Technology,Information Technology,FUND,2016-08-26,nvidia
+2016-09-30,2,NEM,Materials,Materials,FUND,2016-08-26,newmont
+2016-09-30,3,AMAT,Information Technology,Information Technology,FUND,2016-08-26,applied materials
+2016-09-30,4,ALB,Materials,Materials,FUND,2016-08-26,albemarle
+2016-09-30,5,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2016-08-26,wynn
+2016-09-30,6,TSN,Consumer Staples,Consumer Staples,FUND,2016-08-26,tyson foods
+2016-10-31,1,NVDA,Information Technology,Information Technology,FUND,2016-08-26,nvidia
+2016-10-31,2,NEM,Materials,Materials,FUND,2016-08-26,newmont
+2016-10-31,3,AMAT,Information Technology,Information Technology,FUND,2016-08-26,applied materials
+2016-10-31,4,TSN,Consumer Staples,Consumer Staples,FUND,2016-08-26,tyson foods
+2016-10-31,5,ALB,Materials,Materials,FUND,2016-08-26,albemarle
+2016-10-31,6,HPE,Information Technology,Information Technology,FUND,2016-08-26,hewlett packard enterprise
+2016-11-30,1,NVDA,Information Technology,Information Technology,FUND,2016-08-26,nvidia
+2016-11-30,2,OKE,Energy,Energy,FUND,2016-08-26,oneok
+2016-11-30,3,FCX,Materials,Materials,FUND,2016-08-26,freeport
+2016-11-30,4,NEM,Materials,Materials,FUND,2016-08-26,newmont
+2016-11-30,5,AMAT,Information Technology,Information Technology,FUND,2016-08-26,applied materials
+2016-11-30,6,ALB,Materials,Materials,FUND,2016-08-26,albemarle
+2016-12-30,1,NVDA,Information Technology,Information Technology,FUND,2016-12-06,nvidia
+2016-12-30,2,OKE,Energy,Energy,FUND,2016-12-06,oneok
+2016-12-30,3,FCX,Materials,Materials,FUND,2016-12-06,freeport
+2016-12-30,4,NEM,Materials,Materials,FUND,2016-12-06,newmont
+2016-12-30,5,SE-201702,SE-201702,Energy,FUND,2016-12-06,spectra energy
+2016-12-30,6,AMAT,Information Technology,Information Technology,FUND,2016-12-06,applied materials
+2017-01-31,1,NVDA,Information Technology,Information Technology,FUND,2016-12-06,nvidia
+2017-01-31,2,FCX,Materials,Materials,FUND,2016-12-06,freeport
+2017-01-31,3,URI,Industrials,Industrials,FUND,2016-12-06,united rentals
+2017-01-31,4,OKE,Energy,Energy,FUND,2016-12-06,oneok
+2017-01-31,5,MU,Information Technology,Information Technology,FUND,2016-12-06,micron technology
+2017-01-31,6,CSX,Industrials,Industrials,FUND,2016-12-06,csx corp
+2017-02-28,1,NVDA,Information Technology,Information Technology,FUND,2017-02-27,nvidia
+2017-02-28,2,URI,Industrials,Industrials,FUND,2017-02-27,united rentals
+2017-02-28,3,OKE,Energy,Energy,FUND,2017-02-27,oneok
+2017-02-28,4,DVN,Energy,Energy,FUND,2017-02-27,devon energy
+2017-02-28,5,MU,Information Technology,Information Technology,FUND,2017-02-27,micron technology
+2017-02-28,6,CMA,CMA,Financials,FUND,2017-02-27,comerica
+2017-03-31,1,AMD,Information Technology,Information Technology,ADDITION,2017-03-20,AMD
+2017-03-31,2,NVDA,Information Technology,Information Technology,FUND,2017-02-27,nvidia
+2017-03-31,3,MU,Information Technology,Information Technology,FUND,2017-02-27,micron technology
+2017-03-31,4,URI,Industrials,Industrials,FUND,2017-02-27,united rentals
+2017-03-31,5,IDXX,Health Care,Health Care,ADDITION,2017-01-05,IDXX
+2017-03-31,6,OKE,Energy,Energy,FUND,2017-02-27,oneok
+2017-04-28,1,AMD,Information Technology,Information Technology,ADDITION,2017-03-20,AMD
+2017-04-28,2,NVDA,Information Technology,Information Technology,FUND,2017-02-27,nvidia
+2017-04-28,3,MU,Information Technology,Information Technology,FUND,2017-02-27,micron technology
+2017-04-28,4,DXC,Information Technology,Information Technology,ADDITION,2017-04-04,DXC
+2017-04-28,5,WDC,Information Technology,Information Technology,FUND,2017-02-27,western digital
+2017-04-28,6,STX,Information Technology,Information Technology,FUND,2017-02-27,seagate
+2017-04-28,7,AMAT,Information Technology,Information Technology,FUND,2017-02-27,applied materials
+2017-04-28,8,IDXX,Health Care,Health Care,ADDITION,2017-01-05,IDXX
+2017-04-28,9,GEN,Information Technology,Information Technology,FUND,2017-02-27,symantec
+2017-04-28,10,LRCX,Information Technology,Information Technology,FUND,2017-02-27,lam research
+2017-04-28,11,CSX,Industrials,Industrials,FUND,2017-02-27,csx corp
+2017-05-31,1,NVDA,Information Technology,Information Technology,FUND,2017-02-27,nvidia
+2017-05-31,2,AMD,Information Technology,Information Technology,ADDITION,2017-03-20,AMD
+2017-05-31,3,MU,Information Technology,Information Technology,FUND,2017-02-27,micron technology
+2017-05-31,4,CSX,Industrials,Industrials,FUND,2017-02-27,csx corp
+2017-05-31,5,STX,Information Technology,Information Technology,FUND,2017-02-27,seagate
+2017-05-31,6,WDC,Information Technology,Information Technology,FUND,2017-02-27,western digital
+2017-05-31,7,IDXX,Health Care,Health Care,ADDITION,2017-01-05,IDXX
+2017-06-30,1,NVDA,Information Technology,Information Technology,FUND,2017-06-02,nvidia
+2017-06-30,2,AMD,Information Technology,Information Technology,FUND,2017-06-02,advanced micro devices
+2017-06-30,3,MU,Information Technology,Information Technology,FUND,2017-06-02,micron technology
+2017-06-30,4,CSX,Industrials,Industrials,FUND,2017-06-02,csx corp
+2017-06-30,5,WDC,Information Technology,Information Technology,FUND,2017-06-02,western digital
+2017-06-30,6,BBY,Consumer Discretionary,Consumer Discretionary,FUND,2017-06-02,best buy
+2017-07-31,1,NVDA,Information Technology,Information Technology,FUND,2017-06-02,nvidia
+2017-07-31,2,MU,Information Technology,Information Technology,FUND,2017-06-02,micron technology
+2017-07-31,3,NFLX,Communication Services,Consumer Discretionary,FUND,2017-06-02,netflix
+2017-07-31,4,AMD,Information Technology,Information Technology,FUND,2017-06-02,advanced micro devices
+2017-07-31,5,ALGN,Health Care,Health Care,ADDITION,2017-06-19,ALGN
+2017-07-31,6,BA,Industrials,Industrials,FUND,2017-06-02,boeing
+2017-08-31,1,NVDA,Information Technology,Information Technology,FUND,2017-08-24,nvidia
+2017-08-31,2,NRG,Utilities,Utilities,FUND,2017-08-24,nrg energy
+2017-08-31,3,WDC,Information Technology,Information Technology,FUND,2017-08-24,western digital
+2017-08-31,4,MU,Information Technology,Information Technology,FUND,2017-08-24,micron technology
+2017-08-31,5,BA,Industrials,Industrials,FUND,2017-08-24,boeing
+2017-08-31,6,ALGN,Health Care,Health Care,FUND,2017-08-24,align technology
+2017-09-29,1,NVDA,Information Technology,Information Technology,FUND,2017-08-24,nvidia
+2017-09-29,2,NRG,Utilities,Utilities,FUND,2017-08-24,nrg energy
+2017-09-29,3,MU,Information Technology,Information Technology,FUND,2017-08-24,micron technology
+2017-09-29,4,BA,Industrials,Industrials,FUND,2017-08-24,boeing
+2017-09-29,5,ALGN,Health Care,Health Care,FUND,2017-08-24,align technology
+2017-09-29,6,LRCX,Information Technology,Information Technology,FUND,2017-08-24,lam research
+2017-10-31,1,NVDA,Information Technology,Information Technology,FUND,2017-08-24,nvidia
+2017-10-31,2,ALGN,Health Care,Health Care,FUND,2017-08-24,align technology
+2017-10-31,3,MU,Information Technology,Information Technology,FUND,2017-08-24,micron technology
+2017-10-31,4,NRG,Utilities,Utilities,FUND,2017-08-24,nrg energy
+2017-10-31,5,LRCX,Information Technology,Information Technology,FUND,2017-08-24,lam research
+2017-10-31,6,FMC,FMC,Materials,FUND,2017-08-24,fmc corp
+2017-11-30,1,ALGN,Health Care,Health Care,FUND,2017-08-24,align technology
+2017-11-30,2,NRG,Utilities,Utilities,FUND,2017-08-24,nrg energy
+2017-11-30,3,NVDA,Information Technology,Information Technology,FUND,2017-08-24,nvidia
+2017-11-30,4,MU,Information Technology,Information Technology,FUND,2017-08-24,micron technology
+2017-11-30,5,PYPL,Financials,Information Technology,FUND,2017-08-24,paypal
+2017-11-30,6,BA,Industrials,Industrials,FUND,2017-08-24,boeing
+2017-12-29,1,NRG,Utilities,Utilities,FUND,2017-12-05,nrg energy
+2017-12-29,2,ALGN,Health Care,Health Care,FUND,2017-12-05,align technology
+2017-12-29,3,VRTX,Health Care,Health Care,FUND,2017-12-05,vertex pharmaceuticals
+2017-12-29,4,WYNN,Consumer Discretionary,Consumer Discretionary,FUND,2017-12-05,wynn
+2017-12-29,5,BA,Industrials,Industrials,FUND,2017-12-05,boeing
+2017-12-29,6,DHI,Consumer Discretionary,Consumer Discretionary,FUND,2017-12-05,d r horton
+2018-01-31,1,ALGN,Health Care,Health Care,FUND,2017-12-05,align technology
+2018-01-31,2,NVDA,Information Technology,Information Technology,FUND,2017-12-05,nvidia
+2018-01-31,3,BA,Industrials,Industrials,FUND,2017-12-05,boeing
+2018-01-31,4,PYPL,Financials,Information Technology,FUND,2017-12-05,paypal
+2018-01-31,5,VRTX,Health Care,Health Care,FUND,2017-12-05,vertex pharmaceuticals
+2018-01-31,6,NFLX,Communication Services,Consumer Discretionary,FUND,2017-12-05,netflix
+2018-02-28,1,ALGN,Health Care,Health Care,FUND,2017-12-05,align technology
+2018-02-28,2,NVDA,Information Technology,Information Technology,FUND,2017-12-05,nvidia
+2018-02-28,3,MU,Information Technology,Information Technology,FUND,2017-12-05,micron technology
+2018-02-28,4,BA,Industrials,Industrials,FUND,2017-12-05,boeing
+2018-02-28,5,NFLX,Communication Services,Consumer Discretionary,FUND,2017-12-05,netflix
+2018-02-28,6,ABBV,Health Care,Health Care,FUND,2017-12-05,abbvie
+2018-03-29,1,NKTR,Health Care,Health Care,ADDITION,2018-03-19,NKTR
+2018-03-29,2,ALGN,Health Care,Health Care,FUND,2018-02-28,align technology
+2018-03-29,3,NVDA,Information Technology,Information Technology,FUND,2018-02-28,nvidia
+2018-03-29,4,NFLX,Communication Services,Consumer Discretionary,FUND,2018-02-28,netflix
+2018-03-29,5,IPGP,IPGP,Information Technology,ADDITION,2018-03-07,IPGP
+2018-03-29,6,BA,Industrials,Industrials,FUND,2018-02-28,boeing
+2018-04-30,1,NKTR,Health Care,Health Care,ADDITION,2018-03-19,NKTR
+2018-04-30,2,NVDA,Information Technology,Information Technology,FUND,2018-02-28,nvidia
+2018-04-30,3,NFLX,Communication Services,Consumer Discretionary,FUND,2018-02-28,netflix
+2018-04-30,4,ALGN,Health Care,Health Care,FUND,2018-02-28,align technology
+2018-04-30,5,RHT,Information Technology,Information Technology,FUND,2018-02-28,red hat
+2018-04-30,6,BA,Industrials,Industrials,FUND,2018-02-28,boeing
+2018-05-31,1,NKTR,Health Care,Health Care,ADDITION,2018-03-19,NKTR
+2018-05-31,2,ABMD,Health Care,Health Care,ADDITION,2018-05-31,ABMD
+2018-05-31,3,ALGN,Health Care,Health Care,FUND,2018-02-28,align technology
+2018-05-31,4,NFLX,Communication Services,Consumer Discretionary,FUND,2018-02-28,netflix
+2018-05-31,5,NRG,Utilities,Utilities,FUND,2018-02-28,nrg energy
+2018-05-31,6,VLO,Energy,Energy,FUND,2018-02-28,valero
+2018-06-29,1,ABMD,Health Care,Health Care,ADDITION,2018-05-31,ABMD
+2018-06-29,2,NFLX,Communication Services,Consumer Discretionary,FUND,2018-06-01,netflix
+2018-06-29,3,DINO,Energy,Energy,ADDITION,2018-06-18,DINO
+2018-06-29,4,NKTR,Health Care,Health Care,FUND,2018-06-01,nektar
+2018-06-29,5,TWTR,TWTR,Information Technology,ADDITION,2018-06-07,TWTR
+2018-06-29,6,ALGN,Health Care,Health Care,FUND,2018-06-01,align technology
+2018-07-31,1,DINO,Energy,Energy,ADDITION,2018-06-18,DINO
+2018-07-31,2,NKTR,Health Care,Health Care,FUND,2018-06-01,nektar
+2018-07-31,3,ABMD,Health Care,Health Care,ADDITION,2018-05-31,ABMD
+2018-07-31,4,ALGN,Health Care,Health Care,FUND,2018-06-01,align technology
+2018-07-31,5,GWW,Industrials,Industrials,FUND,2018-06-01,grainger
+2018-07-31,6,TWTR,TWTR,Information Technology,ADDITION,2018-06-07,TWTR
+2018-08-31,1,NKTR,Health Care,Health Care,FUND,2018-08-28,nektar
+2018-08-31,2,ABMD,Health Care,Health Care,FUND,2018-08-28,abiomed
+2018-08-31,3,DINO,Energy,Energy,FUND,2018-08-28,hollyfrontier
+2018-08-31,4,NTAP,Information Technology,Information Technology,FUND,2018-08-28,netapp
+2018-08-31,5,GWW,Industrials,Industrials,FUND,2018-08-28,grainger
+2018-08-31,6,ALGN,Health Care,Health Care,FUND,2018-08-28,align technology
+2018-09-28,1,ABMD,Health Care,Health Care,FUND,2018-08-28,abiomed
+2018-09-28,2,NKTR,Health Care,Health Care,FUND,2018-08-28,nektar
+2018-09-28,3,AMD,Information Technology,Information Technology,FUND,2018-08-28,advanced micro devices
+2018-09-28,4,ALGN,Health Care,Health Care,FUND,2018-08-28,align technology
+2018-09-28,5,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,amazon
+2018-09-28,6,NFLX,Communication Services,Communication Services,MOVE18,2018-09-24,netflix
+2018-10-31,1,FTNT,Information Technology,Information Technology,ADDITION,2018-10-11,FTNT
+2018-10-31,2,AAP,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,advance auto parts
+2018-10-31,3,M,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,macy s inc
+2018-10-31,4,KSS,KSS,Consumer Discretionary,FUND,2018-08-28,kohl
+2018-10-31,5,DINO,Energy,Energy,FUND,2018-08-28,hollyfrontier
+2018-10-31,6,NTAP,Information Technology,Information Technology,FUND,2018-08-28,netapp
+2018-11-30,1,AMD,Information Technology,Information Technology,FUND,2018-08-28,advanced micro devices
+2018-11-30,2,UA,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,under armour
+2018-11-30,3,TRIP,Consumer Discretionary,Communication Services,MOVE18,2018-09-24,tripadvisor
+2018-11-30,4,UAA,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,under armour
+2018-11-30,5,AAP,Consumer Discretionary,Consumer Discretionary,FUND,2018-08-28,advance auto parts
+2018-11-30,6,FTNT,Information Technology,Information Technology,ADDITION,2018-10-11,FTNT
+2018-12-31,1,AMD,Information Technology,Information Technology,FUND,2018-12-04,advanced micro devices
+2018-12-31,2,ABMD,Health Care,Health Care,FUND,2018-12-04,abiomed
+2018-12-31,3,FTNT,Information Technology,Information Technology,ADDITION,2018-10-11,FTNT
+2018-12-31,4,AAP,Consumer Discretionary,Consumer Discretionary,FUND,2018-12-04,advance auto parts
+2018-12-31,5,TRIP,Consumer Discretionary,Communication Services,FUND,2018-12-04,tripadvisor
+2018-12-31,6,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2018-12-04,chipotle
+2019-01-31,1,AMD,Information Technology,Information Technology,FUND,2018-12-04,advanced micro devices
+2019-01-31,2,FTNT,Information Technology,Information Technology,ADDITION,2018-10-11,FTNT
+2019-01-31,3,TRIP,Consumer Discretionary,Communication Services,FUND,2018-12-04,tripadvisor
+2019-01-31,4,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2018-12-04,chipotle
+2019-01-31,5,KEYS,Information Technology,Information Technology,ADDITION,2018-11-06,KEYS
+2019-01-31,6,NRG,Utilities,Utilities,FUND,2018-12-04,nrg energy
+2019-02-28,1,AMD,Information Technology,Information Technology,FUND,2018-12-04,advanced micro devices
+2019-02-28,2,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2018-12-04,chipotle
+2019-02-28,3,KEYS,Information Technology,Information Technology,ADDITION,2018-11-06,KEYS
+2019-02-28,4,XLNX,Information Technology,Information Technology,FUND,2018-12-04,xilinx
+2019-02-28,5,FTNT,Information Technology,Information Technology,ADDITION,2018-10-11,FTNT
+2019-02-28,6,LLY,Health Care,Health Care,FUND,2018-12-04,eli lilly
+2019-03-29,1,AMD,Information Technology,Information Technology,FUND,2019-02-28,advanced micro devices
+2019-03-29,2,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-02-28,chipotle
+2019-03-29,3,XLNX,Information Technology,Information Technology,FUND,2019-02-28,xilinx
+2019-03-29,4,CDNS,Information Technology,Information Technology,FUND,2019-02-28,cadence design
+2019-03-29,5,LLY,Health Care,Health Care,FUND,2019-02-28,eli lilly
+2019-03-29,6,ULTA,Consumer Discretionary,Consumer Discretionary,FUND,2019-02-28,ulta
+2019-04-30,1,AMD,Information Technology,Information Technology,FUND,2019-02-28,advanced micro devices
+2019-04-30,2,XLNX,Information Technology,Information Technology,FUND,2019-02-28,xilinx
+2019-04-30,3,QCOM,Information Technology,Information Technology,FUND,2019-02-28,qualcomm
+2019-04-30,4,CDNS,Information Technology,Information Technology,FUND,2019-02-28,cadence design
+2019-04-30,5,FTNT,Information Technology,Information Technology,FUND,2019-02-28,fortinet
+2019-04-30,6,KEYS,Information Technology,Information Technology,FUND,2019-02-28,keysight
+2019-04-30,7,VRSN,Information Technology,Information Technology,FUND,2019-02-28,verisign
+2019-04-30,8,CHD,Consumer Staples,Consumer Staples,FUND,2019-02-28,church dwight
+2019-04-30,9,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2019-02-28,autozone
+2019-05-31,1,AMD,Information Technology,Information Technology,FUND,2019-02-28,advanced micro devices
+2019-05-31,2,BALL,Materials,Materials,FUND,2019-02-28,ball corp
+2019-05-31,3,CHD,Consumer Staples,Consumer Staples,FUND,2019-02-28,church dwight
+2019-05-31,4,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2019-02-28,autozone
+2019-05-31,5,MKC,Consumer Staples,Consumer Staples,FUND,2019-02-28,mccormick
+2019-05-31,6,AMT,Real Estate,Real Estate,FUND,2019-02-28,american tower
+2019-06-28,1,AMD,Information Technology,Information Technology,FUND,2019-05-31,advanced micro devices
+2019-06-28,2,BALL,Materials,Materials,FUND,2019-05-31,ball corp
+2019-06-28,3,XLNX,Information Technology,Information Technology,FUND,2019-05-31,xilinx
+2019-06-28,4,SBUX,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,starbucks
+2019-06-28,5,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,chipotle
+2019-06-28,6,AZO,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,autozone
+2019-07-31,1,BALL,Materials,Materials,FUND,2019-05-31,ball corp
+2019-07-31,2,SBUX,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,starbucks
+2019-07-31,3,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,chipotle
+2019-07-31,4,MKTX,Financials,Financials,ADDITION,2019-07-01,MKTX
+2019-07-31,5,CDNS,Information Technology,Information Technology,FUND,2019-05-31,cadence design
+2019-07-31,6,AMD,Information Technology,Information Technology,FUND,2019-05-31,advanced micro devices
+2019-08-30,1,MKTX,Financials,Financials,ADDITION,2019-07-01,MKTX
+2019-08-30,2,BALL,Materials,Materials,FUND,2019-05-31,ball corp
+2019-08-30,3,SBUX,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,starbucks
+2019-08-30,4,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,chipotle
+2019-08-30,5,SBAC,Real Estate,Real Estate,FUND,2019-05-31,sba communications
+2019-08-30,6,TDG,Industrials,Industrials,FUND,2019-05-31,transdigm
+2019-09-30,1,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,chipotle
+2019-09-30,2,MKTX,Financials,Financials,ADDITION,2019-07-01,MKTX
+2019-09-30,3,BALL,Materials,Materials,FUND,2019-05-31,ball corp
+2019-09-30,4,KLAC,Information Technology,Information Technology,FUND,2019-05-31,kla
+2019-09-30,5,SBUX,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,starbucks
+2019-09-30,6,LRCX,Information Technology,Information Technology,FUND,2019-05-31,lam research
+2019-10-31,1,LRCX,Information Technology,Information Technology,FUND,2019-05-31,lam research
+2019-10-31,2,KLAC,Information Technology,Information Technology,FUND,2019-05-31,kla
+2019-10-31,3,AMD,Information Technology,Information Technology,FUND,2019-05-31,advanced micro devices
+2019-10-31,4,MKTX,Financials,Financials,ADDITION,2019-07-01,MKTX
+2019-10-31,5,KEYS,Information Technology,Information Technology,FUND,2019-05-31,keysight
+2019-10-31,6,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-05-31,chipotle
+2019-11-29,1,MKTX,Financials,Financials,ADDITION,2019-07-01,MKTX
+2019-11-29,2,AMD,Information Technology,Information Technology,FUND,2019-05-31,advanced micro devices
+2019-11-29,3,TGT,Consumer Staples,Consumer Discretionary,FUND,2019-05-31,target corp
+2019-11-29,4,LRCX,Information Technology,Information Technology,FUND,2019-05-31,lam research
+2019-11-29,5,CPRT,Industrials,Industrials,FUND,2019-05-31,copart
+2019-11-29,6,KEYS,Information Technology,Information Technology,FUND,2019-05-31,keysight
+2019-12-31,1,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2019-12-31,2,LRCX,Information Technology,Information Technology,FUND,2019-12-05,lam research
+2019-12-31,3,KLAC,Information Technology,Information Technology,FUND,2019-12-05,kla
+2019-12-31,4,TGT,Consumer Staples,Consumer Discretionary,FUND,2019-12-05,target corp
+2019-12-31,5,CMG,Consumer Discretionary,Consumer Discretionary,FUND,2019-12-05,chipotle
+2019-12-31,6,XRX,XRX,Information Technology,FUND,2019-12-05,xerox
+2019-12-31,7,QRVO,QRVO,Information Technology,FUND,2019-12-05,qorvo
+2019-12-31,8,CPRT,Industrials,Industrials,FUND,2019-12-05,copart
+2020-01-31,1,PAYC,Information Technology,Information Technology,ADDITION,2020-01-28,PAYC
+2020-01-31,2,CPRT,Industrials,Industrials,FUND,2019-12-05,copart
+2020-01-31,3,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2020-01-31,4,AAPL,Information Technology,Information Technology,FUND,2019-12-05,apple inc
+2020-01-31,5,TDG,Industrials,Industrials,FUND,2019-12-05,transdigm
+2020-01-31,6,LRCX,Information Technology,Information Technology,FUND,2019-12-05,lam research
+2020-01-31,7,QCOM,Information Technology,Information Technology,FUND,2019-12-05,qualcomm
+2020-01-31,8,LDOS,Industrials,Information Technology,FUND,2019-12-05,leidos
+2020-01-31,9,GPN,Financials,Information Technology,FUND,2019-12-05,global payments
+2020-01-31,10,MSCI,Financials,Financials,FUND,2019-12-05,msci inc
+2020-02-28,1,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2020-02-28,2,NVDA,Information Technology,Information Technology,FUND,2019-12-05,nvidia
+2020-02-28,3,LRCX,Information Technology,Information Technology,FUND,2019-12-05,lam research
+2020-02-28,4,LDOS,Industrials,Information Technology,FUND,2019-12-05,leidos
+2020-02-28,5,MSCI,Financials,Financials,FUND,2019-12-05,msci inc
+2020-02-28,6,AAPL,Information Technology,Information Technology,FUND,2019-12-05,apple inc
+2020-02-28,7,HWM,Industrials,Industrials,FUND,2019-12-05,arconic
+2020-03-31,1,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2020-03-31,2,NVDA,Information Technology,Information Technology,FUND,2019-12-05,nvidia
+2020-03-31,3,MSCI,Financials,Financials,FUND,2019-12-05,msci inc
+2020-03-31,4,LDOS,Industrials,Information Technology,FUND,2019-12-05,leidos
+2020-03-31,5,CTXS,CTXS,Information Technology,FUND,2019-12-05,citrix
+2020-03-31,6,RMD,Health Care,Health Care,FUND,2019-12-05,resmed
+2020-04-30,1,NEM,Materials,Materials,FUND,2019-12-05,newmont
+2020-04-30,2,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2020-04-30,3,MKTX,Financials,Financials,FUND,2019-12-05,marketaxess
+2020-04-30,4,NVDA,Information Technology,Information Technology,FUND,2019-12-05,nvidia
+2020-04-30,5,REGN,Health Care,Health Care,FUND,2019-12-05,regeneron
+2020-04-30,6,GEN,Information Technology,Information Technology,FUND,2019-12-05,symantec
+2020-05-29,1,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-05-29,2,NVDA,Information Technology,Information Technology,FUND,2019-12-05,nvidia
+2020-05-29,3,GEN,Information Technology,Information Technology,FUND,2019-12-05,symantec
+2020-05-29,4,REGN,Health Care,Health Care,FUND,2019-12-05,regeneron
+2020-05-29,5,AMD,Information Technology,Information Technology,FUND,2019-12-05,advanced micro devices
+2020-05-29,6,ODFL,Industrials,Industrials,ADDITION,2019-12-09,ODFL
+2020-06-30,1,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-06-30,2,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-06-30,3,REGN,Health Care,Health Care,FUND,2020-06-05,regeneron
+2020-06-30,4,AAPL,Information Technology,Information Technology,FUND,2020-06-05,apple inc
+2020-06-30,5,WST,Health Care,Health Care,ADDITION,2020-05-22,WST
+2020-06-30,6,FTNT,Information Technology,Information Technology,FUND,2020-06-05,fortinet
+2020-06-30,7,LRCX,Information Technology,Information Technology,FUND,2020-06-05,lam research
+2020-06-30,8,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-06-30,9,ODFL,Industrials,Industrials,FUND,2020-06-05,old dominion freight
+2020-07-31,1,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-07-31,2,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-07-31,3,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-07-31,4,REGN,Health Care,Health Care,FUND,2020-06-05,regeneron
+2020-07-31,5,AAPL,Information Technology,Information Technology,FUND,2020-06-05,apple inc
+2020-07-31,6,WST,Health Care,Health Care,ADDITION,2020-05-22,WST
+2020-07-31,7,NEM,Materials,Materials,FUND,2020-06-05,newmont
+2020-08-31,1,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-08-31,2,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-08-31,3,AAPL,Information Technology,Information Technology,FUND,2020-06-05,apple inc
+2020-08-31,4,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-08-31,5,REGN,Health Care,Health Care,FUND,2020-06-05,regeneron
+2020-08-31,6,WST,Health Care,Health Care,ADDITION,2020-05-22,WST
+2020-08-31,7,SWKS,Information Technology,Information Technology,FUND,2020-06-05,skyworks
+2020-08-31,8,AMZN,Consumer Discretionary,Consumer Discretionary,FUND,2020-06-05,amazon
+2020-09-30,1,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-09-30,2,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-09-30,3,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-09-30,4,ETSY,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-09-21,ETSY
+2020-09-30,5,AAPL,Information Technology,Information Technology,FUND,2020-06-05,apple inc
+2020-09-30,6,REGN,Health Care,Health Care,FUND,2020-06-05,regeneron
+2020-10-30,1,ETSY,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-09-21,ETSY
+2020-10-30,2,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-10-30,3,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-10-30,4,DXCM,Health Care,Health Care,ADDITION,2020-05-12,DXCM
+2020-10-30,5,NOW,Information Technology,Information Technology,FUND,2020-06-05,servicenow
+2020-10-30,6,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-06-05,l brands
+2020-11-30,1,ETSY,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-09-21,ETSY
+2020-11-30,2,NVDA,Information Technology,Information Technology,FUND,2020-06-05,nvidia
+2020-11-30,3,AMD,Information Technology,Information Technology,FUND,2020-06-05,advanced micro devices
+2020-11-30,4,ALB,Materials,Materials,FUND,2020-06-05,albemarle
+2020-11-30,5,FCX,Materials,Materials,FUND,2020-06-05,freeport
+2020-11-30,6,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-06-05,l brands
+2020-12-31,1,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2020-12-31,2,ETSY,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,etsy
+2020-12-31,3,NVDA,Information Technology,Information Technology,FUND,2020-12-07,nvidia
+2020-12-31,4,PYPL,Financials,Information Technology,FUND,2020-12-07,paypal
+2020-12-31,5,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,l brands
+2020-12-31,6,ALB,Materials,Materials,FUND,2020-12-07,albemarle
+2021-01-29,1,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2021-01-29,2,ENPH,Information Technology,Information Technology,ADDITION,2021-01-07,ENPH
+2021-01-29,3,ETSY,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,etsy
+2021-01-29,4,FCX,Materials,Materials,FUND,2020-12-07,freeport
+2021-01-29,5,NVDA,Information Technology,Information Technology,FUND,2020-12-07,nvidia
+2021-01-29,6,ALB,Materials,Materials,FUND,2020-12-07,albemarle
+2021-02-26,1,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2021-02-26,2,ETSY,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,etsy
+2021-02-26,3,ENPH,Information Technology,Information Technology,ADDITION,2021-01-07,ENPH
+2021-02-26,4,FCX,Materials,Materials,FUND,2020-12-07,freeport
+2021-02-26,5,SKYD,Communication Services,Communication Services,FUND,2020-12-07,viacomcbs
+2021-02-26,6,ALGN,Health Care,Health Care,FUND,2020-12-07,align technology
+2021-03-31,1,PENN,Consumer Discretionary,Consumer Discretionary,ADDITION,2021-03-22,PENN
+2021-03-31,2,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2021-03-31,3,CZR,Consumer Discretionary,Consumer Discretionary,ADDITION,2021-03-22,CZR
+2021-03-31,4,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,l brands
+2021-03-31,5,ETSY,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,etsy
+2021-03-31,6,ENPH,Information Technology,Information Technology,ADDITION,2021-01-07,ENPH
+2021-03-31,7,FCX,Materials,Materials,FUND,2020-12-07,freeport
+2021-04-30,1,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,l brands
+2021-04-30,2,PENN,Consumer Discretionary,Consumer Discretionary,ADDITION,2021-03-22,PENN
+2021-04-30,3,CZR,Consumer Discretionary,Consumer Discretionary,ADDITION,2021-03-22,CZR
+2021-04-30,4,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2021-04-30,5,FCX,Materials,Materials,FUND,2020-12-07,freeport
+2021-04-30,6,GAP,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,gap inc
+2021-04-30,7,GNRC,Industrials,Industrials,ADDITION,2021-03-22,GNRC
+2021-05-28,1,FCX,Materials,Materials,FUND,2020-12-07,freeport
+2021-05-28,2,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,l brands
+2021-05-28,3,GAP,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,gap inc
+2021-05-28,4,TSLA,Consumer Discretionary,Consumer Discretionary,ADDITION,2020-12-21,TSLA
+2021-05-28,5,IVZ,Financials,Financials,FUND,2020-12-07,invesco ltd
+2021-05-28,6,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2020-12-07,tapestry
+2021-06-30,1,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,l brands
+2021-06-30,2,ENPH,Information Technology,Information Technology,FUND,2021-06-02,enphase energy
+2021-06-30,3,GNRC,Industrials,Industrials,FUND,2021-06-02,generac holdings
+2021-06-30,4,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,tapestry
+2021-06-30,5,FCX,Materials,Materials,FUND,2021-06-02,freeport
+2021-06-30,6,TSLA,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,tesla
+2021-07-30,1,MRNA,Health Care,Health Care,ADDITION,2021-07-21,MRNA
+2021-07-30,2,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,l brands
+2021-07-30,3,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,tapestry
+2021-07-30,4,ENPH,Information Technology,Information Technology,FUND,2021-06-02,enphase energy
+2021-07-30,5,FCX,Materials,Materials,FUND,2021-06-02,freeport
+2021-07-30,6,CZR,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,caesars entertainment
+2021-08-31,1,MRNA,Health Care,Health Care,ADDITION,2021-07-21,MRNA
+2021-08-31,2,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,l brands
+2021-08-31,3,DVN,Energy,Energy,FUND,2021-06-02,devon energy
+2021-08-31,4,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,tapestry
+2021-08-31,5,NUE,Materials,Materials,FUND,2021-06-02,nucor
+2021-08-31,6,ALB,Materials,Materials,FUND,2021-06-02,albemarle
+2021-09-30,1,MRNA,Health Care,Health Care,ADDITION,2021-07-21,MRNA
+2021-09-30,2,DVN,Energy,Energy,FUND,2021-06-02,devon energy
+2021-09-30,3,MRO,Energy,Energy,FUND,2021-06-02,marathon oil
+2021-09-30,4,FANG,Energy,Energy,FUND,2021-06-02,diamondback energy
+2021-09-30,5,OXY,Energy,Energy,FUND,2021-06-02,occidental
+2021-09-30,6,SIVB,SIVB,Financials,FUND,2021-06-02,svb financial
+2021-10-29,1,MRNA,Health Care,Health Care,ADDITION,2021-07-21,MRNA
+2021-10-29,2,DVN,Energy,Energy,FUND,2021-06-02,devon energy
+2021-10-29,3,FANG,Energy,Energy,FUND,2021-06-02,diamondback energy
+2021-10-29,4,MRO,Energy,Energy,FUND,2021-06-02,marathon oil
+2021-10-29,5,OXY,Energy,Energy,FUND,2021-06-02,occidental
+2021-10-29,6,APA,Energy,Energy,FUND,2021-06-02,apa corp
+2021-10-29,7,FTNT,Information Technology,Information Technology,FUND,2021-06-02,fortinet
+2021-11-30,1,DVN,Energy,Energy,FUND,2021-06-02,devon energy
+2021-11-30,2,FANG,Energy,Energy,FUND,2021-06-02,diamondback energy
+2021-11-30,3,FTNT,Information Technology,Information Technology,FUND,2021-06-02,fortinet
+2021-11-30,4,MRO,Energy,Energy,FUND,2021-06-02,marathon oil
+2021-11-30,5,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,l brands
+2021-11-30,6,NVDA,Information Technology,Information Technology,FUND,2021-06-02,nvidia
+2021-12-31,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2021-12-31,2,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2021-12-31,3,BBWI,Consumer Discretionary,Consumer Discretionary,FUND,2021-06-02,l brands
+2021-12-31,4,MRNA,Health Care,Health Care,FUND,2021-12-03,moderna
+2021-12-31,5,FTNT,Information Technology,Information Technology,FUND,2021-12-03,fortinet
+2021-12-31,6,SBNY,SBNY,Financials,ADDITION,2021-12-20,SBNY
+2022-01-31,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2022-01-31,2,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2022-01-31,3,APA,Energy,Energy,FUND,2021-12-03,apa corp
+2022-01-31,4,EOG,Energy,Energy,FUND,2021-12-03,eog resources
+2022-01-31,5,COP,Energy,Energy,FUND,2021-12-03,conocophillips
+2022-01-31,6,FANG,Energy,Energy,FUND,2021-12-03,diamondback energy
+2022-01-31,7,NUE,Materials,Materials,FUND,2021-12-03,nucor
+2022-01-31,8,FTNT,Information Technology,Information Technology,FUND,2021-12-03,fortinet
+2022-02-28,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2022-02-28,2,NUE,Materials,Materials,FUND,2021-12-03,nucor
+2022-02-28,3,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2022-02-28,4,FTNT,Information Technology,Information Technology,FUND,2021-12-03,fortinet
+2022-02-28,5,FANG,Energy,Energy,FUND,2021-12-03,diamondback energy
+2022-02-28,6,EOG,Energy,Energy,FUND,2021-12-03,eog resources
+2022-03-31,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2022-03-31,2,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2022-03-31,3,APA,Energy,Energy,FUND,2021-12-03,apa corp
+2022-03-31,4,CF,Materials,Materials,FUND,2021-12-03,cf industries
+2022-03-31,5,OXY,Energy,Energy,FUND,2021-12-03,occidental
+2022-03-31,6,MOS,Materials,Materials,FUND,2021-12-03,mosaic co
+2022-03-31,7,NVDA,Information Technology,Information Technology,FUND,2021-12-03,nvidia
+2022-04-29,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2022-04-29,2,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2022-04-29,3,OXY,Energy,Energy,FUND,2021-12-03,occidental
+2022-04-29,4,APA,Energy,Energy,FUND,2021-12-03,apa corp
+2022-04-29,5,CF,Materials,Materials,FUND,2021-12-03,cf industries
+2022-04-29,6,COP,Energy,Energy,FUND,2021-12-03,conocophillips
+2022-04-29,7,NUE,Materials,Materials,FUND,2021-12-03,nucor
+2022-04-29,8,CTRA,Energy,Energy,FUND,2021-12-03,cabot oil
+2022-04-29,9,HAL,Energy,Energy,FUND,2021-12-03,halliburton
+2022-04-29,10,MOS,Materials,Materials,FUND,2021-12-03,mosaic co
+2022-04-29,11,EOG,Energy,Energy,FUND,2021-12-03,eog resources
+2022-04-29,12,MCK,Health Care,Health Care,FUND,2021-12-03,mckesson
+2022-05-31,1,DVN,Energy,Energy,FUND,2021-12-03,devon energy
+2022-05-31,2,OXY,Energy,Energy,FUND,2021-12-03,occidental
+2022-05-31,3,MRO,Energy,Energy,FUND,2021-12-03,marathon oil
+2022-05-31,4,APA,Energy,Energy,FUND,2021-12-03,apa corp
+2022-05-31,5,CTRA,Energy,Energy,FUND,2021-12-03,cabot oil
+2022-05-31,6,COP,Energy,Energy,FUND,2021-12-03,conocophillips
+2022-05-31,7,PXD,Energy,Energy,FUND,2021-12-03,pioneer natural
+2022-05-31,8,FANG,Energy,Energy,FUND,2021-12-03,diamondback energy
+2022-05-31,9,CF,Materials,Materials,FUND,2021-12-03,cf industries
+2022-05-31,10,HAL,Energy,Energy,FUND,2021-12-03,halliburton
+2022-05-31,11,EOG,Energy,Energy,FUND,2021-12-03,eog resources
+2022-05-31,12,CVX,Energy,Energy,FUND,2021-12-03,chevron
+2022-05-31,13,MOS,Materials,Materials,FUND,2021-12-03,mosaic co
+2022-05-31,14,XOM,Energy,Energy,FUND,2021-12-03,exxon mobil
+2022-05-31,15,MCK,Health Care,Health Care,FUND,2021-12-03,mckesson
+2022-06-30,1,DVN,Energy,Energy,FUND,2022-06-03,devon energy
+2022-06-30,2,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-06-30,3,MCK,Health Care,Health Care,FUND,2022-06-03,mckesson
+2022-06-30,4,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-06-30,5,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-06-30,6,APA,Energy,Energy,FUND,2022-06-03,apa corp
+2022-07-29,1,DVN,Energy,Energy,FUND,2022-06-03,devon energy
+2022-07-29,2,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-07-29,3,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-07-29,4,CTRA,Energy,Energy,FUND,2022-06-03,coterra energy
+2022-07-29,5,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-07-29,6,APA,Energy,Energy,FUND,2022-06-03,apa corp
+2022-07-29,7,COP,Energy,Energy,FUND,2022-06-03,conocophillips
+2022-07-29,8,XOM,Energy,Energy,FUND,2022-06-03,exxon mobil
+2022-07-29,9,PXD,Energy,Energy,FUND,2022-06-03,pioneer natural
+2022-07-29,10,VLO,Energy,Energy,FUND,2022-06-03,valero
+2022-07-29,11,FANG,Energy,Energy,FUND,2022-06-03,diamondback energy
+2022-07-29,12,MPC,Energy,Energy,FUND,2022-06-03,marathon petroleum
+2022-07-29,13,ON,Information Technology,Information Technology,ADDITION,2022-06-21,ON
+2022-08-31,1,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-08-31,2,DVN,Energy,Energy,FUND,2022-06-03,devon energy
+2022-08-31,3,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-08-31,4,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-08-31,5,CTRA,Energy,Energy,FUND,2022-06-03,coterra energy
+2022-08-31,6,COP,Energy,Energy,FUND,2022-06-03,conocophillips
+2022-08-31,7,APA,Energy,Energy,FUND,2022-06-03,apa corp
+2022-08-31,8,EOG,Energy,Energy,FUND,2022-06-03,eog resources
+2022-08-31,9,VLO,Energy,Energy,FUND,2022-06-03,valero
+2022-08-31,10,XOM,Energy,Energy,FUND,2022-06-03,exxon mobil
+2022-08-31,11,FANG,Energy,Energy,FUND,2022-06-03,diamondback energy
+2022-08-31,12,PXD,Energy,Energy,FUND,2022-06-03,pioneer natural
+2022-08-31,13,MCK,Health Care,Health Care,FUND,2022-06-03,mckesson
+2022-09-30,1,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-09-30,2,ENPH,Information Technology,Information Technology,FUND,2022-06-03,enphase energy
+2022-09-30,3,DVN,Energy,Energy,FUND,2022-06-03,devon energy
+2022-09-30,4,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-09-30,5,MCK,Health Care,Health Care,FUND,2022-06-03,mckesson
+2022-09-30,6,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-10-31,1,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-10-31,2,EQT,Energy,Energy,ADDITION,2022-10-03,EQT
+2022-10-31,3,DVN,Energy,Energy,FUND,2022-06-03,devon energy
+2022-10-31,4,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-10-31,5,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-10-31,6,MCK,Health Care,Health Care,FUND,2022-06-03,mckesson
+2022-11-30,1,OXY,Energy,Energy,FUND,2022-06-03,occidental
+2022-11-30,2,EQT,Energy,Energy,ADDITION,2022-10-03,EQT
+2022-11-30,3,VLO,Energy,Energy,FUND,2022-06-03,valero
+2022-11-30,4,MPC,Energy,Energy,FUND,2022-06-03,marathon petroleum
+2022-11-30,5,MRO,Energy,Energy,FUND,2022-06-03,marathon oil
+2022-11-30,6,HES,Energy,Energy,FUND,2022-06-03,hess corp
+2022-11-30,7,XOM,Energy,Energy,FUND,2022-06-03,exxon mobil
+2022-11-30,8,APA,Energy,Energy,FUND,2022-06-03,apa corp
+2022-11-30,9,COP,Energy,Energy,FUND,2022-06-03,conocophillips
+2022-11-30,10,SLB,Energy,Energy,FUND,2022-06-03,schlumberger
+2022-11-30,11,CF,Materials,Materials,FUND,2022-06-03,cf industries
+2022-11-30,12,CAH,Health Care,Health Care,FUND,2022-06-03,cardinal health
+2022-12-30,1,OXY,Energy,Energy,FUND,2022-12-07,occidental
+2022-12-30,2,HES,Energy,Energy,FUND,2022-12-07,hess corp
+2022-12-30,3,XOM,Energy,Energy,FUND,2022-12-07,exxon mobil
+2022-12-30,4,MPC,Energy,Energy,FUND,2022-12-07,marathon petroleum
+2022-12-30,5,SLB,Energy,Energy,FUND,2022-12-07,schlumberger
+2022-12-30,6,APA,Energy,Energy,FUND,2022-12-07,apa corp
+2022-12-30,7,VLO,Energy,Energy,FUND,2022-12-07,valero
+2022-12-30,8,HAL,Energy,Energy,FUND,2022-12-07,halliburton
+2022-12-30,9,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2022-12-30,10,COP,Energy,Energy,FUND,2022-12-07,conocophillips
+2022-12-30,11,MRO,Energy,Energy,FUND,2022-12-07,marathon oil
+2022-12-30,12,STLD,Materials,Materials,ADDITION,2022-12-22,STLD
+2023-01-31,1,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2023-01-31,2,STLD,Materials,Materials,ADDITION,2022-12-22,STLD
+2023-01-31,3,MPC,Energy,Energy,FUND,2022-12-07,marathon petroleum
+2023-01-31,4,CEG,Utilities,Utilities,FUND,2022-12-07,constellation energy
+2023-01-31,5,VLO,Energy,Energy,FUND,2022-12-07,valero
+2023-01-31,6,OXY,Energy,Energy,FUND,2022-12-07,occidental
+2023-02-28,1,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2023-02-28,2,STLD,Materials,Materials,ADDITION,2022-12-22,STLD
+2023-02-28,3,CEG,Utilities,Utilities,FUND,2022-12-07,constellation energy
+2023-02-28,4,VLO,Energy,Energy,FUND,2022-12-07,valero
+2023-02-28,5,MPC,Energy,Energy,FUND,2022-12-07,marathon petroleum
+2023-02-28,6,LW,Consumer Staples,Consumer Staples,FUND,2022-12-07,lamb weston
+2023-03-31,1,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2023-03-31,2,LW,Consumer Staples,Consumer Staples,FUND,2022-12-07,lamb weston
+2023-03-31,3,MPC,Energy,Energy,FUND,2022-12-07,marathon petroleum
+2023-03-31,4,FICO,Information Technology,Information Technology,ADDITION,2023-03-20,FICO
+2023-03-31,5,LVS,Consumer Discretionary,Consumer Discretionary,FUND,2022-12-07,las vegas sands
+2023-03-31,6,GILD,Health Care,Health Care,FUND,2022-12-07,gilead
+2023-04-28,1,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2023-04-28,2,FICO,Information Technology,Information Technology,ADDITION,2023-03-20,FICO
+2023-04-28,3,LVS,Consumer Discretionary,Consumer Discretionary,FUND,2022-12-07,las vegas sands
+2023-04-28,4,NFLX,Communication Services,Communication Services,FUND,2022-12-07,netflix
+2023-04-28,5,GE,Industrials,Industrials,FUND,2022-12-07,general electric
+2023-04-28,6,LW,Consumer Staples,Consumer Staples,FUND,2022-12-07,lamb weston
+2023-05-31,1,FSLR,Information Technology,Information Technology,ADDITION,2022-12-19,FSLR
+2023-05-31,2,NVDA,Information Technology,Information Technology,FUND,2022-12-07,nvidia
+2023-05-31,3,NFLX,Communication Services,Communication Services,FUND,2022-12-07,netflix
+2023-05-31,4,FICO,Information Technology,Information Technology,ADDITION,2023-03-20,FICO
+2023-05-31,5,AXON,Industrials,Industrials,ADDITION,2023-05-04,AXON
+2023-05-31,6,GE,Industrials,Industrials,FUND,2022-12-07,general electric
+2023-06-30,1,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,royal caribbean
+2023-06-30,2,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-06-30,3,FSLR,Information Technology,Information Technology,FUND,2023-06-02,first solar
+2023-06-30,4,NFLX,Communication Services,Communication Services,FUND,2023-06-02,netflix
+2023-06-30,5,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-06-30,6,CCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,carnival corp
+2023-07-31,1,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,royal caribbean
+2023-07-31,2,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-07-31,3,FSLR,Information Technology,Information Technology,FUND,2023-06-02,first solar
+2023-07-31,4,CCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,carnival corp
+2023-07-31,5,META,Communication Services,Communication Services,FUND,2023-06-02,meta platforms
+2023-07-31,6,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-08-31,1,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-08-31,2,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,royal caribbean
+2023-08-31,3,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,pultegroup
+2023-08-31,4,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-08-31,5,FICO,Information Technology,Information Technology,FUND,2023-06-02,fair isaac
+2023-08-31,6,NFLX,Communication Services,Communication Services,FUND,2023-06-02,netflix
+2023-09-29,1,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-09-29,2,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,royal caribbean
+2023-09-29,3,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-09-29,4,META,Communication Services,Communication Services,FUND,2023-06-02,meta platforms
+2023-09-29,5,FICO,Information Technology,Information Technology,FUND,2023-06-02,fair isaac
+2023-09-29,6,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,pultegroup
+2023-10-31,1,META,Communication Services,Communication Services,FUND,2023-06-02,meta platforms
+2023-10-31,2,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-10-31,3,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,pultegroup
+2023-10-31,4,AVGO,Information Technology,Information Technology,FUND,2023-06-02,broadcom
+2023-10-31,5,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-10-31,6,FICO,Information Technology,Information Technology,FUND,2023-06-02,fair isaac
+2023-11-30,1,META,Communication Services,Communication Services,FUND,2023-06-02,meta platforms
+2023-11-30,2,NVDA,Information Technology,Information Technology,FUND,2023-06-02,nvidia
+2023-11-30,3,PHM,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,pultegroup
+2023-11-30,4,GE,Industrials,Industrials,FUND,2023-06-02,general electric
+2023-11-30,5,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-06-02,royal caribbean
+2023-11-30,6,ADBE,Information Technology,Information Technology,FUND,2023-06-02,adobe
+2023-12-29,1,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2023-12-29,2,META,Communication Services,Communication Services,FUND,2023-12-06,meta platforms
+2023-12-29,3,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-12-06,royal caribbean
+2023-12-29,4,BLDR,Industrials,Industrials,ADDITION,2023-12-18,BLDR
+2023-12-29,5,UBER,Industrials,Industrials,ADDITION,2023-12-18,UBER
+2023-12-29,6,CCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-12-06,carnival corp
+2024-01-31,1,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2024-01-31,2,META,Communication Services,Communication Services,FUND,2023-12-06,meta platforms
+2024-01-31,3,AMD,Information Technology,Information Technology,FUND,2023-12-06,advanced micro devices
+2024-01-31,4,BLDR,Industrials,Industrials,ADDITION,2023-12-18,BLDR
+2024-01-31,5,PANW,Information Technology,Information Technology,FUND,2023-12-06,palo alto networks
+2024-01-31,6,UBER,Industrials,Industrials,ADDITION,2023-12-18,UBER
+2024-02-29,1,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2024-02-29,2,META,Communication Services,Communication Services,FUND,2023-12-06,meta platforms
+2024-02-29,3,AMD,Information Technology,Information Technology,FUND,2023-12-06,advanced micro devices
+2024-02-29,4,LLY,Health Care,Health Care,FUND,2023-12-06,eli lilly
+2024-02-29,5,UBER,Industrials,Industrials,ADDITION,2023-12-18,UBER
+2024-02-29,6,BLDR,Industrials,Industrials,ADDITION,2023-12-18,BLDR
+2024-03-28,1,SMCI,Information Technology,Information Technology,ADDITION,2024-03-18,SMCI
+2024-03-28,2,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2024-03-28,3,UBER,Industrials,Industrials,ADDITION,2023-12-18,UBER
+2024-03-28,4,CEG,Utilities,Utilities,FUND,2023-12-06,constellation energy
+2024-03-28,5,BLDR,Industrials,Industrials,ADDITION,2023-12-18,BLDR
+2024-03-28,6,META,Communication Services,Communication Services,FUND,2023-12-06,meta platforms
+2024-04-30,1,SMCI,Information Technology,Information Technology,ADDITION,2024-03-18,SMCI
+2024-04-30,2,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2024-04-30,3,CEG,Utilities,Utilities,FUND,2023-12-06,constellation energy
+2024-04-30,4,NRG,Utilities,Utilities,FUND,2023-12-06,nrg energy
+2024-04-30,5,UBER,Industrials,Industrials,ADDITION,2023-12-18,UBER
+2024-04-30,6,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2023-12-06,royal caribbean
+2024-05-31,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-05-31,2,SMCI,Information Technology,Information Technology,ADDITION,2024-03-18,SMCI
+2024-05-31,3,NVDA,Information Technology,Information Technology,FUND,2023-12-06,nvidia
+2024-05-31,4,CEG,Utilities,Utilities,FUND,2023-12-06,constellation energy
+2024-05-31,5,NRG,Utilities,Utilities,FUND,2023-12-06,nrg energy
+2024-05-31,6,DECK,Consumer Discretionary,Consumer Discretionary,ADDITION,2024-03-18,DECK
+2024-06-28,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-06-28,2,SMCI,Information Technology,Information Technology,FUND,2024-06-03,super micro computer
+2024-06-28,3,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-06-28,4,CRWD,Information Technology,Information Technology,ADDITION,2024-06-24,CRWD
+2024-06-28,5,CEG,Utilities,Utilities,FUND,2024-06-03,constellation energy
+2024-06-28,6,ANET,Information Technology,Information Technology,FUND,2024-06-03,arista networks
+2024-06-28,7,NRG,Utilities,Utilities,FUND,2024-06-03,nrg energy
+2024-06-28,8,MU,Information Technology,Information Technology,FUND,2024-06-03,micron technology
+2024-06-28,9,WDC,Information Technology,Information Technology,FUND,2024-06-03,western digital
+2024-06-28,10,LLY,Health Care,Health Care,FUND,2024-06-03,eli lilly
+2024-07-31,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-07-31,2,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-07-31,3,ANET,Information Technology,Information Technology,FUND,2024-06-03,arista networks
+2024-07-31,4,SMCI,Information Technology,Information Technology,FUND,2024-06-03,super micro computer
+2024-07-31,5,KKR,Financials,Financials,ADDITION,2024-06-24,KKR
+2024-07-31,6,NRG,Utilities,Utilities,FUND,2024-06-03,nrg energy
+2024-08-30,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-08-30,2,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-08-30,3,NRG,Utilities,Utilities,FUND,2024-06-03,nrg energy
+2024-08-30,4,GDDY,Information Technology,Information Technology,ADDITION,2024-06-24,GDDY
+2024-08-30,5,KKR,Financials,Financials,ADDITION,2024-06-24,KKR
+2024-08-30,6,HWM,Industrials,Industrials,FUND,2024-06-03,howmet aerospace
+2024-09-30,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-09-30,2,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-09-30,3,NRG,Utilities,Utilities,FUND,2024-06-03,nrg energy
+2024-09-30,4,CEG,Utilities,Utilities,FUND,2024-06-03,constellation energy
+2024-09-30,5,PLTR,Information Technology,Information Technology,ADDITION,2024-09-23,PLTR
+2024-09-30,6,FICO,Information Technology,Information Technology,FUND,2024-06-03,fair isaac
+2024-09-30,7,HWM,Industrials,Industrials,FUND,2024-06-03,howmet aerospace
+2024-10-31,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-10-31,2,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-10-31,3,PLTR,Information Technology,Information Technology,ADDITION,2024-09-23,PLTR
+2024-10-31,4,KKR,Financials,Financials,ADDITION,2024-06-24,KKR
+2024-10-31,5,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2024-06-03,royal caribbean
+2024-10-31,6,FICO,Information Technology,Information Technology,FUND,2024-06-03,fair isaac
+2024-11-29,1,VST,Utilities,Utilities,ADDITION,2024-05-08,VST
+2024-11-29,2,PLTR,Information Technology,Information Technology,ADDITION,2024-09-23,PLTR
+2024-11-29,3,NVDA,Information Technology,Information Technology,FUND,2024-06-03,nvidia
+2024-11-29,4,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2024-11-29,5,AXON,Industrials,Industrials,FUND,2024-06-03,axon enterprise
+2024-11-29,6,UAL,Industrials,Industrials,FUND,2024-06-03,united airlines
+2024-12-31,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2024-12-31,2,VST,Utilities,Utilities,FUND,2024-12-04,vistra corp
+2024-12-31,3,NVDA,Information Technology,Information Technology,FUND,2024-12-04,nvidia
+2024-12-31,4,UAL,Industrials,Industrials,FUND,2024-12-04,united airlines
+2024-12-31,5,AXON,Industrials,Industrials,FUND,2024-12-04,axon enterprise
+2024-12-31,6,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2025-01-31,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2025-01-31,2,VST,Utilities,Utilities,FUND,2024-12-04,vistra corp
+2025-01-31,3,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2025-01-31,4,AXON,Industrials,Industrials,FUND,2024-12-04,axon enterprise
+2025-01-31,5,UAL,Industrials,Industrials,FUND,2024-12-04,united airlines
+2025-01-31,6,CEG,Utilities,Utilities,FUND,2024-12-04,constellation energy
+2025-02-28,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2025-02-28,2,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2025-02-28,3,VST,Utilities,Utilities,FUND,2024-12-04,vistra corp
+2025-02-28,4,TRGP,Energy,Energy,FUND,2024-12-04,targa resources
+2025-02-28,5,UAL,Industrials,Industrials,FUND,2024-12-04,united airlines
+2025-02-28,6,HWM,Industrials,Industrials,FUND,2024-12-04,howmet aerospace
+2025-03-31,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2025-03-31,2,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2025-03-31,3,GEV,Industrials,Industrials,FUND,2024-12-04,ge vernova
+2025-03-31,4,HWM,Industrials,Industrials,FUND,2024-12-04,howmet aerospace
+2025-03-31,5,FOX,Communication Services,Communication Services,FUND,2024-12-04,fox corp
+2025-03-31,6,FOXA,Communication Services,Communication Services,FUND,2024-12-04,fox corp
+2025-04-30,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2025-04-30,2,GEV,Industrials,Industrials,FUND,2024-12-04,ge vernova
+2025-04-30,3,TPL,Energy,Energy,ADDITION,2024-11-26,TPL
+2025-04-30,4,HWM,Industrials,Industrials,FUND,2024-12-04,howmet aerospace
+2025-04-30,5,NFLX,Communication Services,Communication Services,FUND,2024-12-04,netflix
+2025-04-30,6,AXON,Industrials,Industrials,FUND,2024-12-04,axon enterprise
+2025-05-30,1,PLTR,Information Technology,Information Technology,FUND,2024-12-04,palantir technologies
+2025-05-30,2,GEV,Industrials,Industrials,FUND,2024-12-04,ge vernova
+2025-05-30,3,AXON,Industrials,Industrials,FUND,2024-12-04,axon enterprise
+2025-05-30,4,HWM,Industrials,Industrials,FUND,2024-12-04,howmet aerospace
+2025-05-30,5,NRG,Utilities,Utilities,FUND,2024-12-04,nrg energy
+2025-05-30,6,TSLA,Consumer Discretionary,Consumer Discretionary,FUND,2024-12-04,tesla
+2025-06-30,1,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-06-30,2,GEV,Industrials,Industrials,FUND,2025-06-02,ge vernova
+2025-06-30,3,AXON,Industrials,Industrials,FUND,2025-06-02,axon enterprise
+2025-06-30,4,HWM,Industrials,Industrials,FUND,2025-06-02,howmet aerospace
+2025-06-30,5,VST,Utilities,Utilities,FUND,2025-06-02,vistra corp
+2025-06-30,6,DASH,Consumer Discretionary,Consumer Discretionary,FUND,2025-06-02,doordash
+2025-07-31,1,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-07-31,2,GEV,Industrials,Industrials,FUND,2025-06-02,ge vernova
+2025-07-31,3,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2025-06-02,tapestry
+2025-07-31,4,VST,Utilities,Utilities,FUND,2025-06-02,vistra corp
+2025-07-31,5,AXON,Industrials,Industrials,FUND,2025-06-02,axon enterprise
+2025-07-31,6,NRG,Utilities,Utilities,FUND,2025-06-02,nrg energy
+2025-08-29,1,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-08-29,2,GEV,Industrials,Industrials,FUND,2025-06-02,ge vernova
+2025-08-29,3,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2025-06-02,tapestry
+2025-08-29,4,UAL,Industrials,Industrials,FUND,2025-06-02,united airlines
+2025-08-29,5,RCL,Consumer Discretionary,Consumer Discretionary,FUND,2025-06-02,royal caribbean
+2025-08-29,6,VST,Utilities,Utilities,FUND,2025-06-02,vistra corp
+2025-09-30,1,HOOD,Financials,Financials,ADDITION,2025-09-22,HOOD
+2025-09-30,2,APP,Communication Services,Information Technology,ADDITION,2025-09-22,APP
+2025-09-30,3,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-09-30,4,TPR,Consumer Discretionary,Consumer Discretionary,FUND,2025-06-02,tapestry
+2025-09-30,5,GEV,Industrials,Industrials,FUND,2025-06-02,ge vernova
+2025-09-30,6,WBD,Communication Services,Communication Services,FUND,2025-06-02,warner bros discovery
+2025-10-31,1,HOOD,Financials,Financials,ADDITION,2025-09-22,HOOD
+2025-10-31,2,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-10-31,3,APP,Communication Services,Information Technology,ADDITION,2025-09-22,APP
+2025-10-31,4,WDC,Information Technology,Information Technology,FUND,2025-06-02,western digital
+2025-10-31,5,WBD,Communication Services,Communication Services,FUND,2025-06-02,warner bros discovery
+2025-10-31,6,STX,Information Technology,Information Technology,FUND,2025-06-02,seagate
+2025-11-28,1,HOOD,Financials,Financials,ADDITION,2025-09-22,HOOD
+2025-11-28,2,WDC,Information Technology,Information Technology,FUND,2025-06-02,western digital
+2025-11-28,3,STX,Information Technology,Information Technology,FUND,2025-06-02,seagate
+2025-11-28,4,PLTR,Information Technology,Information Technology,FUND,2025-06-02,palantir technologies
+2025-11-28,5,AVGO,Information Technology,Information Technology,FUND,2025-06-02,broadcom
+2025-11-28,6,MU,Information Technology,Information Technology,FUND,2025-06-02,micron technology
+2025-11-28,7,WBD,Communication Services,Communication Services,FUND,2025-06-02,warner bros discovery
+2025-12-31,1,WDC,Information Technology,Information Technology,FUND,2025-12-05,western digital
+2025-12-31,2,MU,Information Technology,Information Technology,FUND,2025-12-05,micron technology
+2025-12-31,3,STX,Information Technology,Information Technology,FUND,2025-12-05,seagate
+2025-12-31,4,HOOD,Financials,Financials,ADDITION,2025-09-22,HOOD
+2025-12-31,5,NEM,Materials,Materials,FUND,2025-12-05,newmont
+2025-12-31,6,WBD,Communication Services,Communication Services,FUND,2025-12-05,warner bros discovery

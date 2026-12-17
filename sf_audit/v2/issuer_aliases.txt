@@ -1,0 +1,310 @@
+AAPL Apple Computer|Apple Inc
+ADM Archer Daniels|Archer Daniels Midland
+ADSK Autodesk
+AIG American International Group
+AIV Apartment Investment
+AKAM Akamai
+ALTR-201512 Altera
+ALXN Alexion
+AMD Advanced Micro Devices
+AMGN Amgen
+AMZN Amazon
+AN AutoNation
+ANDV-201809 Tesoro
+ANF Abercrombie
+APA Apache Corp|APA Corp
+APOL-201702 Apollo Group|Apollo Education
+ATI Allegheny Technologies
+AZO AutoZone
+BAC Bank of America
+BBWI Limited Brands|L Brands
+BIG Big Lots
+BIIB Biogen
+BKNG Priceline
+BLS-200612 BellSouth
+BR-200603 Burlington Resources
+BRCM-201601 Broadcom
+BRL-200812 Barr Pharmaceuticals
+BTUUQ-201704 Peabody Energy
+BUD-200811 Anheuser
+BXP Boston Properties
+CBRE CB Richard Ellis|CBRE
+CELG Celgene
+CEPH-201110 Cephalon
+CF CF Industries
+CIEN Ciena
+CLF Cleveland Cliffs|Cliffs Natural
+CMG Chipotle
+CMI Cummins
+CNX Consol Energy
+CRM Salesforce
+CTRA Cabot Oil|Coterra Energy
+CTSH Cognizant
+CTXS Citrix
+DF Dean Foods
+DHI D R Horton|DR Horton
+DLTR Dollar Tree
+DTV-201507 DirecTV
+DYN-201804 Dynegy
+EOG EOG Resources
+EOP-200702 Equity Office
+EP-201205 El Paso
+ESRX-201812 Express Scripts
+ETFC E Trade|ETrade
+EXPE Expedia
+F Ford Motor
+FAST Fastenal
+FCX Freeport
+FDO-201507 Family Dollar
+FFIV F5 Networks
+FHN First Horizon
+FITB Fifth Third
+FLR Fluor
+GAP Gap Inc
+GILD Gilead
+GIS General Mills
+GLW Corning Inc
+GME GameStop
+GNW Genworth
+GR-201207 Goodrich Corp
+GT Goodyear
+HES Amerada Hess|Hess Corp
+HIG Hartford Financial
+HPC-200811 Hercules Inc
+HRB H R Block|HR Block|Block Inc H R|Block H R
+HUM Humana
+ISRG Intuitive Surgical
+J Jacobs Engineering
+JNPR Juniper Networks
+KBH KB Home
+KMG-200608 Kerr McGee
+LEN Lennar
+LO-201506 Lorillard
+LSI-201405 LSI Logic|LSI Corp
+LXK-201611 Lexmark
+LYB LyondellBasell
+M Macy s Inc|Federated Department
+MA MasterCard
+MAT Mattel
+MEDI-200706 MedImmune
+MEE-201106 Massey Energy
+MFE-201102 McAfee
+MHS-201203 Medco Health|MedcoHealth
+MNST Hansen Natural|Monster Beverage
+MON-201806 Monsanto
+MU Micron Technology
+MWW-201610 Monster Worldwide
+NFLX Netflix
+NOV National Oilwell|National Oil Well
+NSM-201109 National Semiconductor
+NUE Nucor
+NVDA Nvidia
+ODP Office Depot
+OKE Oneok
+OMX-201311 OfficeMax
+ORLY O Reilly
+PBCT People s United|Peoples United
+PCAR Paccar
+PCP-201601 Precision Castparts
+PD-200703 Phelps Dodge
+PHM Pulte|PulteGroup
+PLD-201106 ProLogis
+PXD Pioneer Natural
+Q-201103 Qwest
+RHT Red Hat
+RL Polo Ralph|Ralph Lauren
+ROH-200904 Rohm
+ROK Rockwell Automation
+ROST Ross Stores
+RRC Range Resources
+RSHCQ-201510 RadioShack
+S-202004 Sprint
+SGP-200911 Schering Plough
+SHLD-201810 Sears Holdings
+SHW Sherwin
+SJM J M Smucker|Smucker
+SNDK-201605 SanDisk
+STX Seagate
+SUN-201210 Sunoco
+SUNEQ-201712 MEMC Electronic
+SWN Southwestern Energy
+TEX Terex
+TGNA Gannett
+THC Tenet Healthcare
+TIE-201301 Titanium Metals
+TJX TJX
+TLAB-201312 Tellabs
+TMUS MetroPCS
+TXU-200710 TXU
+UST-200901 UST Inc
+VAR Varian Medical
+VFC VF Corp|V F Corp
+VIAV JDS Uniphase|JDSU
+VLO Valero
+WDC Western Digital
+WFM-201708 Whole Foods
+WHR Whirlpool
+WMT Wal Mart|Walmart
+WYE-200910 Wyeth
+WYND Wyndham
+WYNN Wynn
+X United States Steel|U S Steel
+XL-201809 XL Capital|XL Group
+AMT American Tower
+CVC-201606 Cablevision
+ABMD Abiomed
+AGN-201503 Allergan
+AGN Actavis|Watson Pharmaceuticals
+ATVI Activision
+EA Electronic Arts
+TGT Target Corp
+PYPL PayPal
+GPN Global Payments
+CMA Comerica
+FMC FMC Corp
+XRX Xerox
+PBI Pitney Bowes
+TWTR Twitter
+CMCSA Comcast
+TRIP TripAdvisor
+SE-201702 Spectra Energy
+ETSY Etsy
+FSLR First Solar
+SBNY Signature Bank
+SIVB SVB Financial
+FRX-201406 Forest Laboratories
+SBUX Starbucks
+LUV Southwest Airlines
+MSCI MSCI Inc
+RAI-201707 Reynolds American
+IPGP IPG Photonics
+KSS Kohl
+XEC Cimarex
+TSS Total System Services
+GMCR-201603 Green Mountain|Keurig
+TE-201606 TECO Energy
+HSP-201509 Hospira
+HAR-201703 Harman International
+SBAC SBA Communications
+HWM Alcoa|Arconic|Howmet Aerospace
+DLR Digital Realty
+EQIX Equinix
+BBY Best Buy
+AVGO Broadcom
+NEM Newmont
+EW Edwards Lifesciences
+NOW ServiceNow
+LRCX Lam Research
+KLAC KLA
+ALB Albemarle
+HRL Hormel
+CAH Cardinal Health
+HCA HCA Healthcare|HCA Holdings
+TSLA Tesla
+MNK Mallinckrodt
+DVN Devon Energy
+ULTA Ulta
+XLNX Xilinx
+AKS AK Steel
+ALGN Align Technology
+BA Boeing
+BALL Ball Corp
+CDNS Cadence Design
+CHD Church Dwight
+CHK Chesapeake Energy
+COP ConocoPhillips
+CPRT Copart
+DAL Delta Air Lines
+DINO HollyFrontier
+DXC DXC Technology
+EQT EQT Corp
+FTNT Fortinet
+GEN Symantec|NortonLifeLock
+KEYS Keysight
+LDOS Leidos
+MCK McKesson
+MKC McCormick
+MKTX MarketAxess
+MPC Marathon Petroleum
+MRO Marathon Oil
+NKTR Nektar
+ON ON Semiconductor
+OXY Occidental
+PAYC Paycom
+QCOM Qualcomm
+QRVO Qorvo
+REGN Regeneron
+RMD ResMed
+SKYD ViacomCBS
+SLB Schlumberger
+SWKS Skyworks
+TDG TransDigm
+TIF Tiffany
+UAA Under Armour
+VRSN VeriSign
+XOM Exxon Mobil|ExxonMobil
+HCBK-201510 Hudson City
+STZ Constellation Brands
+META Meta Platforms|Facebook
+KR Kroger
+VRTX Vertex Pharmaceuticals
+CI Cigna
+VMC Vulcan Materials
+TSN Tyson Foods
+AWK American Water Works
+NI NiSource
+AMAT Applied Materials
+HPE Hewlett Packard Enterprise
+URI United Rentals
+CSX CSX Corp
+IDXX IDEXX Laboratories
+NRG NRG Energy
+ABBV AbbVie
+GWW Grainger|W W Grainger
+NTAP NetApp|Network Appliance
+AAP Advance Auto Parts
+UA Under Armour
+LLY Eli Lilly|Lilly Eli
+DXCM DexCom
+ODFL Old Dominion Freight
+WST West Pharmaceutical
+PENN Penn National Gaming|PENN Entertainment
+CZR Caesars Entertainment
+GNRC Generac Holdings
+IVZ Invesco Ltd
+TPR Tapestry
+MRNA Moderna
+FANG Diamondback Energy
+MOS Mosaic Co|Mosaic Company
+HAL Halliburton
+CVX Chevron
+ENPH Enphase Energy
+STLD Steel Dynamics
+CEG Constellation Energy
+LW Lamb Weston
+LVS Las Vegas Sands
+GE General Electric|GE Aerospace
+AXON Axon Enterprise
+RCL Royal Caribbean
+CCL Carnival Corp
+ADBE Adobe
+BLDR Builders FirstSource
+UBER Uber Technologies
+PANW Palo Alto Networks
+SMCI Super Micro Computer
+VST Vistra Corp
+DECK Deckers Outdoor
+CRWD CrowdStrike
+ANET Arista Networks
+KKR KKR
+GDDY GoDaddy
+PLTR Palantir Technologies
+FICO Fair Isaac
+TPL Texas Pacific Land
+UAL United Airlines|United Continental
+TRGP Targa Resources
+GEV GE Vernova
+FOX Fox Corp
+FOXA Fox Corp
+DASH DoorDash
+WBD Warner Bros Discovery

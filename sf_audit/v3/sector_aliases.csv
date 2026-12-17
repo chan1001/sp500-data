@@ -1,0 +1,1326 @@
+key,ticker,mapping_basis,first_period,last_period
+3m,MMM,alias,2002-09-30,2026-09-30
+a o smith,AOS,alias,2020-09-30,2026-09-30
+abbott laboratories,ABT,alias,2000-09-30,2026-09-30
+abbvie,ABBV,alias,2013-03-31,2026-09-30
+abercrombie and fitch co class a,ANF,repeated_value_review,2007-03-31,2013-09-30
+abiomed,ABMD,alias,2018-06-30,2022-09-30
+accenture plc class a,ACN,repeated_value_review,2011-09-30,2026-09-30
+ace,CB,repeated_value_review,2002-03-31,2015-09-30
+actavis,AGN,alias,2013-03-31,2015-03-31
+activision blizzard,ATVI,alias,2015-09-30,2023-09-30
+acuity brands,AYI,alias,2016-06-30,2018-03-31
+adaptec,SXCL-201702,alias,2000-09-30,2001-03-31
+adc telecommunications,ADCT-201012,alias,2000-09-30,2007-03-31
+adobe,ADBE,alias,2018-12-31,2026-09-30
+adobe systems,ADBE,alias,2000-09-30,2018-09-30
+adolph coors co class b,TAP,repeated_value_review,2000-09-30,2004-12-31
+adt,ADT-201604,alias,2012-12-31,2016-03-31
+advance auto parts,AAP,alias,2015-09-30,2023-03-31
+advanced micro devices,AMD,alias,2000-09-30,2026-09-30
+aes,AES,alias,2000-09-30,2026-09-30
+aetna,AET-201811,alias,2000-09-30,2018-09-30
+affiliated computer services,ACS-201002,alias,2004-09-30,2005-06-30
+affiliated computer services inc class a,ACS-201002,alias,2005-09-30,2009-12-31
+affiliated managers,AMG,alias,2014-06-30,2019-09-30
+aflac,AFL,alias,2000-09-30,2026-09-30
+agilent technologies,A,alias,2000-09-30,2026-09-30
+agl resources,GAS-201606,alias,2011-12-31,2016-06-30
+air products and chemicals,APD,alias,2000-09-30,2026-09-30
+airbnb inc class a,ABNB,repeated_value_review,2023-09-30,2026-09-30
+airgas,ARG-201605,alias,2009-09-30,2016-03-31
+ak steel,AKS,alias,2008-06-30,2011-09-30
+akamai technologies,AKAM,alias,2007-09-30,2026-09-30
+alaska air,ALK,alias,2016-06-30,2023-09-30
+albemarle,ALB,alias,2016-06-30,2026-09-30
+alberto culver co class b,ACV-201105,alias,2000-09-30,2006-09-30
+albertson s,ABS-200606,alias,2000-09-30,2006-03-31
+alcan,AL-200711,alias,2002-03-31,2002-03-31
+alcan aluminum,AL-200711,alias,2000-09-30,2001-09-30
+alcoa,HWM,alias,2000-09-30,2016-09-30
+alexandria real estate equities,ARE,alias,2017-03-31,2026-09-30
+alexion pharmaceuticals,ALXN,alias,2012-06-30,2021-03-31
+align technology,ALGN,alias,2017-06-30,2026-09-30
+allegheny energy,AYE-201102,alias,2001-03-31,2010-12-31
+allegheny technologies,ATI,alias,2000-09-30,2015-06-30
+allegion,ALLE,alias,2013-12-31,2026-09-30
+allergan,AGN,dated_key,2015-06-30,2020-03-31
+allergan,AGN-201503,dated_key,2002-03-31,2014-12-31
+allergan pharmaceuticals,AGN-201503,alias,2000-09-30,2001-09-30
+alliance data systems,BFH,repeated_value_review,2013-12-31,2020-03-31
+alliant energy,LNT,alias,2016-06-30,2026-09-30
+allied waste industries,AW-200812,alias,2000-09-30,2008-09-30
+allstate,ALL,alias,2000-09-30,2026-09-30
+alltel,AT-200711,alias,2000-09-30,2007-09-30
+alpha natural resources,ANRZQ-201607,repeated_value_review,2011-06-30,2012-09-30
+alphabet inc class a,GOOGL,alias,2015-09-30,2026-09-30
+alphabet inc class c,GOOG,alias,2015-09-30,2026-09-30
+altera,ALTR-201512,alias,2000-09-30,2015-09-30
+altria,MO,alias,2003-03-31,2026-09-30
+alza corp class a,AZA-A-200106,repeated_value_review,2000-09-30,2001-03-31
+amazon com,AMZN,alias,2005-12-31,2026-09-30
+ambac financial,ABKFQ-201304,alias,2001-03-31,2008-03-31
+amcor,AMCR,alias,2019-09-30,2026-09-30
+amentum,AMTM,alias,2024-09-30,2024-09-30
+amerada hess,HES,alias,2000-09-30,2006-03-31
+ameren,AEE,alias,2000-09-30,2026-09-30
+america online,TWX-201806,reviewed_key,2000-09-30,2000-09-30
+american airlines,AAL,alias,2015-03-31,2024-03-31
+american capital,ACAS-201701,repeated_value_review,2008-09-30,2008-12-31
+american capital strategies,ACAS-201701,repeated_value_review,2007-09-30,2008-06-30
+american electric power,AEP,alias,2000-09-30,2026-09-30
+american express,AXP,alias,2000-09-30,2026-09-30
+american general,AGC-200108,alias,2000-09-30,2001-03-31
+american greetings corp class a,AM-201308,alias,2000-09-30,2004-03-31
+american home products,WYE-200910,alias,2000-09-30,2001-09-30
+american international,AIG,alias,2000-09-30,2026-09-30
+american power conversion,APCC-200702,alias,2000-09-30,2006-12-31
+american standard,TT-200806,alias,2002-09-30,2007-09-30
+american tower,AMT,alias,2012-03-31,2026-09-30
+american tower corp class a,AMT,repeated_value_review,2007-12-31,2011-12-31
+american water works,AWK,alias,2016-03-31,2026-09-30
+ameriprise financial,AMP,alias,2005-12-31,2026-09-30
+amerisourcebergen,COR,repeated_value_review,2001-09-30,2023-03-31
+amerisourcebergen corp class a,COR,reviewed_key,2016-03-31,2016-03-31
+ametek,AME,alias,2013-09-30,2026-09-30
+amgen,AMGN,alias,2000-09-30,2026-09-30
+amphenol corp class a,APH,repeated_value_review,2008-09-30,2026-09-30
+amr,AAMRQ-201312,alias,2000-09-30,2002-09-30
+amsouth bancorp,ASO-200611,alias,2000-09-30,2006-09-30
+anadarko petroleum,APC-201908,alias,2000-09-30,2019-03-31
+analog devices,ADI,alias,2000-09-30,2026-09-30
+andeavor,ANDV-201809,alias,2017-09-30,2018-09-30
+andrew,ANDW-200712,alias,2000-09-30,2006-06-30
+anheuser busch,BUD-200811,alias,2000-09-30,2008-06-30
+anheuser busch inbev,BUD-200811,alias,2008-09-30,2008-09-30
+ansys,ANSS,alias,2017-06-30,2025-03-31
+anthem,ELV,repeated_value_review,2002-09-30,2022-03-31
+ao smith,AOS,repeated_value_review,2017-09-30,2020-03-31
+aol time warner,TWX-201806,repeated_value_review,2001-03-31,2003-09-30
+aon,AON,alias,2000-09-30,2020-03-31
+aon plc class a,AON,repeated_value_review,2020-09-30,2026-09-30
+apa,APA,alias,2021-03-31,2026-09-30
+apache,APA,alias,2000-09-30,2020-09-30
+apartment investment and management co class a,AIV,repeated_value_review,2003-03-31,2020-09-30
+apartment investment and management co reit class a,AIV,reviewed_key,2015-12-31,2015-12-31
+apollo global management,APO,alias,2025-03-31,2026-09-30
+apollo group inc class a,APOL-201702,repeated_value_review,2002-09-30,2013-03-31
+apple,AAPL,alias,2007-03-31,2026-09-30
+apple computer,AAPL,alias,2000-09-30,2006-12-31
+applera,ABI-200811,alias,2001-03-31,2001-09-30
+applera corp applied biosystems,ABI-200811,alias,2002-03-31,2008-09-30
+applied materials,AMAT,alias,2000-09-30,2026-09-30
+applied micro circuits,AMCC-201701,repeated_value_review,2001-03-31,2006-03-31
+applovin corp class a,APP,repeated_value_review,2025-09-30,2026-09-30
+aptiv,APTV,alias,2017-12-31,2026-09-30
+arch capital,ACGL,alias,2023-03-31,2026-09-30
+archer daniels midland,ADM,alias,2000-09-30,2026-09-30
+archstone smith trust,ASN-200710,alias,2004-12-31,2007-09-30
+arconic,HWM,alias,2016-12-31,2019-09-30
+ares management corp class a,ARES,repeated_value_review,2026-03-31,2026-09-30
+arista networks,ANET,alias,2018-09-30,2026-09-30
+armstrong,ACKH-200211,alias,2000-09-30,2000-09-30
+arthur j gallagher and,AJG,alias,2016-06-30,2026-09-30
+ashland,ASH,repeated_value_review,2000-09-30,2008-09-30
+associates first capital corp class a,AFS-A-200011,alias,2000-09-30,2000-09-30
+assurant,AIZ,alias,2007-06-30,2026-09-30
+at and t,T,dated_key,2005-12-31,2026-09-30
+at and t,T-200511,dated_key,2000-09-30,2005-09-30
+at and t wireless services,AWE-200410,repeated_value_review,2001-09-30,2004-09-30
+atmos energy,ATO,alias,2019-03-31,2026-09-30
+autodesk,ADSK,alias,2000-09-30,2026-09-30
+automatic data processing,ADP,alias,2000-09-30,2026-09-30
+autonation,AN,alias,2003-03-31,2017-06-30
+autozone,AZO,alias,2000-09-30,2026-09-30
+avago technologies,AVGO,alias,2014-06-30,2015-12-31
+avalonbay communities,AVB,alias,2007-03-31,2026-03-31
+avaya,AV-200710,alias,2001-03-31,2007-09-30
+avery dennison,AVY,alias,2000-09-30,2026-09-30
+avon products,AVP,alias,2000-09-30,2014-12-31
+axon enterprise,AXON,alias,2023-09-30,2026-09-30
+b f goodrich,GR-201207,alias,2000-09-30,2001-09-30
+baker hughes,BKR,alias,2000-09-30,2026-09-30
+baker hughes a ge,BKR,repeated_value_review,2017-09-30,2019-09-30
+ball,BALL,alias,2000-09-30,2026-09-30
+banc one,ONE-200406,alias,2000-09-30,2001-09-30
+bank of america,BAC,alias,2000-09-30,2026-09-30
+bank of new york,BNY,repeated_value_review,2000-09-30,2007-06-30
+bank of new york mellon,BNY,repeated_value_review,2007-09-30,2026-09-30
+bank one,ONE-200406,alias,2002-03-31,2004-03-31
+barr pharmaceuticals,BRL-200812,alias,2006-03-31,2008-09-30
+barrick gold,ABX-201812,alias,2000-09-30,2002-03-31
+bath and body works,BBWI,alias,2021-09-30,2024-03-31
+bausch and lomb,BOL-200710,repeated_value_review,2000-09-30,2007-09-30
+baxalta,BXLT-201606,alias,2015-09-30,2016-03-31
+baxter international,BAX,alias,2000-09-30,2026-09-30
+bb and t,TFC,repeated_value_review,2000-09-30,2019-09-30
+beam,BEAM-201404,alias,2011-12-31,2014-03-31
+bear steams,BSC-200805,alias,2005-06-30,2005-06-30
+bear stearns,BSC-200805,alias,2000-09-30,2008-03-31
+becton dickinson and,BDX,repeated_value_review,2000-09-30,2026-09-30
+bed bath and beyond,BBBY-202305,alias,2000-09-30,2017-06-30
+bellsouth,BLS-200612,alias,2000-09-30,2006-12-31
+bemis,BMS,alias,2000-09-30,2014-09-30
+berkshire hathaway inc class b,BRK-B,repeated_value_review,2010-03-31,2026-09-30
+best buy,BBY,alias,2000-09-30,2026-09-30
+bestfoods,BFO-200010,alias,2000-09-30,2000-09-30
+bethlehem steel,BHMSQ-200401,alias,2000-09-30,2000-09-30
+big lots,BIG,alias,2001-09-30,2012-12-31
+bio rad laboratories inc class a,BIO,repeated_value_review,2020-09-30,2024-03-31
+bio techne,TECH,alias,2021-09-30,2026-09-30
+biogen,BGEN-200311,dated_key,2000-09-30,2003-09-30
+biogen,BIIB,dated_key,2004-03-31,2026-09-30
+biogen idec,BIIB,alias,2004-09-30,2015-09-30
+biomet,BMET-200709,alias,2000-09-30,2007-06-30
+bj services,BJS-201004,alias,2002-09-30,2010-03-31
+black and decker,BDK-201003,alias,2000-09-30,2009-12-31
+blackrock,BLK,alias,2011-06-30,2026-09-30
+blackstone,BX,alias,2023-09-30,2026-09-30
+block,XYZ,alias,2025-09-30,2026-09-30
+block h and r,HRB,alias,2004-09-30,2007-06-30
+bloom energy corp class a,BE,reviewed_key,2026-09-30,2026-09-30
+bmc software,BMC-201309,alias,2000-09-30,2013-06-30
+boeing,BA,alias,2000-09-30,2026-09-30
+boise cascade,OMX-201311,alias,2000-09-30,2004-09-30
+booking,BKNG,alias,2018-03-31,2026-09-30
+borgwarner,BWA,alias,2011-12-31,2024-09-30
+boston properties,BXP,alias,2006-03-31,2024-03-31
+boston scientific,BSX,alias,2000-09-30,2026-09-30
+briggs and stratton,BGG,repeated_value_review,2000-09-30,2001-03-31
+brighthouse financial,BHF,alias,2017-09-30,2019-03-31
+bristol myers squibb,BMY,alias,2000-09-30,2026-09-30
+broadcom,AVGO,dated_key,2016-03-31,2026-09-30
+broadcom,BRCM-201601,dated_key,2002-09-30,2005-06-30
+broadcom corp class a,BRCM-201601,repeated_value_review,2000-09-30,2015-12-31
+broadridge financial solutions,BR,alias,2018-06-30,2026-09-30
+brown and brown,BRO,alias,2021-09-30,2026-09-30
+brown forman corp class b,BF-B,repeated_value_review,2000-09-30,2026-09-30
+brunswick,BC,repeated_value_review,2000-09-30,2008-03-31
+builders firstsource,BLDR,alias,2024-03-31,2026-03-31
+bunge,BG,alias,2023-03-31,2023-09-30
+bunge global,BG,alias,2024-03-31,2026-09-30
+burlington northern santa fe,BNI-201002,alias,2000-09-30,2009-12-31
+burlington resources,BR-200603,alias,2000-09-30,2006-03-31
+bxp,BXP,alias,2024-09-30,2026-09-30
+c h robinson worldwide,CHRW,alias,2007-09-30,2023-03-31
+c r bard,BCR-201712,alias,2000-09-30,2017-09-30
+ca,CA-201811,alias,2006-03-31,2018-09-30
+cabletron systems,ETS-200603,alias,2000-09-30,2001-03-31
+cablevision systems,CVC-201606,alias,2010-12-31,2014-09-30
+cablevision systems corp class a,CVC-201606,repeated_value_review,2014-12-31,2016-03-31
+cabot oil and gas,CTRA,repeated_value_review,2008-06-30,2021-09-30
+cadence design systems,CDNS,alias,2017-09-30,2026-09-30
+caesars entertainment,CZR,alias,2021-03-31,2025-03-31
+calpine,CPNLQ-200802,alias,2001-03-31,2005-09-30
+camden property trust,CPT,alias,2022-09-30,2026-09-30
+cameron international,CAM-201604,alias,2008-03-31,2016-03-31
+campbell s,CPB,alias,2025-03-31,2026-03-31
+campbell soup,CPB,alias,2000-09-30,2024-09-30
+capital one financial,COF,alias,2000-09-30,2026-09-30
+capri,CPRI,repeated_value_review,2019-03-31,2020-03-31
+cardinal health,CAH,alias,2000-09-30,2026-09-30
+carefusion,CFN-201503,alias,2009-09-30,2014-12-31
+caremark rx,CMX-200703,alias,2004-03-31,2006-12-31
+carmax,KMX,alias,2010-06-30,2025-09-30
+carnival,CCL,alias,2000-09-30,2026-09-30
+carrier global,CARR,alias,2020-09-30,2026-09-30
+carvana,CVNA,reviewed_key,2026-03-31,2026-09-30
+casey s general stores,CASY,reviewed_key,2026-09-30,2026-09-30
+catalent,CTLT,alias,2020-09-30,2024-09-30
+caterpillar,CAT,alias,2000-09-30,2026-09-30
+cb richard ellis group inc class a,CBRE,repeated_value_review,2006-12-31,2011-06-30
+cboe,CBOE,alias,2017-03-31,2017-09-30
+cboe global markets,CBOE,alias,2017-12-31,2026-09-30
+cbre,CBRE,alias,2011-09-30,2015-09-30
+cbre group inc class a,CBRE,repeated_value_review,2015-12-31,2026-09-30
+cbs,SKYD,repeated_value_review,2006-03-31,2007-06-30
+cbs corp class b,SKYD,repeated_value_review,2007-09-30,2019-09-30
+cdw,CDW,alias,2019-09-30,2026-09-30
+celanese,CE,alias,2019-09-30,2024-09-30
+celanese corp series a,CE,repeated_value_review,2018-12-31,2019-03-31
+celgene,CELG,alias,2006-12-31,2019-09-30
+cencora,COR,alias,2023-09-30,2026-09-30
+cendant,CAR,repeated_value_review,2000-09-30,2006-06-30
+centene,CNC,alias,2016-03-31,2026-09-30
+centerpoint energy,CNP,alias,2003-03-31,2026-09-30
+centex,CTX-200908,alias,2000-09-30,2009-06-30
+centurylink,LUMN,repeated_value_review,2010-09-30,2020-09-30
+centurytel,LUMN,repeated_value_review,2000-09-30,2010-06-30
+cephalon,CEPH-201110,alias,2008-12-31,2011-09-30
+ceridian,CEN-200711,alias,2000-09-30,2000-09-30
+ceridian hcm,DAY,repeated_value_review,2021-09-30,2023-09-30
+cerner,CERN,alias,2010-06-30,2022-03-31
+cf industries,CF,alias,2008-09-30,2026-09-30
+ch robinson worldwide,CHRW,repeated_value_review,2007-03-31,2026-09-30
+charles river laboratories international,CRL,repeated_value_review,2021-09-30,2026-09-30
+charles schwab,SCHW,alias,2002-03-31,2026-09-30
+charter communications inc class a,CHTR,repeated_value_review,2016-09-30,2026-09-30
+charter one financial,CF-200408,alias,2000-09-30,2004-03-31
+chase manhattan,JPM,reviewed_key,2000-09-30,2000-09-30
+chesapeake energy,CHK,alias,2006-03-31,2017-12-31
+chevron,CVX,alias,2000-09-30,2026-09-30
+chevrontexaco,CVX,repeated_value_review,2002-03-31,2005-09-30
+chicago mercantile exchange,CME,repeated_value_review,2006-09-30,2007-06-30
+chipotle mexican grill,CMG,alias,2011-06-30,2026-09-30
+chiron,CHIR-200604,alias,2001-03-31,2006-03-31
+chubb,CB,dated_key,2016-03-31,2026-09-30
+chubb,CB-201601,dated_key,2000-09-30,2015-12-31
+chubb ltd,CB,reviewed_key,2015-12-31,2015-12-31
+church and dwight,CHD,alias,2015-12-31,2026-09-30
+ciena,CIEN,alias,2001-09-30,2026-09-30
+cigna,CI,alias,2000-09-30,2026-09-30
+cimarex energy,XEC,alias,2014-06-30,2019-09-30
+cincinnati financial,CINF,alias,2000-09-30,2026-09-30
+cinergy,CIN-200603,alias,2000-09-30,2006-03-31
+cintas,CTAS,alias,2001-03-31,2026-09-30
+circuit city stores,CCTYQ-201009,alias,2000-09-30,2007-12-31
+circuit city stores circuit city,CCTYQ-201009,alias,2002-03-31,2004-03-31
+cisco systems,CSCO,alias,2000-09-30,2026-09-30
+cit,CITGQ-200912,alias,2004-12-31,2009-06-30
+cit group inc the class a,CIT-A-200106,alias,2000-09-30,2001-03-31
+citigroup,C,alias,2000-09-30,2026-09-30
+citizens communications,FTR,repeated_value_review,2001-03-31,2008-06-30
+citizens financial,CFG,alias,2016-03-31,2026-09-30
+citrix systems,CTXS,alias,2000-09-30,2022-09-30
+clear channel communications,CCU-200807,alias,2000-09-30,2008-06-30
+cliffs natural resources,CLF,alias,2009-12-31,2014-03-31
+clorox,CLX,alias,2000-09-30,2026-09-30
+cme,CME,alias,2007-09-30,2026-09-30
+cms energy,CMS,alias,2000-09-30,2026-09-30
+coach,TPR,repeated_value_review,2004-09-30,2017-09-30
+coastal,CGP-200101,alias,2000-09-30,2000-09-30
+coca cola,KO,alias,2000-09-30,2026-09-30
+coca cola enterprises,CCE,alias,2000-09-30,2016-03-31
+cognizant technology solutions,CTSH,alias,2006-12-31,2007-06-30
+cognizant technology solutions corp class a,CTSH,repeated_value_review,2007-09-30,2026-09-30
+coherent,COHR,repeated_value_review,2026-03-31,2026-09-30
+coinbase global inc class a,COIN,repeated_value_review,2025-09-30,2026-09-30
+colgate palmolive,CL,alias,2000-09-30,2026-09-30
+columbia energy,CG-200011,alias,2000-09-30,2000-09-30
+columbia pipeline,CPGX-201606,alias,2015-09-30,2016-06-30
+comcast corp class a,CMCSA,dated_key,2004-09-30,2026-09-30
+comcast corp class a,CMCSK-201512,dated_key,2000-09-30,2002-09-30
+comcast corp special class a,CMCSK-201512,reviewed_key,2015-09-30,2015-09-30
+comcast corporation class a,CMCSA,reviewed_key,2003-03-31,2004-03-31
+comerica,CMA,alias,2000-09-30,2024-03-31
+comfort systems usa,FIX,repeated_value_review,2026-03-31,2026-09-30
+commerce bancorp,CBH-200803,alias,2006-06-30,2007-12-31
+compaq computer,CPQ-200205,alias,2000-09-30,2002-03-31
+compass bancshares,CBSS-200709,alias,2004-12-31,2007-06-30
+computer associates international,CA-201811,repeated_value_review,2000-09-30,2005-12-31
+computer sciences,DXC,repeated_value_review,2000-09-30,2015-09-30
+compuware,CPWR-201412,repeated_value_review,2000-09-30,2011-09-30
+comverse technology,CMVT-201302,alias,2000-09-30,2012-09-30
+conagra,CAG,repeated_value_review,2000-09-30,2001-09-30
+conagra brands,CAG,alias,2016-12-31,2026-03-31
+conagra foods,CAG,alias,2002-03-31,2016-09-30
+concho resources,CXO,alias,2016-03-31,2020-09-30
+concord efs,CE-200402,alias,2001-03-31,2003-09-30
+conexant systems,CNXT-201104,alias,2000-09-30,2002-03-31
+conoco,COC-B-200208,alias,2002-03-31,2002-03-31
+conoco inc class b,COC-B-200208,alias,2000-09-30,2001-09-30
+conoco phillips,COP,repeated_value_review,2002-09-30,2005-03-31
+conocophillips,COP,alias,2004-09-30,2026-09-30
+conseco,CNC-200208,alias,2000-09-30,2002-03-31
+consol energy,CNX,alias,2006-06-30,2015-12-31
+consolidated edison,ED,alias,2000-09-30,2026-09-30
+consolidated stores,BIG,repeated_value_review,2000-09-30,2001-03-31
+constellation brands inc class a,STZ,repeated_value_review,2005-09-30,2026-09-30
+constellation energy,CEG,dated_key,2022-03-31,2026-09-30
+constellation energy,CEG-201203,dated_key,2000-09-30,2011-12-31
+convergys,CVG,repeated_value_review,2000-09-30,2009-09-30
+cooper,COO,alias,2016-09-30,2026-09-30
+cooper industries,CBE-201211,alias,2000-09-30,2012-09-30
+cooper industries ltd cl a,CBE-201211,alias,2002-09-30,2002-09-30
+cooper industries ltd class a,CBE-201211,alias,2003-03-31,2009-06-30
+cooper tire and rubber,CTB,repeated_value_review,2000-09-30,2006-06-30
+copart,CPRT,alias,2018-06-30,2026-09-30
+corning,GLW,alias,2000-09-30,2026-09-30
+corpay,CPAY,alias,2024-03-31,2026-09-30
+corteva,CTVA,alias,2019-09-30,2026-09-30
+costar,CSGP,alias,2022-09-30,2026-09-30
+costco wholesale,COST,alias,2000-09-30,2026-09-30
+coterra energy,CTRA,alias,2022-03-31,2026-03-31
+coty inc class a,COTY,repeated_value_review,2016-12-31,2020-03-31
+countrywide credit industries,CFC-200806,alias,2000-09-30,2002-09-30
+countrywide financial,CFC-200806,alias,2003-03-31,2008-06-30
+coventry health care,CVH-201305,alias,2005-09-30,2013-03-31
+covidien,COV-201501,alias,2007-06-30,2014-12-31
+cp and l energy,PGN-201207,reviewed_key,2000-09-30,2000-09-30
+crane,CR-202304,alias,2000-09-30,2004-09-30
+crh,CRH,repeated_value_review,2026-03-31,2026-09-30
+crowdstrike holdings inc class a,CRWD,repeated_value_review,2024-09-30,2026-09-30
+crown castle,CCI,alias,2022-09-30,2026-09-30
+crown castle international,CCI,alias,2012-03-31,2022-03-31
+crown cork and seal,CCK,reviewed_key,2000-09-30,2000-09-30
+csra,CSRA-201804,alias,2015-12-31,2018-03-31
+csx,CSX,alias,2000-09-30,2026-09-30
+cummins,CMI,alias,2002-03-31,2026-09-30
+cummins engine,CMI,repeated_value_review,2000-09-30,2001-09-30
+cvs,CVS,repeated_value_review,2000-09-30,2006-12-31
+cvs caremark,CVS,alias,2007-03-31,2014-06-30
+cvs health,CVS,alias,2014-09-30,2026-09-30
+d r horton,DHI,alias,2005-09-30,2022-09-30
+dana,DCNAQ-200801,alias,2000-09-30,2005-12-31
+danaher,DHR,alias,2000-09-30,2026-09-30
+darden restaurants,DRI,alias,2000-09-30,2026-09-30
+datadog inc class a,DDOG,repeated_value_review,2025-09-30,2026-09-30
+davita,DVA,alias,2008-09-30,2026-09-30
+davita healthcare,DVA,repeated_value_review,2015-12-31,2016-06-30
+dayforce,DAY,alias,2024-03-31,2025-09-30
+dean foods,DF,alias,2006-03-31,2013-03-31
+deckers outdoor,DECK,alias,2024-03-31,2026-09-30
+deere and,DE,alias,2000-09-30,2026-09-30
+dell,DELL-201310,alias,2003-09-30,2013-09-30
+dell computer,DELL-201310,repeated_value_review,2000-09-30,2003-03-31
+dell technologies inc class c,DELL,repeated_value_review,2024-09-30,2026-09-30
+delphi,DPHIQ-200910,alias,2002-03-31,2005-09-30
+delphi automotive,APTV,repeated_value_review,2012-12-31,2017-09-30
+delphi automotive systems,DPHIQ-200910,alias,2000-09-30,2001-09-30
+delta air lines,DAL,dated_key,2013-09-30,2026-09-30
+delta air lines,DALRQ-200704,dated_key,2000-09-30,2005-06-30
+deluxe,DLX,repeated_value_review,2000-09-30,2004-09-30
+denbury resources,DNR,alias,2009-06-30,2014-12-31
+dentsply international,XRAY,alias,2008-12-31,2015-12-31
+dentsply sirona,XRAY,alias,2016-03-31,2024-03-31
+developers diversified realty,DDR,repeated_value_review,2007-03-31,2008-12-31
+devon energy,DVN,alias,2000-09-30,2026-09-30
+devry,ATGE,repeated_value_review,2009-06-30,2012-06-30
+dexcom,DXCM,alias,2020-09-30,2026-09-30
+diamond offshore drilling,DO,alias,2009-03-31,2016-06-30
+diamondback energy,FANG,alias,2018-12-31,2026-09-30
+digital realty trust,DLR,alias,2016-06-30,2026-09-30
+dillard s inc class a,DDS,repeated_value_review,2000-09-30,2008-09-30
+directv,DTV-201507,alias,2006-12-31,2015-06-30
+directv class a,DTV-201507,repeated_value_review,2009-12-31,2012-06-30
+discover financial services,DFS,alias,2007-09-30,2025-03-31
+discovery communications inc class a,WBD,repeated_value_review,2010-03-31,2018-03-31
+discovery communications inc class c,DISCK,repeated_value_review,2014-09-30,2018-03-31
+discovery inc class a,WBD,repeated_value_review,2018-06-30,2022-03-31
+discovery inc class c,DISCK,alias,2018-06-30,2022-03-31
+dish network corp class a,DISH,repeated_value_review,2017-03-31,2023-03-31
+disney walt,DIS,repeated_value_review,2000-09-30,2007-06-30
+dollar general,DG,dated_key,2012-12-31,2026-09-30
+dollar general,DG-200707,dated_key,2000-09-30,2007-06-30
+dollar tree,DLTR,alias,2011-12-31,2026-09-30
+dominion energy,D,alias,2017-06-30,2026-09-30
+dominion resources,D,alias,2000-09-30,2017-03-31
+domino s pizza,DPZ,alias,2020-09-30,2026-09-30
+doordash inc class a,DASH,repeated_value_review,2025-03-31,2026-09-30
+dover,DOV,alias,2000-09-30,2026-09-30
+dow,DOW,alias,2019-09-30,2026-09-30
+dow chemical,DOW-201708,alias,2000-09-30,2017-06-30
+dow jones and,DJ-200712,repeated_value_review,2000-09-30,2007-09-30
+dowdupont,DD,repeated_value_review,2017-09-30,2019-03-31
+dr horton,DHI,alias,2023-03-31,2026-09-30
+dr pepper snapple,KDP,repeated_value_review,2008-12-31,2018-03-31
+dte energy,DTE,alias,2000-09-30,2026-09-30
+du pont e i de nemours,DD-201708,repeated_value_review,2000-09-30,2002-03-31
+du pont e i de nemours and,DD-201708,repeated_value_review,2002-09-30,2009-12-31
+duke energy,DUK,alias,2000-09-30,2026-09-30
+duke realty,DRE,alias,2017-09-30,2022-09-30
+dun and bradstreet,DNB,alias,2000-09-30,2017-03-31
+dupont de nemours,DD,alias,2019-09-30,2026-09-30
+dxc technology,DXC,alias,2017-06-30,2023-09-30
+dynegy inc class a,DYN-201804,alias,2001-03-31,2009-09-30
+e i du pont de nemours and,DD-201708,repeated_value_review,2010-03-31,2017-06-30
+e trade financial,ETFC,alias,2004-03-31,2020-09-30
+e w scripps co class a,SSP,repeated_value_review,2005-12-31,2008-06-30
+eastern enterprises,EFU-200011,alias,2000-09-30,2000-09-30
+eastman chemical,EMN,alias,2000-09-30,2025-09-30
+eastman kodak,EKDKQ-201309,alias,2000-09-30,2010-09-30
+eaton,ETN,alias,2000-09-30,2026-09-30
+ebay,EBAY,alias,2002-09-30,2026-09-30
+echostar corp class a,ECHO,repeated_value_review,2026-03-31,2026-09-30
+ecolab,ECL,alias,2000-09-30,2026-09-30
+edison international,EIX,alias,2000-09-30,2026-09-30
+edwards lifesciences,EW,alias,2011-03-31,2026-09-30
+el paso,EP-201205,alias,2001-03-31,2012-03-31
+el paso energy,EP-201205,alias,2000-09-30,2000-09-30
+electronic arts,EA,alias,2002-09-30,2026-03-31
+electronic data systems,EDS-200808,alias,2000-09-30,2008-06-30
+elevance health,ELV,alias,2022-09-30,2026-09-30
+eli lilly and,LLY,alias,2000-09-30,2026-09-30
+embarq,EQ-200906,alias,2006-06-30,2009-06-30
+emc,EMC-201609,alias,2000-09-30,2016-06-30
+emcor,EME,repeated_value_review,2025-09-30,2026-09-30
+emerson electric,EMR,alias,2000-09-30,2026-09-30
+endo international,ENDP,alias,2015-03-31,2016-12-31
+engelhard,EC-200606,alias,2000-09-30,2006-03-31
+enphase energy,ENPH,alias,2021-03-31,2025-03-31
+enron,ENRNQ-200411,alias,2000-09-30,2001-09-30
+ensco international,ESV,repeated_value_review,2007-03-31,2009-09-30
+ensco plc class a,ESV,repeated_value_review,2012-09-30,2015-12-31
+entergy,ETR,alias,2000-09-30,2026-09-30
+envision healthcare,EVHC-201810,alias,2016-12-31,2018-09-30
+eog resources,EOG,alias,2001-03-31,2026-09-30
+epam systems,EPAM,alias,2022-03-31,2026-03-31
+eqt,EQT,alias,2009-03-31,2026-09-30
+equifax,EFX,alias,2000-09-30,2026-09-30
+equinix,EQIX,alias,2015-03-31,2026-09-30
+equitable resources,EQT,reviewed_key,2008-12-31,2008-12-31
+equity office properties trust,EOP-200702,alias,2002-03-31,2006-12-31
+equity residential,VMRK,repeated_value_review,2010-03-31,2026-03-31
+equity residential properties trust,VMRK,repeated_value_review,2002-03-31,2009-12-31
+erie indemnity co class a,ERIE,repeated_value_review,2024-09-30,2026-09-30
+essex property trust,ESS,alias,2014-06-30,2026-09-30
+estee lauder cos inc class a,EL,repeated_value_review,2007-09-30,2026-09-30
+estee lauder cos inc the class a,EL,repeated_value_review,2006-03-31,2007-06-30
+etsy,ETSY,alias,2020-09-30,2024-03-31
+everest,EG,alias,2023-09-30,2026-09-30
+everest re,EG,alias,2017-06-30,2023-03-31
+evergy,EVRG,alias,2018-06-30,2026-09-30
+everpure inc class a,P,reviewed_key,2026-09-30,2026-09-30
+eversource energy,ES,alias,2015-03-31,2026-09-30
+exelon,EXC,alias,2001-03-31,2026-09-30
+expand energy,EXE,alias,2025-03-31,2026-09-30
+expedia,EXPE,alias,2007-12-31,2026-09-30
+expeditors international of washington,EXPD,repeated_value_review,2007-12-31,2026-09-30
+express scripts,ESRX-201812,alias,2005-09-30,2018-09-30
+express scripts inc class a,ESRX-201812,repeated_value_review,2003-09-30,2005-06-30
+extra space storage,EXR,alias,2016-03-31,2026-09-30
+exxon mobil,XOM,alias,2000-09-30,2026-03-31
+exxonmobil,XOM,alias,2026-09-30,2026-09-30
+f5,FFIV,alias,2022-03-31,2026-09-30
+f5 networks,FFIV,alias,2010-12-31,2021-09-30
+facebook inc class,META,reviewed_key,2018-12-31,2018-12-31
+facebook inc class a,META,repeated_value_review,2013-12-31,2021-09-30
+factset research systems,FDS,repeated_value_review,2022-03-31,2026-09-30
+fair isaac,FICO,alias,2023-03-31,2026-09-30
+family dollar stores,FDO-201507,alias,2001-09-30,2015-06-30
+fannie mae,FNMA,repeated_value_review,2000-09-30,2008-06-30
+fastenal,FAST,alias,2008-09-30,2026-09-30
+federal realty investment trust,FRT,alias,2016-03-31,2026-09-30
+federated department stores,M,repeated_value_review,2000-09-30,2007-06-30
+federated investors inc class b,FII,repeated_value_review,2003-09-30,2012-09-30
+fedex,FDX,alias,2000-09-30,2026-09-30
+fedex freight,FDXF,reviewed_key,2026-09-30,2026-09-30
+ferguson enterprises,FERG,reviewed_key,2026-09-30,2026-09-30
+fidelity national information services,FIS,alias,2006-12-31,2026-09-30
+fifth third bancorp,FITB,alias,2000-09-30,2026-09-30
+first data,FDC-200709,alias,2000-09-30,2007-06-30
+first horizon national,FHN,alias,2004-09-30,2013-03-31
+first republic bank,FRC,alias,2018-12-31,2023-03-31
+first solar,FSLR,alias,2009-12-31,2026-09-30
+first tennessee national,FHN,repeated_value_review,2002-09-30,2004-03-31
+first union,WB-200812,alias,2000-09-30,2001-03-31
+firstar,USB,reviewed_key,2000-09-30,2000-09-30
+firstenergy,FE,alias,2000-09-30,2026-09-30
+fiserv,FISV,alias,2001-03-31,2026-09-30
+fisher scientific international,FSH-200611,alias,2004-09-30,2006-09-30
+fleetboston financial,FBF-200403,alias,2000-09-30,2004-03-31
+fleetcor technologies,CPAY,repeated_value_review,2018-06-30,2023-09-30
+flex,FLEX,reviewed_key,2026-09-30,2026-09-30
+flir systems,FLIR,alias,2008-12-31,2021-03-31
+florida progress,FPC-200011,alias,2000-09-30,2000-09-30
+flowserve,FLS,alias,2008-12-31,2020-09-30
+fluor,FLR,alias,2000-09-30,2019-03-31
+fmc,FMC,alias,2000-09-30,2024-09-30
+fmc technologies,FTI-201701,alias,2009-06-30,2016-12-31
+foot locker,FL,alias,2016-06-30,2019-03-31
+ford motor,F,alias,2000-09-30,2026-09-30
+forest laboratories,FRX-201406,alias,2001-03-31,2014-06-30
+fort james,FJ-200011,alias,2000-09-30,2000-09-30
+fortinet,FTNT,alias,2018-12-31,2026-09-30
+fortive,FTV,alias,2016-09-30,2026-09-30
+fortune brands,BEAM-201404,repeated_value_review,2000-09-30,2011-09-30
+fortune brands home and security,FBIN,repeated_value_review,2016-06-30,2022-09-30
+fossil,FOSL,alias,2012-06-30,2015-12-31
+fox corp class a,FOXA,repeated_value_review,2019-03-31,2026-09-30
+fox corp class b,FOX,repeated_value_review,2019-03-31,2026-09-30
+fpl,NEE,repeated_value_review,2000-09-30,2010-03-31
+franklin resources,BEN,alias,2000-09-30,2026-03-31
+franklin templeton,BEN,alias,2026-09-30,2026-09-30
+freddie mac,FMCC,repeated_value_review,2000-09-30,2008-06-30
+freeport mcmoran,FCX,alias,2014-09-30,2026-09-30
+freeport mcmoran copper and gold,FCX,repeated_value_review,2007-09-30,2014-06-30
+freeport mcmoran copper and gold inc class b,FCX,repeated_value_review,2000-09-30,2007-06-30
+freescale semiconductor,FSL-200612,alias,2004-12-31,2005-06-30
+freescale semiconductor inc class a,FSL-200612,repeated_value_review,2005-09-30,2006-09-30
+frontier communications,FTR,alias,2008-09-30,2016-12-31
+gamestop corp class a,GME,repeated_value_review,2007-12-31,2016-03-31
+gannett,TGNA,alias,2000-09-30,2015-06-30
+gap,GAP,alias,2000-09-30,2021-09-30
+garmin,GRMN,alias,2012-12-31,2026-09-30
+gartner,IT,alias,2017-06-30,2026-09-30
+gateway,GTW-200710,alias,2002-03-31,2006-06-30
+gateway 2000,GTW-200710,alias,2000-09-30,2001-09-30
+ge healthcare technologies,GEHC,repeated_value_review,2023-03-31,2026-09-30
+ge vernova,GEV,alias,2024-09-30,2026-09-30
+gen digital,GEN,alias,2023-03-31,2026-09-30
+generac,GNRC,alias,2021-03-31,2026-09-30
+general dynamics,GD,alias,2000-09-30,2026-09-30
+general electric,GE,alias,2000-09-30,2026-09-30
+general growth properties,GGP-201808,alias,2007-06-30,2016-12-31
+general mills,GIS,alias,2000-09-30,2026-09-30
+general motors,GM,dated_key,2013-06-30,2026-09-30
+general motors,MTLQQ-201103,dated_key,2000-09-30,2009-03-31
+genuine parts,GPC,alias,2000-09-30,2026-09-30
+genworth financial inc class a,GNW,repeated_value_review,2005-12-31,2015-09-30
+genzyme,GENZ-201104,alias,2002-03-31,2011-03-31
+georgia pacific,GP-200512,alias,2000-09-30,2005-09-30
+ggp,GGP-201808,repeated_value_review,2017-03-31,2018-06-30
+gilead sciences,GILD,alias,2004-09-30,2026-09-30
+gillette,G-200509,alias,2000-09-30,2005-09-30
+global crossing,GX-200201,alias,2000-09-30,2001-09-30
+global payments,GPN,alias,2016-06-30,2026-09-30
+globe life,GL,alias,2019-09-30,2026-09-30
+godaddy inc class a,GDDY,repeated_value_review,2024-09-30,2026-09-30
+golden west financial,GDW-200609,alias,2000-09-30,2006-09-30
+goldman sachs,GS,alias,2002-09-30,2026-09-30
+goodrich,GR-201207,alias,2002-03-31,2012-06-30
+goodrich b f,GR-201207,alias,2004-09-30,2004-09-30
+goodyear tire and rubber,GT,alias,2000-09-30,2018-12-31
+google inc class a,GOOGL,repeated_value_review,2006-03-31,2015-06-30
+google inc class c,GOOG,repeated_value_review,2014-06-30,2015-06-30
+gpu,GPU-200111,alias,2000-09-30,2001-09-30
+graham holdings co class b,GHC,repeated_value_review,2013-12-31,2014-09-30
+great lakes chemical,GLK-200507,alias,2000-09-30,2005-06-30
+guidant,GDT-200604,alias,2000-09-30,2006-03-31
+h and r block,HRB,alias,2000-09-30,2020-03-31
+h j heinz,HNZ-201306,alias,2000-09-30,2013-03-31
+halliburton,HAL,alias,2000-09-30,2026-09-30
+hanesbrands,HBI,alias,2015-03-31,2021-09-30
+harcourt general,H-200107,alias,2000-09-30,2001-03-31
+harley davidson,HOG,alias,2000-09-30,2020-03-31
+harman international industries,HAR-201703,repeated_value_review,2006-03-31,2016-12-31
+harrah s entertainment,HET-200801,alias,2000-09-30,2007-12-31
+harris,LHX,repeated_value_review,2008-09-30,2019-03-31
+hartford financial services,HIG,repeated_value_review,2000-09-30,2024-09-30
+hartford insurance,HIG,repeated_value_review,2025-03-31,2026-09-30
+hasbro,HAS,alias,2000-09-30,2026-09-30
+hca,HCA,dated_key,2015-03-31,2017-03-31
+hca,HCA-200611,dated_key,2002-03-31,2006-09-30
+hca healthcare,HCA,alias,2017-06-30,2026-09-30
+hca the healthcare,HCA-200611,alias,2000-09-30,2001-09-30
+hcp,DOC,repeated_value_review,2008-03-31,2019-09-30
+health care,WELL,repeated_value_review,2009-03-31,2015-06-30
+health management associates,HMA-201401,alias,2002-09-30,2005-06-30
+health management associates inc class a,HMA-201401,alias,2002-03-31,2006-12-31
+healthpeak properties,DOC,alias,2020-03-31,2026-09-30
+healthsouth,EHC,repeated_value_review,2000-09-30,2002-09-30
+helmerich and payne,HP,alias,2010-03-31,2020-03-31
+henry schein,HSIC,alias,2015-03-31,2026-09-30
+hercules,HPC-200811,alias,2000-09-30,2008-09-30
+hershey,HSY,alias,2005-06-30,2026-09-30
+hershey foods,HSY,repeated_value_review,2000-09-30,2005-03-31
+hess,HES,alias,2006-06-30,2025-03-31
+hewlett packard,HPQ,alias,2000-09-30,2015-09-30
+hewlett packard enterprise,HPE,alias,2015-12-31,2026-09-30
+hilton hotels,HLT-200710,alias,2000-09-30,2007-09-30
+hilton worldwide,HLT,alias,2017-06-30,2026-09-30
+hollyfrontier,DINO,alias,2018-06-30,2021-03-31
+hologic,HOLX,alias,2016-03-31,2026-03-31
+home depot,HD,alias,2000-09-30,2026-09-30
+homestake mining,HM-200112,alias,2000-09-30,2001-09-30
+honeywell aerospace,HONA,reviewed_key,2026-09-30,2026-09-30
+honeywell international,HON,alias,2000-09-30,2026-09-30
+hormel foods,HRL,alias,2009-03-31,2026-09-30
+hospira,HSP-201509,alias,2004-09-30,2015-06-30
+host hotels and resorts,HST,alias,2007-03-31,2026-09-30
+household international,HI-200303,alias,2000-09-30,2002-09-30
+howmet aerospace,HWM,alias,2020-03-31,2026-09-30
+hp,HPQ,alias,2015-12-31,2026-09-30
+hubbell,HUBB,alias,2024-03-31,2026-09-30
+hudson city bancorp,HCBK-201510,alias,2007-03-31,2015-09-30
+humana,HUM,alias,2000-09-30,2026-09-30
+huntington bancshares,HBAN,alias,2000-09-30,2026-09-30
+huntington ingalls industries,HII,alias,2011-03-31,2026-09-30
+iac interactivecorp,IAC,repeated_value_review,2006-12-31,2008-06-30
+idex,IEX,alias,2019-09-30,2026-09-30
+idexx laboratories,IDXX,alias,2017-03-31,2026-09-30
+ihs markit,INFO-202203,alias,2017-06-30,2021-09-30
+illinois tool works,ITW,alias,2000-09-30,2026-09-30
+illumina,ILMN,alias,2015-12-31,2026-09-30
+immunex,IMNX-200207,alias,2001-09-30,2002-03-31
+ims health,RX-201002,alias,2000-09-30,2009-12-31
+inco,INCLF-200701,alias,2000-09-30,2002-03-31
+incyte,INCY,alias,2017-03-31,2026-09-30
+ingersoll rand,IR,dated_key,2020-03-31,2026-09-30
+ingersoll rand,TT,dated_key,2000-09-30,2019-09-30
+ingersoll rand co class a,TT,repeated_value_review,2002-03-31,2007-06-30
+ingersoll rand co ltd class a,TT,reviewed_key,2007-09-30,2009-03-31
+insulet,PODD,alias,2023-03-31,2026-09-30
+integrys energy,TEG-201506,alias,2007-03-31,2015-03-31
+intel,INTC,alias,2000-09-30,2026-09-30
+interactive brokers group inc class a,IBKR,repeated_value_review,2025-09-30,2026-09-30
+intercontinental exchange,ICE,alias,2014-06-30,2026-09-30
+intercontinentalexchange,ICE,alias,2007-09-30,2014-03-31
+international business machines,IBM,alias,2000-09-30,2026-09-30
+international flavors and fragrances,IFF,alias,2000-09-30,2026-09-30
+international game technology,IGT-201504,alias,2001-09-30,2014-06-30
+international paper,IP,alias,2000-09-30,2026-09-30
+interpublic group of,IPG,alias,2000-09-30,2025-09-30
+intuit,INTU,alias,2001-03-31,2026-09-30
+intuitive surgical,ISRG,alias,2008-06-30,2026-09-30
+invesco,IVZ,alias,2008-09-30,2026-09-30
+invitation homes,INVH,alias,2022-09-30,2026-09-30
+ipg photonics,IPGP,alias,2018-03-31,2022-03-31
+iqvia,IQV,alias,2017-12-31,2026-09-30
+iron mountain,IRM,alias,2009-03-31,2026-09-30
+itt,ITT,repeated_value_review,2006-09-30,2011-09-30
+itt industries,ITT,repeated_value_review,2000-09-30,2006-06-30
+j b hunt transport services,JBHT,alias,2023-03-31,2023-03-31
+j c penney,JCP,repeated_value_review,2000-09-30,2013-09-30
+j m smucker,SJM,alias,2008-12-31,2026-09-30
+j p morgan chase and,JPM,repeated_value_review,2001-03-31,2004-03-31
+jabil,JBL,alias,2024-03-31,2026-09-30
+jabil circuit,JBL,alias,2001-03-31,2014-09-30
+jack henry and associates,JKHY,alias,2018-12-31,2026-09-30
+jacobs engineering,J,alias,2007-12-31,2022-03-31
+jacobs solutions,J,alias,2022-09-30,2026-09-30
+janus capital,JNS-201705,repeated_value_review,2003-03-31,2011-09-30
+jb hunt transport services,JBHT,repeated_value_review,2015-06-30,2026-09-30
+jds uniphase,VIAV,alias,2000-09-30,2013-09-30
+jefferies financial,JEF,repeated_value_review,2018-06-30,2019-03-31
+jefferson pilot,JP-200603,alias,2000-09-30,2006-03-31
+jm smucker,SJM,alias,2022-09-30,2022-09-30
+john hancock financial services,JHF-200404,alias,2001-09-30,2004-03-31
+johnson and johnson,JNJ,alias,2000-09-30,2026-09-30
+johnson controls,JCI-201609,alias,2000-09-30,2016-06-30
+johnson controls international,JCI,alias,2016-09-30,2026-09-30
+jones apparel,JNY-201404,repeated_value_review,2002-03-31,2008-12-31
+joy global,JOY-201704,alias,2011-03-31,2015-09-30
+jpmorgan chase and,JPM,alias,2004-09-30,2026-09-30
+juniper networks,JNPR,alias,2006-06-30,2025-03-31
+kansas city southern,KSU,alias,2013-06-30,2021-09-30
+kaufman and broad home,KBH,reviewed_key,2000-09-30,2000-09-30
+kb home,KBH,alias,2001-03-31,2009-09-30
+kellanova,K,alias,2024-03-31,2025-09-30
+kellogg,K,alias,2000-09-30,2023-09-30
+kenvue,KVUE,alias,2023-09-30,2026-09-30
+kerr mcgee,KMG-200608,alias,2000-09-30,2006-06-30
+keurig dr pepper,KDP,alias,2022-09-30,2026-09-30
+keurig green mountain,GMCR-201603,alias,2014-03-31,2015-12-31
+keycorp,KEY,alias,2000-09-30,2026-09-30
+keysight technologies,KEYS,alias,2018-12-31,2026-09-30
+keyspan,KSE-200708,alias,2000-09-30,2007-06-30
+kimberly clark,KMB,alias,2000-09-30,2026-09-30
+kimco realty,KIM,alias,2006-03-31,2026-09-30
+kinder morgan,KMI,dated_key,2014-09-30,2026-09-30
+kinder morgan,KMI-200705,dated_key,2001-03-31,2007-03-31
+kinder morgan inc delaware,KMI,repeated_value_review,2012-06-30,2014-06-30
+king pharmaceuticals,KG-201102,alias,2001-03-31,2010-09-30
+kkr and,KKR,alias,2024-09-30,2026-09-30
+kla,KLAC,alias,2019-09-30,2026-09-30
+kla tencor,KLAC,alias,2000-09-30,2019-03-31
+kmart,KM-200212,alias,2000-09-30,2001-09-30
+knight ridder,KRI-200606,alias,2000-09-30,2006-03-31
+kohl s,KSS,alias,2000-09-30,2020-03-31
+kraft foods,KRFT-201507,alias,2012-12-31,2015-06-30
+kraft foods inc class a,MDLZ,repeated_value_review,2007-03-31,2012-09-30
+kraft heinz,KHC,alias,2015-09-30,2026-09-30
+kroger,KR,alias,2000-09-30,2026-09-30
+l 3 communications,LLL,alias,2004-12-31,2016-09-30
+l brands,BBWI,alias,2013-03-31,2021-03-31
+l3 technologies,LLL,repeated_value_review,2016-12-31,2019-03-31
+l3harris technologies,LHX,alias,2019-09-30,2026-09-30
+labcorp,LH,alias,2024-09-30,2026-09-30
+laboratory corp of america,LH,alias,2004-12-31,2024-03-31
+lam research,LRCX,alias,2012-06-30,2026-09-30
+lamb weston,LW,alias,2018-12-31,2025-09-30
+las vegas sands,LVS,alias,2020-03-31,2026-09-30
+legg mason,LM,alias,2006-06-30,2016-09-30
+leggett and platt,LEG,alias,2000-09-30,2021-09-30
+lehman brothers,LEHMQ-201203,alias,2000-09-30,2008-06-30
+leidos,LDOS,alias,2019-09-30,2026-09-30
+lennar corp class a,LEN,repeated_value_review,2005-12-31,2026-09-30
+lennox international,LII,alias,2025-03-31,2026-09-30
+leucadia national,JEF,repeated_value_review,2007-09-30,2018-03-31
+level 3 communications,LVLT-201710,alias,2014-12-31,2017-09-30
+lexmark international,LXK-201611,repeated_value_review,2002-09-30,2005-06-30
+lexmark international inc class a,LXK-201611,repeated_value_review,2000-09-30,2012-06-30
+life technologies,LIFE-201402,alias,2008-12-31,2013-12-31
+limited brands,BBWI,alias,2002-09-30,2012-12-31
+lincoln national,LNC,alias,2000-09-30,2023-03-31
+linde,LIN,alias,2018-12-31,2026-09-30
+linear technology,LLTC-201703,alias,2000-09-30,2016-12-31
+live nation entertainment,LYV,alias,2020-03-31,2026-09-30
+liz claiborne,KATE-201707,repeated_value_review,2000-09-30,2008-09-30
+lkq,LKQ,alias,2016-06-30,2025-09-30
+lockheed martin,LMT,alias,2000-09-30,2026-09-30
+loews,L,alias,2000-09-30,2026-09-30
+longs drug stores,LDG-200810,alias,2000-09-30,2001-03-31
+lorillard,LO-201506,alias,2008-06-30,2015-03-31
+louisiana pacific,LPX,repeated_value_review,2000-09-30,2006-09-30
+lowe s,LOW,alias,2002-03-31,2026-09-30
+lowes,LOW,reviewed_key,2000-09-30,2001-09-30
+lsi,LSI-201405,alias,2010-03-31,2014-03-31
+lsi logic,LSI-201405,alias,2000-09-30,2009-12-31
+lucent technologies,LU-200611,alias,2000-09-30,2006-09-30
+lululemon athletica,LULU,alias,2024-03-31,2026-09-30
+lumen technologies,LUMN,alias,2021-03-31,2022-09-30
+lumentum,LITE,repeated_value_review,2026-03-31,2026-09-30
+lyondellbasell industries nv class a,LYB,repeated_value_review,2012-09-30,2026-09-30
+m and t bank,MTB,alias,2004-03-31,2026-09-30
+macerich,MAC,alias,2013-06-30,2019-09-30
+macy s,M,alias,2007-09-30,2020-03-31
+mallinckrodt,MKG-200010,dated_key,2000-09-30,2000-09-30
+mallinckrodt,MNK,dated_key,2014-09-30,2017-06-30
+manitowoc,MTW,repeated_value_review,2007-12-31,2009-06-30
+manor care,HCR-200712,alias,2000-09-30,2007-09-30
+marathon oil,MRO,alias,2002-03-31,2024-09-30
+marathon petroleum,MPC,alias,2011-09-30,2026-09-30
+marketaxess,MKTX,alias,2019-09-30,2025-03-31
+marriott international,MAR,alias,2000-09-30,2005-06-30
+marriott international inc class a,MAR,repeated_value_review,2005-09-30,2026-09-30
+marsh and mclennan,MRSH,repeated_value_review,2000-09-30,2026-09-30
+marshall and ilsley,MI-201107,alias,2002-03-31,2011-06-30
+martin marietta materials,MLM,alias,2014-09-30,2026-09-30
+marvell technology,MRVL,reviewed_key,2026-09-30,2026-09-30
+masco,MAS,alias,2000-09-30,2026-09-30
+massey energy,MEE-201106,alias,2008-06-30,2011-03-31
+mastercard inc class a,MA,repeated_value_review,2008-09-30,2026-09-30
+match,MTCH,alias,2021-09-30,2025-09-30
+mattel,MAT,alias,2000-09-30,2019-03-31
+maxim integrated products,MXIM,alias,2000-09-30,2021-03-31
+may department stores,MAY-200508,alias,2000-09-30,2005-06-30
+maytag,MYG-200603,alias,2000-09-30,2006-03-31
+mbia,MBI,repeated_value_review,2000-09-30,2009-09-30
+mbna,KRB-200512,alias,2000-09-30,2005-12-31
+mcafee,MFE-201102,alias,2008-12-31,2010-12-31
+mccormick and,MKC,alias,2003-03-31,2026-09-30
+mcdermott international,MDR,repeated_value_review,2000-09-30,2003-03-31
+mcdonald s,MCD,alias,2000-09-30,2026-09-30
+mcgraw hill,SPGI,repeated_value_review,2000-09-30,2013-03-31
+mcgraw hill financial,SPGI,repeated_value_review,2013-06-30,2016-03-31
+mckesson,MCK,alias,2002-03-31,2026-09-30
+mckesson hboc,MCK,repeated_value_review,2000-09-30,2001-09-30
+mead,MEA-200201,alias,2000-09-30,2001-09-30
+mead johnson nutrition,MJN-201706,alias,2009-12-31,2017-03-31
+meadwestvaco,MWV-201507,alias,2002-03-31,2015-06-30
+medco health solutions,MHS-201203,alias,2003-09-30,2012-03-31
+medimmune,MEDI-200706,alias,2000-09-30,2007-03-31
+medtronic,MDT,alias,2000-09-30,2026-09-30
+mellon financial,MEL-200706,alias,2000-09-30,2007-06-30
+memc electronic materials,SUNEQ-201712,repeated_value_review,2007-06-30,2011-09-30
+merck and,MRK,alias,2000-09-30,2026-09-30
+mercury interactive,MERQ-200611,alias,2000-09-30,2005-12-31
+meredith,MDP,repeated_value_review,2000-09-30,2010-12-31
+merrill lynch and,MER-200812,repeated_value_review,2000-09-30,2008-12-31
+meta platforms inc class a,META,repeated_value_review,2022-03-31,2026-09-30
+metlife,MET,alias,2001-03-31,2026-09-30
+metropcs communications,TMUS,repeated_value_review,2009-06-30,2013-03-31
+mettler toledo international,MTD,repeated_value_review,2016-09-30,2026-09-30
+mgic investment,MTG,repeated_value_review,2000-09-30,2008-09-30
+mgm resorts international,MGM,alias,2017-09-30,2026-09-30
+michael kors,CPRI,repeated_value_review,2013-12-31,2018-12-31
+microchip technology,MCHP,alias,2007-09-30,2026-09-30
+micron technology,MU,alias,2000-09-30,2026-09-30
+microsoft,MSFT,alias,2000-09-30,2026-09-30
+mid america apartment communities,MAA,alias,2016-12-31,2026-09-30
+millipore,MIL-201007,alias,2000-09-30,2010-06-30
+minnesota mining and manufacturing,MMM,repeated_value_review,2000-09-30,2002-03-31
+mirant,MIR-201012,alias,2001-09-30,2003-03-31
+moderna,MRNA,alias,2021-09-30,2026-09-30
+mohawk industries,MHK,alias,2013-12-31,2025-09-30
+molex,MOLX-201312,alias,2000-09-30,2013-09-30
+molina healthcare,MOH,alias,2022-03-31,2025-09-30
+molson coors beverage co class b,TAP,repeated_value_review,2020-03-31,2026-03-31
+molson coors brewing co class b,TAP,repeated_value_review,2005-03-31,2019-09-30
+mondelez international inc class a,MDLZ,repeated_value_review,2012-12-31,2026-09-30
+monolithic power systems,MPWR,alias,2021-03-31,2026-09-30
+monsanto,MON-201806,alias,2002-09-30,2018-03-31
+monster beverage,MNST,alias,2012-06-30,2026-09-30
+monster worldwide,MWW-201610,alias,2003-09-30,2011-09-30
+moody s,MCO,alias,2001-03-31,2026-09-30
+morgan j p and,JPM-200012,reviewed_key,2000-09-30,2000-09-30
+morgan stanley,MS,alias,2005-09-30,2026-09-30
+morgan stanley dean witter and,MS,repeated_value_review,2002-03-31,2005-06-30
+morgan stanley dean witter discover and,MS,repeated_value_review,2000-09-30,2001-09-30
+mosaic,MOS,alias,2011-09-30,2026-09-30
+motorola,MSI,repeated_value_review,2000-09-30,2010-12-31
+motorola mobility,MMI-201205,alias,2011-03-31,2012-03-31
+motorola solutions,MSI,alias,2011-03-31,2026-09-30
+msci,MSCI,alias,2018-06-30,2026-09-30
+murphy oil,MUR,alias,2005-09-30,2017-06-30
+mylan,VTRS,repeated_value_review,2008-09-30,2020-09-30
+mylan laboratories,VTRS,repeated_value_review,2004-09-30,2008-06-30
+nabisco,NGH-200012,alias,2000-09-30,2000-09-30
+nabors industries,NBR,alias,2001-03-31,2014-12-31
+nasdaq,NDAQ,alias,2015-09-30,2026-09-30
+nasdaq omx,NDAQ,alias,2008-12-31,2015-06-30
+national city,NCC-200812,alias,2000-09-30,2008-12-31
+national oilwell varco,NOV,alias,2005-03-31,2020-09-30
+national semiconductor,NSM-201109,alias,2000-09-30,2011-06-30
+national service industries,NSI-200306,alias,2000-09-30,2001-09-30
+navient,NAVI,alias,2014-06-30,2018-03-31
+navistar international,NAV,repeated_value_review,2000-09-30,2006-09-30
+ncr,NCR,repeated_value_review,2000-09-30,2007-09-30
+nektar therapeutics,NKTR,alias,2018-03-31,2019-09-30
+netapp,NTAP,alias,2008-03-31,2026-09-30
+netflix,NFLX,alias,2010-12-31,2026-09-30
+network appliance,NTAP,alias,2000-09-30,2007-12-31
+new york times co class a,NYT,repeated_value_review,2007-09-30,2010-09-30
+new york times co the class a,NYT,repeated_value_review,2000-09-30,2007-06-30
+newell brands,NWL,alias,2016-06-30,2023-03-31
+newell rubbermaid,NWL,alias,2000-09-30,2016-03-31
+newfield exploration,NFX-201902,alias,2010-12-31,2018-12-31
+newmont,NEM,alias,2020-09-30,2026-09-30
+newmont goldcorp,NEM,repeated_value_review,2019-09-30,2020-03-31
+newmont mining,NEM,alias,2000-09-30,2019-03-31
+news,NWSA,alias,2013-09-30,2014-09-30
+news corp class a,FOXA-201903,dated_key,2004-12-31,2013-06-30
+news corp class a,NWSA,dated_key,2014-12-31,2026-09-30
+news corp class b,NWS,alias,2015-09-30,2026-09-30
+nextel communications,NXTL-200508,alias,2002-09-30,2005-06-30
+nextel communications inc class a,NXTL-200508,alias,2000-09-30,2002-03-31
+nextera energy,NEE,alias,2010-06-30,2026-09-30
+niagara mohawk,NMK-200201,alias,2000-09-30,2001-09-30
+nicor,GAS-201112,alias,2000-09-30,2011-09-30
+nielsen,NLSN,alias,2013-09-30,2022-09-30
+nike inc class b,NKE,repeated_value_review,2000-09-30,2026-09-30
+nisource,NI,alias,2001-03-31,2026-09-30
+noble,NE-202102,alias,2002-09-30,2015-06-30
+noble drilling,NE-202102,repeated_value_review,2001-03-31,2002-03-31
+noble energy,NBL,alias,2007-12-31,2020-09-30
+nordson,NDSN,alias,2022-03-31,2026-09-30
+nordstrom,JWN,alias,2000-09-30,2020-03-31
+norfolk southern,NSC,alias,2000-09-30,2026-09-30
+nortel networks,NRTLQ-201510,alias,2000-09-30,2002-03-31
+north fork bancorporation,NFB-200611,alias,2002-09-30,2006-09-30
+northeast utilities,ES,repeated_value_review,2009-03-31,2014-12-31
+northern trust,NTRS,alias,2000-09-30,2026-09-30
+northrop grumman,NOC,alias,2000-09-30,2026-09-30
+nortonlifelock,GEN,alias,2020-03-31,2022-09-30
+norwegian cruise line,NCLH,alias,2017-12-31,2026-09-30
+nov,NOV,alias,2021-03-31,2021-03-31
+novell,NOVL-201104,alias,2000-09-30,2011-03-31
+novellus systems,NVLS-201206,alias,2000-09-30,2012-03-31
+nrg energy,NRG,alias,2010-03-31,2026-09-30
+nucor,NUE,alias,2000-09-30,2026-09-30
+nvidia,NVDA,alias,2002-03-31,2026-09-30
+nvr,NVR,alias,2019-09-30,2026-09-30
+nxp semiconductors,NXPI,alias,2021-03-31,2026-09-30
+nyse euronext,NYX-201311,alias,2007-12-31,2013-09-30
+o reilly automotive,ORLY,alias,2009-03-31,2026-09-30
+occidental petroleum,OXY,alias,2000-09-30,2026-09-30
+office depot,ODP,alias,2000-09-30,2010-09-30
+officemax,OMX-201311,alias,2004-12-31,2008-03-31
+old dominion freight line,ODFL,alias,2020-03-31,2026-09-30
+old kent financial,OK-200104,alias,2000-09-30,2001-03-31
+omnicom,OMC,alias,2000-09-30,2026-09-30
+on semiconductor,ON,alias,2022-09-30,2026-09-30
+oneok,OKE,alias,2000-09-30,2026-09-30
+oracle,ORCL,alias,2000-09-30,2026-09-30
+organon and,OGN,alias,2021-09-30,2023-09-30
+otis worldwide,OTIS,alias,2020-09-30,2026-09-30
+owens illinois,OI,alias,2000-09-30,2016-09-30
+paccar,PCAR,alias,2000-09-30,2026-09-30
+packaging corp of america,PKG,repeated_value_review,2017-09-30,2026-09-30
+pactiv,PTV-201011,alias,2000-09-30,2010-09-30
+paine webber,PWJ-200011,alias,2000-09-30,2000-09-30
+palantir technologies inc class a,PLTR,repeated_value_review,2024-09-30,2026-09-30
+pall,PLL-201508,alias,2000-09-30,2015-06-30
+palm,PALM-201006,alias,2000-09-30,2002-03-31
+palo alto networks,PANW,alias,2023-09-30,2026-09-30
+parametric technology,PTC,repeated_value_review,2000-09-30,2006-09-30
+paramount global class b,SKYD,repeated_value_review,2022-03-31,2025-03-31
+paramount skydance corp class b,SKYD,repeated_value_review,2025-09-30,2026-09-30
+parker hannifin,PH,alias,2000-09-30,2026-09-30
+patterson,PDCO,alias,2005-12-31,2017-12-31
+paychex,PAYX,alias,2000-09-30,2026-09-30
+paycom software,PAYC,repeated_value_review,2020-03-31,2025-09-30
+paypal,PYPL,alias,2015-09-30,2026-09-30
+pe corp pe biosystems,ABI-200811,alias,2000-09-30,2000-09-30
+peabody energy,BTUUQ-201704,alias,2006-12-31,2014-09-30
+peco energy,EXC,reviewed_key,2000-09-30,2000-09-30
+penn national gaming,PENN,alias,2021-03-31,2022-03-31
+pentair,PNR,alias,2012-09-30,2026-09-30
+people s united financial,PBCT,alias,2008-12-31,2022-03-31
+peoples energy,PGL-200702,alias,2000-09-30,2006-12-31
+peoplesoft,PSFT-200501,alias,2000-09-30,2004-09-30
+pepco,POM-201603,alias,2007-12-31,2015-12-31
+pepsi bottling,PBG-201002,alias,2001-09-30,2009-12-31
+pepsico,PEP,alias,2000-09-30,2026-09-30
+perkinelmer,RVTY,repeated_value_review,2000-09-30,2023-03-31
+perrigo,PRGO,alias,2011-12-31,2021-03-31
+petsmart,PETM-201503,alias,2012-12-31,2014-12-31
+pfizer,PFE,alias,2000-09-30,2026-09-30
+pg and e,PCG,alias,2000-09-30,2026-09-30
+pharmacia,PHA-200304,alias,2000-09-30,2003-03-31
+phelps dodge,PD-200703,alias,2000-09-30,2006-12-31
+philip morris,MO,repeated_value_review,2000-09-30,2002-09-30
+philip morris international,PM,alias,2008-03-31,2026-09-30
+phillips 66,PSX,alias,2012-06-30,2026-09-30
+phillips petroleum,COP,repeated_value_review,2000-09-30,2002-03-31
+pinnacle west capital,PNW,alias,2000-09-30,2026-09-30
+pioneer natural resources,PXD,alias,2008-09-30,2024-03-31
+pitney bowes,PBI,alias,2000-09-30,2016-12-31
+placer dome,PDG-200603,alias,2000-09-30,2002-03-31
+plum creek timber,PCL-201602,alias,2002-03-31,2015-12-31
+pmc sierra,PMCS-201601,repeated_value_review,2001-09-30,2007-03-31
+pnc financial services,PNC,alias,2000-09-30,2026-09-30
+polaroid,PRD-200110,alias,2000-09-30,2000-09-30
+polo ralph lauren,RL,alias,2007-09-30,2011-06-30
+polo ralph lauren corp class a,RL,repeated_value_review,2007-03-31,2007-06-30
+pool,POOL,alias,2021-03-31,2026-03-31
+potlatch,PCH,repeated_value_review,2000-09-30,2001-03-31
+power one,PWER-201307,alias,2001-03-31,2004-12-31
+ppg industries,PPG,alias,2000-09-30,2026-09-30
+ppl,PPL,alias,2000-09-30,2026-09-30
+praxair,LIN,repeated_value_review,2000-09-30,2018-09-30
+precision castparts,PCP-201601,alias,2007-06-30,2015-12-31
+priceline,BKNG,alias,2014-06-30,2017-12-31
+priceline com,BKNG,repeated_value_review,2009-12-31,2014-03-31
+principal financial,PFG,alias,2002-09-30,2026-09-30
+procter and gamble,PG,alias,2000-09-30,2026-09-30
+progress energy,PGN-201207,alias,2001-03-31,2012-06-30
+progressive,PGR,alias,2000-09-30,2026-09-30
+prologis,PLD,dated_key,2011-06-30,2026-09-30
+prologis,PLD-201106,dated_key,2003-09-30,2011-03-31
+providian financial,PVN-200509,alias,2000-09-30,2005-09-30
+prudential financial,PRU,alias,2002-09-30,2026-09-30
+ptc,PTC,alias,2021-09-30,2026-09-30
+public service enterprise,PEG,alias,2000-09-30,2026-09-30
+public storage,PSA,alias,2005-09-30,2026-09-30
+pulte,PHM,alias,2000-09-30,2015-09-30
+pulte homes,PHM,alias,2002-03-31,2009-12-31
+pultegroup,PHM,alias,2015-12-31,2026-09-30
+pvh,PVH,alias,2013-03-31,2022-03-31
+qep resources,QEP,alias,2010-06-30,2015-06-30
+qlogic,QLGC-201608,repeated_value_review,2001-03-31,2010-12-31
+qnity electronics,Q,repeated_value_review,2026-03-31,2026-09-30
+qorvo,QRVO,alias,2015-06-30,2024-09-30
+quaker oats,OAT-200108,alias,2000-09-30,2001-03-31
+qualcomm,QCOM,alias,2000-09-30,2026-09-30
+quanta services,PWR,alias,2009-06-30,2026-09-30
+quest diagnostics,DGX,alias,2003-03-31,2026-09-30
+questar,STR-201609,repeated_value_review,2006-12-31,2010-03-31
+quintiles ims,IQV,reviewed_key,2017-09-30,2017-09-30
+quintiles transnational,QTRN-200309,alias,2000-09-30,2003-03-31
+qwest communications international,Q-201103,alias,2000-09-30,2011-03-31
+r j reynolds tobacco,RAI-201707,repeated_value_review,2002-09-30,2004-03-31
+r r donnelley and sons,RRD,repeated_value_review,2000-09-30,2012-09-30
+radioshack,RSHCQ-201510,alias,2000-09-30,2011-03-31
+ralph lauren,RL,alias,2011-09-30,2026-09-30
+ralston purina,RAL-200112,alias,2000-09-30,2001-09-30
+range resources,RRC,alias,2007-12-31,2018-03-31
+rational software,RATL-200302,alias,2002-03-31,2002-09-30
+raymond james financial,RJF,alias,2017-03-31,2026-09-30
+raytheon,RTN,alias,2001-09-30,2020-03-31
+raytheon co class b,RTN,repeated_value_review,2000-09-30,2001-03-31
+raytheon technologies,RTX,alias,2020-09-30,2023-03-31
+realogy,H-200704,alias,2006-09-30,2007-03-31
+realty income,O,alias,2015-06-30,2026-09-30
+red hat,RHT,alias,2009-09-30,2019-03-31
+reddit inc class a,RDDT,reviewed_key,2026-09-30,2026-09-30
+reebok international,RBK-200601,alias,2000-09-30,2005-12-31
+regency centers,REG,alias,2017-03-31,2026-09-30
+regeneron pharmaceuticals,REGN,alias,2013-06-30,2026-09-30
+regions financial,RF,alias,2000-09-30,2026-09-30
+reliant energy,CNP,repeated_value_review,2000-09-30,2002-09-30
+republic services,RSG,alias,2008-12-31,2026-09-30
+republic services inc class a,RSG,reviewed_key,2016-12-31,2016-12-31
+resmed,RMD,alias,2017-09-30,2026-09-30
+revvity,RVTY,alias,2023-09-30,2026-09-30
+reynolds american,RAI-201707,alias,2004-09-30,2017-06-30
+robert half,RHI,alias,2023-09-30,2024-03-31
+robert half international,RHI,alias,2001-03-31,2023-03-31
+robinhood markets inc class a,HOOD,repeated_value_review,2025-09-30,2026-09-30
+rockwell automation,ROK,alias,2002-03-31,2026-09-30
+rockwell collins,COL-201811,alias,2001-09-30,2018-09-30
+rockwell international,ROK,repeated_value_review,2000-09-30,2001-09-30
+rohm and haas,ROH-200904,alias,2000-09-30,2009-03-31
+rollins,ROL,alias,2018-09-30,2026-09-30
+roper industries,ROP,alias,2009-12-31,2015-03-31
+roper technologies,ROP,alias,2015-06-30,2026-09-30
+ross stores,ROST,alias,2009-12-31,2026-09-30
+rowan,RDC,alias,2000-09-30,2012-03-31
+rowan cos plc class a,RDC,repeated_value_review,2012-06-30,2014-06-30
+royal caribbean cruises,RCL,alias,2014-12-31,2026-09-30
+royal dutch petroleum,RDS-A,alias,2000-09-30,2002-03-31
+rtx,RTX,alias,2023-09-30,2026-09-30
+russell,RML-200608,alias,2000-09-30,2000-09-30
+ryder system,R,alias,2000-09-30,2017-03-31
+s and p global,SPGI,alias,2016-06-30,2026-09-30
+sabre,TSG-200703,alias,2000-09-30,2007-03-31
+safeco,SAF-200809,alias,2000-09-30,2008-06-30
+safeway,SWY-201501,alias,2000-09-30,2014-12-31
+saic,LDOS,repeated_value_review,2009-12-31,2013-06-30
+salesforce,CRM,alias,2022-09-30,2026-09-30
+salesforce com,CRM,alias,2008-09-30,2022-03-31
+sandisk,SNDK,dated_key,2026-03-31,2026-09-30
+sandisk,SNDK-201605,dated_key,2006-06-30,2016-03-31
+sanmina,SANM,reviewed_key,2000-09-30,2001-09-30
+sanmina sci,SANM,repeated_value_review,2002-03-31,2007-03-31
+sapient,SAPE-201502,repeated_value_review,2000-09-30,2002-03-31
+sara lee,HSH-201408,alias,2000-09-30,2012-03-31
+sba communications,SBAC,alias,2017-09-30,2026-09-30
+sbc communications,T,repeated_value_review,2000-09-30,2005-09-30
+scana,SCG-201812,alias,2008-12-31,2018-12-31
+schering plough,SGP-200911,alias,2000-09-30,2009-09-30
+schlumberger,SLB,alias,2000-09-30,2025-09-30
+schwab charles,SCHW,alias,2000-09-30,2001-09-30
+scientific atlanta,SFA-200602,alias,2000-09-30,2005-12-31
+scripps e w co the class a,SSP,repeated_value_review,2006-03-31,2007-06-30
+scripps networks interactive class a,SNI-201803,repeated_value_review,2008-09-30,2015-09-30
+scripps networks interactive inc class a,SNI-201803,repeated_value_review,2015-12-31,2017-12-31
+seagate technology,SEG-200011,dated_key,2000-09-30,2000-09-30
+seagate technology,STX,dated_key,2012-06-30,2026-09-30
+seagram,VO-200012,alias,2000-09-30,2000-09-30
+sealed air,SEE,alias,2000-09-30,2023-09-30
+sears,SHLD-201810,alias,2005-03-31,2012-06-30
+sears roebuck and,S-200503,repeated_value_review,2000-09-30,2004-12-31
+sempra,SRE,alias,2023-09-30,2026-09-30
+sempra energy,SRE,alias,2000-09-30,2023-03-31
+servicenow,NOW,alias,2020-03-31,2026-09-30
+sherwin williams,SHW,alias,2000-09-30,2026-09-30
+siebel systems,SEBL-200601,alias,2000-09-30,2005-12-31
+sigma aldrich,SIAL-201511,alias,2000-09-30,2015-09-30
+signature bank,SBNY,alias,2022-03-31,2022-09-30
+signet jewelers,SIG,alias,2015-09-30,2018-03-31
+simon property,SPG,alias,2002-09-30,2026-09-30
+skyworks solutions,SWKS,alias,2015-03-31,2026-09-30
+sl green realty,SLG,alias,2015-03-31,2020-09-30
+slb,SLB,repeated_value_review,2026-03-31,2026-09-30
+slm,SLM,alias,2002-09-30,2014-03-31
+smith international,SII-201008,alias,2006-09-30,2010-06-30
+smurfit westrock,SW,alias,2024-09-30,2026-09-30
+snap on,SNA,alias,2000-09-30,2026-09-30
+solaredge technologies,SEDG,repeated_value_review,2022-03-31,2023-09-30
+solectron,SLR-200710,alias,2000-09-30,2007-09-30
+solventum,SOLV,alias,2024-09-30,2026-09-30
+southern,SO,alias,2000-09-30,2026-09-30
+southtrust,SOTR-200410,alias,2000-09-30,2004-09-30
+southwest airlines,LUV,alias,2000-09-30,2026-09-30
+southwestern energy,SWN,alias,2008-06-30,2017-03-31
+sovereign bancorp,SOV-200901,alias,2004-09-30,2008-12-31
+spectra energy,SE-201702,alias,2006-12-31,2016-12-31
+springs industries,SMI-200109,alias,2000-09-30,2000-09-30
+sprint,S-202004,alias,2000-09-30,2005-06-30
+sprint corp pcs,PCS-200404,alias,2000-09-30,2004-03-31
+sprint nextel,S-202004,alias,2005-09-30,2013-06-30
+st jude medical,STJ-201701,alias,2002-09-30,2016-12-31
+st jude medical center,STJ-201701,repeated_value_review,2000-09-30,2002-03-31
+st paul,TRV,repeated_value_review,2000-09-30,2004-03-31
+st paul travelers,TRV,repeated_value_review,2004-09-30,2006-12-31
+stanley black and decker,SWK,alias,2010-03-31,2026-09-30
+stanley works,SWK,repeated_value_review,2000-09-30,2009-12-31
+staples,SPLS-201709,alias,2000-09-30,2017-06-30
+starbucks,SBUX,alias,2000-09-30,2026-09-30
+starwood hotels and resorts worldwide,HOT-201609,repeated_value_review,2001-03-31,2016-06-30
+state street,STT,alias,2000-09-30,2026-09-30
+steel dynamics,STLD,alias,2023-03-31,2026-09-30
+stericycle,SRCL,alias,2008-12-31,2018-09-30
+steris,STE,alias,2020-03-31,2026-09-30
+stilwell financial,JNS-201705,repeated_value_review,2000-09-30,2002-09-30
+stryker,SYK,alias,2001-03-31,2026-09-30
+summit bancorp,SUB-200102,alias,2000-09-30,2000-09-30
+sun microsystems,JAVA-201001,alias,2000-09-30,2009-12-31
+sungard data systems,SDS-200508,alias,2002-09-30,2005-06-30
+sunoco,SUN-201210,alias,2000-09-30,2012-09-30
+suntrust banks,STI-201912,alias,2000-09-30,2019-09-30
+super micro computer,SMCI,alias,2024-03-31,2026-09-30
+supervalu,SVU,alias,2000-09-30,2012-03-31
+svb financial,SIVB,alias,2018-03-31,2022-09-30
+symantec,GEN,alias,2003-09-30,2019-09-30
+symantec corp com,GEN,reviewed_key,2003-03-31,2003-03-31
+symbol technologies,SBL-200701,alias,2001-03-31,2006-12-31
+synchrony financial,SYF,alias,2015-12-31,2026-09-30
+synopsys,SNPS,alias,2017-03-31,2026-09-30
+synovus financial,SNV,repeated_value_review,2000-09-30,2007-09-30
+sysco,SYY,alias,2000-09-30,2026-09-30
+t mobile u s,TMUS,repeated_value_review,2023-03-31,2026-09-30
+t mobile us,TMUS,alias,2019-09-30,2022-09-30
+t rowe price,TROW,alias,2001-03-31,2026-09-30
+t rowe price associates,TROW,reviewed_key,2000-09-30,2000-09-30
+take two interactive software,TTWO,repeated_value_review,2018-03-31,2026-09-30
+tapestry,TPR,alias,2017-12-31,2026-09-30
+targa resources,TRGP,alias,2023-03-31,2026-09-30
+target,TGT,alias,2000-09-30,2026-09-30
+te connectivity,TEL,alias,2011-12-31,2026-09-30
+technipfmc,FTI,alias,2017-03-31,2020-09-30
+teco energy,TE-201606,alias,2002-03-31,2016-06-30
+tegna,TGNA,alias,2015-06-30,2017-03-31
+tektronix,TEK-200711,alias,2000-09-30,2007-09-30
+teledyne technologies,TDY,alias,2020-09-30,2026-09-30
+teleflex,TFX,alias,2019-03-31,2024-09-30
+tellabs,TLAB-201312,alias,2000-09-30,2011-09-30
+temple inland,TIN-201202,alias,2000-09-30,2007-09-30
+tenet healthcare,THC,alias,2000-09-30,2016-03-31
+teradata,TDC,alias,2007-12-31,2017-03-31
+teradyne,TER,alias,2000-09-30,2026-09-30
+terex,TEX,alias,2006-12-31,2008-09-30
+tesla,TSLA,alias,2021-03-31,2026-09-30
+tesoro,ANDV-201809,alias,2007-09-30,2017-06-30
+texaco,TX-200110,alias,2000-09-30,2001-09-30
+texas instruments,TXN,alias,2000-09-30,2026-09-30
+texas pacific land,TPL,alias,2025-03-31,2026-09-30
+textron,TXT,alias,2000-09-30,2026-09-30
+thermo electron,TMO,repeated_value_review,2000-09-30,2008-12-31
+thermo fisher scientific,TMO,alias,2009-03-31,2026-09-30
+thomas and betts,TNB-201205,repeated_value_review,2000-09-30,2004-03-31
+tiffany and,TIF,alias,2000-09-30,2020-09-30
+time warner,TWX-200101,dated_key,2000-09-30,2000-09-30
+time warner,TWX-201806,dated_key,2004-03-31,2018-03-31
+time warner cable,TWC-201605,alias,2009-03-31,2016-03-31
+timken,TKR,reviewed_key,2000-09-30,2001-03-31
+titanium metals,TIE-201301,alias,2007-12-31,2012-09-30
+tjx,TJX,alias,2000-09-30,2026-09-30
+tko,TKO,alias,2025-03-31,2026-09-30
+tmp worldwide,MWW-201610,repeated_value_review,2001-09-30,2003-03-31
+torchmark,GL,repeated_value_review,2000-09-30,2019-03-31
+tosco,TOS-200109,alias,2000-09-30,2001-03-31
+total system services,TSS,alias,2007-12-31,2019-03-31
+toys r us,TOY-200507,alias,2000-09-30,2005-06-30
+tractor supply,TSCO,alias,2014-03-31,2026-09-30
+trade desk inc class a,TTD,repeated_value_review,2025-09-30,2026-03-31
+trane,TT-200806,alias,2007-12-31,2008-03-31
+trane technologies,TT,alias,2020-03-31,2026-09-30
+transdigm,TDG,alias,2016-06-30,2026-09-30
+transocean,RIG,alias,2004-09-30,2017-06-30
+transocean sedco forex,RIG,repeated_value_review,2000-09-30,2004-03-31
+travelers,TRV,alias,2007-03-31,2026-09-30
+travelers property casualty corp class b,TAP-200404,alias,2002-09-30,2004-03-31
+tribune,TRB-200712,alias,2000-09-30,2007-09-30
+tricon global restaurants,YUM,repeated_value_review,2000-09-30,2002-03-31
+trimble,TRMB,alias,2021-03-31,2026-09-30
+tripadvisor,TRIP,alias,2011-12-31,2019-09-30
+truist financial,TFC,alias,2020-03-31,2026-09-30
+trw,TRW-200212,alias,2000-09-30,2002-09-30
+tupperware,TUP,repeated_value_review,2000-09-30,2003-09-30
+twenty first century fox,FOXA-201903,alias,2013-09-30,2014-09-30
+twenty first century fox inc class a,FOXA-201903,repeated_value_review,2014-12-31,2018-12-31
+twenty first century fox inc class b,FOX-201903,repeated_value_review,2015-09-30,2018-12-31
+twitter,TWTR,alias,2018-06-30,2022-09-30
+txu,TXU-200710,alias,2000-09-30,2007-09-30
+tyco electronics,TEL,repeated_value_review,2007-06-30,2009-03-31
+tyco international,JCI,repeated_value_review,2002-03-31,2016-06-30
+tyco laboratories,JCI,repeated_value_review,2000-09-30,2001-09-30
+tyler technologies,TYL,alias,2020-09-30,2026-09-30
+tyson foods inc class a,TSN,repeated_value_review,2005-09-30,2026-09-30
+u s bancorp,USB,dated_key,2001-03-31,2026-09-30
+u s bancorp,USB-200102,dated_key,2000-09-30,2000-09-30
+uber technologies,UBER,alias,2024-03-31,2026-09-30
+udr,UDR,alias,2016-03-31,2026-09-30
+ulta beauty,ULTA,alias,2020-09-30,2026-09-30
+ulta salon cosmetics and fragrance,ULTA,alias,2016-06-30,2020-03-31
+under armour inc class a,UAA,repeated_value_review,2014-06-30,2022-03-31
+under armour inc class c,UA,repeated_value_review,2016-06-30,2022-03-31
+unicom,UCM-200010,alias,2000-09-30,2000-09-30
+unilever n v n y shares,UN-202011,alias,2000-09-30,2002-03-31
+union carbide,UK-200102,alias,2000-09-30,2000-09-30
+union pacific,UNP,alias,2000-09-30,2026-09-30
+union planters,UPC-200406,alias,2000-09-30,2004-03-31
+unisys,UIS,repeated_value_review,2000-09-30,2008-09-30
+united airlines,UAL,alias,2019-09-30,2026-09-30
+united continental,UAL,alias,2015-09-30,2019-03-31
+united healthcare,UNH,reviewed_key,2005-06-30,2005-06-30
+united parcel service inc class b,UPS,repeated_value_review,2002-09-30,2026-09-30
+united rentals,URI,alias,2014-09-30,2026-09-30
+united states steel,X,alias,2002-03-31,2014-06-30
+united technologies,RTX,repeated_value_review,2000-09-30,2020-03-31
+unitedhealth,UNH,alias,2000-09-30,2026-09-30
+universal health services,UHS,alias,2014-09-30,2015-09-30
+universal health services inc class b,UHS,repeated_value_review,2015-12-31,2026-09-30
+univision communications inc class a,UVN-200703,repeated_value_review,2001-03-31,2006-12-31
+unocal,UCL-200508,alias,2000-09-30,2005-06-30
+unum,UNM,alias,2007-03-31,2021-03-31
+unumprovident,UNM,repeated_value_review,2000-09-30,2006-12-31
+urban outfitters,URBN,alias,2010-03-31,2016-12-31
+us airways,UAWGQ-200303,alias,2000-09-30,2002-03-31
+us bancorp,USB,repeated_value_review,2015-12-31,2022-09-30
+usa education,SLM,repeated_value_review,2000-09-30,2002-03-31
+ust,UST-200901,alias,2000-09-30,2008-12-31
+usx marathon,MRO,repeated_value_review,2000-09-30,2001-09-30
+usx u s steel,X,repeated_value_review,2000-09-30,2001-09-30
+v f,VFC,alias,2000-09-30,2015-09-30
+valero energy,VLO,alias,2004-09-30,2026-09-30
+varian medical systems,VAR,alias,2007-03-31,2021-03-31
+veeva systems inc class a,VEEV,reviewed_key,2026-09-30,2026-09-30
+ventas,VTR,alias,2009-03-31,2026-09-30
+veralto,VLTO,alias,2024-03-31,2026-09-30
+verisign,VRSN,alias,2006-03-31,2026-09-30
+verisk analytics,VRSK,alias,2015-12-31,2026-09-30
+verisk analytics inc class a,VRSK,reviewed_key,2016-12-31,2016-12-31
+veritas software,VRTS-200507,alias,2000-09-30,2005-06-30
+verizon communications,VZ,alias,2000-09-30,2026-09-30
+vertex pharmaceuticals,VRTX,alias,2013-09-30,2026-09-30
+vertiv holdings co class a,VRT,repeated_value_review,2026-03-31,2026-09-30
+vf,VFC,alias,2015-12-31,2024-03-31
+viacom,SKYD,alias,2000-09-30,2005-06-30
+viacom inc class b,SKYD,dated_key,2005-09-30,2005-12-31
+viacom inc class b,VIAB,dated_key,2006-03-31,2019-09-30
+viacomcbs inc class b,SKYD,repeated_value_review,2020-03-31,2021-09-30
+viatris,VTRS,alias,2021-03-31,2026-09-30
+vici properties,VICI,alias,2022-09-30,2026-09-30
+visa inc class a,V,repeated_value_review,2009-12-31,2026-09-30
+visteon,VSTNQ-201010,alias,2000-09-30,2005-09-30
+vistra,VST,alias,2024-09-30,2026-09-30
+vitesse semiconductor,VTSS-201504,repeated_value_review,2001-03-31,2002-03-31
+vivmark residential,VMRK,reviewed_key,2026-09-30,2026-09-30
+vornado realty trust,VNO,alias,2005-09-30,2022-09-30
+vulcan materials,VMC,alias,2000-09-30,2026-09-30
+w m wrigley jr,WWY-200810,alias,2000-09-30,2004-03-31
+w r berkley,WRB,alias,2022-09-30,2026-09-30
+w r grace and,GRA,reviewed_key,2000-09-30,2000-09-30
+w w grainger,GWW,alias,2000-09-30,2023-03-31
+wabtec,WAB,alias,2019-03-31,2019-09-30
+wachovia,WB-200108,dated_key,2000-09-30,2001-03-31
+wachovia,WB-200812,dated_key,2001-09-30,2008-12-31
+wal mart stores,WMT,alias,2000-09-30,2017-12-31
+walgreen,WBA,repeated_value_review,2000-09-30,2014-09-30
+walgreens boots alliance,WBA,alias,2014-12-31,2025-03-31
+walmart,WMT,alias,2018-03-31,2026-09-30
+walt disney,DIS,alias,2007-09-30,2026-09-30
+warner bros discovery,WBD,alias,2022-09-30,2026-09-30
+washington mutual,WAMUQ-201203,alias,2000-09-30,2008-06-30
+washington post co class b,GHC,repeated_value_review,2007-12-31,2013-09-30
+waste management,WM,alias,2000-09-30,2026-09-30
+waters,WAT,alias,2002-03-31,2026-09-30
+watson pharmaceuticals,AGN,alias,2000-09-30,2012-12-31
+weatherford international,WFT,alias,2005-09-30,2008-12-31
+wec energy,WEC,alias,2015-06-30,2026-09-30
+wellcare health plans,WCG,repeated_value_review,2018-09-30,2019-09-30
+wellpoint,ELV,repeated_value_review,2004-12-31,2014-09-30
+wellpoint health networks,WLP-200411,alias,2000-09-30,2004-09-30
+wells fargo and,WFC,repeated_value_review,2000-09-30,2026-09-30
+welltower,WELL,alias,2015-09-30,2026-09-30
+wendy s international,WEN-200809,alias,2000-09-30,2008-06-30
+west pharmaceutical services,WST,alias,2020-09-30,2026-09-30
+western digital,WDC,alias,2009-06-30,2026-09-30
+western union,WU,alias,2006-12-31,2021-09-30
+westinghouse air brake technologies,WAB,alias,2020-03-31,2026-09-30
+westrock,WRK,alias,2015-09-30,2024-03-31
+westvaco,MWV-201507,repeated_value_review,2000-09-30,2001-09-30
+weyerhaeuser,WY,alias,2000-09-30,2026-09-30
+whirlpool,WHR,alias,2000-09-30,2023-09-30
+whole foods market,WFM-201708,alias,2005-12-31,2017-06-30
+willamette industries,WLL-200203,alias,2000-09-30,2001-09-30
+williams,WMB,alias,2000-09-30,2026-09-30
+williams sonoma,WSM,alias,2025-03-31,2026-09-30
+willis towers watson,WTW,alias,2016-03-31,2026-09-30
+windstream,WIN,alias,2006-09-30,2015-03-31
+winn dixie stores,WNDXQ-200611,alias,2000-09-30,2004-09-30
+wisconsin energy,WEC,alias,2008-12-31,2015-03-31
+wm wrigley jr,WWY-200810,alias,2004-09-30,2008-09-30
+workday inc class a,WDAY,repeated_value_review,2025-03-31,2026-09-30
+worldcom,WCOEQ-200404,alias,2000-09-30,2001-09-30
+worldcom inc worldcom,WCOEQ-200404,alias,2002-03-31,2002-03-31
+worthington industries,WOR,repeated_value_review,2000-09-30,2004-09-30
+wpx energy,WPX,alias,2012-03-31,2013-12-31
+wr berkley,WRB,repeated_value_review,2020-03-31,2022-03-31
+ww grainger,GWW,repeated_value_review,2023-09-30,2026-09-30
+wyeth,WYE-200910,alias,2002-03-31,2009-09-30
+wyndham worldwide,WYND,repeated_value_review,2006-09-30,2018-03-31
+wynn resorts,WYNN,alias,2008-12-31,2026-09-30
+xcel energy,XEL,alias,2000-09-30,2026-09-30
+xerox,XRX,alias,2000-09-30,2020-09-30
+xilinx,XLNX,alias,2000-09-30,2021-09-30
+xl,XL-201809,alias,2010-06-30,2018-06-30
+xl capital,XL-201809,alias,2001-09-30,2005-06-30
+xl capital ltd class a,XL-201809,repeated_value_review,2005-09-30,2010-03-31
+xl group plc class a,XL-201809,repeated_value_review,2016-03-31,2016-06-30
+xto energy,XTO-201006,alias,2004-12-31,2010-03-31
+xylem,XYL,alias,2011-12-31,2026-09-30
+yahoo,AABA,repeated_value_review,2000-09-30,2017-03-31
+young and rubicam,YNR-200010,alias,2000-09-30,2000-09-30
+yum brands,YUM,alias,2002-09-30,2026-09-30
+zebra technologies corp class a,ZBRA,repeated_value_review,2020-03-31,2026-09-30
+zimmer,ZBH,repeated_value_review,2001-09-30,2015-03-31
+zimmer biomet,ZBH,alias,2015-06-30,2026-09-30
+zions bancorp,ZION,alias,2001-09-30,2018-12-31
+zions bancorp na,ZION,repeated_value_review,2019-03-31,2023-09-30
+zions bancorporation,ZION,alias,2010-03-31,2015-09-30
+zoetis,ZTS,alias,2013-06-30,2026-09-30

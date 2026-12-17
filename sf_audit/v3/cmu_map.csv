@@ -1,0 +1,147 @@
+ticker,security_id,archive_symbol,archive_header,prior_fund_label,csv_sha256
+AAMRQ-201312,AAMRQ-201312,AMR,# AMR Corporation [AMR],amr corp,bce9582dd5e236d0d4b64e351b49d7544113ffe4acb07459542c0a4346c84dd3
+ABI-200811,ABI-200811,ABI,# Applera Corporation [ABI],applera corp applied biosystems group,f8c675c0552515b81d3b67562c371c581655e2ff5dc81986f496d7407213f81a
+ABKFQ-201304,ABKFQ-201304,ABK,# Ambac Financial Group Inc. [ABK],ambac financial group inc,029c61f41ec23f32e3b84da62e6b0b71044da150c0b789e61dea10bb8704d1f2
+ABS-200606,ABS-200606,ABS,# Albertson's [ABS],albertson s inc,ed2728206e4ceff0df73b78e4e6162200acd570a95ac57d33437c1f146f02055
+ABX-201812,ABX-201812,ABX,# Barrick Gold Corporation [ABX],barrick gold corp,4e5d43579c13dec03c2b9c575f940f535a155ef4ad3f00989cce677331cd17e0
+ACS-201002,ACS-201002,ACS,# Affiliated Computer Services Inc. [ACS],affiliated computer services inc class a a,b878561398ce323665eb52c5af56d2a81b5cd347d312388856e558e74715b19d
+ACV-201105,ACV-201105,ACV,# Alberto-Culver Company [ACV],alberto culver co class b,30b071b20028f05b793f7f20b49f465029266b7f5469f38b3b06ac80f4329b3b
+ADCT-201012,ADCT-201012,ADCT,# ADC Telecommunications Inc. [ADCT],adc telecommunications inc,fbd35c7d49a37a8fba0bab0d812d7cdc84998c0a9ce0043c7b9688e2594dce90
+AET-201811,AET-201811@2000-12-14,AET,# Aetna Inc. [AET],,7e52ef61e010c444ab2032a55c1f5b44d8a75fdfdd25492848ede58d41d91a9a
+AGN-201503,AGN-201503,AGN,# Allergan Inc. [AGN],allergan inc,d6e2ea75f45e5b8ef50a5c6fcb3cb23d80ce2025fe0482583d99f3333fdb461c
+AL-200711,AL-200711,AL,# Alcan Inc. [AL],alcan inc,bf3b8faafb608e70dbcc00865f564b8a71fa0401587015ab6c5d5dfa5dad3a43
+AM-201308,AM-201308,AM,# American Greetings Corporation [AM],american greetings corp class a a,fec23a064b11bee36ce0f63c2f096ab97e0d31b8c7a8dd2dc026310896cd1547
+ANDW-200712,ANDW-200712,ANDW,# Andrew Corp. [ANDW],andrew corp a,7974e3958af13cebfa38e4724ee8e59be2350e8533b86eb43570f8f6060eb355
+APC-201908,APC-201908,APC,# Anadarko Petroleum Corporation [APC],,17d5078f8d2b6324772a35249547bc83948b977638ed9eb3e5ea0a421411990d
+APCC-200702,APCC-200702,APCC,# American Power Conversion Corp. [APCC],american power conversion corp,571aea082ff6a6359eca9003c8cf8888b9b9dcb7242f57cbcf41c9e3b3042048
+ASN-200710,ASN-200710,ASN,# Archstone-Smith Trust [ASN],archstone smith trust,dcb88f742662c0637dd593b225405146e25c6f5e59db294de3dfd6e4ed0abc39
+ASO-200611,ASO-200611,ASO,# AmSouth Bancorp. [ASO],amsouth bancorp,80195a1aefaac7eedd31f50becd895fc661a8335828b447a786298d90531a54d
+AT-200711,AT-200711,AT,# ALLTEL Corporation [AT],alltel corp,74b1db83547f96a67d34b8395c4f1b29c6ca1371bf7c1fbf29e7cffe09e21678
+AV-200710,AV-200710,AV,# Avaya Inc. [AV],avaya inc a,f4daca73e7958fbbeefc267d530db8301dd1ba007abeebc546d15e7ac7b63503
+AW-200812,AW-200812,AW,# Allied Waste Industries Inc [AW],allied waste industries inc a,f0b052c7244bc0ec8a62cb14801ab4e868bebe2776dc15b0e78c36f109b8ec46
+AYE-201102,AYE-201102,AYE,# Allegheny Energy Inc [AYE],allegheny energy inc a,057a8e4c8a1983510fd7d9e1d528085f24aa3674c36d7f82b566c42649dfb099
+BDK-201003,BDK-201003,BDK,# Black and Decker Corp. [BDK],black decker corp,a22caade5a68e90cdac0ba8c396189081a5231c5a8f7b28c01bd3dc5add7c9c5
+BIIB,BIIB,BIIB,# Biogen Idec Inc. [BIIB],,724ac4fa54989f762d1308f6edf2920457f5696e963abeefa4e1500586469188
+BJS-201004,BJS-201004,BJS,# BJ Services Co. [BJS],bj services co,b15cf4e941ed5c9cccfc051c9e0934c339e77e8e1b0fdd9fc1c8cd9aedb7ccb2
+BLS-200612,BLS-200612,BLS,# BellSouth Corporation [BLS],bellsouth corp,c0d5a84e3d37673a38b88ffa52f400f66b6e102ff3da2a5cd7a2618431523019
+BMC-201309,BMC-201309,BMC,# BMC Software Inc. [BMC],bmc software inc a,f7996fb03927ae65aba63cabbd0af54eb049398a20ac484a84c84aa24233c57a
+BMET-200709,BMET-200709,BMET,# Biomet Inc. [BMET],biomet inc,a18428a187e1d210e8e69c6f7fe3ce71de0505ab708a2e9bd2a8f64573d25576
+BNI-201002,BNI-201002,BNI,# Burlington Northern Santa Fe Corporation [BNI],burlington northern santa fe corp,81717429e03f501e354d9a2677038e699f0d15835aa44dd87cd05b67b31854f6
+BOL-200710,BOL-200710,BOL,# Bausch & Lomb Inc. [BOL],bausch lomb inc,6eef93f9cb8d8908d9f12cd9dfe3252c626325bc3ccfb01daa20b97c6ecf2798
+BRL-200812,BRL-200812,BRL,# Barr Pharmaceuticals Inc. [BRL],barr pharmaceuticals inc a,346b31b0eac67ee58ade99074871f13acf4e2940d55a5fceb7a5149451e86df8
+BSC-200805,BSC-200805,BSC,# The Bear Stearns Companies Inc. [BSC],bear stearns cos inc,77548849dc8d6e8935c350442d7a9d9ec9e01a45766f2e4fa4f4aa7098a49d0e
+BUD-200811,BUD-200811,BUD,# Anheuser-Busch Companies Inc. [BUD],anheuser busch cos inc,d5b9e8d4c3b8765a962e655f840e54aae129ebd8f2f79851c5adf5e83e6ff667
+CBE-201211,CBE-201211,CBE,# Cooper Industries Ltd. [CBE],cooper industries ltd class a,8ecbb3e0cdffe2fc1474b58901e116e744ee49ff2c7c889606d146bab958bdb0
+CBH-200803,CBH-200803,CBH,# Commerce Bancorp Inc. [CBH],commerce bancorp inc,a3361eb6788fd1910eccedba333e372c3d25b7fc8710953ff7a0d0cf02c142ab
+CBSS-200709,CBSS-200709,CBSS,# Compass Bancshares Inc. [CBSS],compass bancshares inc,e91ed3a2911bc40bb70e48a9280a8136293b9170a60185ceaf35c44add70a1ce
+CCTYQ-201009,CCTYQ-201009,CC,# Circuit City Stores Inc. [CC],circuit city stores inc,6aa761d617eb04282c286a3e6691707eb841c2867ac0bfcbb9808c6840058378
+CCU-200807,CCU-200807,CCU,# Clear Channel Communications Inc. [CCU],clear channel communications inc,39bc05241082c2c3ed57526dc6230054b9a87baab1b8dee894ce3559742cf99c
+CEG-201203,CEG-201203,CEG,# Constellation Energy Group Inc. [CEG],constellation energy group inc,390b20a23cb05ba7d9d40f674cb48166c64412c08661f4696f70efeedadf84ba
+CFC-200806,CFC-200806,CFC,# Countrywide Financial Corporation [CFC],countrywide financial corp,3bfeb82cf84e93099cfc56d9248a32af33ab3293e321e19cd03d4075dad3ae72
+CHIR-200604,CHIR-200604,CHIR,# Chiron Corp. [CHIR],chiron corp a,f0280655948dceaa5b7380109e7ed52454597b4589f20113bc1da364b8d61d09
+CITGQ-200912,CITGQ-200912,CIT,# CIT Group Inc. [CIT],cit group inc,4170ef2664e2fdc41800594b223161cd398fb991f74d354f1e6b7fb819b8e773
+CMVT-201302,CMVT-201302,CMVT,# Comverse Technology Inc. [CMVT],comverse technology inc a,bc25e6ae91277cdddb95405e62d7cb8d44bccc9d9df51aac7fa407ce968f129b
+CMX-200703,CMX-200703,CMX,# Caremark Rx Inc. [CMX],caremark rx inc,7ad3797268c0091488e3f96f12d90e1c865b6d9acd7584ad545ac807012313af
+CNXT-201104,CNXT-201104,CNXT,# Conexant Systems Inc. [CNXT],conexant systems inc a,e4d5f2b1e3e4d861eac8cc88069bd56ce477ca376c0af49e5157e85535c2cecc
+COMS-201004,COMS-201004,COMS,# 3Com Corporation [COMS],3com corp,cf1ce128e42634df62bb4f4f00bcabaa99d235610d753043ec4bcaef70c21f16
+CR-202304,CR-202304,CR,# Crane Co. [CR],crane co,fb7983f1ea15732802ca2d8f31c19c638488bca17db737337df49fefcd4b54b2
+CTX-200908,CTX-200908,CTX,# Centex Corporation [CTX],centex corp,dd60be29253a29f82bb3c03a091f17f2cd11ed505eafd783f22301d9a06eb04b
+CVH-201305,CVH-201305,CVH,# Coventry Health Care Inc. [CVH],coventry health care inc a,b1e9dd3744c5ddd171a0c682ff6ce0ac5c5ebd865a241d1629eb4862ff697c68
+DG-200707,DG-200707,DG,# Dollar General Corporation [DG],dollar general corp,ce5649d428eb35f5b2e5ae209e5bb348cb226358c77121afbcc02a33c41e6caf
+DJ-200712,DJ-200712,DJ,# Dow Jones & Co. Inc. [DJ],dow jones co inc,1ebaf2fafce5a19283b5809c7055162cc15d6c3b2d8c5e4605878499fd1f50ff
+DYN-201804,DYN-201804,DYN,# Dynegy Inc. [DYN],dynegy inc class a a,f252f62cc1b0b02339262294a0e4b2efc9ab1e0c94444bbfdacd5e2912ea38f2
+EA,EA,ERTS,# Electronic Arts Inc. [ERTS],,3b264bff302175a46e81249e3501fd1431e7f621c31b31e4c65632ece3bc7983
+EC-200606,EC-200606,EC,# Engelhard Corp. [EC],engelhard corp,c5e447493a881b1f5b681a009714f039d2f8bbdf8c1cd8f470c35fb786025ebc
+EDS-200808,EDS-200808,EDS,# Electronic Data Systems Corporation [EDS],electronic data systems corp,99e7d9480b646bf458c497f55f0352edc3b55ac1d3d7107b1a0da9d92078bb58
+EKDKQ-201309,EKDKQ-201309,EK,# Eastman Kodak Co. [EK],eastman kodak co,d2706df6833ce203a107def87ce7280b662d418371c0bd416edf151724c53303
+EOP-200702,EOP-200702,EOP,# Equity Office Properties Trust [EOP],equity office properties trust,bc2b05b706d29cbf1a01f331d6370ac477f89f5176989701f08320c84565bf13
+EP-201205,EP-201205,EP,# El Paso Corporation [EP],el paso corp,5308a33ef94bcaa87ace11d96149370fda7a77ffbaf54445e4d975e5d8fb8e68
+EQ-200906,EQ-200906,EQ,# Embarq Corporation [EQ],embarq corp,8aeea2e175b7346fd236ebc8fce7f05d2330b225f8c15a9ab39fd2dce1467c7e
+FDC-200709,FDC-200709,FDC,# First Data Corporation [FDC],first data corp,ae22a8553787b634e984cdce1e13a8245792059be47f943118a05da4f1581572
+FSH-200611,FSH-200611,FSH,# Fisher Scientific International Inc. [FSH],fisher scientific international inc a,bb541702da862e05599d6c30127f7bbc183ff4a3ee779bf3bffad8f9dee1f609
+GAPTQ-201203,GAPTQ-201203,GAP,# The Great Atlantic & Pacific Tea Co. Inc. [GAP],great atlantic pacific tea co inc,a21f8767786614b5df806783a89758c55514d2622ed4b207d8675ac27e2d038d
+GAS-201112,GAS-201112,GAS,# Nicor Inc. [GAS],nicor inc,e807715fdcec7d28186a2800468926442b51011555ebc3f43f0a6c2865a64eb6
+GDT-200604,GDT-200604,GDT,# Guidant Corp. [GDT],guidant corp,e92717ccf9762c706b9e5e814b084000d8b465bd9be7a7a3ce23618ad01e8142
+GDW-200609,GDW-200609,GDW,# Golden West Financial Corp. [GDW],golden west financial corp,fcd524f2379538ef521b79635b709472c52b94712fc1e2bdc999cba7ee377b1d
+GENZ-201104,GENZ-201104,GENZ,# Genzyme Corp. [GENZ],genzyme corp a,1d295f9ddc8322ac5c7af8ad635d7e721d97bc419b8d9975959f269170f7105f
+GR-201207,GR-201207,GR,# Goodrich Corporation [GR],goodrich corp,32d2029c8a6af255e8c3013423d073dfb6fc9b0eda36151e467a74feccfd44bf
+GTW-200710,GTW-200710,GTW,# Gateway Inc. [GTW],gateway inc a,f34bb6a1ba16bc236df0cb75863249b9084f6c6403c42ae2c8bb08a66194ccc4
+H-200704,H-200704,H,# Realogy Corporation [H],realogy corp a,e20e46c33ca6a3d9480d1d325d675ed51be01eefe0845ad86bd21ac5a73a1bac
+HCA-200611,HCA-200611,HCA,# HCA Inc. [HCA],hca inc,60bba98e209e5fb3853cbe6dab3883c5a2d8e4991da1a9f222165b5f52b757bc
+HCR-200712,HCR-200712,HCR,# Manor Care Inc. [HCR],manor care inc,6e0fdad06404f19f954969bb61aaf19da2aeeff168d2c78f09e134986028015f
+HET-200801,HET-200801,HET,# Harrah's Entertainment Inc. [HET],harrah s entertainment inc,ac8e6da37a2428aba31387de5ae995d40e471686517a828eca33830220330ddb
+HLT-200710,HLT-200710,HLT,# Hilton Hotels Corporation [HLT],hilton hotels corp,30ebc35aceadf0e7a979c4872b46e35b8e7f9df82a180a044cd06e8552b7427c
+HMA-201401,HMA-201401,HMA,# Health Management Associates Inc. [HMA],health management associates inc class a,32e809ca2f1c03acf3acbe13e66542ca30c01e2b9efef0faf2cd8ee63ed79ea8
+HNZ-201306,HNZ-201306,HNZ,# H. J. Heinz Company [HNZ],h j heinz co,3ba37cca60f18872e3497f45b30a2a7956c5cc566cbe497849168943dc23d057
+HPC-200811,HPC-200811,HPC,# Hercules Incorporated [HPC],hercules inc a,c96dbecc455ece99bc1b49adfff6781d42623b97c5020f1895e98df055903263
+IKN-200810,IKN-200810,IKN,# IKON Office Solutions Inc. [IKN],ikon office solutions inc,d8da7209c68344730c3a4385720510cfb30d533417f2628018d6095879250146
+JAVA-201001,JAVA-201001,SUNW,# Sun Microsystems Inc. [SUNW],sun microsystems inc a,e61f2f79f02da20c3890bb3dc894c948e59f76206277fcec34035c97e174eb60
+JCI-201609,JCI-201609,JCI,# Johnson Controls Inc. [JCI],johnson controls inc,13006533927cc027806cdeec5552eaa657845c7b15687a2ea8fbeba594fec5e2
+JP-200603,JP-200603,JP,# Jefferson-Pilot [JP],jefferson pilot corp,2fbdf9ab9fd957ac407839e4ecebbbc5d8c2e8e4ce835eeb0458f8ef19a874f4
+KG-201102,KG-201102,KG,# King Pharmaceuticals Inc. [KG],king pharmaceuticals inc a,1cc2cd5efbc675fb4043b69f3efd93d2ca3a33a3aa84875f91eee2e0f71ee91d
+KMG-200608,KMG-200608,KMG,# Kerr-McGee Corp. [KMG],kerr mcgee corp,ec7b8a443886dbd067342654f29600589523c2463b4c65c8748a7722d9f629d2
+KMI-200705,KMI-200705,KMI,# Kinder Morgan Inc. [KMI],kinder morgan inc,ea80cfe2814b5dd34229036de4d66dce9314504c660cedfba66793d39af358fd
+KRI-200606,KRI-200606,KRI,# Knight-Ridder Inc. [KRI],knight ridder inc,1222e30634c5d7e6c4c069d3ba413146670e4993ea7da9357b2a8791e2729522
+KSE-200708,KSE-200708,KSE,# KeySpan Corporation [KSE],keyspan corp,e67b2d2d2d7167f860d9a025fb037a2ce95626c3a59599ef5061411def15a7d0
+LDG-200810,LDG-200810,LDG,# Longs Drug Stores Corporation. [LDG],longs drug stores corp,dc59cd1bba81a5dcb016eb74a0f570b17280e739cac0e0ecf68ba83fc1be9523
+LEHMQ-201203,LEHMQ-201203,LEH,# Lehman Brothers Holdings Inc. [LEH],lehman brothers holdings inc,79c907b1c17ecfc554ddda48261bd99413af4eb220b739629b1db60765efc673
+LSI-201405,LSI-201405,LSI,# LSI Logic Corporation [LSI],lsi logic corp a,786c81eaece5accbc369f3e1a37a356a124bd5a3b6d9c72a46633a8f2849926f
+LU-200611,LU-200611,LU,# Lucent Technologies Inc. [LU],lucent technologies inc a,fcaa007a8e78a63e5f230227cc37a4c27ac8d1bb5fe55bbf258c55cb04a0324f
+MEDI-200706,MEDI-200706,MEDI,# MedImmune Inc. [MEDI],medimmune inc a,d818c8376874f18bc819adc82bd9d2630240e8b90ff494b541632fc547b53d1e
+MEE-201106,MEE-201106,MEE,# Massey Energy Co. [MEE],fluor corp,41e377fe50f2ff5b60b0952652f52f45a64380aec15b94b50080d9263f11e7b0
+MEL-200706,MEL-200706,MEL,# Mellon Financial Corp. [MEL],mellon financial corp,93ded17ae8a2ccb8b138e4c378b62b3ae0910793f85fae39b797e7401aa6f12b
+MER-200812,MER-200812,MER,# Merrill Lynch & Co. Inc. [MER],merrill lynch co inc,c1762d6a716d64a005d2ca12a210862c62ea245a0179f4d76868d13df161ddbf
+MHS-201203,MHS-201203,MHS,# MedcoHealth Solutions Inc. [MHS],medco health solutions inc a,d50798c4f75cc50820a53aa6b4cc5f3f98928be413be050dbf938ce6b4e8b66d
+MI-201107,MI-201107,MI,# Marshall & Ilsley Corp. (WI) [MI],marshall ilsley corp,5552b8ff4f62c156f0e7643a317bd6e8b31f51072da93aabd681651e185c95a4
+MIL-201007,MIL-201007,MIL,# Millipore Corporation. [MIL],millipore corp a,163d3d64540169f80afdcc520eb55f8e3b3a5d5ec312936e137a68b24e7c4b23
+MOLX-201312,MOLX-201312,MOLX,# Molex Inc. [MOLX],molex inc,7cbae777159307936c669baeaa5defa8c0276d503730f981ee54c0575dd62fd0
+MTLQQ-201103,MTLQQ-201103,GM,# General Motors Corporation [GM],general motors corp,71ea5ea0b08c2d166a6f7d15b25bcbb2cce8854d9d35e30a9a925719b60d0e14
+MYG-200603,MYG-200603,MYG,# Maytag Corp. [MYG],maytag corp,bc285bf99503b583ee9fb5d9f9c2f2b189b0210494ddcd2282a8d0fb98350186
+MZIAQ-201010,MZIAQ-201010,MZ,# Milacron Inc. [MZ],milacron inc,d629b1b34b0d601ca83d0c76c9c34fd044b39a6a9178a2762ddf0de7d00264b9
+NCC-200812,NCC-200812,NCC,# National City Corporation. [NCC],national city corp,ca3f4617e4896c5c231bfe6c7d8c32d322b3aa232d26e2de518a2b23bf1777b5
+NE-202102,NE-202102,NE,# Noble Corp. [NE],,aa015e2c4b81ebad54a3d9f07ecdf33ed8e178bc8259a08c3d19fc1cd0fd4158
+NFB-200611,NFB-200611,NFB,"# North Fork Bancorp., Inc. [NFB]",north fork bancorporation inc,852fb716e6a9c45293f548160fe9f59a6fb161ae1028a4a96152f7a02206bd7f
+NOVL-201104,NOVL-201104,NOVL,# Novell Inc. [NOVL],novell inc a,95f82e2f279ec226484d98589c57649c1fdd6fce06e95da4ada09f28926a5a07
+NRTLQ-201510,NRTLQ-201510,NT,# Nortel Networks Corporation [NT],nortel networks corp,dba39e6908af23572f9a0d1449af0bd75e0f7ebc59f995ed2ecd8f4c04f5b455
+NSM-201109,NSM-201109,NSM,# National Semiconductor Corporation [NSM],national semiconductor corp,6f5a3d3ceca43ba8d9fbd7924dcaf2f4204b996b16af837e3d1e6dbbe4210263
+NVLS-201206,NVLS-201206,NVLS,# Novellus Systems Inc. [NVLS],novellus systems inc a,e6ff808817c01c6a64777292bc229e66fb7fb041dbfe189a6ef846c194ef91f5
+OMX-201311,OMX-201311,OMX,# OfficeMax Incorporated [OMX],officemax inc,b7be6a212f1601d6452ab3935d031d205bff1d6f46ff1c8574be06c2f71e6921
+PALM-201006,PALM-201006,PALM,"# Palm, Inc. [PALM]",palm inc,c1e005727725b2781856d8557ee5a205db4b53bd67f3987a3d5e4fb4b4cd3d66
+PBG-201002,PBG-201002,PBG,# Pepsi Bottling Group Inc. [PBG],,25da0b1ff7ee0e8afb142d1fb19836f67f1f7862d10953f60ce8d1c71420be05
+PCL-201602,PCL-201602,PCL,# Plum Creek Timber Co. Inc. [PCL],,ad1f6e3a216c80f6a55966ebf389082a00e48ec661727b80ccf40ffd747fd3ef
+PD-200703,PD-200703,PD,# Phelps Dodge Corporation [PD],phelps dodge corp,3baba8978a025f981337efc68bab5384951add1d574ba9dcabd765d6ecc966a2
+PGL-200702,PGL-200702,PGL,# Peoples Energy Corporation [PGL],peoples energy corp,3a5b27c05ed724b01de7318522e5b579d4cbbc3bef9eab9bf165bab65c19796b
+PGN-201207,PGN-201207,PGN,# Progress Energy Inc. [PGN],progress energy inc,ead21acb07c86f6fee18283e325e3481457e3d9b2ca37bd4955b1121a1657379
+PLD-201106,PLD-201106,PLD,# Prologis [PLD],prologis,a2607048644a1c08d4eebf1732bda38504b9fd4d4d3073876d60b01693ca9f36
+PTV-201011,PTV-201011,PTV,# Pactiv Corporation [PTV],pactiv corp a,465899529a0f3db5f86d4795746308125780ba61142dbd9649744ba2aa566cd3
+PWER-201307,PWER-201307,PWER,# Power-One Inc. [PWER],power one inc a,3ceda1d4f8a4bf12a6e2a0014eb663e0f2b8aebaa03379b6f4b281472421efa9
+Q-201103,Q-201103,Q,# Qwest Communications Intl Inc. [Q],qwest communications international inc a,905d502b30d44ea15714161312a62e57423e6a6ceea19c5c4e609ec231eac01d
+ROH-200904,ROH-200904,ROH,# Rohm and Haas Company [ROH],rohm haas co,fcc315c2e9d58d21caacfa2136370d6cb901149a30de30f8cc90d40154d36f3b
+RX-201002,RX-201002,RX,# Ims Health Inc. [RX],ims health inc,2637b0af7b181b0adfc2536c1eac8c1d8b1f9c9950d483470c184c897c887f73
+SAF-200809,SAF-200809,SAF,# Safeco Corporation [SAF],safeco corp,19ba4c905763765c34973d3a1fc1c3b937f54beabd9b09c0e0fbedaefac4ab6c
+SBL-200701,SBL-200701,SBL,# Symbol Technologies Inc. [SBL],symbol technologies inc,e889bcdebf7cb68c310a4dea096fb5a83ccecb72ccb3fd2685aace30358c0566
+SGP-200911,SGP-200911,SGP,# Schering Plough Corporation [SGP],schering plough corp,098a70f164b519fe613b43d6f3adb2a57f114e96c1526e6b43537bf9fd3f97bf
+SII-201008,SII-201008,SII,# Smith International Inc. [SII],smith international inc,c4c2507eb0c352fd70509fd6655eddba9de0d20a564890ac137b92eb418eb83a
+SLR-200710,SLR-200710,SLR,# Solectron Corporation [SLR],solectron corp a,fe494b0944b12395bf57c45c6bd3442350495bb1002e80ded5a4991f92302975
+SOV-200901,SOV-200901,SOV,# Sovereign Bancorp Inc. [SOV],sovereign bancorp inc,edfeed24fc33cb9deb98d4adef276d84259dd6cf64ab7af408fee50310e47eb6
+SUN-201210,SUN-201210,SUN,# Sunoco Inc. [SUN],sunoco inc,9e87be3f8282dc9a65e8eb80117accf93776e333380c469c4e14f00e19ea6e45
+SVU,SVU,SVU,# SUPERVALU INC. [SVU],,0e20a84f05326a06991a74a8f10f89b8cdbc12491a1314a628ac206ae9cafc5f
+SXCL-201702,SXCL-201702,ADPT,# Adaptec Inc. [ADPT],adaptec inc,26d9b95627253cfeebb105b7d45e59df079e88c3b15c4fb7838dc1561b820443
+TEK-200711,TEK-200711,TEK,# Tektronix Inc. [TEK],tektronix inc,81c55dae9512ac92d4a66ec5accd517a46908f14db27fc2e4578346d7d546fda
+TIN-201202,TIN-201202,TIN,# Temple-Inland Inc. [TIN],temple inland inc,822ceeb0efcfa39f75d28c96b21cffbbdf6bcfc96171c7d59e222dd45ac016ad
+TLAB-201312,TLAB-201312,TLAB,# Tellabs Inc. [TLAB],tellabs inc a,9f23fd619d98ade5051d3f4dec6a0dbf050c1b166ae641c6c1d9e2a9cb849a3c
+TNB-201205,TNB-201205,TNB,# Thomas & Betts Corp. [TNB],thomas betts corp,c2578d8a5468b7cf017c1beeebf5181f39bedb740d542634f6329d63a97a4c99
+TRB-200712,TRB-200712,TRB,# Tribune Co [TRB],tribune co,0f649c630599e519188dc664644463be82fcecd542eb19b11c6dcbf1aacdb2a6
+TSG-200703,TSG-200703,TSG,# Sabre Holdings Corporation [TSG],sabre holdings corp,024f4b2a83cd211181da0d2f6df2d4b357b9e445d654dd6c6ae76dd684d0c2ad
+TT-200806,TT-200806,ASD,# American Standard Companies Inc [ASD],american standard cos inc,07a9fbefedc908a41e16187cb4c63b26498cb55e06021a6202ffd79892dbb03f
+TXU-200710,TXU-200710,TXU,# TXU Corp. [TXU],txu corp,a13cbff961e796eec4a61c8a71c8d21d8c3c1393fdc8d4e3491b0b7779a1dab9
+UN-202011,UN-202011,UN,# Unilever N.V. [UN],unilever nv adr,c965b513d12452e6b16bc33a61458012baf73a38d869ba9a253ba02641d9c649
+UST-200901,UST-200901,UST,# UST Inc. [UST],ust inc,2461f492141b5c13db0137c11b1aeda2872b8c772fc213864e6a18f2a756f516
+UVN-200703,UVN-200703,UVN,# Univision Communications Inc. [UVN],univision communications inc class a a,103d0e9772570e9fbd0bcebde44984a8e1134783387960b44b40b651fd8eaea7
+VSTNQ-201010,VSTNQ-201010,VC,# Visteon Corporation [VC],visteon corp,682f212ce396fd1bf34091033fedc9d4ac63ae4ea103f0ce17136fee3d821d90
+WAMUQ-201203,WAMUQ-201203,WM,# Washington Mutual Inc. [WM],washington mutual inc,2a8a659604ab5cd289aa0cd4c9b4f7ae0890e763063b39c513ae48b56744068b
+WB-200812,WB-200812,WB,# Wachovia Corporation. [WB],wachovia corp,5741b7807a3914e3d52768542930d359103e9cfaf1190c61fe06d4edab2ee244
+WEN-200809,WEN-200809,WEN,# Wendy's International Inc. [WEN],wendy s international inc,824e027d190b1b56a1f248c21cc59a6e661662514ac58c97d0fca3f0a6941088
+WWY-200810,WWY-200810,WWY,# Wm. Wrigley Jr. Company [WWY],wm wrigley jr co,ff7a97e011fbbb304d1ff32815503f3ca1975f9f2f65f8515456e023b32bdf80
+WYE-200910,WYE-200910,WYE,# WYETH [WYE],wyeth,35675e2b8963f8a156a0eaff64dca590a1adf9e4ecd4c8580d3a6e8dabf92084
+XTO-201006,XTO-201006,XTO,# XTO Energy Inc. [XTO],,8c78e8070314f49b3adbdd98d3e9b7b1d1ea45ce01ce6393d3765f79b68371d6

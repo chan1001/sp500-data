@@ -108,7 +108,7 @@ def pack(group,names):
     v=b.getvalue();print('CHECKSUM',group,len(v),hashlib.sha256(v).hexdigest())
     # Serialized regression fixtures, constructed exclusively from this repo's public data.
     for i in range(0,len(v),4800):print('FIXTURE',group,i,base64.b64encode(v[i:i+4800]).decode())
-pack('base',[p.name for p in out.iterdir() if p.is_file()])
+
 # Independent current-vintage comparison. Do not overwrite the frozen panel.
 a=Path('/tmp/latest.parquet')
 if a.exists() and digest(a)=='0e01cd5b16af4eb5cd3a86b9981440e0c347a1493eeded0f2951b0b288ef84ba':
@@ -132,7 +132,13 @@ x as (select u.d,u.ticker,p.adj_close / p0.adj_close as gross from u
 join fresh p on u.ticker=p.ticker and p.date=u.d join fresh p0 on u.ticker=p0.ticker and p0.date=u.j)
 select * from x qualify row_number() over (partition by d order by gross desc,ticker)<=6 order by d,gross desc,ticker""").df()
 save_csv(q,'recent_rank.csv')
-pack('new',['recent_rank.csv','bridge.csv']+(['vintage.json'] if (out/'vintage.json').exists() else []))
+
 
 from supplement import run
-run(cn,out,save_csv,pack)
+run(cn,out,save_csv,lambda *args:None)
+import sys
+sys.argv=[sys.argv[0]]
+from grid import run as run_grid
+errors=run_grid(out,N,D,P,g,rs)
+pack("grid",["grid.csv","grid_events.csv","grid_errors.csv"])
+assert not errors

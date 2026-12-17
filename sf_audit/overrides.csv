@@ -1,0 +1,7 @@
+ticker,reason,from_date,until_exclusive,source,extra
+SIVB,SUSPENDED,2023-03-10,2023-03-28,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group,https://infomemo.theocc.com/infomemos?number=52179#page=1
+SBNY,SUSPENDED,2023-03-13,2023-03-28,https://www.nasdaq.com/press-release/nasdaq-halts-signature-bank-2023-03-13,https://infomemo.theocc.com/infomemos?number=52130#page=1
+FRC,SUSPENDED,2023-05-01,2023-05-03,https://infomemo.theocc.com/infomemos?number=52358#page=1,https://infomemo.theocc.com/infomemos?number=52358#page=1
+TECH,MERGER,2026-12-02,,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-890,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-890
+BIIB,REVIEW_HALT,2006-03-07,2006-03-09,https://tollbit.forbes.com/2006/03/06/texas-instruments-biogen-idec-elan-cx_pk_0306eyeonstocks.html,https://tollbit.forbes.com/2006/03/06/texas-instruments-biogen-idec-elan-cx_pk_0306eyeonstocks.html
+S-202004,IDENTITY,2013-07-11,,https://www.sec.gov/Archives/edgar/data/101830/000010183014000012/sprintcorp201310-k.htm,https://www.sec.gov/Archives/edgar/data/101830/000119312513287538/d565823dex992.htm

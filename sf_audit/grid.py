@@ -1,0 +1,32 @@
+"""Full-panel trade eligibility diagnostic. Does not publish proxy returns as corrected returns."""
+from pathlib import Path
+import json,pandas as pd,numpy as np
+import replay as r
+def run(out,N,D,P,G,rs):
+    r.D=D;r.A=P;r.G=G;r.names=N;r.ix={n:i for i,n in enumerate(N)}
+    assert np.array_equal(r.S[:len(D)],P[:,r.ix['SPY']])
+    r.ranks={r.ds[t]:[[N[i] for i in li[:6]],set(N[i] for i in li)] for t,li in rs.items()}
+    results=[];events=[];errors=[]
+    for m in range(1,13):
+        for model in ('base','NVRED','SF'):
+            try:
+                # Comparison trajectories retain the prior mark only for exposure diagnostics.
+                # Record every conversion; a blocked sale cannot be interpreted as a fill.
+                v,notes,s,p,ck=r.replay(model,'block',anchor_month=m)
+                assert all(np.isfinite(v))
+                for a in notes:events.append([m,model]+a)
+                n_fill=0;n_bad=0
+                for row in s:
+                    t=D.get_loc(row[1])
+                    if not row[5]:continue
+                    for n in filter(None,row[-1].split(',')):
+                        k=r.ix[n]
+                        n_fill+=1
+                        if not np.isfinite(P[t,k]) or P[t,k]<=0 or r.closed(k,t,False):n_bad+=1
+                results.append([m,model,len(s),n_fill,n_bad,sum(x[2]=='old_proxy' for x in notes),sum(x[2]=='rejected_leg' for x in notes)])
+            except Exception as e:errors.append([m,model,str(e)])
+    pd.DataFrame(results,columns='anchor model decisions target_legs invalid_legs proxy_exits blocked_legs'.split()).to_csv(out/'grid.csv',index=False)
+    pd.DataFrame(events,columns='anchor model date ticker action weight prior_close mark date_ref'.split()).to_csv(out/'grid_events.csv',index=False)
+    pd.DataFrame(errors,columns=['anchor','model','exception']).to_csv(out/'grid_errors.csv',index=False)
+    print('GRID',len(results),'errors',errors,'exits',sorted(set(x[3] for x in events)))
+    return errors

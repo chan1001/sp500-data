@@ -1,0 +1,26 @@
+ticker,issuer,completion,block_from,cash_usd,security,ratio,warrants,terms,source
+BR-200603,Burlington Resources,2006-03-31,2006-04-03,46.50,COP,0.7214,0,per old share,https://www.sec.gov/Archives/edgar/vprr/0704/07047204.pdf#page=57
+KMG-200608,Kerr-McGee,2006-08-10,2006-08-11,70.50,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+BLS-200612,BellSouth,2006-12-29,2007-01-03,0,T,1.325,0,per old share,https://www.sec.gov/Archives/edgar/data/732713/000095014406011933/g04911e8vk.htm
+EOP-200702,Equity Office,2007-02-09,2007-02-12,55.50,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/1043866/000095013707001882/c12187e8vk.htm
+PD-200703,Phelps Dodge,2007-03-19,2007-03-20,88,FCX,0.67,0,per old share,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+MEDI-200706,MedImmune,2007-06-18,2007-06-19,58,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/901832/000095010307001738/dp06210e_6k.htm
+BUD-200811,Anheuser-Busch,2008-11-18,2008-11-18,70,,0,0,per old share,https://www.sec.gov/divisions/corpfin/cf-noaction/2009/anheuserbuschcos021709-12h3-incoming.pdf#page=2
+BRL-200812,Barr Pharmaceuticals,2008-12-23,2008-12-23,39.90,TEVA ADS,0.6272,0,per old share,https://www.sec.gov/Archives/edgar/data/818686/000081868608000187/tevaclosesacquisition.htm https://www.sec.gov/Archives/edgar/data/818686/000119312511036753/d20f.htm
+UST-200901,UST Inc,2009-01-06,2009-01-06,69.50,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/764180/000119312509001739/dex991.htm
+ROH-200904,Rohm and Haas,2009-04-01,2009-04-02,78.97,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/29915/000002991509000050/exhibit99.htm
+WYE-200910,Wyeth,2009-10-15,2009-10-16,33,PFE,0.985,0,per old share,https://www.sec.gov/Archives/edgar/data/78003/000115752309007071/a6076404ex99_1.htm
+SGP-200911,Schering-Plough,2009-11-03,2009-11-04,10.50,new MRK,0.5767,0,per old share,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+Q-201103,Qwest,2011-04-01,2011-04-01,0,CTL,0.1664,0,per old share,https://www.sec.gov/Archives/edgar/data/18926/000001892611000023/exh99-2.htm
+NSM-201109,National Semiconductor,2011-09-23,2011-09-26,25,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/70530/000009747611000043/d8k09232011national.htm
+EP-201205,El Paso,2012-05-25,2012-05-25,14.65,KMI,0.4187,0.640,mixed default; plus 0.640 KMI warrants,https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+GR-201207,Goodrich,2012-07-26,2012-07-27,127.50,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/101829/000119312512436499/R6.htm
+FRX-201406,Forest Laboratories,2014-07-01,2014-07-01,26.04,ACT,0.3306,0,default; fractional share cash at 219,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+AGN-201503,Allergan Inc,2015-03-17,2015-03-17,129.22,ACT,0.3683,0,per old share,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+HSP-201509,Hospira,2015-09-03,2015-09-03,90,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+BRCM-201601,Broadcom Corp,2016-02-01,2016-02-01,51.4829,Broadcom Ltd,0.0242,0,approximate prorated no-election default,https://www.sec.gov/Archives/edgar/data/1649338/000119312516446865/d47106dex992.htm
+CVC-201606,Cablevision,2016-06-21,2016-06-21,34.90,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+TE-201606,TECO Energy,2016-07-01,2016-07-01,27.55,,0,0,per old share,https://www.sec.gov/Archives/edgar/data/96271/000156459016028016/te-10q_20160930.htm
+SE-201702,Spectra Energy,2017-02-27,2017-02-27,0,ENB,0.984,0,per old share,https://www.sec.gov/Archives/edgar/data/1394074/000119312517057880/d264789d8k.htm
+WBD,Warner Bros Discovery,2026-10-06,2026-10-06,31.01666668,,0,0,per old share,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-710 https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/R9.htm
+S-202004,Sprint Nextel (old),2013-07-10,2013-07-11,5.647658,Sprint Corp (new),0.261744048,0,identity break; no-election default; same ticker,https://www.sec.gov/Archives/edgar/data/101830/000119312513300650/d571715ds8pos.htm https://www.sec.gov/Archives/edgar/data/101830/000010183014000012/sprintcorp201310-k.htm https://www.sec.gov/Archives/edgar/data/101830/000119312513287538/d565823dex992.htm

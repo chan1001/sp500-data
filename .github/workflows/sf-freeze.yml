@@ -37,6 +37,8 @@ jobs:
           cat lab18/v1/price/part* > /tmp/sp.zip
           python tools/pqm_mirror_unpack.py /tmp/sp.zip /tmp/db /tmp/report
           curl -fsSL --retry 2 --max-time 75 https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet -o /tmp/latest.parquet || true
+          mkdir -p sf_audit/checks
+          ln -s "$PWD/sf_audit/checks" checks
           PYTHONPATH=tools:event_refresh python -u sf_audit/extract.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -44,5 +46,4 @@ jobs:
           name: sf-public-checks
           retention-days: 14
           path: |
-            checks/
-            /tmp/report/mirror-verified.json
+            sf_audit/checks/

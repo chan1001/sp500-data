@@ -1,0 +1,82 @@
+ticker,issuer_or_deal,event_class,source
+ADT-201604,ADT Apollo acquisition,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1546640/000154664016000044/R8.htm
+AET-201811,Aetna CVS Health,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/64803/000006480319000042/exhibit993-proforma.htm
+AGC-200108,American General / AIG,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/5272/000095012301506094/y52944ex99-1.txt
+AGN,AbbVie Allergan,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1578845/000119312520137717/d927229d8k.htm
+AGN-201503,Allergan Inc / Actavis,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+ALTR-201512,Altera Intel,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/50863/000005086316000105/a10kdocument12262015q4.htm
+ANSS,Ansys Synopsys,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/883241/000088324125000024/snps-20250731.htm
+ATVI,Microsoft Activision,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-ex99_1.htm
+AVB,AvalonBay,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/931182/000119312526354068/d372623d8k.htm
+BCR-201712,BD C.R. Bard,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/10795/000114036118008730/s002061x2_ex99-1.htm
+BJS-201004,Baker Hughes BJ services,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/808362/000095012310039884/h72191exv99w1.htm
+CA-201811,CA Technologies Broadcom,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/356028/000119312518317918/d631849d8k.htm
+CB-201601,Chubb ACE,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/896159/000119312516430900/d113231d8k.htm
+CBE-201211,Cooper Industries Eaton,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1551182/000155118213000005/etn1231201210-k.htm
+CEG-201203,Constellation Energy Exelon,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1109357/000119312512457787/d433523d10q.htm
+CEPH-201110,Cephalon Teva,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/818686/000119312511292266/R8.htm
+CFN-201503,CareFusion BD,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/10795/000119312515273035/d44470dex991.htm
+CMX-200703,CVS Caremark Rx,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/64803/000119312507067414/dex99a1i.htm
+COC-B-200208,Conoco / Phillips,CORPORATE_EXIT,https://conocophillips.gcs-web.com/static-files/d40a9402-6746-4178-903d-3952b89cfed2#page=182
+COL-201811,Rockwell Collins United Technologies,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/101829/000010182918000046/a8-krockwellacquisition992.htm
+CPGX-201606,Columbia Pipeline TransCanada,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1420783/000119312516639275/d395612d8k.htm
+CTLT,Catalent Novo,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1596783/000119312524280922/d902883dex991.htm
+CTXS,Citrix Vista,CORPORATE_EXIT,https://www.vistaequitypartners.com/news/vista-equity-partners-and-evergreen-coast-capital-announce-the-completion-of-the-transaction-to-acquire-citrix-systems-and-combine-it-with-tibco-software/
+CVC-201606,Cablevision / Altice,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+CVH-201305,Coventry Health Aetna,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1122304/000112230413000109/ex99_3.htm
+CXO,Concho ConocoPhillips,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1163165/000156276221000409/cop20213q10q.htm
+DAY,Dayforce / Thoma Bravo,CORPORATE_EXIT,https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-dayforce
+DTV-201507,DirecTV AT&T,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1465112/000090951815000217/mm07-2415_8k.htm
+EMC-201609,Dell EMC,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1571996/000119312516706567/d238698dex993.htm
+ESRX-201812,Express Scripts Cigna,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1739940/000104746919000792/R11.htm
+ETFC,E*TRADE Morgan Stanley,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1015780/000119312520262038/d75342dex991.htm
+FDO-201507,Family Dollar Dollar Tree,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+GAS-201112,Nicor AGL Resources,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/vprr/1300/13000862.pdf#page=84
+GMCR-201603,Keurig Green Mountain JAB,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1418135/000141813518000016/R10.htm
+GR-201207,Goodrich / United Technologies,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/101829/000119312512436499/R6.htm
+HAR-201703,Harman Samsung,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/800459/000119312517078968/d184457dex991.htm
+HCBK-201510,Hudson City M&T,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/36270/000119312515370411/d57391dex991.htm
+HES,Hess Chevron,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/93410/000095014225001949/eh250652625_ex9901.htm
+HET-200801,Harrah's Entertainment Apollo,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/858339/000119312508116726/d10q.htm
+HOLX,Hologic / Blackstone and TPG,CORPORATE_EXIT,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+IMNX-200207,Immunex / Amgen,CORPORATE_EXIT,https://www.amgen.com/newsroom/press-releases/2002/07/amgen-completes-acquisition-of-immunex
+INFO-202203,IHS Markit S&P Global,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/64040/000110465923035863/tm231918d3_ars.pdf#page=62
+JAVA-201001,Sun Microsystems Oracle,CORPORATE_EXIT,https://www.sec.gov/files/divisions/corpfin/cf-noaction/2010/sunmicro020510-12h3-incoming.pdf#page=2
+JNPR,Juniper Networks HPE,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1645590/000164559025000101/hpe-20250731.htm
+KVUE,Kenvue / Kimberly-Clark,CORPORATE_EXIT,https://www.investor.kimberly-clark.com/news-releases/news-release-details/kimberly-clark-completes-acquisition-kenvue-creating-preeminent
+LSI-201405,LSI Avago,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1441634/000119312514185146/d722887dex991.htm
+MHS-201203,Medco Express Scripts,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1532063/000119312513063930/R11.htm
+MIR-201012,Mirant,SUSPENSION_OR_OTC,https://www.sec.gov/Archives/edgar/data/1010775/000110465906016299/a06-1906_110k.htm
+MJN-201706,Mead Johnson Reckitt,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1452575/000110465917039502/a17-15238_1ex99d1.htm
+MMI-201205,Motorola Mobility Google,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1288776/000090342312000297/google-8k.htm
+MOLX-201312,Molex Koch,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/67472/000110465913088986/a13-25556_2ex99d1.htm
+MRO,Marathon Oil ConocoPhillips,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1163165/000110465924122112/tm2428935d2_ex99-4.htm
+MTLQQ-201103,Old General Motors / GMGMQ,SUSPENSION_OR_OTC,https://www.nasdaqtrader.com/Content/NewsAlerts/ISEMics/MIC-2009-19%24Trading_Restriction_on_GM%2420090601.pdf#page=1
+MXIM,Maxim Integrated Analog Devices,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/6281/000119312523011431/d433618dars.pdf#page=6
+NBL,Noble Energy Chevron,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/93410/000119312520263399/d13982ds3asr.htm
+NFX-201902,Newfield Exploration Encana,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1157806/000119312519044440/d701379d8k.htm
+POM-201603,Pepco Holdings Exelon,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/27879/000119312516515384/d104799d8k.htm
+PXD,Pioneer Natural Exxon,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/R31.htm
+RAI-201707,Reynolds American British American Tobacco,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1303523/000095015717001145/ex1.htm
+RAL-200112,Ralston Purina / Nestle,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/81870/000095015701500880/ex99-1.txt
+RATL-200302,Rational Software / IBM,CORPORATE_EXIT,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2004.pdf#page=61
+RHT,IBM Red Hat,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/51143/000095014219001515/eh1900893_8k.htm
+RTN,Raytheon United Technologies,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/101829/000114036120007906/nc10010681x1_ex99-1.htm
+RX-201002,IMS Health TPG,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1058083/000119312510046060/dex991.htm
+SE-201702,Spectra Energy / Enbridge,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1394074/000119312517057880/d264789d8k.htm
+SGP-200911,Schering-Plough / Merck,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+SIAL-201511,Sigma Aldrich Merck,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/90185/000119312515380282/d38153d8k.htm
+SNDK-201605,SanDisk Western Digital,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/106040/000119312516588382/d154176d8k.htm
+SPLS-201709,Staples Sycamore,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/791519/000110465917056727/a17-21547_28k.htm
+TECH,Bio-Techne / Merck KGaA,CORPORATE_EXIT,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-890
+TEG-201506,Integrys WEC,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/107815/000010781515000105/R7.htm
+TSS,Total System Services Global Payments,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1123360/000112336019000034/R10.htm
+TWTR,Twitter X Holdings,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1035410/000112329222000109/twitter13da.htm
+TWX-200101,Time Warner / AOL,CORPORATE_EXIT,https://investors.att.com/stockholder-services/time-warner-stockholders/frequently-asked-questions/america-online-historic-tw-merger
+TWX-201806,Time Warner AT&T,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/732717/000073271718000076/R29.htm
+VAR,Varian Siemens Healthineers,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/203527/000087666121000554/ruleprovisionnotice.htm
+WAMUQ-201203,Washington Mutual,SUSPENSION_OR_OTC,https://www.nasdaqtrader.com/content/phlxmemos/2008/sep/1705-08.pdf#page=1
+WCG,WellCare Centene,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1071739/000107173920000060/R11.htm
+WFM-201708,Amazon Whole Foods Market,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/1018724/000119312517269093/d448689d8k.htm
+XL-201809,XL Group AXA,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/875159/000087515918000068/axaclosing8-k.htm
+XLNX,Xilinx AMD,CORPORATE_EXIT,https://www.sec.gov/Archives/edgar/data/2488/000119312522167938/d319334dex991.htm

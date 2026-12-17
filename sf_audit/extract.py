@@ -127,3 +127,6 @@ new=cn.execute("""select date,ticker,close,adj_close,dividends,stock_splits,sour
 print('BRIDGE',new.groupby('ticker').date.agg(['max','count']).to_string())
 save_csv(new,'bridge.csv')
 pack('new',['bridge.csv']+(['vintage.json'] if (out/'vintage.json').exists() else []))
+
+from supplement import run
+run(cn,out,save_csv,pack)

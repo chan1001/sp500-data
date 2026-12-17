@@ -10,7 +10,21 @@ recheck=pd.read_csv(r.O/'holding_rechecks.csv')
 assert len(x.merge(recheck,on=['ticker','date'],validate='one_to_one'))==12
 assert recheck.archive_minus_panel_price_bp.abs().max()<1.11
 y=pd.read_csv(r.O/'rank_witness.csv')
-assert len(y)==48 and y.december_affected.sum()==10
+flags=pd.read_csv(r.O/'total_return_exceptions.csv')
+pool=pd.read_csv(r.F/'basket.csv')
+expected=set()
+for row in pool.itertuples():
+    last=pd.Timestamp(row.date).to_period('M')
+    picks=(row.top6+','+row.b3).split(',')
+    q=flags.loc[(flags.abs_bp>100)&flags.ticker.isin(picks)&(flags.date<=row.date)&(flags.date.str.slice(0,7)>str(last-12))]
+    expected.update(zip(q.ticker,q.date))
+assert expected==set(zip(y.ticker,y.date)) and len(y)==len(expected)
+assert y.december_affected.sum()==10
+other=pd.read_csv(r.O/'held_witness.csv')
+h=pd.read_csv(r.O/'grid_price_flags.csv').groupby(['ticker','date']).size().rename('n').reset_index()
+u=h.merge(other,how='outer',validate='one_to_one',on=['ticker','date'])
+assert (u.n==u.paths).all() and (u.absolute_gap_vs_panel_price_bp<1.51).all()
+print('WINDOWS',len(y),'EXPOSED',len(u),'OBSERVATIONS',u.n.sum())
 raw=r.A_filtered.copy()
 shocked=raw.copy()
 for row in x.itertuples():

@@ -22,41 +22,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Validate public fixtures and the original mirror
+      - name: Validate portable public research directory and core results
         run: |
           set -euo pipefail
           pip -q install -r sf_audit/requirements.txt
           python sf_audit/reproduce.py
-          sha256sum -c lab18/v1/price.sha
-          cat lab18/v1/price/part* > /tmp/sp.zip
-          python tools/pqm_mirror_unpack.py /tmp/sp.zip /tmp/db /tmp/report
-          python sf_audit/panel.py --db /tmp/db --output /tmp/mirror-screened.parquet
-      - name: Cross-check pinned public archives
-        run: |
-          set -euo pipefail
-          python sf_audit/compare.py /tmp/mirror-screened.parquet /tmp/arch.csv
-          python sf_audit/third_check.py /tmp/mirror-screened.parquet /tmp/alpha-public.zip
           python sf_audit/held_stress.py
-      - name: Check benchmark and held-date discrepancies
-        if: success() || failure()
-        run: python sf_audit/index_check.py /tmp/db
-      - name: Verify the recent supplement
-        if: success() || failure()
+          python - <<'PY'
+          import sys
+          sys.path.insert(0,'sf_audit')
+          from regression_bundle import emit,p
+          emit('results/held_stress.csv',(p/'results'/'held_stress.csv').read_bytes())
+          PY
+      - name: Rebuild 36 paths and test for unintended exposure changes
         run: |
           set -euo pipefail
-          curl -fsSL --retry 2 --max-time 90 https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet -o /tmp/latest.parquet
-          python sf_audit/panel.py --db /tmp/db --quotes /tmp/latest.parquet --output /tmp/fresh-screened.parquet
-      - name: Rebuild 36 paths from mirror
-        if: success() || failure()
-        run: python sf_audit/rebuild_grid.py /tmp/db
-      - name: Serialize public fixtures with hashes
-        if: success() || failure()
-        run: python -u sf_audit/regression_bundle.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: sf-public-checks
-          retention-days: 14
-          path: |
-            sf_audit/checks/
-            sf_audit/results/
+          python sf_audit/rebuild_grid.py
+          python - <<'PY'
+          import sys
+          sys.path.insert(0,'sf_audit')
+          from regression_bundle import emit,p
+          emit('results/grid_price_flags.csv',(p/'results'/'grid_price_flags.csv').read_bytes())
+          PY

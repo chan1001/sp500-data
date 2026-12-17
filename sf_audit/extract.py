@@ -121,12 +121,18 @@ if a.exists() and digest(a)=='0e01cd5b16af4eb5cd3a86b9981440e0c347a1493eeded0f29
     report('vintage',cmp.to_dict('records'))
 else:
     print('No pinned update. Use local mirror.');cn.execute('create view fresh as select * from px')
-pool26=sorted({N[k] for k in cand[end[-1]]}|{'SPY','GLD','WBD','WBD-202610','LITE','CIEN','SNDK','NEM','HOOD','STX','MU','WDC'})
+pool26=sorted({N[k] for t in (end[-1],end[-13]) for k in cand[t]}|{'SPY','GLD','WBD','WBD-202610','LITE','CIEN','SNDK','NEM','HOOD','STX','MU','WDC'})
 cn.register('u26',pd.DataFrame({'ticker':pool26}))
 new=cn.execute("""select date,ticker,close,adj_close,dividends,stock_splits,source from fresh join u26 using(ticker) where date between '2025-12-31' and '2026-12-15' order by ticker,date""").df()
 print('BRIDGE',new.groupby('ticker').date.agg(['max','count']).to_string())
 save_csv(new,'bridge.csv')
-pack('new',['bridge.csv']+(['vintage.json'] if (out/'vintage.json').exists() else []))
+q=cn.execute("""with sessions as (select max(date) d from fresh where ticker='SPY' and date between '2025-01-01' and '2026-11-30' group by year(date),month(date)), ends as (select d,lag(d,12) over(order by d) j from sessions),
+u as (select e.d,e.j,m.ticker from ends e join mm m on e.d>=m.start and (m."end" is null or e.d<m."end") where e.j is not null),
+x as (select u.d,u.ticker,p.adj_close / p0.adj_close as gross from u
+join fresh p on u.ticker=p.ticker and p.date=u.d join fresh p0 on u.ticker=p0.ticker and p0.date=u.j)
+select * from x qualify row_number() over (partition by d order by gross desc,ticker)<=6 order by d,gross desc,ticker""").df()
+save_csv(q,'recent_rank.csv')
+pack('new',['recent_rank.csv','bridge.csv']+(['vintage.json'] if (out/'vintage.json').exists() else []))
 
 from supplement import run
 run(cn,out,save_csv,pack)

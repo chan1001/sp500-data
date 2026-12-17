@@ -48,19 +48,21 @@ def decide(hist,groups,prior,exits,asof,market_on,mode,is_month_end,held=(),fn=r
     Defense is independent of individual price availability, settlement is not.
     """
     if mode not in groups or type(market_on) is not bool:raise ValueError('bad mode')
+    date.fromisoformat(asof)
     overlays=dict(prior)
     if is_month_end:
         overlays={k:evaluate_month(hist,b,prior.get(k,{}).get('stock_state',{}),exits,asof,fn) for k,b in groups.items()}
     pending=sorted(n for n in held if n in exits or not observed(hist,n,1))
     if not market_on:return overlays,{},pending
     current=overlays.get(mode)
-    if not current or not current.get('ready',True):
+    if not current or current.get('ready') is not True:
         raise ValueError('missing active month-end inputs; replay required')
     if pending:
         raise ValueError('unresolved holding: '+','.join(pending))
     target={}
     for n,w in groups[mode].items():
         if n in exits:continue
+        if n not in current['stock_state']:raise ValueError('missing stock state, replay required')
         if not observed(hist,n,1):raise ValueError('missing current quote: '+n)
         target[n]=w*current['vol_factor']*current['stock_state'][n]
     return overlays,target,pending

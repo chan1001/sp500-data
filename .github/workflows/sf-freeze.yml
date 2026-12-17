@@ -40,6 +40,25 @@ jobs:
           mkdir -p sf_audit/checks
           ln -s "$PWD/sf_audit/checks" checks
           PYTHONPATH=tools:event_refresh python -u sf_audit/extract.py
+          python sf_audit/replay.py
+          python sf_audit/audit.py
+          python sf_audit/clean.py
+          python sf_audit/test_repair.py
+          python sf_audit/verify.py
+      - name: Build reversible price overlay and compare public archive
+        run: |
+          set -euo pipefail
+          python sf_audit/panel.py --db /tmp/db --quotes /tmp/latest.parquet --output /tmp/fresh-screened.parquet
+          python sf_audit/panel.py --db /tmp/db --output /tmp/mirror-screened.parquet
+          python sf_audit/compare.py /tmp/fresh-screened.parquet /tmp/arch.csv
+      - name: Independent rebuild from mirror after original input expires
+        if: success() || failure()
+        run: |
+          set -euo pipefail
+          python sf_audit/rebuild_grid.py
+      - name: Serialize public fixtures with hashes
+        if: success() || failure()
+        run: python -u sf_audit/regression_bundle.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -47,3 +66,4 @@ jobs:
           retention-days: 14
           path: |
             sf_audit/checks/
+            sf_audit/results/

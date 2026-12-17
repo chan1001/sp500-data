@@ -4,6 +4,7 @@ import json,pandas as pd,numpy as np
 import replay as r
 def run(out,N,D,P,G,rs):
     r.D=D;r.A=P;r.G=G;r.names=N;r.ix={n:i for i,n in enumerate(N)}
+    r.A_original=P;r.A_filtered=r.mask_suspect(P,D,r.ix)
     assert np.array_equal(r.S[:len(D)],P[:,r.ix['SPY']])
     r.ranks={r.ds[t]:[[N[i] for i in li[:6]],set(N[i] for i in li)] for t,li in rs.items()}
     mr=pd.read_csv(out/'mrk.csv')
@@ -25,7 +26,7 @@ def run(out,N,D,P,G,rs):
                     for n in filter(None,row[-1].split(',')):
                         k=r.ix[n]
                         n_fill+=1
-                        if not np.isfinite(P[t,k]) or P[t,k]<=0 or r.closed(k,t,False):n_bad+=1
+                        if not np.isfinite(r.A[t,k]) or r.A[t,k]<=0 or r.closed(k,t,False):n_bad+=1
                 results.append([m,model,len(s),n_fill,n_bad,sum(x[2]=='old_proxy' for x in notes),sum(x[2]=='rejected_leg' for x in notes)])
                 # Main exit scenario: branch on issue identity even when a reused symbol keeps printing.
                 w,notes2,signals,positions,ck2=r.replay(model,'scenario',anchor_month=m)
@@ -37,8 +38,15 @@ def run(out,N,D,P,G,rs):
                     t=D.get_loc(row[1])
                     for n in filter(None,row[-1].split(',')):
                         k=r.ix[n];targets+=1
-                        invalid+=int(not np.isfinite(P[t,k]) or P[t,k]<=0 or r.closed(k,t))
+                        invalid+=int(not np.isfinite(r.A[t,k]) or r.A[t,k]<=0 or r.closed(k,t))
                 assert invalid==0
+                assert not any(x[2]=='quarantine' for x in notes2)
+                for row in positions:
+                    if not row[-1]:continue
+                    d=D.get_loc(row[0])
+                    for n in row[-1].split(','):
+                        assert np.isfinite(r.A[d,r.ix[n]]) and not r.closed(r.ix[n],d)
+                assert all(abs(sum(row[2:6])-1)<1e-8 for row in positions)
                 assert not any(x[2]=='old_proxy' for x in notes2)
                 assert all(np.isfinite(w))
                 summary.append([m,model,100*(v.iloc[-1]**.05-1),dd(v),100*(w.iloc[-1]**.05-1),dd(w),targets,invalid,sum(x[2]=='receivable' for x in notes2),sum(x[2]=='rejected_leg' for x in notes2)])

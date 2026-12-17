@@ -24,6 +24,8 @@ def screen(data,root=ROOT):
     def keys(f):return pd.MultiIndex.from_frame(f[['ticker','date']])
     banned=pd.read_csv(root/'results'/'blocked_dates.csv')
     idx=keys(z)
+    flags=pd.read_csv(root/'checks'/'spot_flags.csv')
+    z.loc[idx.isin(keys(flags.loc[flags.volume==0]))&~bad,'status']='REVIEW_ZERO_VOLUME'
     mask=idx.isin(keys(banned))
     z.loc[mask,'status']=banned.set_index(['ticker','date']).event_class.reindex(idx[mask]).to_numpy()
     # A claim or a quote on another venue is not a regular close of the original asset.

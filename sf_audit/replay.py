@@ -28,6 +28,23 @@ S=A[:,ix['SPY']];fast=pd.Series(S).rolling(50).mean().values;ma=pd.Series(S).rol
 events=pd.read_csv(ROOT/'events.csv',dtype=str,keep_default_na=False).set_index('ticker').to_dict('index')
 prices=pd.read_csv(F/'prices_near_exit.csv').drop_duplicates(['ticker','date']).set_index(['ticker','date']).close.to_dict()
 prices.update(pd.read_csv(F/'edge_quotes.csv').set_index(['ticker','date']).close.to_dict())
+def mask_suspect(panel,dates,lookup):
+    clean=panel.copy()
+    def null(ticker,datesel):
+        if ticker in lookup:clean[datesel,lookup[ticker]]=np.nan
+    flags=pd.read_csv(F/'spot_flags.csv')
+    for item in flags.loc[(flags.volume==0)|flags.nt_flag].itertuples():
+        null(item.ticker,dates==pd.Timestamp(item.date))
+    for row in pd.read_csv(ROOT/'overrides.csv').fillna('').itertuples():
+        if row.reason=='IDENTITY':continue # handled as a conversion with a separate quote series
+        bad=dates>=pd.Timestamp(row.from_date)
+        if row.until_exclusive and row.reason!='SUSPENDED':bad&=dates<pd.Timestamp(row.until_exclusive)
+        null(row.ticker,bad)
+    clean[(clean<=0)|~np.isfinite(clean)]=np.nan
+    if not np.isfinite(clean[:,lookup['SPY']]).all():raise ValueError('missing SPY')
+    return clean
+A_original=A
+A_filtered=mask_suspect(A,D,ix)
 def successor_quote(security,day):
     if security=='ACT':return prices[('AGN',day)]  # later AGN plc, not AGN-201503
     if security=='FCX':return 2*prices[('FCX',day)] # reverse Yahoo 2011 split
@@ -80,7 +97,10 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
     # old is a frozen comparator. lifecycle is a scenario, not a statement of custody dates.
     fix=case!='old';account=case in ('economic','scenario','park','timing','hold');split=case in ('identity','scenario','park','timing','hold')
 
+    global A
+    A=A_filtered if fix else A_original
     on=lock=False;down=up=last=0;peak=None;pause=0;prev={};hold={};cash=1.;gold=0.;pending=[]
+    missing_inputs=[[],[]]
     nav=[1.];notes=[];signals=[];positions=[];basket_check=[];prior={}
     for t in range(D.searchsorted('2000-01-01'),len(D)-1):
         close=D[t].month!=D[t+1].month;was=on
@@ -105,9 +125,16 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
                 if close:
                     basket_check.append([ds[t],i,int(on),int(lock),int(i==int(lock)),','.join(names[k] for k in slots),','.join(inv),v])
                 if fix:
-                    if any(not closed(ix[n],t,split) for n in inv):raise ValueError(('unclassified',ds[t],inv))
-                    w,_=overlay(t,slots,.45 if name=='base' else .40,split)
+                    missing_inputs[i]=[n for n in inv if not closed(ix[n],t,split)]
+                    if missing_inputs[i]:
+                        w={} # quarantined, never an actionable zero allocation
+                        notes.append([ds[t],','.join(missing_inputs[i]),'quarantine',None,None,None,ds[t]])
+                    else:w,_=overlay(t,slots,.45 if name=='base' else .40,split)
                 risk.append(w)
+        if fix and on:
+            if missing_inputs[int(lock)]:raise ValueError(('incomplete active overlay',ds[t],missing_inputs[int(lock)]))
+            for k in risk[int(lock)]:
+                if not closed(k,t,split) and not np.isfinite(A[t,k]):raise ValueError(('missing active price',ds[t],names[k]))
         target={k:v for k,v in risk[int(lock)].items() if (not fix or not closed(k,t,split)) and (k in prev or rsi(t,k)<=70)} if on else {}
         oldpause=pause
         if not on:pause=0;peak=None
@@ -152,7 +179,6 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
             if case=='hold' and n=='S-202004':
                 # Sensitivity only: keep the small successor position to year-end, never buy new S.
                 due=D.get_loc('2013-12-31')
-            if case=='hold' and n=='S-202004':
                 pending.append((b+lag,num*usd,'',0.,n));usd=0.
             pending.append((due,num*usd,recipient,num*ratio,n))
             notes.append([ds[b],n,'receivable',old/nav[-1],ref,(usd+ratio*successor_quote(recipient,ds[b]) if recipient and recipient!='S-202004' else ref if recipient else usd),ds[due]])
@@ -166,6 +192,7 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
             else:gross=amount+(u*successor_quote(s,ds[b]) if u else 0)
             if b>=due:
                 # A separate, hypothetical sale, including fee on stock and warrant legs.
+                if not np.isfinite(gross) or gross<=0:raise ValueError(('invalid entitlement',ds[b],n))
                 cash+=gross-fee*(gross-amount+(.64*epw*u/.4187 if n=='EP-201205' else 0))
                 notes.append([ds[b],n,'scenario_receipt',gross/nav[-1],None,None,ds[b]])
             else:

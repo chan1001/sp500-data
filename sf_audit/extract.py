@@ -15,7 +15,7 @@ def report(tag,obj):
     (out/(tag+'.json')).write_text(json.dumps(obj,default=str,ensure_ascii=False,indent=2))
 D,N,P,S,M,H=load('/tmp/db')
 z=np.load('frozen/panel.npz')
-assert list(z['n'])==N and pd.DatetimeIndex(z['d']).equals(D)
+assert list(z['n'])==N and np.array_equal(z['d'],D.strftime('%Y-%m-%d').to_numpy(dtype=str))
 assert np.array_equal(P,z['p'],equal_nan=True)
 U=np.zeros_like(P,dtype=bool)
 U[D.get_indexer(M.date),M.col_id]=True
@@ -33,15 +33,15 @@ cn.execute("create view bad as select distinct ticker from read_csv_auto('/tmp/d
 cn.execute("""create table subs as select m.ticker,s.date from mm m join
 (select distinct date from px where ticker='SPY' and date between '2005-01-01' and '2025-12-31') s
 on m.start<=s.date and (m."end" is null or s.date<m."end")""")
-check=cn.execute("""select count(*) as covered, count(distinct (ticker,date)) as distinct_keys,
+check=cn.execute("""select count(*) as covered, count(distinct (subs.ticker,subs.date)) as distinct_keys,
 countif(p.adj_close is null or not isfinite(p.adj_close) or p.adj_close<=0) as unpriced,
 countif(nt.date is not null or p.source='carried-patch') as notrades,
 countif(bad.ticker is not null) as quarantined,
 countif(p.close is null or p.close<=0 or not isfinite(p.close)) as bad_close
-from subs left join px p using(ticker,date) left join nt using(ticker,date) left join bad using(ticker)""").df()
+from subs left join px p using(ticker,date) left join nt on nt.ticker=subs.ticker and nt.date=subs.date left join bad on bad.ticker=subs.ticker""").df()
 report('coverage',check.to_dict('records'))
-save_csv(cn.execute("""select ticker,date,p.close,p.adj_close,p.source,nt.date is not null as excluded_session,bad.ticker is not null as blocked_id from subs left join px p using(ticker,date) left join nt using(ticker,date) left join bad using(ticker)
-where nt.date is not null or p.source='carried-patch' or bad.ticker is not null or p.adj_close is null or p.adj_close<=0 or not isfinite(p.adj_close) order by ticker,date""").df(),'exceptions.csv')
+save_csv(cn.execute("""select subs.ticker,subs.date,p.close,p.adj_close,p.source,nt.date is not null as excluded_session,bad.ticker is not null as blocked_id from subs left join px p using(ticker,date) left join nt on nt.ticker=subs.ticker and nt.date=subs.date left join bad on bad.ticker=subs.ticker
+where nt.date is not null or p.source='carried-patch' or bad.ticker is not null or p.adj_close is null or p.adj_close<=0 or not isfinite(p.adj_close) order by subs.ticker,subs.date""").df(),'exceptions.csv')
 gu=cn.execute("select date,adj_close from px where ticker='GLD' order by date").df().set_index('date').adj_close.reindex(D)
 assert np.array_equal(gu.to_numpy(),g,equal_nan=True)
 m=cn.execute("select * from mm").df()
@@ -84,7 +84,7 @@ extra_ids=set(ev.ticker)|{'KMI','AGN','AGN-201503','ABBV','ENB','SIVB','SBNY','A
 cn.register('wanted',pd.DataFrame({'ticker':sorted(extra_ids)}))
 raw=cn.execute("""select date,ticker,close,adj_close,dividends,stock_splits,source from px join wanted using(ticker) where date>='2005-01-01' order by ticker,date""").df()
 small=[]
-for n,dt in ev.groupby('ticker').missing.min().items():
+for n,dt in ev.groupby('ticker')['missing'].min().items():
     a=raw[(raw.date>=dt-pd.Timedelta(days=6))&(raw.date<=dt+pd.Timedelta(days=15))]
     small.append(a[a.ticker.isin([n,'KMI','AGN','ENB','TMUS','CI','T','MPC','AVGO','WMB','BMY','CVS','VZ','CHTR','DIS','ACT'])])
 save_csv(pd.concat(small).drop_duplicates(),'prices_near_exit.csv')

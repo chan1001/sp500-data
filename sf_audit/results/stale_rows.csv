@@ -1,0 +1,13 @@
+ticker,date,reason,raw_close,already_blocked,source
+SIVB,2023-03-10,SUSPENDED,106.04,False,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group
+SIVB,2023-03-13,SUSPENDED,106.04,False,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group
+SIVB,2023-03-14,SUSPENDED,106.04,False,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group
+SIVB,2023-03-21,SUSPENDED,106.04,False,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group
+SBNY,2023-03-13,SUSPENDED,70.0,False,https://www.nasdaq.com/press-release/nasdaq-halts-signature-bank-2023-03-13
+SBNY,2023-03-14,SUSPENDED,70.0,True,https://www.nasdaq.com/press-release/nasdaq-halts-signature-bank-2023-03-13
+SBNY,2023-03-24,SUSPENDED,70.0,False,https://www.nasdaq.com/press-release/nasdaq-halts-signature-bank-2023-03-13
+FRC,2023-05-01,SUSPENDED,3.51,False,https://infomemo.theocc.com/infomemos?number=52358#page=1
+FRC,2023-05-02,SUSPENDED,3.51,True,https://infomemo.theocc.com/infomemos?number=52358#page=1
+TECH,2026-12-02,MERGER,72.98999786376953,False,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-890
+BIIB,2006-03-07,REVIEW_HALT,45.51,False,https://tollbit.forbes.com/2006/03/06/texas-instruments-biogen-idec-elan-cx_pk_0306eyeonstocks.html
+BIIB,2006-03-08,REVIEW_HALT,45.51,False,https://tollbit.forbes.com/2006/03/06/texas-instruments-biogen-idec-elan-cx_pk_0306eyeonstocks.html

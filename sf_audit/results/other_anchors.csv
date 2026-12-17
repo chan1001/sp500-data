@@ -1,0 +1,61 @@
+anchor,ticker,last,block_from,r3a,top6,cash_due,successor,shares_due,warrants_due,source
+2005-12-30,BR-200603,2006-03-31,2006-04-03,False,True,46.50,COP,0.7214,0,https://www.sec.gov/Archives/edgar/vprr/0704/07047204.pdf#page=57
+2006-05-31,PD-200703,2007-03-19,2007-03-20,True,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2006-07-31,KMG-200608,2006-08-10,2006-08-11,False,True,70.50,,0,0,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+2006-07-31,PD-200703,2007-03-19,2007-03-20,False,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2006-08-31,PD-200703,2007-03-19,2007-03-20,False,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2006-09-29,BLS-200612,2006-12-29,2007-01-03,False,True,0,T,1.325,0,https://www.sec.gov/Archives/edgar/data/732713/000095014406011933/g04911e8vk.htm
+2006-10-31,PD-200703,2007-03-19,2007-03-20,False,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2006-11-30,PD-200703,2007-03-19,2007-03-20,True,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2006-12-29,BLS-200612,2006-12-29,2007-01-03,False,True,0,T,1.325,0,https://www.sec.gov/Archives/edgar/data/732713/000095014406011933/g04911e8vk.htm
+2007-01-31,EOP-200702,2007-02-09,2007-02-12,True,True,55.50,,0,0,https://www.sec.gov/Archives/edgar/data/1043866/000095013707001882/c12187e8vk.htm
+2007-02-28,PD-200703,2007-03-19,2007-03-20,True,True,88,FCX,0.67,0,https://www.sec.gov/Archives/edgar/data/831259/000095010307000681/dp05057e_ex9901.htm
+2007-04-30,MEDI-200706,2007-06-18,2007-06-19,False,True,58,,0,0,https://www.sec.gov/Archives/edgar/data/901832/000095010307001738/dp06210e_6k.htm
+2008-09-30,UST-200901,2009-01-05,2009-01-06,True,True,69.50,,0,0,https://www.sec.gov/Archives/edgar/data/764180/000119312509001739/dex991.htm
+2008-10-31,BUD-200811,2008-11-17,2008-11-18,False,True,70,,0,0,https://www.sec.gov/divisions/corpfin/cf-noaction/2009/anheuserbuschcos021709-12h3-incoming.pdf#page=2
+2008-10-31,ROH-200904,2009-04-01,2009-04-02,True,True,78.97,,0,0,https://www.sec.gov/Archives/edgar/data/29915/000002991509000050/exhibit99.htm
+2008-10-31,UST-200901,2009-01-05,2009-01-06,True,True,69.50,,0,0,https://www.sec.gov/Archives/edgar/data/764180/000119312509001739/dex991.htm
+2008-11-28,BRL-200812,2008-12-22,2008-12-23,False,True,39.90,TEVA ADS,0.6272,0,https://www.sec.gov/Archives/edgar/data/818686/000081868608000187/tevaclosesacquisition.htm https://www.sec.gov/Archives/edgar/data/818686/000119312511036753/d20f.htm
+2008-11-28,ROH-200904,2009-04-01,2009-04-02,True,True,78.97,,0,0,https://www.sec.gov/Archives/edgar/data/29915/000002991509000050/exhibit99.htm
+2008-11-28,UST-200901,2009-01-05,2009-01-06,True,True,69.50,,0,0,https://www.sec.gov/Archives/edgar/data/764180/000119312509001739/dex991.htm
+2008-12-31,UST-200901,2009-01-05,2009-01-06,True,True,69.50,,0,0,https://www.sec.gov/Archives/edgar/data/764180/000119312509001739/dex991.htm
+2009-01-30,WYE-200910,2009-10-15,2009-10-16,False,True,33,PFE,0.985,0,https://www.sec.gov/Archives/edgar/data/78003/000115752309007071/a6076404ex99_1.htm
+2009-03-31,ROH-200904,2009-04-01,2009-04-02,False,True,78.97,,0,0,https://www.sec.gov/Archives/edgar/data/29915/000002991509000050/exhibit99.htm
+2009-03-31,SGP-200911,2009-11-03,2009-11-04,True,True,10.50,new MRK,0.5767,0,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+2009-04-30,SGP-200911,2009-11-03,2009-11-04,True,True,10.50,new MRK,0.5767,0,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+2009-05-29,SGP-200911,2009-11-03,2009-11-04,False,True,10.50,new MRK,0.5767,0,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+2009-08-31,SGP-200911,2009-11-03,2009-11-04,False,True,10.50,new MRK,0.5767,0,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+2010-11-30,Q-201103,2011-03-31,2011-04-01,False,True,0,CTL,0.1664,0,https://www.sec.gov/Archives/edgar/data/18926/000001892611000023/exh99-2.htm
+2010-12-31,Q-201103,2011-03-31,2011-04-01,False,True,0,CTL,0.1664,0,https://www.sec.gov/Archives/edgar/data/18926/000001892611000023/exh99-2.htm
+2011-08-31,NSM-201109,2011-09-23,2011-09-26,True,True,25,,0,0,https://www.sec.gov/Archives/edgar/data/70530/000009747611000043/d8k09232011national.htm
+2011-09-30,GR-201207,2012-07-26,2012-07-27,False,True,127.50,,0,0,https://www.sec.gov/Archives/edgar/data/101829/000119312512436499/R6.htm
+2011-10-31,EP-201205,2012-05-24,2012-05-25,True,True,14.65,KMI,0.4187,0.640,https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+2011-11-30,EP-201205,2012-05-24,2012-05-25,True,True,14.65,KMI,0.4187,0.640,https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+2011-12-30,EP-201205,2012-05-24,2012-05-25,True,True,14.65,KMI,0.4187,0.640,https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+2012-01-31,EP-201205,2012-05-24,2012-05-25,True,True,14.65,KMI,0.4187,0.640,https://www.sec.gov/Archives/edgar/data/1066107/000119312512253764/d360854d8k.htm https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+2014-02-28,FRX-201406,2014-06-30,2014-07-01,True,True,26.04,ACT,0.3306,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+2014-03-31,FRX-201406,2014-06-30,2014-07-01,True,True,26.04,ACT,0.3306,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+2014-04-30,FRX-201406,2014-06-30,2014-07-01,True,True,26.04,ACT,0.3306,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+2014-05-30,FRX-201406,2014-06-30,2014-07-01,True,True,26.04,ACT,0.3306,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+2014-06-30,FRX-201406,2014-06-30,2014-07-01,True,True,26.04,ACT,0.3306,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+2014-09-30,AGN-201503,2015-03-16,2015-03-17,False,True,129.22,ACT,0.3683,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2014-10-31,AGN-201503,2015-03-16,2015-03-17,True,True,129.22,ACT,0.3683,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2014-11-28,AGN-201503,2015-03-16,2015-03-17,True,True,129.22,ACT,0.3683,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2014-12-31,AGN-201503,2015-03-16,2015-03-17,False,True,129.22,ACT,0.3683,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015-01-30,AGN-201503,2015-03-16,2015-03-17,False,True,129.22,ACT,0.3683,0,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015-02-27,HSP-201509,2015-09-02,2015-09-03,True,True,90,,0,0,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+2015-03-31,HSP-201509,2015-09-02,2015-09-03,True,True,90,,0,0,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+2015-04-30,HSP-201509,2015-09-02,2015-09-03,False,True,90,,0,0,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+2015-05-29,BRCM-201601,2016-01-29,2016-02-01,False,True,51.4829,Broadcom Ltd,0.0242,0,https://www.sec.gov/Archives/edgar/data/1649338/000119312516446865/d47106dex992.htm
+2015-05-29,HSP-201509,2015-09-02,2015-09-03,True,True,90,,0,0,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+2015-08-31,HSP-201509,2015-09-02,2015-09-03,True,True,90,,0,0,https://www.sec.gov/Archives/edgar/data/78003/000007800315000038/x999315.htm https://www.sec.gov/Archives/edgar/data/78003/000007800315000051/R8.htm
+2015-09-30,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2015-10-30,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2015-12-31,CVC-201606,2016-06-20,2016-06-21,False,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2016-01-29,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2016-02-29,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2016-02-29,TE-201606,2016-06-30,2016-07-01,True,True,27.55,,0,0,https://www.sec.gov/Archives/edgar/data/96271/000156459016028016/te-10q_20160930.htm
+2016-03-31,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2016-04-29,CVC-201606,2016-06-20,2016-06-21,True,True,34.90,,0,0,https://www.sec.gov/Archives/edgar/data/1702780/000170278017000004/alticeusa6-30x17.htm
+2016-04-29,TE-201606,2016-06-30,2016-07-01,False,True,27.55,,0,0,https://www.sec.gov/Archives/edgar/data/96271/000156459016028016/te-10q_20160930.htm
+2016-12-30,SE-201702,2017-02-24,2017-02-27,False,True,0,ENB,0.984,0,https://www.sec.gov/Archives/edgar/data/1394074/000119312517057880/d264789d8k.htm

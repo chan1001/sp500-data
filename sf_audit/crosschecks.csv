@@ -1,0 +1,26 @@
+ticker,date,check,scope,source
+PD-200703,2007-03-19,cash 88 plus 0.67 FCX,conversion,https://www.nasdaqtrader.com/content/phlxmemos/2007/mar/0683-07.pdf
+FCX,2011-02-02,2 for 1 split reverse for 2007 consideration,historical units,https://www.sec.gov/Archives/edgar/data/897878/000089787811000042/fwp-ts151.htm
+MRK,2009-11-03,30.67 historical dollars before current series rebasing,successor price anchor,https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/R45.htm
+EP-201205,2012-05-25,0.4187 KMI plus USD14.65 and 0.640 warrant for non-election,deliverable not bank receipt,https://infomemo.theocc.com/infomemos?date=201206&number=30718
+KMI WS,2012-05-25,1.91 high-low midpoint,valuation proxy only,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf
+S-202004,2013-07-10,old shares cancelled. cash or no election gets 5.647658 plus 0.261744048 new S,exact terms,https://www.sec.gov/Archives/edgar/data/101830/000119312513300650/d571715ds8pos.htm
+S-202004,2013-07-12,regular way new S after when-issued session,first regular session,https://www.sec.gov/Archives/edgar/data/101830/000119312513287538/d565823dex992.htm
+FRX-201406,2014-07-01,26.04 plus 0.3306 ACT,non-election,https://www.sec.gov/Archives/edgar/data/1578845/000119312514259548/d750228d8k.htm
+SPY,2020-03-11,274.36,close,https://www.sec.gov/Archives/edgar/data/1114446/000111444620001462/tc5776057f_1fwp.htm
+SPY,2020-03-12,248.11,close,https://www.sec.gov/Archives/edgar/data/895421/000095010320005309/dp123931_fwp-ps3637.htm
+THC,2010-12-10,up about 55 percent on takeover bid,rounded return,https://applications.byblosbank.com/library/assets/Gallery/Publications/FinanciallyYours/Financially_yours_131210.pdf
+MRNA,2026-08-19,up about 177 percent,rounded return,https://www.marketwatch.com/story/modernas-stock-doubles-on-promising-cancer-vaccine-results-896b1f2c
+SIVB,2023-03-10,Nasdaq halt,venue block,https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group
+SBNY,2023-03-13,Nasdaq halt,venue block,https://www.nasdaq.com/press-release/nasdaq-halts-signature-bank-2023-03-13
+FRC,2023-05-01,NYSE halt before OTC,venue block,https://infomemo.theocc.com/infomemos?number=52358
+TECH,2026-12-02,last trade December 1 prior to close of merger,old issue,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-890
+WBD,2026-10-06,31.01666668 cash per share last trade October 5,old issue,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-710
+LO-201506,2008-06-10,Carolina Group tracking shares exchanged to Lorillard,keep separate,https://www.sec.gov/Archives/edgar/data/1424847/000119312508132754/d8k.htm
+AMCR,2019-06-11,new NYSE listing after Bemis transaction,keep separate,https://www.sec.gov/Archives/edgar/data/11199/000110465919032909/a18-18334_78425.htm
+SW,2024-07-05,Smurfit Westrock listing certificate,keep separate,https://www.sec.gov/Archives/edgar/data/2005951/000087666124000559/SW070524.pdf
+S-202004,2013-07-11,6.28 first post-merger mark for successor before regular-way trading,receivable valuation not an execution,https://www.sec.gov/Archives/edgar/data/101830/000119312513465897/d637264dex991.htm
+HWM,2016-11-01,former AA began trading as ARNC,identity,https://www.sec.gov/Archives/edgar/data/4281/000000428119000031/form10k_4q18.htm
+HWM,2020-04-01,old Arconic became Howmet after distribution,identity,https://www.sec.gov/Archives/edgar/data/4281/000110465920044246/tm2015195d1_ex99-1.htm
+UA,2016-12-07,UA refers to Class C and UAA to Class A,identity,https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm
+AET-201811,2000-12-14,first regular close after spin. 8.6094 x 4 = 34.4376 rounds to 34.44,first trading day confirmed by successor,https://investors.cvshealth.com/resource/investor-faqs/default.aspx

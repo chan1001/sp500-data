@@ -28,6 +28,11 @@ S=A[:,ix['SPY']];fast=pd.Series(S).rolling(50).mean().values;ma=pd.Series(S).rol
 events=pd.read_csv(ROOT/'events.csv',dtype=str,keep_default_na=False).set_index('ticker').to_dict('index')
 prices=pd.read_csv(F/'prices_near_exit.csv').drop_duplicates(['ticker','date']).set_index(['ticker','date']).close.to_dict()
 prices.update(pd.read_csv(F/'edge_quotes.csv').set_index(['ticker','date']).close.to_dict())
+def successor_quote(security,day):
+    if security=='ACT':return prices[('AGN',day)]  # later AGN plc, not AGN-201503
+    if security=='FCX':return 2*prices[('FCX',day)] # reverse Yahoo 2011 split
+    if security=='new MRK':return prices[('MRK',day)]*30.67/prices[('MRK','2009-11-03')]
+    return prices[(security,day)]
 def closed(k,t,split=True):
     n=names[k]
     return n in events and (split or n!='S-202004') and ds[t]>=events[n]['block_from']
@@ -71,6 +76,7 @@ def metrics(v):
     dd=lambda u:100*(u/u.cummax()-1).min()
     return [100*(m.iloc[-1]**.05-1),dd(m),100*(y.iloc[-1]/y.iloc[0]-1),dd(y)]
 def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
+    if case not in {'old','block','economic','identity','scenario','timing','park','hold'} or lag<1:raise ValueError('unknown case or lag')
     # old is a frozen comparator. lifecycle is a scenario, not a statement of custody dates.
     fix=case!='old';account=case in ('economic','scenario','park','timing','hold');split=case in ('identity','scenario','park','timing','hold')
 
@@ -138,7 +144,7 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
             e=events[n];recipient=e['security'];ratio=float(e['ratio']);usd=float(e['cash_usd'])
             if n=='EP-201205':usd+=epw*.640
             if n=='S-202004':recipient='S-202004'
-            if recipient not in ('','KMI','S-202004'):raise ValueError(('needs recipient quotes',n))
+            if recipient not in ('','KMI','S-202004','ACT','FCX','new MRK'):raise ValueError(('needs recipient quotes',n))
             # Separate cash and securities. No receipt-day inference from price gaps.
             # The EP warrant is an explicitly frozen fair value proxy until monetization.
             wait=lag if case!='timing' or n=='WBD' else 2
@@ -149,7 +155,7 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
             if case=='hold' and n=='S-202004':
                 pending.append((b+lag,num*usd,'',0.,n));usd=0.
             pending.append((due,num*usd,recipient,num*ratio,n))
-            notes.append([ds[b],n,'receivable',old/nav[-1],ref,(usd+ratio*prices[(recipient,ds[b])] if recipient=='KMI' else ref if recipient else usd),ds[due]])
+            notes.append([ds[b],n,'receivable',old/nav[-1],ref,(usd+ratio*successor_quote(recipient,ds[b]) if recipient and recipient!='S-202004' else ref if recipient else usd),ds[due]])
         unpaid=0.;retained=[]
         for entry in pending:
             due,amount,s,u,n=entry
@@ -157,7 +163,7 @@ def replay(name,case='old',lag=2,fee=.001,epw=1.91,anchor_month=12):
             if s=='S-202004' and ds[b]=='2013-07-11':
                 gross=u/float(events[n]['ratio'])*(prices[(n,'2013-07-10')]-(float(events[n]['cash_usd']) if case=='hold' else 0))
             elif s=='S-202004':gross=amount+u*A[b,ix[s]]*prices[(s,'2013-07-12')]/A[D.get_loc('2013-07-12'),ix[s]]
-            else:gross=amount+(u*prices[(s,ds[b])] if u else 0)
+            else:gross=amount+(u*successor_quote(s,ds[b]) if u else 0)
             if b>=due:
                 # A separate, hypothetical sale, including fee on stock and warrant legs.
                 cash+=gross-fee*(gross-amount+(.64*epw*u/.4187 if n=='EP-201205' else 0))

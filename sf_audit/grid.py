@@ -6,7 +6,10 @@ def run(out,N,D,P,G,rs):
     r.D=D;r.A=P;r.G=G;r.names=N;r.ix={n:i for i,n in enumerate(N)}
     assert np.array_equal(r.S[:len(D)],P[:,r.ix['SPY']])
     r.ranks={r.ds[t]:[[N[i] for i in li[:6]],set(N[i] for i in li)] for t,li in rs.items()}
-    results=[];events=[];errors=[]
+    mr=pd.read_csv(out/'mrk.csv')
+    r.prices.update(mr.set_index(['ticker','date']).close.to_dict())
+    assert 27.0<r.prices[('MRK','2009-11-03')]<31.5
+    results=[];events=[];errors=[];summary=[];details=[]
     for m in range(1,13):
         for model in ('base','NVRED','SF'):
             try:
@@ -24,9 +27,26 @@ def run(out,N,D,P,G,rs):
                         n_fill+=1
                         if not np.isfinite(P[t,k]) or P[t,k]<=0 or r.closed(k,t,False):n_bad+=1
                 results.append([m,model,len(s),n_fill,n_bad,sum(x[2]=='old_proxy' for x in notes),sum(x[2]=='rejected_leg' for x in notes)])
-            except Exception as e:errors.append([m,model,str(e)])
+                # Main exit scenario: branch on issue identity even when a reused symbol keeps printing.
+                w,notes2,signals,positions,ck2=r.replay(model,'scenario',anchor_month=m)
+                for a in notes2:details.append([m,model]+a)
+                dd=lambda nav:100*(nav/nav.cummax()-1).min()
+                invalid=0;targets=0
+                for row in signals:
+                    if not row[5]:continue
+                    t=D.get_loc(row[1])
+                    for n in filter(None,row[-1].split(',')):
+                        k=r.ix[n];targets+=1
+                        invalid+=int(not np.isfinite(P[t,k]) or P[t,k]<=0 or r.closed(k,t))
+                assert invalid==0
+                assert not any(x[2]=='old_proxy' for x in notes2)
+                assert all(np.isfinite(w))
+                summary.append([m,model,100*(v.iloc[-1]**.05-1),dd(v),100*(w.iloc[-1]**.05-1),dd(w),targets,invalid,sum(x[2]=='receivable' for x in notes2),sum(x[2]=='rejected_leg' for x in notes2)])
+            except Exception as e:errors.append([m,model,repr(e)])
     pd.DataFrame(results,columns='anchor model decisions target_legs invalid_legs proxy_exits blocked_legs'.split()).to_csv(out/'grid.csv',index=False)
     pd.DataFrame(events,columns='anchor model date ticker action weight prior_close mark date_ref'.split()).to_csv(out/'grid_events.csv',index=False)
     pd.DataFrame(errors,columns=['anchor','model','exception']).to_csv(out/'grid_errors.csv',index=False)
+    pd.DataFrame(summary,columns='anchor model block_cagr block_dd scenario_cagr scenario_dd target_legs invalid_legs claims rejects'.split()).to_csv(out/'settled_grid.csv',index=False)
+    pd.DataFrame(details,columns='anchor model date ticker action weight prior_close mark date_ref'.split()).to_csv(out/'settlements.csv',index=False)
     print('GRID',len(results),'errors',errors,'exits',sorted(set(x[3] for x in events)))
     return errors

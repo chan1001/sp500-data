@@ -136,9 +136,12 @@ save_csv(q,'recent_rank.csv')
 
 from supplement import run
 run(cn,out,save_csv,lambda *args:None)
+mr=cn.execute("select date,ticker,close,adj_close,source from px where ticker='MRK' and date between '2009-11-02' and '2009-11-13' order by date").df()
+print('MRK',mr.to_string(index=False))
+save_csv(mr,'mrk.csv')
 import sys
 sys.argv=[sys.argv[0]]
 from grid import run as run_grid
 errors=run_grid(out,N,D,P,g,rs)
-pack("grid",["grid.csv","grid_events.csv","grid_errors.csv"])
+pack("resolved",["mrk.csv","settlements.csv","settled_grid.csv","grid_errors.csv"])
 assert not errors

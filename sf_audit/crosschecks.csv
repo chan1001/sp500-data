@@ -24,3 +24,6 @@ HWM,2016-11-01,former AA began trading as ARNC,identity,https://www.sec.gov/Arch
 HWM,2020-04-01,old Arconic became Howmet after distribution,identity,https://www.sec.gov/Archives/edgar/data/4281/000110465920044246/tm2015195d1_ex99-1.htm
 UA,2016-12-07,UA refers to Class C and UAA to Class A,identity,https://www.sec.gov/Archives/edgar/data/1336917/000133691719000011/ua-20181231.htm
 AET-201811,2000-12-14,first regular close after spin. 8.6094 x 4 = 34.4376 rounds to 34.44,first trading day confirmed by successor,https://investors.cvshealth.com/resource/investor-faqs/default.aspx
+WAMUQ-201203,2008-09-26,regulatory halt when NYSE opened. do not execute last pre-halt tape,venue block,https://www.sec.gov/Archives/edgar/data/933136/000089375008000495/form8k.htm
+MTLQQ-201103,2009-06-01,trading resumed with 0.75 close despite earlier intraday halt,retain price,https://www.washingtonpost.com/archive/business/2009/06/02/markets-soar-on-hopes-for-recovery/f0435dc6-4c93-4a6e-a18c-7476b35cc8d6/
+MTLQQ-201103,2009-06-02,NYSE suspension before open,venue block,https://www.sec.gov/Archives/edgar/data/40730/000087666109000302/ruleprovisionnotice.htm

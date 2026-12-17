@@ -38,7 +38,7 @@ def build(db,output,q=None):
             z['date']=pd.to_datetime(z.date)
             assert z.loc[~z.price_pass,['eligible_close','signal_close']].isna().all().all()
             assert (z.loc[z.price_pass,['eligible_close','signal_close']]>0).all().all()
-            assert not ((z.volume==0)&z.price_pass).any()
+            assert not ((z.volume==0)&z.price_pass&(z.status!='CORROBORATED_CLOSE')).any()
             assert not z.duplicated(['date','security_id']).any()
             reports.append(z.groupby('status').size().rename('rows').reset_index().assign(year=yr))
             deltas.append(z.loc[~z.price_pass,['date','ticker','security_id','close','volume','source','status']])

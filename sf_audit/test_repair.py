@@ -66,7 +66,7 @@ class BasketTests(unittest.TestCase):
         self.assertEqual(a.price_pass.tolist(),[True,False,True])
         self.assertNotEqual(a.security_id.iloc[0],a.security_id.iloc[2])
     def test_blocked_prices(self):
-        for n,d in [('FRC','2023-05-01'),('SBNY','2023-03-13'),('SIVB','2023-03-10'),('TECH','2026-12-02'),('WBD','2026-10-06'),('BIIB','2006-03-08'),('SBNY','2023-03-28'),('FRX-201406','2014-07-01')]:
+        for n,d in [('WAMUQ-201203','2008-09-26'),('FRC','2023-05-01'),('SBNY','2023-03-13'),('SIVB','2023-03-10'),('TECH','2026-12-02'),('WBD','2026-10-06'),('BIIB','2006-03-08'),('SBNY','2023-03-28'),('FRX-201406','2014-07-01')]:
             z=screen(self.sample(n,d))
             self.assertTrue(z.eligible_close.isna().all() and z.signal_close.isna().all())
             self.assertEqual(z.close.iloc[0],10.)
@@ -83,6 +83,14 @@ class BasketTests(unittest.TestCase):
         y=screen(x)
         self.assertEqual(y.volume.iloc[0],0.)
         self.assertAlmostEqual(y.eligible_close.iloc[0],54.39)
+    def test_missing_date_and_future(self):
+        d=['2024-01-02','2024-01-03','2024-01-04','2024-01-05']
+        v=aligned_history(d,[(d[i],'x',12.,True) for i in (0,2,3)],d[2],3)
+        self.assertEqual(v['x'],[12.,None,12.])
+        with self.assertRaises(ValueError):aligned_history(d,[('2024-01-03','x',1.,True)]*2,d[2],3)
+    def test_break_in_history(self):
+        x=screen(pd.concat([self.sample('SW',d) for d in ['2024-07-05','2024-07-08']]))
+        self.assertEqual(x.security_id.nunique(),2)
     def test_duplicate(self):
         z=self.sample('X','2024-01-02')
         with self.assertRaises(ValueError):screen(pd.concat([z,z]))
@@ -90,8 +98,8 @@ class BasketTests(unittest.TestCase):
         z=self.sample('X','2024-01-02')
         with self.assertRaises(ValueError):screen(z.assign(date='2026-12-16'))
         self.assertFalse(screen(z.assign(close=None).astype({'close':float})).price_pass.any())
-    def test_all_177(self):
+    def test_all_178(self):
         banned=pd.read_csv(ROOT/'results'/'blocked_dates.csv')
-        self.assertEqual(len(banned),177)
+        self.assertEqual(len(banned),178)
         self.assertFalse(screen(banned[['ticker','date']].assign(close=3.,adj_close=3.)).price_pass.any())
 if __name__=='__main__':unittest.main(verbosity=2)

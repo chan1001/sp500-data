@@ -88,3 +88,22 @@ def claim(terms,quantity):
     if not all(x.is_finite() and x>=0 for x in out.values()):raise ValueError('invalid terms')
     if out['shares_due'] and not terms['security']:raise ValueError('missing successor')
     return {**out,'security':terms['security'],'spendable':Decimal(0)}
+
+
+def aligned_history(sessions,records,asof,window=150):
+    """Materialize explicit gaps against an externally certified session list.
+    records are (date, immutable security ID, adjusted close, price_pass).
+    Call before decide. Never drop unobserved dates, or borrow the next quote.
+    """
+    days=[d for d in sessions if d<=asof]
+    if window<1 or len(days)<window or days[-1]!=asof or sorted(set(days))!=days:
+        raise ValueError('bad calendar window')
+    keys={date.fromisoformat(d).isoformat():j for j,d in enumerate(days[-window:])}
+    out={};seen=set()
+    for d,n,px,ok in records:
+        if d not in keys:continue
+        if not n or (d,n) in seen:raise ValueError('missing or repeated security key')
+        seen.add((d,n))
+        line=out.setdefault(n,[None]*window)
+        if ok is True and positive(px):line[keys[d]]=px
+    return out

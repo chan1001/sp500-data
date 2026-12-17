@@ -22,41 +22,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - uses: actions/download-artifact@v4
-        with:
-          name: event-input
-          path: frozen
-          run-id: 49731472587
-          github-token: ${{ github.token }}
-      - name: Verify public data and reproduce stored price panel
+      - name: Validate public fixtures and the original mirror
         run: |
           set -euo pipefail
-          (cd frozen && sha256sum -c ../event_refresh/hashes.txt)
+          pip -q install -r sf_audit/requirements.txt
+          python sf_audit/reproduce.py
           sha256sum -c lab18/v1/price.sha
-          pip -q install numpy==2.2.6 pandas==2.2.3 duckdb==1.3.2
           cat lab18/v1/price/part* > /tmp/sp.zip
           python tools/pqm_mirror_unpack.py /tmp/sp.zip /tmp/db /tmp/report
-          curl -fsSL --retry 2 --max-time 75 https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet -o /tmp/latest.parquet || true
-          mkdir -p sf_audit/checks
-          ln -s "$PWD/sf_audit/checks" checks
-          PYTHONPATH=tools:event_refresh python -u sf_audit/extract.py
-          python sf_audit/replay.py
-          python sf_audit/audit.py
-          python sf_audit/clean.py
-          python sf_audit/test_repair.py
-          python sf_audit/verify.py
-      - name: Build reversible price overlay and compare public archive
+          python sf_audit/panel.py --db /tmp/db --output /tmp/mirror-screened.parquet
+      - name: Cross-check pinned public archives
         run: |
           set -euo pipefail
-          python sf_audit/panel.py --db /tmp/db --quotes /tmp/latest.parquet --output /tmp/fresh-screened.parquet
-          python sf_audit/panel.py --db /tmp/db --output /tmp/mirror-screened.parquet
-          python sf_audit/compare.py /tmp/fresh-screened.parquet /tmp/arch.csv
-          python sf_audit/third_check.py /tmp/fresh-screened.parquet /tmp/alpha-public.zip
-      - name: Independent rebuild from mirror after original input expires
+          python sf_audit/compare.py /tmp/mirror-screened.parquet /tmp/arch.csv
+          python sf_audit/third_check.py /tmp/mirror-screened.parquet /tmp/alpha-public.zip
+      - name: Verify the recent supplement
         if: success() || failure()
         run: |
           set -euo pipefail
-          python sf_audit/rebuild_grid.py
+          curl -fsSL --retry 2 --max-time 90 https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet -o /tmp/latest.parquet
+          python sf_audit/panel.py --db /tmp/db --quotes /tmp/latest.parquet --output /tmp/fresh-screened.parquet
+      - name: Rebuild 36 paths from mirror
+        if: success() || failure()
+        run: python sf_audit/rebuild_grid.py /tmp/db
       - name: Serialize public fixtures with hashes
         if: success() || failure()
         run: python -u sf_audit/regression_bundle.py

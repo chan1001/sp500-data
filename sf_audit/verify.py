@@ -25,7 +25,7 @@ def verify():
     assert len(check)==504 and check.ready.all() and check.old_failure.sum()==90
     alle=pd.read_csv(o/'missing_audit.csv')
     assert len(alle)==148 and alle.source.notna().all()
-    assert len(pd.read_csv(o/'blocked_dates.csv'))==177
+    assert len(pd.read_csv(o/'blocked_dates.csv'))==178
     assert len(pd.read_csv(f/'years.csv'))==27
     ref=g.pivot(index='anchor',columns='model',values='scenario_cagr')
     print('PASS 36 paths',g[['target_legs','claims','rejects','invalid_legs']].sum().to_dict(),'SF below NVRED',int((ref.SF<ref.NVRED).sum()))
